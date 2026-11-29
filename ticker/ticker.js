@@ -4,7 +4,7 @@
   const root = document.getElementById('austin-ticker');
   if (!root) return;
   await Promise.all([
-    import('/ticker/model.js?v=20261028f'),
+    import('/ticker/model.js?v=20261129c'),
     import('/chat/explore/config.js?v=20261028e'),
     import('/chat/explore/model.js?v=20261104a'),
   ]);
@@ -85,6 +85,8 @@
     timeZone: 'America/Chicago', month: 'short', day: 'numeric', ...(time ? { hour: 'numeric', minute: '2-digit' } : {}),
   }).format(new Date(value));
   const valid = item => M.valid(item, categories);
+  const itemKey = item => String(item.occurrence || item.gameId || item.url);
+  let expiryTimer;
   function currentItems() {
     const explore = M.exploreItems(exploreFeeds, layers, prefs, window.ExploreModel);
     return M.mix([...weather, ...sports, ...news, ...explore, ...links, ...stockLinks], prefs, categories);
@@ -92,7 +94,7 @@
   function anchor(item, compact = false) {
     const a = document.createElement('a');
     a.href = item.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.dataset.item = item.occurrence || item.gameId || item.url;
+    a.dataset.item = itemKey(item);
     if (item.expires) a.dataset.expires = item.expires;
     if (compact) a.className = 'ticker-item';
     const tag = document.createElement('span'); tag.className = 'ticker-tag'; tag.textContent = categories[item.category];
@@ -119,15 +121,30 @@
     $('.ticker-markets').hidden = !prefs.enabled.includes('stocks');
   }
   function render(force = false) {
-    // Do not replace a focused link or move the reader's position while browsing.
-    if (!force && (focusing || hovering || dragging || !panel.hidden)) { pending = true; return; }
+    const items = currentItems(), now = Date.now();
+    const midnight = window.ExploreModel.timeWindow('today',now)[1];
+    const deadline = items.reduce((end,item)=>Math.min(end,Date.parse(item.expires)||Infinity),midnight);
+    clearTimeout(expiryTimer);
+    expiryTimer=setTimeout(render,Math.max(1,deadline-now));
+    // Remove stale links from both views even while the reader has one focused.
+    if (!force && (focusing || hovering || dragging || !panel.hidden)) {
+      const available = new Set(items.map(itemKey));
+      for (const a of root.querySelectorAll('a[data-item]')) {
+        if (available.has(a.dataset.item) && !(Date.parse(a.dataset.expires)<=now)) continue;
+        if (a===document.activeElement) (panel.hidden?pauseButton:select).focus({preventScroll:true});
+        (a.closest('li')||a).remove();
+      }
+      if (!panel.hidden && !$('.ticker-list').contains(document.activeElement)) renderList();
+      if (track.querySelector('a') || (!items.length && track.querySelector('.ticker-empty'))) {
+        pending = true; return;
+      }
+    }
     pending = false;
     const oldGroup = track.firstElementChild;
     const oldLeft = viewport.scrollLeft % (oldGroup?.offsetWidth || 1);
     const oldLink = oldGroup && [...oldGroup.children].reverse().find(a => a.offsetLeft - oldGroup.offsetLeft <= oldLeft);
     const offset = oldLink ? oldLeft - (oldLink.offsetLeft - oldGroup.offsetLeft) : 0;
     const group = document.createElement('div'); group.className = 'ticker-group';
-    const items = currentItems();
     stripOffset %= Math.max(1, items.length);
     [...items.slice(stripOffset), ...items.slice(0, stripOffset)].slice(0, 48).forEach(item => group.append(anchor(item, true)));
     if (!items.length) {
@@ -299,7 +316,7 @@
       .filter(feed => Array.isArray(feed.items) && Number.isFinite(Date.parse(feed.generated)))
       .sort((a, b) => Date.parse(b.generated) - Date.parse(a.generated));
     if (feeds.length) {
-      news = feeds[0].items.filter(valid); generated = feeds[0].generated; sources = feeds[0].sources || [];
+      news = feeds[0].items.filter(item => item?.published && valid(item)); generated = feeds[0].generated; sources = feeds[0].sources || [];
     }
     render();
   }
@@ -319,7 +336,6 @@
       else exploreErrors.add(layer.id);
       exploreBusy.delete(layer.id);
     }));
-    if (!panel.hidden && !$('.ticker-list').contains(document.activeElement)) renderList();
     render();
   }
   let weatherLoading = false;
@@ -354,23 +370,13 @@
     if (sportsLoading || !prefs.enabled.includes('sports')) return;
     sportsLoading = true;
     try {
-      const { loadSports } = await import('/ticker/sports.js?v=20261027a');
-      const results = await Promise.allSettled([
-        loadSports(getJSON, sports),
+      const { loadSports } = await import('/ticker/sports.js?v=20261129c');
+      const snapshots = Promise.allSettled([
         getJSON('/ticker/scores.json'),
         getJSON('https://raw.githubusercontent.com/cityanatomyservices/cityanatomyservices.github.io/main/ticker/scores.json'),
-      ]);
-      const snapshots = results.slice(1).filter(r => r.status === 'fulfilled' && Array.isArray(r.value.items))
-        .map(r => r.value).sort((a, b) => Date.parse(a.generated) - Date.parse(b.generated));
-      const games = new Map();
-      for (const snapshot of snapshots) for (const item of snapshot.items.filter(valid)) games.set(item.gameId, item);
-      if (results[0].status === 'fulfilled') for (const item of results[0].value.filter(valid)) {
-        const snapshot = games.get(item.gameId);
-        if (!snapshot || Date.parse(item.checkedAt) > Date.parse(snapshot.checkedAt)) games.set(item.gameId, item);
-      }
-      sports = [...games.values()].sort((a, b) => a.priority - b.priority || (a.priority === 1 ? b.gameTime - a.gameTime : a.gameTime - b.gameTime));
-      // An open sports list needs fresh scores too. Preserve its scroll position.
-      if (!panel.hidden && !$('.ticker-list').contains(document.activeElement)) renderList();
+      ]).then(results=>results.filter(r=>r.status==='fulfilled' && Array.isArray(r.value?.items))
+        .map(r=>r.value).sort((a,b)=>Date.parse(b.generated)-Date.parse(a.generated))[0]?.items || sports);
+      sports = (await loadSports(getJSON,snapshots)).filter(valid);
       render();
     } catch (_) { sports = sports.filter(valid); }
     finally { sportsLoading = false; }
@@ -401,15 +407,7 @@
   setInterval(() => { if (!document.hidden) { refreshFeed(); refreshWeather(); } }, 15 * 60e3);
   setInterval(() => {
     news = news.filter(valid); weather = weather.filter(valid); sports = sports.filter(valid);
-    // Even when hovering/focused, never leave an expired score labeled LIVE.
-    for (const a of root.querySelectorAll('a[data-expires]')) {
-      if (Date.parse(a.dataset.expires) <= Date.now()) {
-        a.textContent = 'Update expired · open source for the latest';
-        delete a.dataset.expires;
-      }
-    }
     render(); if (!document.hidden) refreshSports();
-    if (!panel.hidden && !$('.ticker-list').contains(document.activeElement)) renderList();
   }, 60e3);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { render(); refreshSports(); refreshExplore(true); } });
 })();

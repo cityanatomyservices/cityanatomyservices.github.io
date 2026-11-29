@@ -63,6 +63,12 @@ def fetch(url):
         return response.read(4_000_000)
 
 
+def news_expiry(published, now):
+    if published and published <= now and published.astimezone(CENTRAL).date() == now.astimezone(CENTRAL).date():
+        tomorrow = published.astimezone(CENTRAL).date() + timedelta(days=1)
+        return datetime.combine(tomorrow, datetime.min.time(), tzinfo=CENTRAL)
+
+
 def rss(data, source, category, now):
     items = []
     root = ET.fromstring(data)
@@ -81,7 +87,8 @@ def rss(data, source, category, now):
         published = date(entry.findtext('pubDate'))
         if not title or not safe_url(link) or not published:
             continue
-        if not now - timedelta(days=7) <= published <= now + timedelta(minutes=10):
+        expires = news_expiry(published, now)
+        if not expires:
             continue
         if category == 'national':
             context = title + ' ' + clean(entry.findtext('description'))
@@ -89,7 +96,7 @@ def rss(data, source, category, now):
                 continue
         items.append(dict(title=title, url=link, source=source, category=category,
                           published=published.isoformat(),
-                          expires=(published + timedelta(days=7)).isoformat()))
+                          expires=expires.isoformat()))
     return sorted(items, key=lambda item: date(item['published']), reverse=True)[:(3 if category == 'national' else 8)]
 
 
@@ -111,8 +118,12 @@ def build():
                 statuses.append(dict(name=name, publisher=publisher, url=url, ok=True, count=len(found)))
             except Exception as error:
                 print(f'{name}: {error}')
-                found = [item for item in previous if item['source'] == name
-                         and date(item.get('expires')) and date(item['expires']) > now]
+                found = []
+                for item in previous:
+                    expires = news_expiry(date(item.get('published')), now)
+                    cached_until = date(item.get('expires'))
+                    if item.get('source') == name and expires and cached_until and cached_until > now:
+                        found.append({**item, 'expires': min(expires, cached_until).isoformat()})
                 statuses.append(dict(name=name, publisher=publisher, url=url, ok=False, count=len(found)))
             for item in found:
                 item['publisher'] = publisher

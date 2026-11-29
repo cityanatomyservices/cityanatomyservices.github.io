@@ -16,7 +16,8 @@ const stamp = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', ho
 for (const item of items) {
   // Never describe a scheduled snapshot as a continuously live score.
   item.title = item.title.replace('LIVE · ', `In progress as of ${stamp} CT · `);
-  item.expires = new Date(Date.now() + 30 * 60e3).toISOString();
+  const until=Date.now()+30*60e3;
+  item.expires = new Date(item.priority===2?Math.min(item.gameTime,until):until).toISOString();
 }
 await fs.writeFile(new URL('../../ticker/scores.json', import.meta.url), JSON.stringify({ generated, items }, null, 2) + '\n');
 console.log(`${items.length} Texas games from ${successful} responding scoreboards`);

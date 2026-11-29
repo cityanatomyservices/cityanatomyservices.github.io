@@ -1,5 +1,17 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Current updates in Austin now
+
+The bottom ticker shows headlines published during the current Austin calendar
+day, active weather and event periods, and live or upcoming sports. At midnight
+headlines leave the strip and the expanded reader, including from an older
+cached feed. Completed games disappear when the latest scoreboard confirms
+the result. The top map button and its dialog are now named **Around me now**.
+
+The ticker model and collector checks run with `node tools/news/test-ticker.cjs`
+and `python -m unittest discover -s tools/news`. The desktop and phone button
+and dialog checks run with `node tools/explore/check-neighborhood-businesses.cjs`.
+
 ## 2026-11-29 – Automatic Day Planner archive
 
 At 5 AM Austin time, past days move into **Day Plan → Archived plans**.

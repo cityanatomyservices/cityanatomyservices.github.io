@@ -66,10 +66,18 @@ async function bounds(f,selector){return f.locator(selector).evaluate(el=>{const
   assert.ok(chat.left>=legend.left&&chat.right<=legend.right&&chat.top>=legend.top&&chat.bottom<=legend.bottom,'conversation stays inside Chat');
   assert.ok(chat.scroll<=chat.client,'chat has no horizontal overflow');
   const beforeJoins=await f.evaluate(()=>fixtureJoins);
-  const nearby=f.getByRole('dialog',{name:"What's around me"});
+  const nearby=f.getByRole('dialog',{name:"Around me now"});
   await f.locator('#chatText').fill('Draft from the Chat button');
   assert.equal(await f.locator('#stack > :first-child').getAttribute('id'),'ctrlAroundMe');
-  await f.getByRole('button',{name:"What's around me",exact:true}).click();
+  assert.ok(await f.locator('#ctrlAroundMe').evaluate(button=>{
+    const box=button.getBoundingClientRect();
+    return [...button.querySelectorAll('span')].every(line=>{
+      const range=document.createRange();range.selectNodeContents(line);
+      const rect=range.getBoundingClientRect();
+      return range.getClientRects().length===1 && rect.left>=box.left && rect.right<=box.right && rect.top>=box.top && rect.bottom<=box.bottom;
+    });
+  }),'both lines of Around me now fit the map button');
+  await f.getByRole('button',{name:"Around me now",exact:true}).click();
   await nearby.getByRole('button',{name:'0.25 miles'}).click();
   await nearby.locator('#around-status').filter({hasText:'mapped businesses within'}).waitFor();
   const resultCount=await nearby.locator('#around-results li').count();
@@ -143,7 +151,7 @@ async function bounds(f,selector){return f.locator(selector).evaluate(el=>{const
   if(width===390){
     await page.addInitScript(()=>{const get=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type,...args){return type.includes('webgl')?null:get.call(this,type,...args);};});
     await page.reload();const mobile=page.frameLocator('#app-window');
-    await mobile.getByRole('button',{name:"What's around me",exact:true}).click();
+    await mobile.getByRole('button',{name:"Around me now",exact:true}).click();
     await mobile.getByRole('tab',{name:'Chat',exact:true}).click();
     const card=mobile.locator('#around-chat-view');
     await card.locator('#peopleLine').filter({hasText:'other person'}).waitFor();

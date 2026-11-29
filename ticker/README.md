@@ -89,7 +89,7 @@ then uses the newer valid snapshot. This keeps hourly updates independent of
 site deployment. It checks every 15 minutes while the tab is visible. GitHub
 can delay scheduled runs; an old snapshot is labeled as delayed in the panel.
 
-News expires seven days after publication. Explore's existing three-hour Actions
+News appears on its publication day in Austin and expires at local midnight. Explore's existing three-hour Actions
 job updates listings; this client checks selected feeds every five minutes and
 when the tab becomes visible. It uses the newest valid deployed/raw-main copy,
 retains a previous copy on transport failure, and labels delayed/unavailable
@@ -114,10 +114,11 @@ or raw-main snapshot and overlays direct results when available. Snapshot scores
 say "In progress as of [time]", never LIVE, and expire after 30 minutes. GitHub
 can delay these scheduled runs; this is not a guaranteed real-time feed. Yesterday's boards refresh every 15 minutes (every minute for a game still
 in progress); default boards include today's games or the current football week.
-Only games within the last three days or next seven days qualify. Live scores
-expire after three minutes without refresh, other scores after 20 minutes. A
-source-check time is displayed, and expired links are relabeled even if a reader
-is keeping the ticker paused or focused. The rolling strip has up to 48 varied
+The ticker shows games in progress and scheduled starts up to seven days ahead.
+A scheduled listing expires at kickoff and can return once ESPN confirms play.
+Finals and canceled games drop out. Live scores expire after three minutes
+without a direct refresh. Expired links disappear from the strip and the open
+reader, including while paused or focused. The rolling strip has up to 48 varied
 items, rotating to another batch on a complete pass when more are available;
 the expanded list contains all selected available items. Categories take turns,
 and news publishers take turns within headlines/culture so one feed cannot

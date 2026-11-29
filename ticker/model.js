@@ -25,12 +25,17 @@
     if (/^KUT\b/.test(item.source || '')) return 'kut';
     return { KXAN: 'kxan', 'City of Austin': 'city', 'Texas Tribune': 'tribune' }[item.source];
   }
+  const austinDate = new Intl.DateTimeFormat('en-US', {timeZone:'America/Chicago', dateStyle:'short'});
+  function currentNews(item, now = Date.now()) {
+    const published = Date.parse(item?.published);
+    return published <= now && austinDate.format(published) === austinDate.format(now);
+  }
   function valid(item, categories, now = Date.now()) {
     try {
       return Boolean(item && typeof item.title === 'string' && item.title.trim() && Object.hasOwn(categories, item.category)
         && ['https:', 'http:'].includes(new URL(item.url).protocol)
         && (!item.starts || Number.isFinite(Date.parse(item.starts)))
-        && (!item.published || Number.isFinite(Date.parse(item.published)))
+        && (!item.published || currentNews(item,now))
         && (!item.expires || Date.parse(item.expires) > now));
     } catch (_) { return false; }
   }
@@ -72,7 +77,7 @@
     }
     return items;
   }
-  const api = { topics, publishers, defaults, preferences, valid, mix, exploreItems };
+  const api = { topics, publishers, defaults, preferences, valid, currentNews, mix, exploreItems };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.TickerModel = api;
 })(typeof window === 'undefined' ? globalThis : window);

@@ -24,7 +24,14 @@ class TickerTests(unittest.TestCase):
     def test_titles_are_plain_and_dated(self):
         found = ticker.rss(self.feed([self.item('Austin &amp; &lt;b&gt;news&lt;/b&gt;')]), 'News', 'headlines', self.now)
         self.assertEqual(found[0]['title'], 'Austin & news')
-        self.assertEqual(ticker.date(found[0]['expires']) - ticker.date(found[0]['published']), timedelta(days=7))
+        self.assertEqual(ticker.date(found[0]['expires']), datetime(2026,10,29,5,tzinfo=timezone.utc))
+
+    def test_news_uses_austin_midnight_on_clock_change_weekends(self):
+        for start, hours in [('2026-03-08T00:00:00-06:00',23),('2026-11-01T00:00:00-05:00',25)]:
+            published=ticker.date(start)
+            end=ticker.news_expiry(published,published)
+            self.assertEqual(end-published,timedelta(hours=hours))
+            self.assertIsNone(ticker.news_expiry(published,end))
 
     def test_missing_old_future_dates_and_unsafe_links_are_omitted(self):
         data = self.feed([self.item(day=''), self.item(day='Thu, 01 Oct 2026 20:00:00 GMT'),
@@ -52,9 +59,11 @@ class TickerTests(unittest.TestCase):
     def test_partial_failure_retains_only_own_unexpired_items_with_publisher(self):
         with tempfile.TemporaryDirectory() as directory:
             out = Path(directory) / 'feed.json'
-            future = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+            published = datetime.now(timezone.utc)
+            future = ticker.news_expiry(published,published).isoformat()
             out.write_text(json.dumps({'items': [
-                {'title':'Keep', 'source':'Failed', 'category':'headlines','url':'https://example.com/keep','expires':future},
+                {'title':'Keep', 'source':'Failed', 'category':'headlines','url':'https://example.com/keep','expires':future,'published':published.isoformat()},
+                {'title':'Yesterday', 'source':'Failed', 'category':'headlines','url':'https://example.com/yesterday','expires':future,'published':(published-timedelta(days=1)).isoformat()},
                 {'title':'Drop', 'source':'Failed', 'category':'headlines','url':'https://example.com/old','expires':'2020-01-01T00:00:00Z'},
                 {'title':'Removed source', 'source':'Removed', 'category':'headlines','url':'https://example.com/removed','expires':future},
             ]}))

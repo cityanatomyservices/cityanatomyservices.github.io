@@ -41,7 +41,8 @@ export function parseScoreboard(data, league, now = Date.now()) {
     const name = c => c.team.shortDisplayName || c.team.displayName;
     const score = c => c.score == null ? '—' : String(c.score);
     const isLive = status.state === 'in';
-    const isFinal = status.completed === true;
+    const isFinal = status.completed === true || status.state === 'post' ||
+      /cancel|postpon|abandon/i.test(status.name+' '+status.description);
     const description = status.shortDetail || status.description || '';
     const gameDate = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(gameTime);
     const specialStatus = status.description && status.description !== 'Scheduled' ? status.description + ' · ' : '';
@@ -52,7 +53,7 @@ export function parseScoreboard(data, league, now = Date.now()) {
     const checked = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', minute: '2-digit' }).format(now);
     result.push({ category: 'sports', title: `${matchup} · ${label}`, source: `ESPN · ${league.name} · checked ${checked} CT`,
       url, expires: new Date(now + (isLive ? 3 * 60e3 : 20 * 60e3)).toISOString(),
-      gameId: event.id, gameTime, checkedAt: new Date(now).toISOString(), priority: isLive ? 0 : isFinal ? 1 : 2 });
+      gameId: event.id, gameTime, checkedAt: new Date(now).toISOString(), priority: isFinal ? 1 : isLive ? 0 : 2 });
   }
   return result;
 }
@@ -61,24 +62,40 @@ export async function loadSports(getJSON, previous = []) {
   const now = Date.now();
   const jobs = LEAGUES.map(league => ({ league, url: `https://site.api.espn.com/apis/site/v2/sports/${league.path}/scoreboard?limit=1000${league.group ? '&groups=' + league.group : ''}` }));
   // The default boards show today's games (or this week's football). Include
-  // yesterday's finals, but don't refetch completed boards every minute.
+  // overnight games that are still in progress.
   const updateYesterday = now - yesterdayChecked > 15 * 60e3;
   if (updateYesterday) {
     const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now - 86400e3);
     const day = ['year', 'month', 'day'].map(type => parts.find(p => p.type === type).value).join('');
     for (const league of LEAGUES) jobs.push({ league, yesterday: true, url: `https://site.api.espn.com/apis/site/v2/sports/${league.path}/scoreboard?dates=${day}&limit=1000${league.group ? '&groups=' + league.group : ''}` });
   }
-  const results = await Promise.allSettled(jobs.map(async job => ({ job, items: parseScoreboard(await getJSON(job.url), job.league, now) })));
+  const results = await Promise.allSettled(jobs.map(async job => parseScoreboard(await getJSON(job.url), job.league, now)));
   const current = [], past = [];
   for (let i = 0; i < results.length; i++) {
     const result = results[i], job = jobs[i];
     const destination = job.yesterday ? past : current;
-    if (result.status === 'fulfilled') destination.push(...result.value.items);
-    else destination.push(...previous.filter(item => item.source.includes(`· ${job.league.name} ·`) && Date.parse(item.expires) > now));
+    if (result.status === 'fulfilled') destination.push(...result.value);
   }
   if (updateYesterday) { yesterdayItems = past; yesterdayChecked = past.some(item => item.priority === 0) ? 0 : now; }
-  // Prefer today's newly fetched status over yesterday's cached in-progress game.
+  return currentGames([...(await previous), ...yesterdayItems, ...current], Date.now());
+}
+export function currentGames(observations, now) {
+  // Resolve each game's latest status before filtering, so a final supersedes
+  // an earlier live snapshot even when both still have a valid refresh time.
   const unique = new Map();
-  for (const item of [...yesterdayItems, ...current]) if (Date.parse(item.expires) > now) unique.set(item.gameId, item);
-  return [...unique.values()].sort((a, b) => a.priority - b.priority || (a.priority === 1 ? b.gameTime - a.gameTime : a.gameTime - b.gameTime)).slice(0, 24);
+  for (const item of observations) {
+    if (!item?.gameId || !Number.isFinite(Date.parse(item.checkedAt))) continue;
+    const last = unique.get(item.gameId);
+    if (!last || Date.parse(item.checkedAt) >= Date.parse(last.checkedAt)) unique.set(item.gameId, item);
+  }
+  const games = [];
+  for (const item of unique.values()) {
+    const expiry = Date.parse(item.expires);
+    if (!(expiry > now) || !Number.isFinite(item.gameTime)) continue;
+    if (item.priority === 0) games.push(item);
+    else if (item.priority === 2 && item.gameTime > now && !/· (?:postponed|cancelled|canceled|abandoned)\b/i.test(item.title)) {
+      games.push({...item, expires: new Date(Math.min(item.gameTime, expiry)).toISOString()});
+    }
+  }
+  return games.sort((a,b) => a.priority - b.priority || a.gameTime - b.gameTime).slice(0,24);
 }

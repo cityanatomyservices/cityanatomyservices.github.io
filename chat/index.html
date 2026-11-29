@@ -85,7 +85,7 @@
     <!-- Map panels and display controls; the MapLibre zoom control is top left. -->
     <div class="stack" id="stack">
       <!-- Home map only -->
-      <button class="round around-control" id="ctrlAroundMe" type="button" aria-label="What's around me" title="What's around me" aria-haspopup="dialog" aria-controls="around-dialog" disabled><span>What's</span><span>around</span><span>me</span></button>
+      <button class="round around-control" id="ctrlAroundMe" type="button" aria-label="Around me now" title="Around me now" aria-haspopup="dialog" aria-controls="around-dialog" disabled><span>Around</span><span>me now</span></button>
       <!-- End home map only -->
       <button class="round day-plan-control" id="ctrlDayPlan" type="button" aria-expanded="false" aria-controls="plan-panel" aria-label="Day Plan" title="Day Plan">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v14H3V6a2 2 0 0 1 2-2Z M7 2v5 M17 2v5 M3 10h18 M8 14h3 M8 17h7"/></svg><span>Day Plan</span>
@@ -224,8 +224,8 @@
   </div>
   <!-- Home map only -->
   <dialog id="around-dialog" aria-labelledby="around-title">
-    <header><h2 id="around-title">What's around me</h2><button id="around-close" type="button" aria-label="Close What's around me">×</button></header>
-    <div class="around-views" role="tablist" aria-label="What's around me">
+    <header><h2 id="around-title">Around me now</h2><button id="around-close" type="button" aria-label="Close Around me now">×</button></header>
+    <div class="around-views" role="tablist" aria-label="Around me now">
       <button id="around-business-tab" type="button" role="tab" aria-selected="true" aria-controls="around-business-view">Businesses</button>
       <button id="around-chat-tab" type="button" role="tab" aria-selected="false" aria-controls="around-chat-view" tabindex="-1">Chat</button>
     </div>
@@ -272,7 +272,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="./copy.js?v=20261028i"></script>
   <script src="./config.js?v=20261029a"></script>
-  <script src="/shared/visit.js?v=20261129b"></script>
+  <script src="/shared/visit.js?v=20261129c"></script>
   <script src="/shared/session.js?v=20261122v"></script>
   <script src="/shared/membership.js?v=20261122v"></script>
   <script src="/shared/member.js?v=20261122v"></script>

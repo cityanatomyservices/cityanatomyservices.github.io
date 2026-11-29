@@ -13,6 +13,20 @@ assert.deepEqual(M.mix(articles, prefs, categories, now).slice(0,3).map(i => i.p
 assert.equal(M.mix([item('kut',0, { publisher: undefined, source: 'KUT housing' })], prefs, categories, now).length, 0, 'legacy sources honor preferences');
 assert.equal(M.mix([item('kxan',1,{expires:new Date(now-1).toISOString()}),item('kxan',2,{url:'javascript:alert(1)'})], prefs, categories, now).length, 0);
 assert.equal(M.mix([item('kxan',1),item('kxan',1)], prefs, categories, now).length, 1);
+const story=item('kxan',3,{published:'2026-10-28T23:45:00-05:00',expires:'2026-11-04T23:45:00-06:00'});
+assert.equal(M.valid(story,categories,Date.parse('2026-10-29T04:59:59Z')),true);
+assert.equal(M.valid(story,categories,Date.parse('2026-10-29T05:00:00Z')),false,'old seven-day snapshot expires at Austin midnight');
+assert.equal(M.currentNews({},now),false);
+assert.equal(M.currentNews(story,now),false,'unpublished article');
+const {currentGames}=require('../../ticker/sports.js');
+const game={gameId:'1',gameTime:now-3600e3,priority:0,checkedAt:new Date(now-60000).toISOString(),expires:new Date(now+3600e3).toISOString()};
+const final={...game,priority:1,checkedAt:new Date(now).toISOString()};
+assert.equal(currentGames([game],now).length,1,'ongoing game');
+assert.deepEqual(currentGames([final,game],now),[],'latest final supersedes an older live board');
+assert.deepEqual(currentGames([{...game,priority:2}],now),[],'overdue unconfirmed start');
+const upcoming={...game,priority:2,gameTime:now+60000};
+assert.equal(Date.parse(currentGames([upcoming],now)[0].expires),upcoming.gameTime);
+assert.deepEqual(currentGames([upcoming],upcoming.gameTime),[]);
 const feature = (id, extra = {}) => ({ type:'Feature', geometry:{type:'Point',coordinates:[-97.74,30.27]}, properties:{id,title:'Public event',url:'https://example.com/event',venue:'Venue',source:'Organizer',kind:'listing',theme:'events',price:null,priceLabel:'Check admission',start:'2026-10-28T18:00:00-05:00',end:'2026-10-28T20:00:00-05:00',expires:'2026-10-29T00:00:00-05:00',...extra} });
 const layers = [{id:'free-cheap'},{id:'events'},{id:'movies'}];
 const feeds = new Map([
