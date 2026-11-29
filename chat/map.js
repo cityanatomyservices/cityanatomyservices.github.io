@@ -35,6 +35,11 @@
   }
 
   document.title = COPY.pageTitle;
+  const paidFeatures = $('ctrlPaidFeatures');
+  if (paidFeatures) {
+    paidFeatures.addEventListener('click', () => $('paid-features-dialog').showModal());
+    paidFeatures.disabled = false;
+  }
   // Chat in the control stack opens the existing neighborhood card.
   // Closing it hides the entire card, leaving the map clear.
   let placePopup = null;        // a picked business's popup (set further down); reopening the card closes it

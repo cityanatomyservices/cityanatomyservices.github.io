@@ -16,9 +16,10 @@ async function serve() {
 }
 async function ready(page) {
   const frame = await (await page.locator('#app-window').elementHandle()).contentFrame();
-  await frame.locator('#ctrlParcels').waitFor();
+  await frame.locator('#ctrlPaidFeatures').waitFor();
   assert.equal(await frame.locator('#ctrlCityHall').count(),0);
-  await frame.locator('#ctrlParcels').click();
+  await frame.getByRole('button',{name:'Paid Features',exact:true}).click();
+  await frame.getByRole('link',{name:'What Can I Build Here?',exact:true}).click();
   await page.waitForURL('**/what-can-i-build-here/');
   await frame.waitForFunction(() => window.AustinCityHall && window.PlanSelection);
   return frame;

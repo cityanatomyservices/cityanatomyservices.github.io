@@ -38,7 +38,8 @@ async function frame(page,home=false){
       await PlanStore.edit(p=>{p.items[0].schedule.note='Keep my current day';p.items[0].schedule.duration=25;});
     },today);
     const original=await f.evaluate(()=>PlanStore.plan.items);
-    await f.locator('#ctrlParcels').click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
+    await f.getByRole('button',{name:'Paid Features',exact:true}).click();
+    await f.getByRole('link',{name:'What Can I Build Here?',exact:true}).click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
     const first=()=>f.getByRole('checkbox',{name:'Add Future council meeting to Day Planner',exact:true});
     const second=()=>f.getByRole('checkbox',{name:'Add Future board meeting to Day Planner',exact:true});
     const tba=()=>f.getByRole('checkbox',{name:'Add Meeting awaiting a time to Day Planner',exact:true});
@@ -75,7 +76,8 @@ async function frame(page,home=false){
     assert.deepEqual(await f.evaluate(()=>PlanStore.plan.items),saved);
     await page.screenshot({path:path.join(os.tmpdir(),`city-hall-planner-${width}.png`)});
     await page.locator('.brand').click();await page.waitForURL(base+'/');assert.equal(await f.evaluate(()=>PlanPanel.active),false);
-    await f.locator('#ctrlParcels').click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
+    await f.getByRole('button',{name:'Paid Features',exact:true}).click();
+    await f.getByRole('link',{name:'What Can I Build Here?',exact:true}).click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
     await first().waitFor();assert.equal(await first().isChecked(),true);assert.equal(await second().isChecked(),true);
     // Re-rendering a filtered list must preserve selection and avoid duplicates.
     await f.locator('#city-hall-panel [data-filter=query]').fill('council');assert.equal(await first().isChecked(),true);

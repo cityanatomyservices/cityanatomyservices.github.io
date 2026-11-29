@@ -1,31 +1,35 @@
 /* Main map: businesses in Explore, people and conversation in Chat. */
 .stack { pointer-events: none; }
 .stack > .round { pointer-events: auto; }
-.stack .parcel-control, .stack .geofence-control, .stack .around-control {
+.stack .paid-control, .stack .around-control {
   box-sizing: border-box; align-content: center; gap: 0;
   font-size: 10px; line-height: 12px; text-decoration: none;
 }
-.stack .parcel-control { font-size: 9px; line-height: 10px; }
 
-#around-dialog {
+.home-map-card {
   box-sizing: border-box; position: fixed; inset: auto auto 14px 14px; margin: 0;
   width: min(360px, calc(100vw - 28px)); max-height: calc(100% - 28px); padding: 16px;
   border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text);
   box-shadow: 0 5px 22px var(--shadow); font: 14px/1.4 system-ui, sans-serif;
 }
-#around-dialog[open] { display: flex; flex-direction: column; gap: 10px; }
-#around-dialog::backdrop { background: rgb(15 23 42 / 13%); }
-#around-dialog header, #around-dialog footer, .around-radii { display: flex; align-items: center; gap: 8px; }
-#around-dialog header, #around-dialog footer { justify-content: space-between; }
-#around-title { margin: 0; font-size: 19px; }
-#around-dialog :where(#around-close, #around-clear, .around-radii button) { cursor: pointer; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.home-map-card[open] { display: flex; flex-direction: column; gap: 10px; }
+.home-map-card::backdrop { background: rgb(15 23 42 / 13%); }
+.home-map-card > header, #around-dialog footer, .around-radii { display: flex; align-items: center; gap: 8px; }
+.home-map-card > header, #around-dialog footer { justify-content: space-between; }
+.home-map-card h2 { margin: 0; font-size: 19px; }
+.map-card-close, #around-dialog :where(#around-clear, .around-radii button) { cursor: pointer; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+#paid-features-dialog section { border-top: 1px solid var(--line); padding-top: 8px; }
+#paid-features-dialog h3, #paid-features-dialog p { margin: 0; }
+#paid-features-dialog h3 { font-size: 16px; }
+#paid-features-dialog a { display: inline-flex; align-items: center; min-height: 36px; color: var(--accent); text-underline-offset: 3px; }
+#paid-features-dialog p { color: var(--muted); }
 .around-views { display: flex; gap: 14px; border-bottom: 1px solid var(--line); }
 .around-views button { min-height: 40px; padding: 4px 8px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--muted); font: inherit; cursor: pointer; }
 .around-views button[aria-selected="true"] { border-bottom-color: var(--accent); color: var(--text); font-weight: 650; }
 #around-business-view:not([hidden]) { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
 #around-chat-view { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
 #around-chat-status:empty { display: none; }
-#around-dialog #around-close { width: 42px; height: 42px; font-size: 23px; }
+.home-map-card .map-card-close { width: 42px; height: 42px; font-size: 23px; }
 #around-dialog fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 #around-dialog legend { padding: 0 0 6px; }
 .around-radii button { flex: 1; min-height: 44px; }
@@ -41,13 +45,13 @@
 #around-dialog a { color: var(--accent); }
 #around-dialog footer { font-size: 12px; }
 #around-clear { padding: 7px 10px; white-space: nowrap; }
-#around-dialog :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.home-map-card :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (max-width: 640px) {
-  #around-dialog { inset: auto 8px 8px; width: auto; max-height: min(65%, calc(100% - 16px)); padding: 12px; }
+  .home-map-card { inset: auto 8px 8px; width: auto; max-height: min(65%, calc(100% - 16px)); padding: 12px; }
   #around-dialog:has(#around-chat-view:not([hidden])) { max-height: calc(100% - 16px); }
 }
 @media (max-height: 440px) {
-  #around-dialog { max-height: calc(100% - 16px); overflow-y: auto; }
+  .home-map-card { max-height: calc(100% - 16px); overflow-y: auto; }
   #around-results { flex: none; max-height: 35vh; }
 }
 .neighborhood-businesses { margin-top: 14px; border-block: 1px solid var(--line); }

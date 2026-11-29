@@ -70,7 +70,7 @@
             frame.contentWindow.PlanPanel?.setView(on);return;
           }
         }catch(_){}
-        frame.contentWindow.location.replace('/chat/?v=20261129d');
+        frame.contentWindow.location.replace('/chat/?v=20261129f');
       });
       return true;
     };

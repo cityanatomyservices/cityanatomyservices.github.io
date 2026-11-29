@@ -23,12 +23,10 @@ The main map's left-hand **P** button independently toggles City street parking
 and zones plus OpenStreetMap lots/garages. Parking starts off and has no Day
 Planner selections or edits. See [parking sources and refresh](../tools/parking/README.md).
 
-The main map's right column has **Around me now**, **Day Plan**, **Geo Fence** and **What can I build here?**, in that
-order. Geo Fence is a matching round link with “Geo” above “Fence”; it opens
-`https://austin.chat/geofences/manage/` in the full page. GPS and Map are small square MapLibre controls under the zoom/compass on
+The main map’s right column has **Around me now**, **Day Plan** and **Paid Features**. Paid Features opens a card linking to **Geofences** and **What Can I Build Here?**. GPS and Map are small square MapLibre controls under the zoom/compass on
 the left. Day Plan → Create New Day → Places contains the former Explore
 categories, filters and listings, including Free classifieds, Special Events and Pro Tier Apps.
-The parcel button beside Geo Fence opens **What can I build here?** with the parcel map and
+The parcel link in Paid Features opens the parcel map and
 [City Hall](city-hall/README.md). The Pro Tier Apps catalog retains its categories and favorites.
 Classifieds retains the sign-in requirement, ad editing and category
 page links. Other map layouts retain their existing control columns.

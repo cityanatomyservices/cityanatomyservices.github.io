@@ -62,7 +62,8 @@ function session(member){const id=crypto.randomUUID(),exp=Math.floor(Date.now()/
     await result('Timed event').locator('.explore-result').click();await f.locator('.explore-popup .email-reminder input').waitFor();assert.equal(await f.locator('.explore-popup .email-reminder input').isChecked(),true);
     await f.locator('.maplibregl-popup-close-button').click();
     if(await f.locator('#plan-panel-close').isVisible())await f.locator('#plan-panel-close').click();
-    await f.locator('#ctrlParcels').click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
+    await f.getByRole('button',{name:'Paid Features',exact:true}).click();
+    await f.getByRole('link',{name:'What Can I Build Here?',exact:true}).click();await f.locator('#ctrlCityHall').click();await f.locator('#city-hall-panel [data-filter=category]').selectOption('meetings');
     await f.locator('#city-hall-list .email-reminder input').check();assert.equal(await f.locator('#city-hall-list .email-reminder input').count(),1);
     await f.waitForFunction(()=>AustinReminderStore.state.reminders.length===2);
     await page.getByRole('button',{name:'Account',exact:true}).click();await page.locator('[data-member-tab=reminders]').click();

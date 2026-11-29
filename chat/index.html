@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../topicmap/style.css?v=20260914k" />
   <link rel="stylesheet" href="./panel.css?v=20261023e" />
   <link rel="stylesheet" href="./style.css?v=20261109g" />
-  <link rel="stylesheet" href="./neighborhood.css?v=20261129d" />
+  <link rel="stylesheet" href="./neighborhood.css?v=20261129f" />
   <link rel="stylesheet" href="./explore/explore.css?v=20261104a" />
   <link rel="stylesheet" href="../appearance.css?v=20261028h" />
   <link rel="stylesheet" href="./map-layers.css?v=20261104a" />
@@ -63,8 +63,7 @@
       </button>
       <!-- Event chat button -->
       <!-- Home map only -->
-      <a class="round geofence-control" id="ctrlGeoFence" href="https://austin.chat/geofences/manage/" target="_top" aria-label="Geo Fence" title="Geo Fence"><span>Geo</span><span>Fence</span></a>
-      <a class="round parcel-control" id="ctrlParcels" href="/what-can-i-build-here/" target="_top" aria-label="What can I build here?" title="What can I build here?"><span>What can</span><span>I build</span><span>here?</span></a>
+      <button class="round paid-control" id="ctrlPaidFeatures" type="button" aria-label="Paid Features" title="Paid Features" aria-haspopup="dialog" aria-controls="paid-features-dialog" disabled><span>Paid</span><span>Features</span></button>
       <!-- End home map only -->
     </div>
 
@@ -192,8 +191,22 @@
     <p id="map-error" role="status" hidden>The map couldn’t load. You can still edit your day.</p>
   </div>
   <!-- Home map only -->
-  <dialog id="around-dialog" aria-labelledby="around-title">
-    <header><h2 id="around-title">Around me now</h2><button id="around-close" type="button" aria-label="Close Around me now">×</button></header>
+  <dialog class="home-map-card" id="paid-features-dialog" aria-labelledby="paid-features-title">
+    <header>
+      <h2 id="paid-features-title">Paid Features</h2>
+      <form method="dialog"><button class="map-card-close" aria-label="Close Paid Features" autofocus>×</button></form>
+    </header>
+    <section>
+      <h3><a href="/geofences/manage/" target="_top">Geofences</a></h3>
+      <p>Create a chat circle for a place and set the hours people can join.</p>
+    </section>
+    <section>
+      <h3><a href="/what-can-i-build-here/" target="_top">What Can I Build Here?</a></h3>
+      <p>Search an Austin address to explore its zoning, permits and related City Hall meetings.</p>
+    </section>
+  </dialog>
+  <dialog class="home-map-card" id="around-dialog" aria-labelledby="around-title">
+    <header><h2 id="around-title">Around me now</h2><button class="map-card-close" id="around-close" type="button" aria-label="Close Around me now">×</button></header>
     <div class="around-views" role="tablist" aria-label="Around me now">
       <button id="around-chat-tab" type="button" role="tab" aria-selected="true" aria-controls="around-chat-view" autofocus>Chat</button>
       <button id="around-business-tab" type="button" role="tab" aria-selected="false" aria-controls="around-business-view" tabindex="-1">Businesses</button>
@@ -260,7 +273,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="./copy.js?v=20261028i"></script>
   <script src="./config.js?v=20261029a"></script>
-  <script src="/shared/visit.js?v=20261129d"></script>
+  <script src="/shared/visit.js?v=20261129f"></script>
   <script src="/shared/session.js?v=20261122v"></script>
   <script src="/shared/membership.js?v=20261122v"></script>
   <script src="/shared/member.js?v=20261122v"></script>
@@ -301,6 +314,6 @@
   <script type="module" src="./around-me.mjs?v=20261129d"></script>
   <script src="./parking.js?v=20261115b"></script>
   <!-- End home map only -->
-  <script src="./map.js?v=20261129d"></script>
+  <script src="./map.js?v=20261129f"></script>
 </body>
 </html>

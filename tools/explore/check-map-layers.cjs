@@ -23,7 +23,24 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   const page=await context.newPage(),errors=[],boundaryRequests=[];page.setDefaultTimeout(45000);page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{if(/\/(zipcodes|council_districts)\.geojson/.test(r.url()))boundaryRequests.push(r.url());});
   await page.goto(base);let f=await ready(page);
-  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlAroundMe','ctrlDayPlan','ctrlGeoFence','ctrlParcels']);
+  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlAroundMe','ctrlDayPlan','ctrlPaidFeatures']);
+  const paidButton=f.getByRole('button',{name:'Paid Features',exact:true});
+  const paidCard=f.getByRole('dialog',{name:'Paid Features',exact:true});
+  const homeURL=page.url();
+  await paidButton.click();
+  await paidCard.getByRole('heading',{name:'Paid Features',exact:true}).waitFor();
+  assert.equal(page.url(),homeURL);
+  assert.deepEqual(await paidCard.getByRole('link').evaluateAll(links=>links.map(a=>[a.textContent,a.pathname,a.target])),[
+    ['Geofences','/geofences/manage/','_top'],
+    ['What Can I Build Here?','/what-can-i-build-here/','_top']
+  ]);
+  await paidCard.getByRole('button',{name:'Close Paid Features'}).click();
+  assert.equal(await paidCard.isVisible(),false);
+  await paidButton.press('Enter');
+  await paidCard.waitFor();
+  await page.keyboard.press('Escape');
+  await paidCard.waitFor({state:'hidden'});
+  assert.ok(await paidButton.evaluate(button=>button===document.activeElement));
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlLocate').count(),1);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlMapLayers').count(),1);
   assert.equal(await f.locator('#explore-panel #ctrlClassifieds').count(),1);

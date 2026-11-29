@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Paid Features on the home map
+
+The home map’s right column shows **Around me now**, **Day Plan** and **Paid Features** in that order. The Paid Features card links to Geofences for managing location-based chats and What Can I Build Here? for parcel research. Both links open their existing destinations in the full site. The parcel link uses the shared visit so visitors can return to their day plan.
+
+`node tools/explore/check-map-layers.cjs` checks the button order, both card links, keyboard dismissal and focus on desktop and phone.
+
 ## 2026-11-29 – Social links in the header
 
 The chain-link button to the left of Account opens the five site profiles on hover, tap or keyboard activation. The ticker is the bottom edge on the home map, framed maps and apps, geofences and individual studio stop maps. Reading pages and directories retain their footer. The home map gained the former footer’s full 44 pixels at 320, 390 and 1280 px widths.
