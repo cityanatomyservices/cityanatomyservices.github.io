@@ -71,8 +71,6 @@ a:hover {
 }
 
 .topbar {
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  backdrop-filter: blur(14px);
   position: sticky;
   top: 0;
   z-index: 10;
@@ -80,8 +78,6 @@ a:hover {
   align-items: center;
   gap: 1rem;
   padding: 1.15rem 1.9rem;
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 6px 16px var(--shadow);
 }
 
 .topbar-left {
@@ -174,18 +170,6 @@ main {
   min-height: 220px;
   border-bottom: none;
   overflow: hidden;
-}
-
-.map-hero::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 6px;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.12), transparent);
-  pointer-events: none;
-  z-index: 1;
 }
 
 #map {
@@ -1126,6 +1110,19 @@ main {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
+  flex: none;
+  pointer-events: none;
+}
+
+.topbar-home :is(a, button, nav) { pointer-events: auto; }
+.topbar-home:has(~ .page-main),
+body:has(#app-window.map-under-header:not([hidden])) > .topbar-home {
+  margin-bottom: calc(0px - var(--site-header-height));
+}
+.topbar-home ~ .page-main { scroll-padding-top: var(--site-header-height); }
+.topbar-home ~ .page-main::before {
+  content: '';
+  flex: 0 0 var(--site-header-height);
 }
 
 .topbar-home .topbar-left { flex: initial; gap: 6px; }
@@ -1280,7 +1277,11 @@ main {
   gap: 0.5rem;
 }
 
-.topbar-home .brand-center { font-size: 1rem; }
+.topbar-home .brand-center {
+  font-size: 1rem;
+  padding: .28rem .55rem;
+  border-radius: .6rem;
+}
 
 .topbar-home .menu-toggle {
   width: 36px;
@@ -1295,7 +1296,8 @@ main {
 @media (max-width: 360px) {
   .topbar.topbar-home { padding-inline: 6px; gap: 4px; }
   .topbar-home .topbar-left { gap: 4px; }
-  .topbar-home .brand-center { font-size: 0.875rem; }
+  .topbar-home .brand-center { font-size: 0.875rem; padding-inline: .25rem; }
+  .topbar-home .theme-toggle { padding-inline: .35rem; }
   .topbar-home .sign-in-button { padding-inline: 6px; }
 }
 

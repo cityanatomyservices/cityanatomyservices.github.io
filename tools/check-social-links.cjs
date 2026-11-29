@@ -14,7 +14,11 @@ async function frameOnly(route) {
   }
   if (url.origin !== origin) return route.abort();
   if (request.resourceType() === 'document' && request.frame().parentFrame()) {
-    return route.fulfill({contentType: 'text/html', body: '<button style="position:absolute;top:55%;left:40%">Map surface</button>'});
+    return route.fulfill({contentType: 'text/html', body: `<!doctype html>
+      <link rel="stylesheet" href="/topicmap/style.css">
+      <div class="page"><div id="map"></div>
+      <button style="position:absolute;top:12px;right:12px">Map tool</button>
+      <button style="position:absolute;top:55%;left:40%">Map surface</button></div>`});
   }
   if (request.resourceType() === 'script' && !frameScripts.has(url.pathname)) return route.abort();
   return route.continue();
@@ -38,7 +42,18 @@ async function check(browser, width, touch) {
     const [social, account, brand] = await Promise.all(
       ['.social-toggle', '.sign-in-button', '.brand-center'].map(sel => page.locator(sel).boundingBox()));
     assert.ok(social.x + social.width <= account.x && account.x + account.width <= brand.x);
-    const map = page.locator('#app-window'), before = await map.boundingBox();
+    const map = page.locator('#app-window');
+    await page.locator('#app-window.map-under-header').waitFor();
+    const before = await map.boundingBox();
+    assert.equal(before.y, 0, 'map iframe starts behind the header');
+    const header = page.locator('.topbar');
+    assert.equal(await header.evaluate(el => getComputedStyle(el).backgroundColor), 'rgba(0, 0, 0, 0)');
+    const gap = {x: Math.floor(width * .68), y: 2};
+    assert.ok(await page.evaluate(p => document.elementFromPoint(p.x, p.y).id === 'app-window', gap), 'header gaps pass input to the map');
+    const inner = page.frameLocator('#app-window');
+    assert.ok(await inner.locator('#map').evaluate((map, p) => document.elementFromPoint(p.x, p.y) === map, gap), 'map surface fills the gap');
+    const tool = await inner.getByText('Map tool').boundingBox();
+    assert.ok(tool.y >= (await header.boundingBox()).height, 'map controls clear the header');
     if (touch) await button.tap(); else await button.hover();
     await menu.waitFor();
     assert.equal(await button.getAttribute('aria-expanded'), 'true');
@@ -91,6 +106,8 @@ async function check(browser, width, touch) {
     }
     await page.goto(origin + '/contact/');
     assert.deepEqual(await page.locator('.home-footer a').evaluateAll(rows => rows.map(a=>a.href)), destinations);
+    assert.equal((await page.locator('.page-main').boundingBox()).y, 0);
+    assert.ok((await page.locator('h1').boundingBox()).y >= (await header.boundingBox()).height);
     console.log(width + 'px passed social menu, map space, ticker and reading-page checks.');
   } finally { await context.close(); }
 }

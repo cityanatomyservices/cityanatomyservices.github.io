@@ -15,8 +15,8 @@ for slug, title in [('', 'Free classifieds'), *CATEGORIES]:
   <title>{escape(title) + ' · ' if slug else ''}Free classifieds · Austin.Chat</title>
   <link rel="canonical" href="https://austin.chat{route}">
   <link rel="icon" href="/favicon.ico?v=20261031f">
-  <link rel="stylesheet" href="/style.css?v=20261129e">
-  <link rel="stylesheet" href="/appearance.css?v=20261028h">
+  <link rel="stylesheet" href="/style.css?v=20261129g">
+  <link rel="stylesheet" href="/appearance.css?v=20261129g">
   <link rel="stylesheet" href="/classifieds/style.css?v=20261104c">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="/shared/visit.js?v=20261104c"></script>
@@ -32,7 +32,7 @@ for slug, title in [('', 'Free classifieds'), *CATEGORIES]:
     <div id="classifieds-host"></div>
     <noscript>Enable JavaScript, then create an account or sign in to use free classifieds.</noscript>
   </main>
-  <script src="/shell.js?v=20261129e"></script>
+  <script src="/shell.js?v=20261129g"></script>
   <script src="/classifieds/model.js?v=20261104a"></script>
   <script src="/classifieds/client.js?v=20261122v"></script>
   <script src="/classifieds/ui.js?v=20261104a"></script>

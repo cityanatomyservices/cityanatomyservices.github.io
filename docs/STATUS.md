@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Transparent site header
+
+Maps extend behind the social links, account button, Austin.Chat wordmark and theme switch. Each control has its own light or dark background. Visitors can pan the map through the spaces between controls. Reading pages scroll beneath the header, and email preference pages use a transparent header around their home link.
+
+`node tools/check-social-links.cjs <site-origin>` checks the header, map hit targets, menu and ticker at 320, 390 and 1280 pixels. `node tools/explore/check-map-layers.cjs` exercises the live map engine and its controls on desktop and phone.
+
 ## 2026-11-29 – Paid Features on the home map
 
 The home map’s right column shows **Around me now**, **Day Plan** and **Paid Features** in that order. The Paid Features card links to Geofences for managing location-based chats and What Can I Build Here? for parcel research. Both links open their existing destinations in the full site. The parcel link uses the shared visit so visitors can return to their day plan.

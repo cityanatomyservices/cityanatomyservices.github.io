@@ -44,6 +44,43 @@
     </div>
   </header>`);
 
+  const header = document.getElementById('top');
+  const frame = document.getElementById('app-window');
+  let mapDocument;
+  function measureHeader() {
+    const height = header.getBoundingClientRect().height + 'px';
+    document.documentElement.style.setProperty('--site-header-height', height);
+    mapDocument?.documentElement.style.setProperty('--site-header-height', document.fullscreenElement === frame ? '0px' : height);
+  }
+  measureHeader();
+  new ResizeObserver(measureHeader).observe(header);
+
+  // Coordinate the two viewports only for site maps. Other embeds keep their
+  // full usable area below the navigation (including PDF viewer toolbars).
+  if (frame) {
+    function fitMapFrame() {
+      const doc = frame.contentDocument;
+      if (doc && doc === mapDocument) return;
+      mapDocument = null;
+      frame.classList.remove('map-under-header');
+      if (!doc?.querySelector('body > :is(.page, .shopmap, #wrap, #parcel-workspace) > #map, body > #map')) return;
+      // The recording layouts supply their own zoom and viewport dimensions.
+      if (doc.defaultView.PHONE_SCALE && doc.defaultView.PHONE_SCALE !== 1) return;
+      mapDocument = doc;
+      measureHeader();
+      const style = doc.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = '/shared/framed-map.css?v=20261129g';
+      style.onload = () => {
+        if (frame.contentDocument === doc) frame.classList.add('map-under-header');
+      };
+      doc.head.append(style);
+    }
+    frame.addEventListener('load', fitMapFrame);
+    document.addEventListener('fullscreenchange', measureHeader);
+    fitMapFrame();
+  }
+
   const disclosure = document.querySelector('.social-disclosure');
   const socialButton = disclosure.querySelector('button');
   const panel = document.getElementById('social-links');
