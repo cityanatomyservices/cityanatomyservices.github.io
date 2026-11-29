@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Social links in the header
+
+The chain-link button to the left of Account opens the five site profiles on hover, tap or keyboard activation. The ticker is the bottom edge on the home map, framed maps and apps, geofences and individual studio stop maps. Reading pages and directories retain their footer. The home map gained the former footer’s full 44 pixels at 320, 390 and 1280 px widths.
+
+Run `node tools/check-social-links.cjs <site-origin>` to check the menu, map and ticker layout, and reading-page links.
+
 ## 2026-11-29 – Range-based chat in Around me now
 
 The home map opens chat from **Around me now**. Chat is the first tab. The four ranges count other available accounts once and respect both participants’ range choices. Joining and visibility are separate controls. Registered users can save their range, display-name mode and visibility preference. Each visit starts outside the conversation.

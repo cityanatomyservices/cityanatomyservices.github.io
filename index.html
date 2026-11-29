@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Austin.Chat</title>
   <link rel="canonical" href="https://austin.chat/" />
-  <link href="/style.css?v=20261029v" rel="stylesheet" />
+  <link href="/style.css?v=20261129e" rel="stylesheet" />
   <link rel="stylesheet" href="/appearance.css?v=20261028h" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="/shared/visit.js?v=20261129d"></script>
@@ -19,10 +19,7 @@
   <script src="/shared/favorite-button.js?v=20261122v"></script>
 </head>
 <body>
-  <!-- Home page: only the map window lives here. The header, menu and
-       footer are drawn by shell.js, the same on every page. The window holds
-       the chat map (/chat/, the neighborhood geofences); home.js would run
-       the demo reel, but no app in home.json is marked `demo` any more. -->
+  <!-- The shared header and bottom ticker frame the neighborhood map. -->
   <main>
     <section class="map-hero">
       <iframe
@@ -37,7 +34,7 @@
     </section>
   </main>
 
-  <script src="/shell.js?v=20261129c"></script>
+  <script src="/shell.js?v=20261129e"></script>
   <script src="/home.js?v=20261023e"></script>
 </body>
 </html>
