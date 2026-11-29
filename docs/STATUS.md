@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Range-based chat in Around me now
+
+The home map opens chat from **Around me now**. Chat is the first tab. The four ranges count other available accounts once and respect both participants’ range choices. Joining and visibility are separate controls. Registered users can save their range, display-name mode and visibility preference. Each visit starts outside the conversation.
+
+Migration 0028 keeps short-lived presence and message delivery private. The browser resolves its neighborhood and sends only a 125 m grid cell for approximate matching. Other visitors receive display names and neighborhood labels. Home-map discovery uses GPS locally without joining legacy neighborhood presence. Run the desktop and phone checks with `node tools/explore/check-neighborhood-businesses.cjs` and database isolation checks with `tests/chat/nearby.sql` in a rollback transaction.
+
 ## 2026-11-29 – Current updates in Austin now
 
 The bottom ticker shows headlines published during the current Austin calendar

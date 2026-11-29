@@ -9,8 +9,9 @@ part of the same chat. One small file per job; nothing is abstract.
 | `config.js` | where the data is and how it draws |
 | `copy.js` | every word on screen (owner writes copy; current strings are drafts) |
 | `auth.js` | guest nickname in visit memory; registered accounts use their saved profile; shared authentication comes from shared/session.js |
-| `locate.js` | GPS → which neighborhood polygon you are in (point in polygon, in the browser) and each reading, which chat.js shares with your neighborhood ONLY while you are Visible, rounded to ~10 m |
-| `chat.js` | the Supabase Realtime channel per neighborhood: Presence = who is visible, Broadcast = live messages; registered messages also go into the `messages` table (30 days) and a room's saved lines are read back on joining |
+| `locate.js` | GPS → neighborhood using point-in-polygon on the device. The home map uses this locally; legacy chat on other maps has separate presence behavior |
+| `nearby-chat.mjs` | the home-map Chat tab, range counts, display choices, membership and private delivery through migration 0028 |
+| `chat.js` | on other maps, the Supabase Realtime channel per neighborhood: Presence = who is visible, Broadcast = live messages; registered messages also go into the `messages` table (30 days) and a room's saved lines are read back on joining |
 | `panel.js` + `panel.css` | the chat window (colours from six `--chat-*` variables each page sets) |
 | `room.js` | the wiring: joins your neighborhood, lists its businesses by category in Explore, moves you to a business room when you tap one, keeps the Visible / Chat buttons and lines up to date; shared with the apps |
 | `neighborhood.css` | main-map layout for the business dropdown in Explore and the conversation inside the Chat card |
@@ -22,7 +23,7 @@ The main map's left-hand **P** button independently toggles City street parking
 and zones plus OpenStreetMap lots/garages. Parking starts off and has no Day
 Planner selections or edits. See [parking sources and refresh](../tools/parking/README.md).
 
-The main map's right column has **Around me now**, **Day Plan**, **Chat**, **Geo Fence** and **What can I build here?**, in that
+The main map's right column has **Around me now**, **Day Plan**, **Geo Fence** and **What can I build here?**, in that
 order. Geo Fence is a matching round link with “Geo” above “Fence”; it opens
 `https://austin.chat/geofences/manage/` in the full page. GPS and Map are small square MapLibre controls under the zoom/compass on
 the left. Day Plan → Create New Day → Places contains the former Explore
@@ -35,23 +36,17 @@ The **Businesses** tab in **Around me now** uses a one-time location fix to
 search 0.25, 0.5 or 1 mile. It draws a temporary circle and lists OSM-backed
 businesses from all overlapping neighborhood directories, grouped by category
 and ordered by distance within each category. Closing the dialog keeps the
-circle on the map. The **Chat** tab hosts the same conversation, visibility controls
-and draft as the main Chat button. Switching tabs preserves the business results.
-Clear search, the main Chat button or Day Plan removes the circle.
+circle on the map. **Chat** opens first. Its .25-, .5-, 1-mile and Austin buttons show available people within both participants’ ranges, excluding yourself. Closing the card keeps a joined chat available while the page is active. Business search and chat retain independent selections.
 
 The Places step also has a **Neighborhood Businesses** dropdown below the cards.
 It starts closed, as do its business groups and categories. Its businesses
-follow the visitor's GPS neighborhood and retain presence counts, Favorites,
-Day Planner checkboxes and business-room selection. The date filters apply
+follow the visitor's GPS neighborhood and retain Favorites,
+Day Planner checkboxes and business selection. The date filters apply
 to Explore listings, not the business directory.
 
-The Chat card retains identity, Visible / Chat controls, Users visible and
-the whole-neighborhood room selector. Its conversation opens inside that card,
-where the directory used to be. Other maps keep their existing combined
-directory and separate conversation; the Special Events generator preserves
-that arrangement because event maps use Stops instead of Explore.
+The home Chat tab offers a visit-only random name or a signed-in profile nickname, visibility and explicit join/leave. **Save settings** stores only the range, name mode and visibility preference privately on a registered account. Migration 0028 matches 125 m cells on the server, and sends messages only to people in range when sent. A fresh location in Austin is required to join. Presence expires after 40 seconds without a heartbeat. Messages are available for ten minutes. The roster and each message show the sender’s neighborhood. The home page uses the legacy room module only for its local business directory. Other maps keep their existing rooms.
 
-On the main page, opening Chat enters its own map view: discovery pins, selected
+Opening the Chat tab enters its own map view: discovery pins, selected
 business popups, planner routes, neighborhood shading and optional boundaries
 are hidden. Choices remain saved for returning to Places. `chat-map.js` requests
 one fresh device location and centers at zoom 16 when allowed; failure leaves
@@ -105,7 +100,7 @@ catalog isolation. Pass the site URL to check a finished deployment. Account
 requests use fixtures and never create or change production accounts.
 
 Registered users can edit their nickname, emoji and optional chat picture in
-Account → Profile & privacy (or Chat → Edit profile). The shared member module
+Account → Profile & privacy. The shared member module
 returns only the public display fields; the profile email remains private.
 Pictures require explicit display consent. Guests keep visit-only nicknames.
 Favorite actions beside businesses and Explore listings save privately through
@@ -132,7 +127,7 @@ Guest messages are broadcast live but not written to saved history; registered
 messages keep the existing 30-day history behavior. Migration `0007` enforces
 this distinction and clears the prior anonymous saved application data.
 
-## Rules kept
+## Shared neighborhood chat on other maps
 
 - Chat is only ever the neighborhood you are physically in; `?room=<id>` is
   the one exception, for testing at a desk (two tabs, two names).

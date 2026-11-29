@@ -8,12 +8,11 @@ html=html.replace(/^.*(?:planner\/wizard\.(?:js|css)|chat-map\.js)\?v=.*\n/gm,''
 html=html.replace(/^ *<!-- Home map only -->\n[\s\S]*?^ *<!-- End home map only -->\n/gm,'');
 // The main map puts businesses in Explore. Event maps have Stops instead,
 // so retain their combined directory/chat card and separate conversation.
-const conversation=html.match(/          <!-- The conversation[^\n]*\n(          <section class="chatwin"[\s\S]*?          <\/section>)\n/);
-if(!conversation)throw new Error('Main-map conversation markup not found.');
-html=html.replace(conversation[0],'').replace('id="roomList"','id="placeList"');
-html=html.replace(/    <!-- Explore mounts[^\n]*\n    <details class="neighborhood-businesses"[\s\S]*?    <\/details>/,
- '    <!-- the chat window (panel.js) -->\n'+conversation[1].replace(/^      /gm,''));
+const [panel, button, conversation] = fs.readFileSync(path.join(__dirname,'chat.html'),'utf8').trimEnd().replace(/\r\n/g,'\n').split('\n<!-- split -->\n');
+html = html.replace('    <!-- Event chat panel -->', panel).replace('      <!-- Event chat button -->', button);
+html = html.replace(/    <!-- Explore mounts[^\n]*\n    <details class="neighborhood-businesses"[\s\S]*?    <\/details>/, conversation);
 html=html.replace(/  <link rel="stylesheet" href="\.\/neighborhood\.css[^\n]*\n/,'');
+html=html.replace('  <!-- Event chat scripts -->', "  <script src=\"./chat.js?v=20261109a\"></script>\n  <script src=\"./panel.js?v=20261109a\"></script>");
 html=html.replace(/(src|href)="\.\.\//g,'$1="/').replace(/(src|href)="\.\//g,'$1="/chat/');
 html=html.replace('<title>Austin neighborhoods</title>','<title>Special Events · Austin.Chat</title>');
 html=html.replace('<div class="stack" id="stack">','<div class="stack" id="stack">\n      '+'<button class="round explore-control" id="ctrlStops" type="button" aria-expanded="false" aria-controls="event-panel" aria-label="Event stops" title="Event stops"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Stops</span></button>');

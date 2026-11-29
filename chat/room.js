@@ -43,6 +43,7 @@
   let hooks = {};
   const el = {};
   const roomLists = () => [el.placeList, el.roomList].filter(Boolean);
+  let directoryOnly = false, localPosition = null;
   let testRoom = null;          // ?room=<id> joins a neighborhood without GPS (testing)
   let testPlace = null;         // ?place=<id> then picks that business
   let event = null, directoryRoom = null, directoryData = null, directoryRequest = 0;
@@ -180,8 +181,8 @@
       d.appendChild(s);
       return d;
     };
-    roomList.appendChild(fold(COPY.places.usersVisible, 0, 'place-group users-fold'));
-    if (room) roomList.appendChild(row(event ? 'Stop chat · ' + roomName() : COPY.places.neighborhoodRow, room.properties.id, 'place-row is-neighborhood is-current'));
+    if (!directoryOnly) roomList.appendChild(fold(COPY.places.usersVisible, 0, 'place-group users-fold'));
+    if (room && !directoryOnly) roomList.appendChild(row(event ? 'Stop chat · ' + roomName() : COPY.places.neighborhoodRow, room.properties.id, 'place-row is-neighborhood is-current'));
     if (event) {
       const heading = document.createElement('p');
       heading.textContent = directoryRoom ? 'Businesses in ' + directoryRoom.properties[CFG.nameField] : 'Allow GPS to show businesses in your neighborhood.';
@@ -222,7 +223,7 @@
     place = picked;
     // Event businesses remain useful map/planner targets; they never split
     // the event conversation into neighborhood or business rooms.
-    if (event) { if (hooks.onPlace) hooks.onPlace(place); return; }
+    if (event || directoryOnly) { hooks.onPlace?.(place); return; }
     window.ChatPanel.close();
     window.ChatPanel.clear();
     roomLists().forEach(root => root.querySelectorAll('[data-room]').forEach((r) => r.classList.toggle('is-current', r.dataset.room === roomId())));
@@ -238,6 +239,12 @@
     room = feature;
     place = null;
     others = [];
+    if (directoryOnly) {
+      hooks.onRoom?.(feature, before);
+      hooks.onPlace?.(null);
+      await loadPlaces(feature);
+      return;
+    }
     window.ChatPanel.close();
     window.ChatPanel.clear();
     if (!event) {
@@ -290,8 +297,11 @@
       : 'Businesses could not load. Use GPS to try again.';
     if (hooks.onPlaces) hooks.onPlaces(data);
     showPlaces(data);
-    showCounts(window.ChatEngine.people());
-    showUsers(window.ChatEngine.people());
+    if (!directoryOnly) {
+      const people = window.ChatEngine.people();
+      showCounts(people);
+      showUsers(people);
+    }
     if (testPlace && data && !event) {
       const found = allPlaces(data).find((p) => p.id === testPlace || (p.aliases || []).includes(testPlace));
       if (found) await choose(found);
@@ -307,7 +317,10 @@
   // where you are: the phone's GPS, or ?room=<id> for testing at a desk —
   // the room is then fixed, but your marker still follows the GPS if the
   // browser has one
-  const sharePosition = (pt) => window.ChatEngine.setPosition(pt);
+  const sharePosition = (pt) => {
+    if (directoryOnly) localPosition = pt;
+    else window.ChatEngine.setPosition(pt);
+  };
   function locate() {
     if (event) {
       // Neighborhood businesses and per-stop chat have independent coverage.
@@ -359,6 +372,15 @@
       testRoom = params.get('room');
       testPlace = params.get('place');
 
+      directoryOnly = !!options?.directoryOnly;
+      if (directoryOnly) {
+        el.placeList.addEventListener('click', e => {
+          const row = e.target.closest('[data-place]');
+          if (row && room) choose(JSON.parse(row.dataset.place));
+        });
+        locate();
+        return;
+      }
       showMe();
       showVisible();
       showPeople();
@@ -422,6 +444,7 @@
 
     locate,                                   // find me again (after a refusal)
     get room() { return room; },
+    get position() { return localPosition; },
     get neighborhood() { return directoryRoom; },
     get place() { return place; }
   };

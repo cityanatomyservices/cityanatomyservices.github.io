@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../topicmap/style.css?v=20260914k" />
   <link rel="stylesheet" href="./panel.css?v=20261023e" />
   <link rel="stylesheet" href="./style.css?v=20261109g" />
-  <link rel="stylesheet" href="./neighborhood.css?v=20261129a" />
+  <link rel="stylesheet" href="./neighborhood.css?v=20261129d" />
   <link rel="stylesheet" href="./explore/explore.css?v=20261104a" />
   <link rel="stylesheet" href="../appearance.css?v=20261028h" />
   <link rel="stylesheet" href="./map-layers.css?v=20261104a" />
@@ -51,36 +51,7 @@
   <div class="page">
     <div id="map"></div>
 
-    <!-- The Chat control reveals the existing neighborhood panel. -->
-    <div class="topleft">
-      <aside class="legend" id="legend" hidden aria-label="Neighborhood chat">
-        <button class="card-toggle legend-title" id="legendTitle" type="button" aria-expanded="false" aria-controls="legendBody"></button>
-        <p id="chat-map-status" role="status"></p><p id="chat-circles-status" role="status"></p>
-        <div id="legendBody" hidden>
-          <p class="people-line" id="peopleLine"></p>
-          <p class="you"><span id="youLabel"></span> <span class="handle" id="youHandle"></span><button class="small" id="newName" type="button"></button></p>
-          <p class="room-line" id="roomLine"></p>
-          <div class="chat-btns">
-            <button id="visibleBtn" type="button" aria-pressed="false"></button>
-            <button id="chatBtn" type="button" disabled></button>
-          </div>
-          <div class="place-list" id="roomList"></div>
-          <!-- The conversation shares the neighborhood card with its controls. -->
-          <section class="chatwin" id="chatwin" hidden aria-label="Chat">
-            <div class="chat-head">
-              <h2 id="chatRoom"></h2>
-              <button id="chatClose" type="button" aria-label="Close">&times;</button>
-            </div>
-            <div class="chat-people" id="chatPeople"></div>
-            <ul class="chat-lines" id="chatLines" aria-live="polite" aria-label="Messages"></ul>
-            <div class="chat-form">
-              <input id="chatText" type="text" autocomplete="off" aria-label="Message" />
-              <button id="chatSend" type="button"></button>
-            </div>
-          </section>
-        </div>
-      </aside>
-    </div>
+    <!-- Event chat panel -->
 
     <!-- Map panels and display controls; the MapLibre zoom control is top left. -->
     <div class="stack" id="stack">
@@ -90,9 +61,7 @@
       <button class="round day-plan-control" id="ctrlDayPlan" type="button" aria-expanded="false" aria-controls="plan-panel" aria-label="Day Plan" title="Day Plan">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v14H3V6a2 2 0 0 1 2-2Z M7 2v5 M17 2v5 M3 10h18 M8 14h3 M8 17h7"/></svg><span>Day Plan</span>
       </button>
-      <button class="round chat-control" id="ctrlChat" type="button" aria-expanded="false" aria-controls="legend" aria-label="Neighborhood chat" title="Neighborhood chat">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a3 3 0 0 1-3 3H9l-5 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z M8 8h8 M8 12h5"/></svg><span>Chat</span>
-      </button>
+      <!-- Event chat button -->
       <!-- Home map only -->
       <a class="round geofence-control" id="ctrlGeoFence" href="https://austin.chat/geofences/manage/" target="_top" aria-label="Geo Fence" title="Geo Fence"><span>Geo</span><span>Fence</span></a>
       <a class="round parcel-control" id="ctrlParcels" href="/what-can-i-build-here/" target="_top" aria-label="What can I build here?" title="What can I build here?"><span>What can</span><span>I build</span><span>here?</span></a>
@@ -226,13 +195,13 @@
   <dialog id="around-dialog" aria-labelledby="around-title">
     <header><h2 id="around-title">Around me now</h2><button id="around-close" type="button" aria-label="Close Around me now">×</button></header>
     <div class="around-views" role="tablist" aria-label="Around me now">
-      <button id="around-business-tab" type="button" role="tab" aria-selected="true" aria-controls="around-business-view">Businesses</button>
-      <button id="around-chat-tab" type="button" role="tab" aria-selected="false" aria-controls="around-chat-view" tabindex="-1">Chat</button>
+      <button id="around-chat-tab" type="button" role="tab" aria-selected="true" aria-controls="around-chat-view" autofocus>Chat</button>
+      <button id="around-business-tab" type="button" role="tab" aria-selected="false" aria-controls="around-business-view" tabindex="-1">Businesses</button>
     </div>
-    <section id="around-business-view" role="tabpanel" aria-labelledby="around-business-tab">
+    <section id="around-business-view" role="tabpanel" aria-labelledby="around-business-tab" hidden>
       <fieldset><legend>Search radius from your location</legend>
         <div class="around-radii">
-          <button type="button" data-miles="0.25" aria-pressed="false" autofocus>0.25 miles</button>
+          <button type="button" data-miles="0.25" aria-pressed="false">0.25 miles</button>
           <button type="button" data-miles="0.5" aria-pressed="false">0.5 miles</button>
           <button type="button" data-miles="1" aria-pressed="false">1 mile</button>
         </div>
@@ -241,8 +210,27 @@
       <div id="around-results"></div>
       <footer><span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://github.com/cityanatomyservices/cityanatomyservices.github.io/blob/main/chat/data/README.md#business-directory" target="_blank" rel="noopener noreferrer">Data credits</a></span><button id="around-clear" type="button" hidden>Clear search</button></footer>
     </section>
-    <section id="around-chat-view" role="tabpanel" aria-labelledby="around-chat-tab" hidden>
-      <p id="around-chat-status" role="status"></p>
+    <section id="around-chat-view" role="tabpanel" aria-labelledby="around-chat-tab">
+      <fieldset><legend>Chat range</legend><div class="around-radii chat-ranges">
+        <button type="button" data-range="1" aria-pressed="true">0.25 mi<small aria-label="Available people">&mdash;</small></button>
+        <button type="button" data-range="2" aria-pressed="false">0.5 mi<small aria-label="Available people">&mdash;</small></button>
+        <button type="button" data-range="4" aria-pressed="false">1 mi<small aria-label="Available people">&mdash;</small></button>
+        <button type="button" data-range="0" aria-pressed="false">Austin<small aria-label="Available people">&mdash;</small></button>
+      </div></fieldset>
+      <p class="nearby-hint">Counts show other people available within both chat ranges. Nearby distances are approximate.</p>
+      <div class="nearby-identity"><strong id="nearby-name">Your chat name</strong><small id="nearby-area"></small></div>
+      <div class="nearby-name-actions"><button id="nearby-randomize" type="button" disabled>New random name</button><button id="nearby-account" type="button">Sign in</button></div>
+      <div class="nearby-options"><label>Display name <select id="nearby-identity"><option value="anon">Random anonymous name</option><option value="profile" disabled>Profile name (sign in)</option></select></label>
+        <label><input type="checkbox" id="nearby-visible" checked> Show me as available when joined</label>
+        <label><input type="checkbox" id="nearby-save" disabled> Save settings <small id="nearby-save-note">Sign in to save</small></label>
+      </div>
+      <p class="nearby-hint">Others see your name and neighborhood. Your exact location stays on your device.</p>
+      <div class="nearby-actions"><button type="button" id="nearby-join" disabled>Join chat</button><button type="button" id="nearby-locate" hidden>Retry location</button></div>
+      <p id="around-chat-status" role="status"></p><p id="nearby-save-status" role="status"></p>
+      <details id="nearby-roster"><summary>Available people <span id="nearby-total"></span></summary><ul id="nearby-people"></ul></details>
+      <ul id="nearby-lines" role="log" aria-label="Chat messages"></ul>
+      <form id="nearby-compose" hidden><label class="nearby-message-label" for="nearby-text">Message</label><div><input id="nearby-text" maxlength="240" autocomplete="off"><button id="nearby-send" type="submit" disabled>Send</button></div></form>
+      <details id="nearby-circles"><summary>Geofence chats on the map</summary><p id="chat-map-status" role="status"></p><p id="chat-circles-status" role="status"></p><button id="nearby-show-map" type="button">View map</button></details>
     </section>
   </dialog>
   <!-- End home map only -->
@@ -272,7 +260,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="./copy.js?v=20261028i"></script>
   <script src="./config.js?v=20261029a"></script>
-  <script src="/shared/visit.js?v=20261129c"></script>
+  <script src="/shared/visit.js?v=20261129d"></script>
   <script src="/shared/session.js?v=20261122v"></script>
   <script src="/shared/membership.js?v=20261122v"></script>
   <script src="/shared/member.js?v=20261122v"></script>
@@ -282,9 +270,8 @@
   <script src="/shared/reminders.js?v=20261122v"></script>
   <script src="./auth.js?v=20261122v"></script>
   <script src="./locate.js?v=20261108b"></script>
-  <script src="./chat.js?v=20261109a"></script>
-  <script src="./panel.js?v=20261109a"></script>
-  <script src="./room.js?v=20261128d"></script>
+  <!-- Event chat scripts -->
+  <script src="./room.js?v=20261129d"></script>
   <script src="./explore/config.js?v=20261028e"></script>
   <script src="./explore/model.js?v=20261104a"></script>
   <script src="/special-events/catalog.js?v=20261109f"></script>
@@ -311,9 +298,9 @@
   <script src="/classifieds/panel.js?v=20261104a"></script>
   <script src="./chat-map.js?v=20261114e"></script>
   <!-- Home map only -->
-  <script type="module" src="./around-me.mjs?v=20261129a"></script>
+  <script type="module" src="./around-me.mjs?v=20261129d"></script>
   <script src="./parking.js?v=20261115b"></script>
   <!-- End home map only -->
-  <script src="./map.js?v=20261129a"></script>
+  <script src="./map.js?v=20261129d"></script>
 </body>
 </html>

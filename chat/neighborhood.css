@@ -50,16 +50,6 @@
   #around-dialog { max-height: calc(100% - 16px); overflow-y: auto; }
   #around-results { flex: none; max-height: 35vh; }
 }
-#legendBody .chatwin {
-  position: relative; inset: auto; width: 100%; max-width: none;
-  height: 280px; max-height: none; margin-top: 10px; box-shadow: none;
-}
-#legendBody :is(.chat-head, .chat-people, .chat-form) { flex-shrink: 0; }
-#legendBody .chat-head h2 { min-width: 0; overflow-wrap: anywhere; }
-#legendBody .chat-lines { min-height: 0; overflow-wrap: anywhere; }
-#roomList .users-fold { max-height: 150px; overflow-y: auto; }
-#roomList summary { padding: 8px 0; }
-#roomList .place-row { padding-top: 7px; padding-bottom: 7px; }
 .neighborhood-businesses { margin-top: 14px; border-block: 1px solid var(--line); }
 .neighborhood-businesses > summary {
   display: flex; align-items: center; gap: 8px; padding: 12px 0;
@@ -75,7 +65,6 @@
 .neighborhood-businesses .place-list details[open] > summary::before { content: '\25BE'; }
 .neighborhood-businesses .place-row { padding-block: 8px; }
 .neighborhood-businesses .place-name { white-space: normal; overflow-wrap: anywhere; }
-#legend :is(button,input,summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 #chat-map-status,#chat-circles-status{font-size:12px;line-height:1.5;color:var(--muted)}
 #chat-map-status:empty,#chat-circles-status:empty{display:none}
@@ -85,3 +74,30 @@
 .chat-circle-popup strong{display:block;padding-right:30px;font-size:15px;overflow-wrap:anywhere}
 .chat-circle-popup p{font-size:12px;line-height:1.5;margin:10px 0;overflow-wrap:anywhere}
 .chat-circle-popup a{color:var(--accent);font-size:13px;font-weight:650}
+
+#around-chat-view:not([hidden]) { display: grid; gap: 10px; }
+#around-chat-view .chat-ranges { gap: 5px; }
+.chat-ranges button { min-width: 0; padding: 5px 2px; font-weight: 650; }
+.chat-ranges small { display: block; font-size: 12px; font-variant-numeric: tabular-nums; }
+.nearby-hint, #around-chat-status, #nearby-save-status { margin: 0; font-size: 12px; color: var(--muted); }
+.nearby-identity, .nearby-options { display: grid; gap: 5px; }
+.nearby-identity { padding-top: 10px; border-top: 1px solid var(--line); }
+.nearby-identity small, #nearby-people small, #nearby-lines small { display: block; color: var(--muted); font-size: 12px; }
+.nearby-options label { display: flex; gap: 8px; align-items: center; min-height: 32px; }
+.nearby-options select, #nearby-text, .nearby-actions button, #nearby-show-map, #nearby-send { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; }
+.nearby-options select { min-width: 0; max-width: 100%; }
+.nearby-actions { display: flex; gap: 8px; }
+.nearby-actions button, #nearby-send, #nearby-show-map { min-height: 38px; cursor: pointer; }
+#nearby-join, #nearby-send { background: var(--accent); color: var(--finish-on-accent); }
+#nearby-join:disabled, #nearby-send:disabled { opacity: .6; cursor: default; }
+#nearby-roster, #nearby-circles { border-top: 1px solid var(--line); }
+#nearby-roster summary, #nearby-circles summary { cursor: pointer; padding: 8px 0; }
+#nearby-people, #nearby-lines { margin: 0; padding: 0; list-style: none; max-height: 180px; overflow-y: auto; overflow-wrap: anywhere; }
+#nearby-people li, #nearby-lines li { padding-block: 4px; }
+#nearby-lines span { display: block; white-space: pre-wrap; }
+#nearby-lines:empty, #nearby-save-status:empty { display: none; }
+#nearby-compose div { display: flex; gap: 8px; }
+#nearby-text { min-width: 0; flex: 1; }
+.nearby-message-label { display: block; margin-bottom: 4px; }
+.nearby-name-actions { display: flex; gap: 12px; }
+.nearby-name-actions button { min-height: 32px; padding: 0 2px; border: 0; background: transparent; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; }

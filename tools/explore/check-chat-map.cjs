@@ -25,33 +25,32 @@ async function count(f,source,n){for(let i=0;i<150;i++){const got=await f.evalua
    if(p==='/rest/v1/rpc/geofence_map'){assert.deepEqual(b,{},'map lookup never sends device coordinates');reads++;if(hold){hold=false;await new Promise(r=>release=r);}return route.fulfill({json:{circles:[circle,{...circle,id:crypto.randomUUID(),name:'Future',startsAt:new Date(Date.now()+3600000).toISOString()},{...circle,id:crypto.randomUUID(),name:'Expired',activeUntil:new Date(Date.now()-1000).toISOString()}],serverNow:new Date().toISOString()}}).catch(()=>{});}
    return route.fulfill({status:400,json:{message:'Fixture-only check'}});
   });
-  await context.route('**/chat/chat.js?*',r=>r.fulfill({contentType:'text/javascript',body:"window.ChatEngine={maxText:1000,people:()=>[],join:async()=>{},leave:async()=>{},setRoom:async()=>{},setVisible:async()=>{},setPosition:()=>{},send:async()=>false};"}));
   await context.route(/\/chat\/data\/explore\/[^?]+\.geojson/,r=>r.fulfill({json:feed}));
   const page=await context.newPage(),errors=[];page.setDefaultTimeout(30000);page.on('pageerror',e=>errors.push(e.message));await page.goto(base);
   const f=await(await page.locator('#app-window').elementHandle()).contentFrame();await f.waitForFunction(()=>window.chatMap&&window.austinExplore&&window.PlanWizard);await f.evaluate(()=>PlanStore.ready());
-  assert.deepEqual(await f.locator('#stack>.round').evaluateAll(es=>es.map(e=>e.id)),['ctrlAroundMe','ctrlDayPlan','ctrlChat','ctrlGeoFence','ctrlParcels']);assert.equal(await f.locator('#ctrlExplore').count(),0);
+  assert.deepEqual(await f.locator('#stack>.round').evaluateAll(es=>es.map(e=>e.id)),['ctrlAroundMe','ctrlDayPlan','ctrlGeoFence','ctrlParcels']);assert.equal(await f.locator('#ctrlExplore').count(),0);
   await f.locator('#ctrlDayPlan').click();await f.locator('#plan-start #explore-panel').waitFor();
   assert.equal(await f.locator('#plan-explore-host #ctrlClassifieds,#plan-explore-host #ctrlSpecialEvents,#plan-explore-host #ctrlProApps').count(),3);
   const choice=f.locator('[data-layer=free-cheap]');if(!await choice.isChecked())await choice.check();await f.locator('[data-filter=when]').selectOption('all');await count(f,'explore-free-cheap',1);
   await f.getByRole('checkbox',{name:'Add Day plan listing to Day Planner',exact:true}).check();assert.equal(await f.evaluate(()=>PlanStore.plan.items.length),1);
   await page.screenshot({path:path.resolve('..','.tmp',`day-planner-categories-${width}.png`)});
   await f.locator('#plan-panel').evaluate(el=>el.scrollTop=0);await page.screenshot({path:path.resolve('..','.tmp',`day-planner-categories-top-${width}.png`)});
-  await f.locator('#plan-panel-close').click();await f.locator('#ctrlChat').click();await count(f,'explore-free-cheap',0);await count(f,'chat-circles',1);
+  await f.locator('#plan-panel-close').click();await f.locator('#ctrlAroundMe').click();await count(f,'explore-free-cheap',0);await count(f,'chat-circles',1);
   await f.waitForFunction(()=>chatMap.getZoom()===16&&Math.abs(chatMap.getCenter().lng+97.7431)<.00001);assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('geofence-fill','visibility')),'none');
   assert.equal(await f.locator('#plan-panel').isHidden(),true);assert.equal(await f.evaluate(()=>PlanStore.plan.items.length),1);assert.ok(reads>0);
-  await f.locator('#ctrlChat').click();await f.evaluate(()=>chatMap.fire('style.load'));await count(f,'chat-circles',1);await count(f,'explore-free-cheap',0);
+  await f.locator('#around-close').click();await f.evaluate(()=>chatMap.fire('style.load'));await count(f,'chat-circles',1);await count(f,'explore-free-cheap',0);
   await f.waitForFunction(()=>chatMap.queryRenderedFeatures({layers:['chat-circle-fill']}).length>0);
   await f.evaluate(c=>chatMap.fire('click',{point:chatMap.project([c.longitude,c.latitude]),lngLat:new maplibregl.LngLat(c.longitude,c.latitude),originalEvent:{target:chatMap.getCanvas()}}),circle);
   await f.locator('.chat-circle-popup').waitFor();assert.equal(await f.locator('.chat-circle-popup a').getAttribute('href'),'https://austin.chat/geofences/?id='+circle.id);
   await f.waitForFunction(()=>!chatMap.isMoving());await page.screenshot({path:path.resolve('..','.tmp',`chat-only-map-${width}.png`)});
   // Expiration removes the circle and its popup without a reload.
-  circle.activeUntil=new Date(Date.now()+1500).toISOString();await f.locator('.chat-circle-popup .maplibregl-popup-close-button').click();await f.locator('#ctrlChat').click();await count(f,'chat-circles',0);
+  circle.activeUntil=new Date(Date.now()+1500).toISOString();await f.locator('.chat-circle-popup .maplibregl-popup-close-button').click();await f.locator('#ctrlAroundMe').click();await count(f,'chat-circles',0);
   await f.evaluate(()=>PlanPanel.browse());await count(f,'explore-free-cheap',1);assert.equal(await choice.isChecked(),true);assert.equal(await f.getByRole('checkbox',{name:'Add Day plan listing to Day Planner',exact:true}).isChecked(),true);
   // Late fetch and GPS callbacks cannot repaint or recenter another mode.
-  await f.locator('#plan-panel-close').click();hold=true;await f.evaluate(()=>window.gpsMode='hold');await f.locator('#ctrlChat').click();for(let i=0;!release&&i<100;i++)await new Promise(r=>setTimeout(r,50));assert.ok(release);
+  await f.locator('#plan-panel-close').click();hold=true;await f.evaluate(()=>window.gpsMode='hold');await f.locator('#ctrlAroundMe').click();for(let i=0;!release&&i<100;i++)await new Promise(r=>setTimeout(r,50));assert.ok(release);
   await f.evaluate(()=>PlanPanel.browse());const before=await f.evaluate(()=>chatMap.getCenter().toArray());await f.evaluate(()=>window.completeGPS());release();release=null;await page.waitForTimeout(500);await count(f,'chat-circles',0);assert.deepEqual(await f.evaluate(()=>chatMap.getCenter().toArray()),before);
-  await f.locator('#plan-panel-close').click();await f.evaluate(()=>window.gpsMode='denied');await f.locator('#ctrlChat').click();await f.locator('#chat-map-status').filter({hasText:'Allow device location'}).waitFor();await count(f,'chat-circles',0);
+  await f.locator('#plan-panel-close').click();await f.evaluate(()=>window.gpsMode='denied');await f.locator('#ctrlAroundMe').click();await f.locator('#nearby-circles summary').click();await f.locator('#chat-map-status').filter({hasText:'Allow device location'}).waitFor();await count(f,'chat-circles',0);
   assert.equal(await f.evaluate(async()=>(await chatMap.getSource('chat-location').getData()).features.length),0);assert.equal(rpc.some(p=>p.endsWith('/geofence_chat_v2')),false,'Viewing circles never joins their chats');assert.deepEqual(errors,[]);
-  assert.equal(await f.locator('#plan-panel').evaluate(el=>el.scrollWidth>el.clientWidth),false);await context.close();console.log(`${width}px: five controls, embedded categories/selection, isolated Chat map, GPS, active circles, expiration, restored choices and late-response guards passed.`);
+  assert.equal(await f.locator('#plan-panel').evaluate(el=>el.scrollWidth>el.clientWidth),false);await context.close();console.log(`${width}px: four controls, embedded categories/selection, isolated Chat map, GPS, active circles, expiration, restored choices and late-response guards passed.`);
  }
 }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(r=>server.close(r));}}})().catch(e=>{console.error(e.stack);process.exitCode=1;});

@@ -31,23 +31,15 @@
     return boundaryRequest;
   }
   function startRoom(geofences, event) {
-    // The map and the two chat entry points share one room, GPS watch and set of handlers.
-    return chatReady ??= window.ChatRoom.start(geofences, {event, hooks: roomHooks});
-  }
-  function connectHomeChat() {
-    return chatReady || loadBoundaries().then(geofences => startRoom(geofences));
+    return chatReady ??= window.ChatRoom.start(geofences, {event, hooks: roomHooks, directoryOnly: !!$('ctrlAroundMe')});
   }
 
   document.title = COPY.pageTitle;
-  $('legendTitle').textContent = COPY.legendTitle;
-  $('youLabel').textContent = COPY.you;
-  $('newName').textContent = COPY.newName;
-  $('chatBtn').textContent = COPY.chatButton;
-
   // Chat in the control stack opens the existing neighborhood card.
   // Closing it hides the entire card, leaving the map clear.
   let placePopup = null;        // a picked business's popup (set further down); reopening the card closes it
   const setCard = (open) => {
+    if (!$('ctrlChat')) return;
     if (!open && $('legend').contains(document.activeElement)) $('ctrlChat').focus({ preventScroll: true });
     if (open) { window.AustinEvent?.close(); window.AustinExplore.close?.(); window.AustinDayPlan?.close(); window.AustinApps?.close(); window.AustinMedia?.close(); window.AustinCityHall?.close?.(); window.AustinChatMap?.enter(); }
     $('legend').hidden = !open;
@@ -58,18 +50,21 @@
     $('legend').classList.toggle('is-collapsed', !open);
     if (open && placePopup) { placePopup.remove(); placePopup = null; }
   };
-  window.AustinChatCard = { close: () => setCard(false), connect: connectHomeChat };
-  setCard(false);
-  $('ctrlChat').addEventListener('click', () => {
-    const open = $('legend').hidden;
-    setCard(open);
-    if (open) {
-      $('legendTitle').focus({ preventScroll: true });
-      if ($('ctrlAroundMe')) connectHomeChat().catch(() => { $('roomLine').textContent = 'Neighborhood chat could not load. Open Chat again to retry.'; });
-    }
-  });
-  $('legendTitle').addEventListener('click', () => setCard($('legendTitle').getAttribute('aria-expanded') !== 'true'));
-  $('legend').addEventListener('keydown', event => { if (event.key === 'Escape') setCard(false); });
+  if ($('ctrlChat')) {
+    $('legendTitle').textContent = COPY.legendTitle;
+    $('youLabel').textContent = COPY.you;
+    $('newName').textContent = COPY.newName;
+    $('chatBtn').textContent = COPY.chatButton;
+    window.AustinChatCard = { close: () => setCard(false) };
+    setCard(false);
+    $('ctrlChat').addEventListener('click', () => {
+      const open = $('legend').hidden;
+      setCard(open);
+      if (open) $('legendTitle').focus({ preventScroll: true });
+    });
+    $('legendTitle').addEventListener('click', () => setCard($('legend').hidden));
+    $('legend').addEventListener('keydown', e => { if (e.key === 'Escape') setCard(false); });
+  }
 
   // the bounding box of a polygon, or of every polygon: what the map opens
   // on, refits to, and eases to when you join a room
@@ -376,7 +371,7 @@
       if (chatReady && window.ChatRoom.room) {
         roomHooks.onRoom(window.ChatRoom.room, null);
         roomHooks.onPlace(window.ChatRoom.place);
-        roomHooks.onPeople(window.ChatEngine.people(), window.ChatRoom.room);
+        if (window.ChatEngine) roomHooks.onPeople(window.ChatEngine.people(), window.ChatRoom.room);
       }
       startRoom(geofences, event);
 
@@ -412,7 +407,7 @@
           navigator.geolocation.getCurrentPosition(p=>{if(!planning)return;map.easeTo({center:[p.coords.longitude,p.coords.latitude],zoom:15,duration:600});status.hidden=true;},()=>{if(planning)status.textContent='Location unavailable. You can still browse the map.';},{timeout:12000,maximumAge:60000});
           return;
         }
-        const here = window.ChatEngine.position;
+        const here = window.ChatRoom.position || window.ChatEngine?.position;
         const r = window.ChatRoom.room;
         if (here) map.easeTo({ center: here, zoom: Math.max(map.getZoom(), V.street.zoom - 1), duration: 900 });
         else if (r) flyTo(boundsOf([r]), 60, V.neighborhood.zoom);

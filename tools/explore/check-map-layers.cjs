@@ -23,7 +23,7 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   const page=await context.newPage(),errors=[],boundaryRequests=[];page.setDefaultTimeout(45000);page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{if(/\/(zipcodes|council_districts)\.geojson/.test(r.url()))boundaryRequests.push(r.url());});
   await page.goto(base);let f=await ready(page);
-  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlAroundMe','ctrlDayPlan','ctrlChat','ctrlGeoFence','ctrlParcels']);
+  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlAroundMe','ctrlDayPlan','ctrlGeoFence','ctrlParcels']);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlLocate').count(),1);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlMapLayers').count(),1);
   assert.equal(await f.locator('#explore-panel #ctrlClassifieds').count(),1);
@@ -36,11 +36,12 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   await f.waitForFunction(()=>document.querySelectorAll('#pro-apps-panel [data-pro-app]').length===9);
   assert.equal(await f.locator('#pro-apps-panel [data-pro-app][href]').count(),0,'Guests cannot open paid apps');
   await f.locator('#plan-panel-close').click();
-  for(const [control,panel] of [['ctrlDayPlan','plan-panel'],['ctrlChat','legend']]){
+  for(const [control,panel] of [['ctrlDayPlan','plan-panel'],['ctrlAroundMe','around-dialog']]){
    await layersOpen(f);await f.locator('#'+control).click();assert.equal(await f.locator('#map-layers-panel').isHidden(),true);assert.equal(await f.locator('#'+panel).isVisible(),true);
    // Existing phone Explore/Day Plan panels span the map and cover lower
    // controls; use their normal close buttons before switching on a phone.
    if(width<500&&control==='ctrlDayPlan')await f.getByRole('button',{name:'Hide planner',exact:true}).click();
+   if(control==='ctrlAroundMe')await f.locator('#around-close').click();
    await f.locator('#ctrlMapLayers').click();assert.equal(await f.locator('#'+panel).isHidden(),true);assert.equal(await f.locator('#map-layers-panel').isVisible(),true);
   }
   await f.locator('#map-layers-close').press('Escape');assert.equal(await f.locator('#map-layers-panel').isHidden(),true);assert.equal(await f.locator('#ctrlMapLayers').evaluate(el=>el===document.activeElement),true);

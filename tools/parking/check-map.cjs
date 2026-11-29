@@ -44,7 +44,7 @@ async function loaded(f){await f.waitForFunction(()=>document.querySelector('#ct
   await f.locator('#ctrlParking').click();assert.equal(await f.locator('.parking-popup').count(),0);assert.equal(await f.locator('#parking-key').isHidden(),true);assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('parking-spaces-points','visibility')),'none');
   await f.locator('#ctrlParking').press('Enter');await loaded(f);assert.equal(requests.length,3,'cached snapshots are reused');
   await f.evaluate(()=>chatMap.fire('style.load'));assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('parking-facilities-points','visibility')),'visible');
-  await f.locator('#ctrlChat').click();assert.equal(await f.locator('#parking-key').isHidden(),true);assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('parking-spaces-points','visibility')),'none');
+  await f.locator('#ctrlAroundMe').click();assert.equal(await f.locator('#parking-key').isHidden(),true);assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('parking-spaces-points','visibility')),'none');
   await f.evaluate(()=>PlanPanel.browse());await f.locator('#plan-panel-close').click();assert.equal(await f.locator('#parking-key').isVisible(),true);
   assert.equal(await f.evaluate(()=>JSON.stringify(PlanStore.book)),plan,'parking and map-mode changes do not edit or create a plan');
   await page.locator('.theme-toggle').click();await page.screenshot({path:path.join(shots,`parking-map-dark-${width}.png`)});
