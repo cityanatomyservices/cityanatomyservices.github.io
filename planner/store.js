@@ -17,6 +17,21 @@
     try {const e=JSON.parse(registered?localStorage.getItem(k):V.get(guestKey));if(e)e.plan=M.upgrade(e.plan);if(e?.plan?.expiresAt&&Date.parse(e.plan.expiresAt)<=Date.now()){localStorage.removeItem(k);V.remove(guestKey);return null;}return M.valid(e?.plan)&&e.plan.scope===C.id&&e.plan.items.every(i=>C.accepts(i.source))?e:null;}catch(_){return null;}
   }
   function notify(){for(const fn of listeners)fn();}
+  // Project the active day without rewriting the saved book or its revision.
+  const main=C.id==='main';
+  const activeDate=(book,today=M.planDay())=>main&&book.date<today?today:book.date;
+  function checkActive(date){
+    if(main&&date<M.planDay())throw new Error('That day is archived. Choose today or a future date.');
+  }
+  let observedDay,dayTimer;
+  function refreshDay(){
+    if(!main)return;
+    const now=Date.now(),today=M.planDay(now),changed=observedDay&&observedDay!==today;
+    observedDay=today;
+    clearTimeout(dayTimer);
+    dayTimer=setTimeout(refreshDay,M.bounds({date:today})[1]-now);
+    if(changed)notify();
+  }
   function persist() {
     if(C.event)envelope.plan.expiresAt=C.event.expiresAt;
     if(!registered){
@@ -153,7 +168,9 @@
   }
   function edit(fn,expectedDate) {
     return mutate(book=>{
-      if(expectedDate&&expectedDate!==book.date)throw new Error('The selected day changed. Please edit the day shown now.');
+      const date=activeDate(book);
+      if(expectedDate&&expectedDate!==date)throw new Error('The selected day changed. Please edit the day shown now.');
+      if(book.date!==date)M.ensureDay(book,date);
       const view=M.dayView(book);fn(view);M.replaceDay(book,view);
     });
   }
@@ -199,17 +216,32 @@
     if(registered&&event.key===key&&persistent){const e=read();if(e){envelope=e;status=e.dirty?'Saving…':'Saved privately · signed-in account';notify();if(e.dirty)queue();}}
   });
   const unsubscribe=V.subscribe(changed=>{if(!registered&&changed===guestKey){const e=read();if(e){envelope=e;status=temporary();notify();}}});
-  window.addEventListener('pagehide',()=>{clearTimeout(timer);unsubscribe();authSubscription?.unsubscribe();});
+  refreshDay();
+  window.addEventListener('pageshow',refreshDay);
+  window.addEventListener('focus',refreshDay);
+  window.addEventListener('pagehide',()=>{clearTimeout(dayTimer);clearTimeout(timer);unsubscribe();authSubscription?.unsubscribe();});
   window.addEventListener('online',()=>{if(!owner){started=null;ready();}else sync();});
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(!owner){started=null;ready();}else sync();}});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshDay();if(!owner){started=null;ready();}else sync();}});
   window.PlanStore = {
     ready, edit, sync, resolve,
     get scope(){return C.id;},
     get event(){return C.event;},
-    get plan() { return M.dayView(envelope.plan); },
+    get plan() {
+      const book=envelope.plan,date=activeDate(book),view=M.dayView(book,date);
+      if(!book.days.includes(date)){
+        M.ensureDay(view,date);
+        Object.assign(view,view.daySettings[date]);
+      }
+      return view;
+    },
     get book() { return copy(envelope.plan); },
-    get days() { return [...envelope.plan.days].sort().map(date => ({date,count:envelope.plan.items.filter(i => i.day === date).length})); },
-    chooseDay(date) { return mutate(book => M.ensureDay(book,date)); },
+    get days() {
+      const book=envelope.plan,today=M.planDay(),dates=book.days.filter(date=>!main||date>=today);
+      const selected=activeDate(book,today);
+      if(!dates.includes(selected))dates.push(selected);
+      return dates.sort().map(date=>({date,count:book.items.filter(i=>i.day===date).length}));
+    },
+    chooseDay(date) { return mutate(book => {checkActive(date);M.ensureDay(book,date);}); },
     restore(plan) { return mutate(book => { const restored=M.upgrade(plan);restored.scope||='main';assertPlan(restored);const id=book.id;Object.assign(book,restored,{id,expiresAt:C.event?.expiresAt||null}); }); },
     get temporary() { return !registered; },
     get unsaved() {
@@ -225,11 +257,16 @@
     get status() { return !registered || persistent ? status : 'Browser storage is unavailable. ' + status; },
     get conflict() { return conflict; },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
-    has(source) { const date=M.targetDay(source,envelope.plan.date); return envelope.plan.items.some(i => i.day === date && i.source.key === source.key); },
+    has(source) {
+      const date=M.targetDay(source,activeDate(envelope.plan));
+      return (!main||date>=M.planDay())&&envelope.plan.items.some(i=>i.day===date&&i.source.key===source.key);
+    },
     async select(source, selected) {
       return mutate(plan => {
         if(!C.accepts(source))throw Error('Open this place’s own map to add it to its separate plan.');
-        const date=M.targetDay(source,plan.date), index = plan.items.findIndex(i => i.day === date && i.source.key === source.key);
+        const date=M.targetDay(source,activeDate(plan));
+        checkActive(date);
+        const index=plan.items.findIndex(i=>i.day===date&&i.source.key===source.key);
         if (selected && index < 0) {
           M.ensureDay(plan,date);
           plan.items.push({...window.PlanSources.item(source, crypto.randomUUID()),day:date});

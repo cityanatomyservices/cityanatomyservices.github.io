@@ -1,4 +1,4 @@
-const {test} = require('node:test');
+const {test,beforeEach} = require('node:test');
 const assert = require('node:assert/strict');
 const vm = require('node:vm'), fs = require('node:fs');
 const M = require('../../planner/model.js'), Sources = require('../../planner/sources.js');
@@ -6,6 +6,7 @@ const code=fs.readFileSync(require.resolve('../../planner/store.js'),'utf8');
 const uuid=()=>crypto.randomUUID();
 const place=n=>({key:n,title:n,kind:'place',timing:'unknown',coordinates:[-97.7,30.2]});
 const deferred=()=>{let resolve;const promise=new Promise(r=>resolve=r);return {promise,resolve};};
+beforeEach(t=>t.mock.method(Date,'now',()=>Date.parse('2026-10-30T12:00:00-05:00')));
 function fixture(options={}) {
  const owner=options.owner||uuid(), memory=options.memory||new Map(), timers=new Set(), events={};
  let remote=options.remote||null, saveFn=options.save, writes=0, loads=0, quota=false;
@@ -23,7 +24,7 @@ function fixture(options={}) {
  const storage=new Proxy({getItem:k=>memory.get(k)||null,setItem:(k,v)=>{if(quota)throw new Error('quota');memory.set(k,v);},removeItem:k=>memory.delete(k)},{ownKeys:()=>[...memory.keys()],getOwnPropertyDescriptor:()=>({enumerable:true,configurable:true})});
  const tab=options.tab||new Map(),sessionStorage={getItem:k=>tab.get(k)||null,setItem:(k,v)=>tab.set(k,v)};
  w.AustinSession.testingGuest=!!options.testingGuest;w.AustinSession.user={id:owner};
- vm.runInNewContext(code,{window:w,document:{hidden:false,addEventListener:(event,fn)=>{events[event]=fn;}},navigator:{},crypto,structuredClone,localStorage:storage,sessionStorage,
+ vm.runInNewContext(code,{window:w,document:{hidden:false,addEventListener:(event,fn)=>{events[event]=fn;}},navigator:{},crypto,Date,structuredClone,localStorage:storage,sessionStorage,
   setTimeout:(fn,ms)=>{const t=setTimeout(fn,ms);t.unref();timers.add(t);return t;},clearTimeout,queueMicrotask,console});
  return {store:w.PlanStore,owner,memory,visit,events,expire(){options.expired=true;callbacks.forEach(fn=>fn());},get loads(){return loads;},get writes(){return writes;},set quota(v){quota=v;},set remote(v){remote=v;},get remote(){return remote;},set save(fn){saveFn=fn;},dispose:()=>{for(const t of timers)clearTimeout(t);}};
 }
@@ -87,6 +88,34 @@ test('multiple days keep independent selections, durations, buffers and names',a
   await f.store.select(place('Cafe'),false);assert.equal(f.store.plan.items.length,0);
   await f.store.chooseDay('2026-11-01');assert.equal(f.store.plan.items.length,1);assert.equal(f.store.plan.items[0].schedule.duration,90);
   assert.equal(M.valid(f.store.book),true);
+ }finally{f.dispose();}
+});
+test('a completed day leaves the map at 5 AM Austin time without changing the saved book',async()=>{
+ let now=Date.parse('2026-11-01T04:59:59-06:00');
+ Date.now.mock.mockImplementation(()=>now);
+ const f=fixture();try{
+  const lastDay='2026-10-31',today='2026-11-01',later='2026-11-04';
+  await f.store.chooseDay(later);await f.store.select(place('Future stop'),true);
+  await f.store.chooseDay(lastDay);await f.store.select(place('Night stop'),true);
+  await f.store.edit(p=>{p.items[0].schedule.note='After midnight';});
+  await f.store.sync();const before=f.store.book,writes=f.writes;
+  assert.equal(f.store.plan.date,lastDay);
+  let signals=0;f.store.subscribe(()=>signals++);
+  now+=1000;f.events.focus();
+  assert.equal(signals,1);assert.equal(f.store.plan.date,today);assert.equal(f.store.plan.items.length,0);
+  assert.deepEqual(Array.from(f.store.days,d=>d.date),[today,later]);
+  assert.equal(f.store.has(place('Night stop')),false);assert.deepEqual(f.store.book,before);
+  await f.store.sync();assert.equal(f.writes,writes);
+  await assert.rejects(f.store.chooseDay(lastDay),/archived/);
+  await assert.rejects(f.store.edit(p=>{p.items=[];},lastDay),/selected day changed/);
+  const pastEvent={...place('Ended'),timing:'fixed',start:'2026-11-01T02:15:00-06:00'};
+  await assert.rejects(f.store.select(pastEvent,true),/archived/);
+  const reopened=fixture({owner:f.owner,remote:f.remote});try{
+   await reopened.store.ready();assert.equal(reopened.store.plan.date,today);
+   await reopened.store.select(place('New visit'),true);assert.equal(reopened.store.plan.items[0].day,today);
+   await reopened.store.chooseDay(later);assert.equal(reopened.store.plan.items[0].source.title,'Future stop');
+   assert.equal(reopened.store.book.items.find(i=>i.day===lastDay).schedule.note,'After midnight');
+  }finally{reopened.dispose();}
  }finally{f.dispose();}
 });
 test('a test guest can reload a Day Plan in its tab without sharing it with another visitor',async()=>{

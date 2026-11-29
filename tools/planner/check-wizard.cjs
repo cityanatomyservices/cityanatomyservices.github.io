@@ -69,9 +69,41 @@ function session(member){const id=crypto.randomUUID(),exp=Math.floor(Date.now()/
   await page.locator('.theme-toggle').click();await page.screenshot({path:path.resolve('..','.tmp',`planner-wizard-review-dark-${width}-${member}.png`)});
   const original=await f.evaluate(()=>JSON.stringify(PlanStore.book));await f.locator('#plan-start-over').click();assert.equal(await f.locator('#plan-upcoming-label').isVisible(),true);assert.equal(await f.locator('#plan-upcoming option').count(),2);assert.equal(await f.locator('#plan-workspace').isHidden(),true);await f.locator('#plan-upcoming').selectOption(date);assert.equal(await f.evaluate(()=>JSON.stringify(PlanStore.book)),original);
   // Upcoming includes unfinished saved stops, excludes empty and past days, and never deletes them.
-  await f.evaluate(async({past,empty})=>{await PlanStore.chooseDay(past);await PlanStore.select({key:'past',title:'Past stop',kind:'place',timing:'unknown'},true);await PlanStore.chooseDay(empty);},{past:M.previousDay(M.planDay()),empty:M.nextDay(date)});
-  await f.locator('#plan-start-over').click();assert.deepEqual(await f.locator('#plan-upcoming option').evaluateAll(options=>options.map(o=>o.value)),['',date]);await f.locator('#plan-upcoming').selectOption(date);
+  const past=M.previousDay(M.planDay());
+  await f.evaluate(async({past,empty})=>{
+    const book=PlanStore.book;PlanModel.ensureDay(book,past);
+    const item=PlanSources.item({key:'past',title:'Past stop',venue:'Old venue',kind:'place',timing:'unknown'},crypto.randomUUID());
+    item.day=past;item.schedule.note='Saved private note';book.items.push(item);
+    await PlanStore.restore(book);await PlanStore.chooseDay(empty);
+  },{past,empty:M.nextDay(date)});
+  await f.locator('#plan-start-over').click();
+  assert.deepEqual(await f.locator('#plan-upcoming option').evaluateAll(options=>options.map(o=>o.value)),['',date]);
+  await f.locator('#plan-archive summary').click();await f.locator('#plan-archive-day').selectOption(past);
+  assert.match(await f.locator('#plan-archive-stops').innerText(),/Past stop[\s\S]*Old venue[\s\S]*Saved private note/);
+  assert.equal(await f.locator('#plan-day option[value="'+past+'"]').count(),0);
+  assert.equal(await f.locator('#map .map-stop').count(),0);
+  await f.locator('#plan-upcoming').selectOption(date);
   await f.locator('#plan-show-all').click();assert.equal(await f.locator('#plan-items .plan-item:visible').count(),2);await f.getByRole('button',{name:'Remove First visit',exact:true}).click();await f.getByRole('button',{name:'Remove Second visit',exact:true}).click();assert.equal(await f.locator('#plan-step-places').isVisible(),true);await f.locator('#undo').click();assert.equal(await f.evaluate(()=>PlanStore.plan.items.length),1);
-  assert.equal(await f.locator('#plan-panel').evaluate(el=>el.scrollWidth>el.clientWidth),false);assert.deepEqual(errors,[]);if(member)await f.evaluate(()=>PlanStore.sync());await context.close();console.log(`${width}px ${member?'member':'guest'}: browse without a plan, category selection, time/search filters, dated selection, preserved browsing, inline date, time conflicts, next-morning times, route handoff, review, export, undo and themes passed.`);
+  assert.equal(await f.locator('#plan-panel').evaluate(el=>el.scrollWidth>el.clientWidth),false);
+  // Leave the routed day open across its Austin cutoff. Only the browser clock
+  // moves; the store's real timer must clear markers and geometry by itself.
+  await f.evaluate(saved=>PlanStore.restore(JSON.parse(saved)),original);
+  await f.locator('[data-plan-step=travel]').click();
+  await f.waitForFunction(()=>document.querySelectorAll('#map .map-stop').length===2);
+  const drawn=()=>f.evaluate(async()=>(await chatMap.getSource('planner-routes')?.getData())?.features.length);
+  await f.waitForFunction(()=>PlanRouting.leg(PlanStore.plan.items[0],PlanStore.plan.items[1],PlanStore.plan).status==='ready');
+  assert.equal(await drawn(),1);
+  const boundary=M.bounds({date})[1];
+  await page.clock.setFixedTime(new Date(boundary-1500));
+  await f.evaluate(()=>window.dispatchEvent(new Event('focus')));
+  assert.equal(await f.locator('#map .map-stop').count(),2);
+  await page.clock.setFixedTime(new Date(boundary));
+  await f.waitForFunction(()=>document.querySelectorAll('#map .map-stop').length===0);
+  assert.equal(await drawn(),0);assert.equal(await f.evaluate(()=>PlanStore.plan.date),M.nextDay(date));
+  await f.locator('#plan-start-over').click();await f.locator('#plan-archive summary').click();
+  await f.locator('#plan-archive-day').selectOption(date);
+  assert.match(await f.locator('#plan-archive-stops').innerText(),/First visit[\s\S]*Second visit/);
+  assert.equal(await f.locator('#map .map-stop').count(),0);
+  assert.deepEqual(errors,[]);if(member)await f.evaluate(()=>PlanStore.sync());await context.close();console.log(`${width}px ${member?'member':'guest'}: planner flows, backup restore, automatic archiving, map markers and route clearance passed.`);
  }
 }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}}})().catch(error=>{console.error(error.stack);process.exitCode=1;});

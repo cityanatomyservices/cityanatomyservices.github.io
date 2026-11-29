@@ -5,8 +5,37 @@
   const steps=['date','places','times','travel','review'];
   let stage='start',current=null,all=false,lastDay,bookId,returnStage='start';
   const browsing=()=>stage==='start'||stage==='places';
-  const label=date=>new Intl.DateTimeFormat('en-US',{timeZone:M.zone,weekday:'short',month:'short',day:'numeric',year:'numeric'}).format(new Date(M.instant(date+'T12:00')));
+  const dayFormat=new Intl.DateTimeFormat('en-US',{timeZone:M.zone,weekday:'short',month:'short',day:'numeric',year:'numeric'});
+  const label=date=>dayFormat.format(new Date(M.instant(date+'T12:00')));
   const itemNode=(tag,text)=>{const el=document.createElement(tag);el.textContent=text;return el;};
+  let archiveSignature;
+  const archiveTime=new Intl.DateTimeFormat('en-US',{timeZone:M.zone,hour:'numeric',minute:'2-digit'});
+  function updateArchive(book,today){
+    const details=$('plan-archive'),pick=$('plan-archive-day'),list=$('plan-archive-stops');
+    const dates=book.days.filter(date=>date<today).sort().reverse();
+    const selected=bookId===book.id&&dates.includes(pick.value)?pick.value:dates[0];
+    const items=book.items.filter(item=>item.day===selected);
+    const signature=JSON.stringify([book.id,dates.map(date=>[date,book.daySettings[date]?.name]),selected,items]);
+    if(signature===archiveSignature)return;
+    archiveSignature=signature;
+    details.hidden=!dates.length;
+    if(!dates.length||book.id!==bookId)details.open=false;
+    pick.replaceChildren(...dates.map(date=>{
+      const name=book.daySettings[date]?.name;
+      const option=itemNode('option',name&&name!==date?label(date)+' · '+name:label(date));option.value=date;return option;
+    }));
+    if(selected)pick.value=selected;
+    list.replaceChildren(...items.sort((a,b)=>(Date.parse(a.schedule.start)||Infinity)-(Date.parse(b.schedule.start)||Infinity)).map(item=>{
+      const li=document.createElement('li'),{source,schedule}=item;
+      li.append(itemNode('strong',source.title));
+      const time=schedule.start?archiveTime.format(new Date(schedule.start))+(M.day(schedule.start)!==selected?' next morning':''):'Unscheduled';
+      li.append(itemNode('div',[time,schedule.duration+' min',source.venue,source.address].filter(Boolean).join(' · ')));
+      if(schedule.note)li.append(itemNode('p',schedule.note));
+      return li;
+    }));
+    $('plan-archive-empty').hidden=!!items.length;
+  }
+  $('plan-archive-day').onchange=()=>updateArchive(S.book,M.planDay());
   function focus(){
     const target=stage==='start'?($('plan-upcoming-label').hidden?$('add-day'):$('plan-upcoming')):$('plan-step-'+stage).querySelector('h2');
     target?.focus({preventScroll:true});$('plan-panel').scrollTop=0;
@@ -20,12 +49,13 @@
   function openDay(){current=null;all=false;go(S.plan.items.length?'times':'places');}
   function update(){
     const wasBrowsing=browsing();
-    const plan=S.plan;
-    if(bookId&&bookId!==S.book.id){stage='start';current=null;all=false;}
-    bookId=S.book.id;
+    const plan=S.plan,book=S.book,today=M.planDay();
+    if(bookId&&bookId!==book.id){stage='start';current=null;all=false;}
+    updateArchive(book,today);bookId=book.id;
+    $('new-day-date').min=today;
     if(lastDay!==plan.date){current=null;lastDay=plan.date;}
     if(['times','travel','review'].includes(stage)&&!plan.items.length)stage='places';
-    const upcoming=S.days.filter(d=>d.date>=M.planDay()&&d.count>0);
+    const upcoming=S.days.filter(d=>d.count>0);
     const pick=$('plan-upcoming');pick.replaceChildren(itemNode('option','Choose a day plan…'));pick.firstChild.value='';
     for(const day of upcoming){const option=itemNode('option',`${label(day.date)} · ${day.count} stop${day.count===1?'':'s'}`);option.value=day.date;pick.append(option);}
     $('plan-upcoming-label').hidden=!upcoming.length;

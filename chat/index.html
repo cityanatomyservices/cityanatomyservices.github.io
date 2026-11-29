@@ -42,7 +42,7 @@
   <script src="./theme.js?v=20261028g"></script>
   <link rel="stylesheet" href="/planner/select.css?v=20261029v">
   <link rel="stylesheet" href="/planner/app.css?v=20261102g">
-  <link rel="stylesheet" href="/planner/wizard.css?v=20261115a">
+  <link rel="stylesheet" href="/planner/wizard.css?v=20261129b">
   <link rel="stylesheet" href="/classifieds/style.css?v=20261104c">
   <link rel="stylesheet" href="/shared/comments.css?v=20261030e">
 <script src="/shared/map-ui.js?v=20261122v"></script>
@@ -153,6 +153,12 @@
       <header class="plan-heading"><div><p class="plan-eyebrow">A day in Austin</p><h1 id="plan-title">Austin day Planner</h1></div><button type="button" id="plan-panel-close" aria-label="Hide planner">×</button></header>
       <div id="plan-start">
         <label id="plan-upcoming-label" hidden>Upcoming day plans<select id="plan-upcoming" aria-label="Upcoming day plans"></select></label>
+        <details id="plan-archive" hidden>
+          <summary>Archived plans</summary>
+          <label>Past day<select id="plan-archive-day"></select></label>
+          <ol id="plan-archive-stops"></ol>
+          <p id="plan-archive-empty" hidden>No stops saved for this day.</p>
+        </details>
         <button type="button" id="add-day" class="primary">Create New Day</button>
         <div id="plan-explore-host"></div>
       </div>
@@ -266,7 +272,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="./copy.js?v=20261028i"></script>
   <script src="./config.js?v=20261029a"></script>
-  <script src="/shared/visit.js?v=20261129a"></script>
+  <script src="/shared/visit.js?v=20261129b"></script>
   <script src="/shared/session.js?v=20261122v"></script>
   <script src="/shared/membership.js?v=20261122v"></script>
   <script src="/shared/member.js?v=20261122v"></script>
@@ -287,10 +293,10 @@
   <script src="/planner/model.js?v=20261109c"></script>
   <script src="/planner/sources.js?v=20261102b"></script>
   <script src="/planner/repository.js?v=20261109d"></script>
-  <script src="/planner/store.js?v=20261122w"></script>
+  <script src="/planner/store.js?v=20261129b"></script>
   <script src="/planner/routing.js?v=20261030a"></script>
   <script src="/planner/map.js?v=20261114d"></script>
-  <script src="/planner/wizard.js?v=20261115a"></script>
+  <script src="/planner/wizard.js?v=20261129b"></script>
   <script src="/planner/panel.js?v=20261128d"></script>
   <script src="/planner/route-panel.js?v=20261114d"></script>
   <script src="/planner/app.js?v=20261114d"></script>

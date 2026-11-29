@@ -1,5 +1,17 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – Automatic Day Planner archive
+
+At 5 AM Austin time, past days move into **Day Plan → Archived plans**.
+An open map clears the completed day's pins and driving route. The archive
+shows dates, stops, visit times, locations and notes. It reads the original
+saved days, so the cutoff does not write to the account or discard backup data.
+
+All 300 repository Node tests passed. The planner browser check also passed
+at 390 px and 1280 px for guest and member sessions. It advances the clock
+across 5 AM while a two-stop itinerary and its driving route are on the map.
+Run it locally with `node tools/planner/check-wizard.cjs`.
+
 ## 2026-11-29 – What's around me and neighborhood chat
 
 **What's around me** is the first button in the home map's right column. Its

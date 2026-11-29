@@ -3,6 +3,12 @@
 .plan-wizard #plan-start{display:grid;gap:18px;padding:8px 0 2px}
 .plan-wizard #plan-start>label{font-size:13px;gap:8px}
 .plan-wizard #add-day{width:100%;min-height:46px}
+.plan-wizard #plan-archive summary{cursor:pointer;font-weight:600}
+.plan-wizard #plan-archive label{margin:12px 0 0}
+.plan-wizard #plan-archive-stops{padding-inline-start:22px;overflow-wrap:anywhere}
+.plan-wizard #plan-archive-stops li+li{margin-top:10px}
+.plan-wizard #plan-archive-stops div,.plan-wizard #plan-archive-stops p{font-size:13px}
+.plan-wizard #plan-archive-stops p{margin:4px 0;white-space:pre-wrap}
 .plan-wizard .plan-wizard-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .plan-wizard #plan-progress{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:0 0 18px}
 .plan-wizard #plan-progress button{font-size:12px;min-height:52px;padding:6px 2px;border-radius:9px}

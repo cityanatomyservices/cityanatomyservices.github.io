@@ -10,8 +10,11 @@ events, and makes that day available in Upcoming day plans. The dropdown is
 omitted when there are no current/future days containing stops.
 Empty days and past days stay saved but are excluded from this opening list.
 Unscheduled saved stops still count, so unfinished plans remain discoverable.
-Dates use Austin's existing 5 AM boundary. The full day picker remains available
-inside the editor for older/empty days; opening an existing date reuses it.
+At 5 AM Austin time the completed day automatically moves into Archived plans.
+The main map clears that day's stops and route, including in a tab left open
+overnight. Archived plans can be read from the opening panel, with saved
+times, locations and notes. They are included in all-days backups.
+The editor's day picker shows current and future dates, including empty days.
 
 Creation asks for a date once in an inline form, then guides Places, Times,
 Travel and Review. There is no date popup or per-stop date field. The Places step
