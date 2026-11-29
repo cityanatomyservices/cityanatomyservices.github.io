@@ -7,6 +7,12 @@ const status = document.getElementById('around-status');
 const results = document.getElementById('around-results');
 const clear = document.getElementById('around-clear');
 const radii = [...dialog.querySelectorAll('[data-miles]')];
+const businessView = document.getElementById('around-business-view');
+const chatView = document.getElementById('around-chat-view');
+const chatStatus = document.getElementById('around-chat-status');
+const tabs = [...dialog.querySelectorAll('[role="tab"]')];
+const conversation = document.getElementById('legendBody');
+const chatCard = conversation.parentElement;
 const metresPerMile = 1609.344;
 const directoryCache = new Map();
 let neighborhoods, map, area, originPoint, bounds, points = [], generation = 0, pending = false;
@@ -206,18 +212,69 @@ function attach(value) {
   if (area) { map.fire('aroundbounds', {bounds}); draw(); fit(); }
 }
 
+function showBusinesses() {
+  if (conversation.parentElement === chatView) {
+    chatCard.append(conversation);
+    conversation.hidden = chatCard.hidden;
+  }
+  selectTab(tabs[0]);
+}
+
+function selectTab(selected) {
+  for (const tab of tabs) {
+    const active = tab === selected;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+  }
+  chatView.hidden = selected === tabs[0];
+  businessView.hidden = !chatView.hidden;
+}
+
+async function showChat() {
+  selectTab(tabs[1]);
+  chatStatus.textContent = 'Loading neighborhood chat…';
+  try {
+    await window.AustinChatCard.connect();
+  } catch {
+    chatStatus.textContent = 'Neighborhood chat could not load. Select Chat to retry.';
+    return;
+  }
+  if (!dialog.open || chatView.hidden || conversation.parentElement === chatView) return;
+  chatStatus.textContent = '';
+  chatView.append(conversation);
+  conversation.hidden = false;
+  const openChat = document.getElementById('chatBtn');
+  if (!openChat.disabled && !window.ChatPanel.isOpen()) openChat.click();
+}
+
+tabs[0].addEventListener('click', showBusinesses);
+tabs[1].addEventListener('click', () => { if (conversation.parentElement !== chatView) showChat(); });
+dialog.querySelector('[role="tablist"]').addEventListener('keydown', event => {
+  let target;
+  if (event.key === 'Home') target = tabs[0];
+  else if (event.key === 'End') target = tabs[1];
+  else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') target = tabs.find(tab => tab !== event.target);
+  if (target) { event.preventDefault(); target.focus(); }
+});
+
 trigger.addEventListener('click', () => {
   window.AustinChatCard?.close();
   window.AustinChatMap?.leave();
   if (!document.getElementById('plan-panel').hidden || !document.getElementById('planner-map-toolbar').hidden) window.AustinDayPlan?.close();
+  showBusinesses();
   dialog.showModal();
 });
 for (const button of radii) button.addEventListener('click', () => search(button));
 clear.addEventListener('click', () => { clearSearch(); radii[0].focus(); });
 document.getElementById('around-close').addEventListener('click', () => dialog.close());
-dialog.addEventListener('close', () => { if (pending && !dialog.open) clearSearch(); });
+dialog.addEventListener('close', () => {
+  if (dialog.open) return;
+  showBusinesses();
+  if (pending) clearSearch();
+});
 function leave() {
   if (dialog.open) dialog.close();
+  showBusinesses();
   clearSearch();
 }
 window.addEventListener('austin:chat-view', event => { if (event.detail.active) leave(); });

@@ -1,5 +1,17 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-29 – What's around me and neighborhood chat
+
+**What's around me** is the first button in the home map's right column. Its
+Businesses and Chat tabs share the card. Chat uses the same room, visibility
+setting, messages and composer as the main Chat button. The visitor can move
+between the two with a draft in progress. Radius results persist across the tabs.
+The chat can also start on demand when the basemap cannot render.
+
+The desktop and mobile shared-chat check is `node tools/explore/check-neighborhood-businesses.cjs`.
+It uses isolated messages and simulated participants. Pass a deployed origin to
+run the same check on the published UI.
+
 ## 2026-11-28 – What is around me
 
 The fifth round button on the home map opens a nearby-business dialog. Choosing

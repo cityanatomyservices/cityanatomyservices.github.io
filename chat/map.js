@@ -21,6 +21,22 @@
   const CFG = window.MAP_CONFIG;
   const COPY = window.MAP_COPY;
   const $ = (id) => document.getElementById(id);
+  const roomHooks = {};
+  let boundaryRequest, chatReady;
+
+  function loadBoundaries() {
+    if (!boundaryRequest) {
+      boundaryRequest = window.ChatRoom.load().catch(error => { boundaryRequest = null; throw error; });
+    }
+    return boundaryRequest;
+  }
+  function startRoom(geofences, event) {
+    // The map and the two chat entry points share one room, GPS watch and set of handlers.
+    return chatReady ??= window.ChatRoom.start(geofences, {event, hooks: roomHooks});
+  }
+  function connectHomeChat() {
+    return chatReady || loadBoundaries().then(geofences => startRoom(geofences));
+  }
 
   document.title = COPY.pageTitle;
   $('legendTitle').textContent = COPY.legendTitle;
@@ -38,16 +54,19 @@
     $('ctrlChat').setAttribute('aria-expanded', String(open));
     $('ctrlChat').classList.toggle('is-on', open);
     $('legendTitle').setAttribute('aria-expanded', String(open));
-    $('legendBody').hidden = !open;
+    if ($('legend').contains($('legendBody'))) $('legendBody').hidden = !open;
     $('legend').classList.toggle('is-collapsed', !open);
     if (open && placePopup) { placePopup.remove(); placePopup = null; }
   };
-  window.AustinChatCard = { close: () => setCard(false) };
+  window.AustinChatCard = { close: () => setCard(false), connect: connectHomeChat };
   setCard(false);
   $('ctrlChat').addEventListener('click', () => {
     const open = $('legend').hidden;
     setCard(open);
-    if (open) $('legendTitle').focus({ preventScroll: true });
+    if (open) {
+      $('legendTitle').focus({ preventScroll: true });
+      if ($('ctrlAroundMe')) connectHomeChat().catch(() => { $('roomLine').textContent = 'Neighborhood chat could not load. Open Chat again to retry.'; });
+    }
   });
   $('legendTitle').addEventListener('click', () => setCard($('legendTitle').getAttribute('aria-expanded') !== 'true'));
   $('legend').addEventListener('keydown', event => { if (event.key === 'Escape') setCard(false); });
@@ -88,7 +107,7 @@
   }
 
   // ── start: read the geofences, then build the map fitted to them ─────────
-  Promise.all([fetch(CFG.geofences).then((r) => r.json()), window.AustinEvent?.ready]).then(([geofences, event]) => {
+  Promise.all([loadBoundaries(), window.AustinEvent?.ready]).then(([geofences, event]) => {
     colourise(geofences.features);
     const box = event ? event.bounds : boundsOf(geofences.features);
     const byId = (id) => geofences.features.find((f) => f.properties.id === id) || null;
@@ -293,7 +312,7 @@
       // on the map where everyone visible in your neighborhood is)
       const markers = Object.create(null);             // arbitrary nickname -> Marker
       let placeMarker = null;                          // the business you picked (its popup: placePopup, above)
-      window.ChatRoom.start(geofences, { event, hooks: {
+      Object.assign(roomHooks, {
         // your room: the old one loses its tint, the new one gains it, the map flies there
         onRoom(feature, before) {
           if (event) { map.fire('eventchatroom'); return; }
@@ -309,7 +328,7 @@
         onPlace(place) {
           if (placeMarker) { placeMarker.remove(); placeMarker = null; }
           if (placePopup) { placePopup.remove(); placePopup = null; }
-          if (!place || planning || window.AustinChatMap?.active) return;
+          if (!place || planning || window.AustinChatMap?.active || $('around-dialog')?.open) return;
           setCard(false);                              // the card folds so the map and popup are in view (owner 2026-10-22)
           if ($('neighborhoodBusinesses')) window.AustinExplore.close?.();
           const at = [place.lng, place.lat];
@@ -353,7 +372,13 @@
           });
           Object.keys(markers).forEach((h) => { if (!seen[h]) { markers[h].remove(); delete markers[h]; } });
         }
-      } });
+      });
+      if (chatReady && window.ChatRoom.room) {
+        roomHooks.onRoom(window.ChatRoom.room, null);
+        roomHooks.onPlace(window.ChatRoom.place);
+        roomHooks.onPeople(window.ChatEngine.people(), window.ChatRoom.room);
+      }
+      startRoom(geofences, event);
 
       map.on('plannermode',event=>{
         if(planning!==event.active)map.stop();planning=event.active;

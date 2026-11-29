@@ -39,7 +39,7 @@ const snapshots = process.env.AROUND_SCREENSHOTS;
       await page.goto(origin);
       const f = await (await page.locator('#app-window').elementHandle()).contentFrame();
       await f.waitForFunction(() => window.AustinAroundMe && window.chatMap);
-      const trigger = f.getByRole('button', {name: 'What is around me', exact: true});
+      const trigger = f.getByRole('button', {name: "What's around me", exact: true});
       const dialog = f.locator('#around-dialog');
       const status = f.locator('#around-status');
       await trigger.click();
@@ -67,7 +67,7 @@ const snapshots = process.env.AROUND_SCREENSHOTS;
         }
         console.log(width + 'px, ' + miles + ' mi: ' + expected.length + ' OSM businesses across ' + hoods.size + ' neighborhoods.');
       }
-      await dialog.getByRole('button', {name:'Close nearby businesses'}).click();
+      await dialog.getByRole('button', {name:"Close What's around me"}).click();
       assert.equal(await trigger.evaluate(el => document.activeElement === el), true);
       assert.ok(await f.evaluate(() => AustinAroundMe.active));
       await f.locator('#ctrlDayPlan').click();
@@ -107,7 +107,7 @@ const snapshots = process.env.AROUND_SCREENSHOTS;
         });
         await page.reload();
         const mobile = page.frameLocator('#app-window');
-        await mobile.getByRole('button', {name:'What is around me',exact:true}).click();
+        await mobile.getByRole('button', {name:"What's around me",exact:true}).click();
         const quarter = mobile.getByRole('button', {name:'0.25 miles', exact:true});
         await quarter.click();
         await mobile.locator('#around-status').filter({hasText:'directory could not load'}).waitFor();

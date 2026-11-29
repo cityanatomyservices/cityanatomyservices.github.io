@@ -5,7 +5,7 @@
   box-sizing: border-box; align-content: center; gap: 0;
   font-size: 10px; line-height: 12px; text-decoration: none;
 }
-.stack .parcel-control, .stack .around-control { font-size: 9px; line-height: 10px; }
+.stack .parcel-control { font-size: 9px; line-height: 10px; }
 
 #around-dialog {
   box-sizing: border-box; position: fixed; inset: auto auto 14px 14px; margin: 0;
@@ -17,8 +17,14 @@
 #around-dialog::backdrop { background: rgb(15 23 42 / 13%); }
 #around-dialog header, #around-dialog footer, .around-radii { display: flex; align-items: center; gap: 8px; }
 #around-dialog header, #around-dialog footer { justify-content: space-between; }
-#around-dialog h2 { margin: 0; font-size: 19px; }
-#around-dialog button { cursor: pointer; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+#around-title { margin: 0; font-size: 19px; }
+#around-dialog :where(#around-close, #around-clear, .around-radii button) { cursor: pointer; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.around-views { display: flex; gap: 14px; border-bottom: 1px solid var(--line); }
+.around-views button { min-height: 40px; padding: 4px 8px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--muted); font: inherit; cursor: pointer; }
+.around-views button[aria-selected="true"] { border-bottom-color: var(--accent); color: var(--text); font-weight: 650; }
+#around-business-view:not([hidden]) { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+#around-chat-view { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+#around-chat-status:empty { display: none; }
 #around-dialog #around-close { width: 42px; height: 42px; font-size: 23px; }
 #around-dialog fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 #around-dialog legend { padding: 0 0 6px; }
@@ -38,18 +44,19 @@
 #around-dialog :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (max-width: 640px) {
   #around-dialog { inset: auto 8px 8px; width: auto; max-height: min(65%, calc(100% - 16px)); padding: 12px; }
+  #around-dialog:has(#around-chat-view:not([hidden])) { max-height: calc(100% - 16px); }
 }
 @media (max-height: 440px) {
   #around-dialog { max-height: calc(100% - 16px); overflow-y: auto; }
   #around-results { flex: none; max-height: 35vh; }
 }
-#legend .chatwin {
+#legendBody .chatwin {
   position: relative; inset: auto; width: 100%; max-width: none;
   height: 280px; max-height: none; margin-top: 10px; box-shadow: none;
 }
-#legend .chat-head, #legend .chat-people, #legend .chat-form { flex-shrink: 0; }
-#legend .chat-head h2 { min-width: 0; overflow-wrap: anywhere; }
-#legend .chat-lines { min-height: 0; overflow-wrap: anywhere; }
+#legendBody :is(.chat-head, .chat-people, .chat-form) { flex-shrink: 0; }
+#legendBody .chat-head h2 { min-width: 0; overflow-wrap: anywhere; }
+#legendBody .chat-lines { min-height: 0; overflow-wrap: anywhere; }
 #roomList .users-fold { max-height: 150px; overflow-y: auto; }
 #roomList summary { padding: 8px 0; }
 #roomList .place-row { padding-top: 7px; padding-bottom: 7px; }

@@ -29,7 +29,7 @@ async function count(f,source,n){for(let i=0;i<150;i++){const got=await f.evalua
   await context.route(/\/chat\/data\/explore\/[^?]+\.geojson/,r=>r.fulfill({json:feed}));
   const page=await context.newPage(),errors=[];page.setDefaultTimeout(30000);page.on('pageerror',e=>errors.push(e.message));await page.goto(base);
   const f=await(await page.locator('#app-window').elementHandle()).contentFrame();await f.waitForFunction(()=>window.chatMap&&window.austinExplore&&window.PlanWizard);await f.evaluate(()=>PlanStore.ready());
-  assert.deepEqual(await f.locator('#stack>.round').evaluateAll(es=>es.map(e=>e.id)),['ctrlDayPlan','ctrlChat','ctrlGeoFence','ctrlParcels','ctrlAroundMe']);assert.equal(await f.locator('#ctrlExplore').count(),0);
+  assert.deepEqual(await f.locator('#stack>.round').evaluateAll(es=>es.map(e=>e.id)),['ctrlAroundMe','ctrlDayPlan','ctrlChat','ctrlGeoFence','ctrlParcels']);assert.equal(await f.locator('#ctrlExplore').count(),0);
   await f.locator('#ctrlDayPlan').click();await f.locator('#plan-start #explore-panel').waitFor();
   assert.equal(await f.locator('#plan-explore-host #ctrlClassifieds,#plan-explore-host #ctrlSpecialEvents,#plan-explore-host #ctrlProApps').count(),3);
   const choice=f.locator('[data-layer=free-cheap]');if(!await choice.isChecked())await choice.check();await f.locator('[data-filter=when]').selectOption('all');await count(f,'explore-free-cheap',1);

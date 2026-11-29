@@ -16,8 +16,10 @@ const engine=`(()=>{
  const peers=()=>neighborhood?[{handle:'River',emoji:'🌳',room:neighborhood,self:false},{handle:'Sky',emoji:'☀️',room:neighborhood+'/${place.id}',self:false}]:[];
  const people=()=>[...peers(),...(visible&&room?[{...me,room,self:true}]:[])];
  const update=()=>hooks.onPeople?.(people());
+ window.fixtureJoins=0;
+ window.fixtureReceive=text=>hooks.onMessage({handle:'River',emoji:'🌳',text,t:Date.now(),room});
  window.ChatEngine={maxText:1000,people,get room(){return room;},
-  async join(id,identity,on,callbacks){neighborhood=id;room=id;me=identity;visible=on;hooks=callbacks;update();},
+  async join(id,identity,on,callbacks){window.fixtureJoins++;neighborhood=id;room=id;me=identity;visible=on;hooks=callbacks;update();},
   async leave(){room=null;neighborhood=null;update();},
   async setRoom(id){room=id;update();},async setVisible(on){visible=on;update();},
   setPosition(pt){this.position=pt;},async send(text){if(!visible||!room)return false;hooks.onMessage({...me,text,t:Date.now(),self:true});return true;}
@@ -63,6 +65,39 @@ async function bounds(f,selector){return f.locator(selector).evaluate(el=>{const
   const chat=await bounds(f,'#chatwin'),legend=await bounds(f,'#legend');
   assert.ok(chat.left>=legend.left&&chat.right<=legend.right&&chat.top>=legend.top&&chat.bottom<=legend.bottom,'conversation stays inside Chat');
   assert.ok(chat.scroll<=chat.client,'chat has no horizontal overflow');
+  const beforeJoins=await f.evaluate(()=>fixtureJoins);
+  const nearby=f.getByRole('dialog',{name:"What's around me"});
+  await f.locator('#chatText').fill('Draft from the Chat button');
+  assert.equal(await f.locator('#stack > :first-child').getAttribute('id'),'ctrlAroundMe');
+  await f.getByRole('button',{name:"What's around me",exact:true}).click();
+  await nearby.getByRole('button',{name:'0.25 miles'}).click();
+  await nearby.locator('#around-status').filter({hasText:'mapped businesses within'}).waitFor();
+  const resultCount=await nearby.locator('#around-results li').count();
+  assert.ok(resultCount>0);
+  const chatTab=nearby.getByRole('tab',{name:'Chat',exact:true});
+  await nearby.getByRole('tab',{name:'Businesses'}).focus();
+  await page.keyboard.press('ArrowRight');await page.keyboard.press('Enter');
+  await nearby.locator('#chatText').waitFor();
+  assert.equal(await nearby.locator('#chat-circles-status').count(),0);
+  assert.equal(await nearby.locator('#visibleBtn').getAttribute('aria-pressed'),'true');
+  assert.equal(await nearby.locator('#chatText').inputValue(),'Draft from the Chat button');
+  assert.match(await nearby.locator('#chatLines').innerText(),/Neighborhood conversation/);
+  await f.evaluate(()=>fixtureReceive('Incoming while browsing nearby'));
+  await nearby.locator('#chatSend').click();
+  assert.equal(await nearby.locator('#chatLines li').filter({hasText:'Draft from the Chat button'}).count(),1);
+  assert.equal(await nearby.locator('#chatLines li').filter({hasText:'Incoming while browsing nearby'}).count(),1);
+  await nearby.getByRole('tab',{name:'Businesses'}).click();
+  assert.equal(await nearby.locator('#around-results li').count(),resultCount);
+  assert.equal(await nearby.locator('[data-miles="0.25"]').getAttribute('aria-pressed'),'true');
+  await chatTab.click();await nearby.locator('#chatText').fill('Draft from nearby');
+  await page.screenshot({path:path.join(output,`nearby-chat-${width}.png`)});
+  const nearbyBox=await bounds(f,'#around-dialog');
+  assert.ok(nearbyBox.scroll<=nearbyBox.client && nearbyBox.bottom<=nearbyBox.height);
+  await page.keyboard.press('Escape');await nearby.waitFor({state:'hidden'});
+  await f.locator('#ctrlChat').click();
+  assert.equal(await f.locator('#legend #chatText').inputValue(),'Draft from nearby');
+  assert.equal(await f.locator('#legend #chatLines li').filter({hasText:'Draft from the Chat button'}).count(),1);
+  assert.equal(await f.evaluate(()=>fixtureJoins),beforeJoins,'moving the conversation never rejoins the room');
   await f.evaluate(()=>PlanPanel.browse());assert.equal(await f.locator('#chatwin').isVisible(),false);
   assert.equal(await f.locator('#neighborhoodBusinesses').evaluate(el=>el.open),false);
   await page.screenshot({path:path.join(output,`explore-closed-${width}.png`)});
@@ -105,7 +140,20 @@ async function bounds(f,selector){return f.locator(selector).evaluate(el=>{const
   await page.reload();f=await ready(page);
   assert.equal(await f.locator('#neighborhoodBusinesses').evaluate(el=>el.open),false);assert.equal(await f.locator('#placeList details[open]').count(),0);
   assert.equal(await f.locator('#visibleBtn').getAttribute('aria-pressed'),'false');assert.equal(await f.locator('#chatwin').isHidden(),true);
-  assert.deepEqual(errors,[]);console.log(`${width}px: collapsed business hierarchy, users/counts, room selection, inline messages, visibility, planner, popup, panel switching, GPS exit/return, refresh and layout passed.`);
+  if(width===390){
+    await page.addInitScript(()=>{const get=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type,...args){return type.includes('webgl')?null:get.call(this,type,...args);};});
+    await page.reload();const mobile=page.frameLocator('#app-window');
+    await mobile.getByRole('button',{name:"What's around me",exact:true}).click();
+    await mobile.getByRole('tab',{name:'Chat',exact:true}).click();
+    const card=mobile.locator('#around-chat-view');
+    await card.locator('#peopleLine').filter({hasText:'other person'}).waitFor();
+    assert.equal(await card.locator('#chatBtn').isDisabled(),true);
+    await card.locator('#visibleBtn').click();await card.locator('#chatBtn').click();
+    await card.locator('#chatText').fill('Phone without map rendering');await card.locator('#chatSend').click();
+    assert.match(await card.locator('#chatLines').innerText(),/Phone without map rendering/);
+    assert.equal(await card.evaluate(()=>window.fixtureJoins),1);
+  }
+  assert.deepEqual(errors,[]);console.log(`${width}px: shared nearby chat, messages, drafts, visibility, radius results, business rooms, planner, GPS and layout passed.`);
   await context.close();
  }
  console.log('Screenshots: '+output);
