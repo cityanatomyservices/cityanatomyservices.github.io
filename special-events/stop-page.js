@@ -28,7 +28,8 @@
     const polygons=zone.geometry.type==='Polygon'?[zone.geometry.coordinates]:zone.geometry.coordinates;
     bounds=new maplibregl.LngLatBounds();polygons.forEach(p=>p[0].forEach(c=>bounds.extend(c)));
     map=new maplibregl.Map({container:'stop-map',style:window.MAP_CONFIG.basemap,center:feature.geometry.coordinates,zoom:17,attributionControl:true});
-    map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-left');fit();
+    fit();
+    import('/shared/map-utilities.mjs?v=20261130a').then(ui => ui.mountUtilities(map, {extent: fit}));
     map.on('load',()=>{
       map.addSource('stop-zone',{type:'geojson',data:zone});
       map.addLayer({id:'stop-zone-fill',type:'fill',source:'stop-zone',paint:{'fill-color':'#87449a','fill-opacity':0.2}});

@@ -1,5 +1,5 @@
 import {validId,fixStatus,pageURL} from './model.mjs?v=20261109h';
-import {createMap} from './map.mjs?v=20261109h';
+import {createMap} from './map.mjs?v=20261130a';
 import {qr,copyLink,downloadQR} from './share.mjs?v=20261109h';
 import {downloadChat} from './chat-export.mjs?v=20261114c';
 import {scheduleLabel} from './schedule.mjs?v=20261114e';

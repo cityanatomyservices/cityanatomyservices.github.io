@@ -107,7 +107,8 @@
   }
 
   // ── start: read the geofences, then build the map fitted to them ─────────
-  Promise.all([loadBoundaries(), window.AustinEvent?.ready]).then(([geofences, event]) => {
+  const utilities = import('/shared/map-utilities.mjs?v=20261130a');
+  Promise.all([loadBoundaries(), window.AustinEvent?.ready, utilities.then(ui => ui.prepare(document.querySelector('.page')))]).then(([geofences, event]) => {
     colourise(geofences.features);
     const box = event ? event.bounds : boundsOf(geofences.features);
     const byId = (id) => geofences.features.find((f) => f.properties.id === id) || null;

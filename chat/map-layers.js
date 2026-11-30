@@ -1,11 +1,11 @@
-/* Main-map controls only. Boundary overlays are opt-in and never persisted. */
+/* Shared map layer controls. Boundary overlays are opt-in and never persisted. */
 window.AustinMapLayers = {
   init(map) {
     const button = document.getElementById('ctrlMapLayers');
     const panel = document.getElementById('map-layers-panel');
     const close = document.getElementById('map-layers-close');
     function show(on, returnFocus = false) {
-      if (on) {window.PlanPanel?.close();for (const name of ['AustinEvent', 'AustinExplore', 'AustinChatCard', 'AustinApps']) window[name]?.close?.();}
+      if (on) {window.PlanPanel?.close();window.AustinMedia?.close?.();window.AustinDayPlan?.close?.();for (const name of ['AustinEvent', 'AustinExplore', 'AustinChatCard', 'AustinApps']) window[name]?.close?.();}
       panel.hidden = !on;
       button.setAttribute('aria-expanded', String(on));
       button.classList.toggle('is-on', on);
@@ -16,8 +16,7 @@ window.AustinMapLayers = {
     button.addEventListener('click', () => show(panel.hidden));
     close.addEventListener('click', () => show(false, true));
     panel.addEventListener('keydown', event => { if (event.key === 'Escape') show(false, true); });
-    // This listener belongs only to the main map. Other maps keep their menus.
-    document.getElementById('stack').addEventListener('click', event => {
+    document.getElementById('stack')?.addEventListener('click', event => {
       const control = event.target.closest('button');
       if (control && control !== button) show(false);
     }, true);

@@ -32,12 +32,15 @@ const rpc=(member,name,body)=>json(api+'/rest/v1/rpc/'+name,body,headers(member.
  const context=await contextFor(),page=await context.newPage();page.setDefaultTimeout(45000);
  const routes=process.env.MAP_ROUTES?.split(',')||['/apps/austin-pizza/','/apps/moontower/','/apps/1885/','/maps/datacenters/','/maps/aisd/','/maps/models/','/maps/budget/','/maps/news/','/maps/moontower-demo/'];
  for(const route of routes){const errors=[];const listener=e=>errors.push(e.message);page.on('pageerror',listener);await page.goto(base+route);await page.getByRole('button',{name:/^(Sign In|Account)$/}).waitFor();assert.equal(await page.locator('.nav-toggle,.menu-toggle').count(),0);const f=await(await page.locator('#app-window').elementHandle()).contentFrame();await f.locator('[data-map-ui-ready=true]').waitFor();if(await f.locator('.intro-nav').isVisible())await f.locator('.intro-nav').click();
-  for(const id of ['ctrlApps','ctrlMedia','ctrlDayPlan','ctrlExplore']){await f.locator('#'+id).click();assert.equal(await f.locator('#'+id).getAttribute('aria-expanded'),'true');}
-  await f.locator('.explore-close').click();
   if(route==='/apps/moontower/'||route==='/apps/1885/'){
-    await f.locator('#ctrlTour').click();await f.locator('#btn-mode').click();await f.waitForFunction(()=>austinMap.getSource('explore-free-cheap')&&austinMap.isStyleLoaded());await f.locator('#ctrlTour').click();await f.locator('#ctrlChat').click();assert.equal(await f.locator('#planner-chat-host').isVisible(),true);await f.locator('#planner-chat-host').getByRole('button',{name:'Close',exact:true}).click();
+    assert.equal(await f.locator('#stack button').count(),1);
+    await f.getByRole('button',{name:/Switch to biking paths/i}).click();
+    await f.getByRole('button',{name:/Switch to walking paths/i}).click();
+  }else{
+    for(const id of ['ctrlApps','ctrlMedia','ctrlDayPlan','ctrlExplore']){await f.locator('#'+id).click();assert.equal(await f.locator('#'+id).getAttribute('aria-expanded'),'true');}
+    await f.locator('.explore-close').click();
   }
-  assert.equal(await f.locator('.maplibregl-ctrl-top-left .maplibregl-ctrl-zoom-in').count(),1);await f.locator('.maplibregl-ctrl-top-left .maplibregl-ctrl-zoom-in').click();assert.equal(await f.locator('.austin-map-ui button').filter({hasText:/^GPS$/}).count(),1);
+  const left=f.locator('.maplibregl-ctrl-top-left');assert.equal(await left.getByRole('button').count(),6);await left.locator('.maplibregl-ctrl-zoom-in').click();await left.getByRole('button',{name:'Map layers'}).click();await f.getByRole('button',{name:'Close Map layers'}).click();
   await page.screenshot({path:'/tmp/austin-'+route.split('/').filter(Boolean).join('-')+'.png'});assert.deepEqual(errors,[]);page.off('pageerror',listener);console.log(route+' frame, menus, GPS label, zoom position and '+(process.env.DESKTOP?'desktop':'phone')+' layout passed.');
  }
  for(const route of ['/apps/','/maps/','/contact/','/content/','/apps/reports/','/budget/summary.html','/apps/reports/austin-bike-shops/report.html']){

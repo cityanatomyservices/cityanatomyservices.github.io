@@ -16,7 +16,6 @@
     attributionControl: { compact: true },
   });
   window.AustinMapUI?.mount(map);
-  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
 
   const when = (iso) => {
     if (!iso) return '';

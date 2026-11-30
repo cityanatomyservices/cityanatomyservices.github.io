@@ -1,0 +1,37 @@
+<div id="map-utilities" class="maplibregl-ctrl maplibregl-ctrl-group map-utilities" hidden>
+  <button id="ctrlLocate" type="button" aria-label="GPS: show my location" title="Show my location">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4 M12 18v4 M2 12h4 M18 12h4"/></svg>
+  </button>
+  <button id="ctrlMapLayers" type="button" aria-expanded="false" aria-controls="map-layers-panel" aria-label="Map layers" title="Map layers">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z M9 3v15 M15 6v15"/></svg>
+  </button>
+  <button id="ctrlParking" type="button" aria-label="Parking" aria-pressed="false" aria-controls="parking-key" title="Show parking">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+  </button>
+</div>
+<aside id="parking-key" class="parking-key" hidden aria-label="Parking map key">
+  <strong>Parking</strong>
+  <div class="parking-swatches"><span style="--parking-color:#007e83">Street</span><span style="--parking-color:#2465a6">Lots & garages</span><span style="--parking-color:#8255b4">Accessible</span><span style="--parking-color:#b57218">Timed restrictions</span></div>
+  <p>Tap a marker or street line. Zoom in to see individual spaces.</p>
+  <p id="parking-status" role="status" aria-live="polite"></p>
+  <details><summary>Sources & data</summary><a href="https://experience.arcgis.com/experience/5010870614c5488dbb107f599d15e8e1" target="_blank" rel="noopener">City of Austin parking ↗</a><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL ↗</a><a href="/chat/data/parking/osm-parking.geojson" download>Download OSM parking data</a></details>
+</aside>
+
+<section class="catalog-panel map-layers-panel" id="map-layers-panel" hidden aria-labelledby="map-layers-heading">
+  <div class="catalog-heading"><h2 id="map-layers-heading">Map layers</h2><button class="catalog-close" id="map-layers-close" type="button" aria-label="Close Map layers">×</button></div>
+  <fieldset class="map-layers-group"><legend>View</legend>
+    <button class="map-view-toggle" id="ctrlTilt" type="button" aria-pressed="true">3D view</button>
+    <button class="map-view-toggle" id="ctrlSatellite" type="button" aria-pressed="false">Satellite imagery</button>
+    <button class="map-layers-action" id="ctrlExtent" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5 M15 4h5v5 M4 15v5h5 M15 20h5v-5"/></svg>Show map extent</button>
+  </fieldset>
+  <fieldset class="map-layers-group"><legend>Boundaries</legend>
+    <label class="map-boundary-option"><input id="layerZipCodes" type="checkbox" data-boundary="zip"><span class="map-boundary-swatch map-boundary-zip" aria-hidden="true"></span><span>ZIP codes</span></label>
+    <p class="map-boundary-status" data-boundary-status="zip" role="status"></p>
+    <label class="map-boundary-option"><input id="layerCouncilDistricts" type="checkbox" data-boundary="council"><span class="map-boundary-swatch map-boundary-council" aria-hidden="true"></span><span>City council districts</span></label>
+    <p class="map-boundary-status" data-boundary-status="council" role="status"></p>
+  </fieldset>
+  <details class="map-layer-sources"><summary>Boundary sources</summary>
+    <a href="https://data.austintexas.gov/City-Government/Boundaries-City-of-Austin-Zip-Codes/49ja-3mqz/about_data" target="_blank" rel="noopener">ZIP codes · Austin Open Data / USPS ↗</a>
+    <a href="https://data.austintexas.gov/City-Government/Boundaries-City-of-Austin-Council-Districts/te5p-uekj" target="_blank" rel="noopener">City council districts · Austin Open Data ↗</a>
+  </details>
+</section>

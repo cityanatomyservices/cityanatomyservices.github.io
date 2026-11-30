@@ -31,9 +31,10 @@ The cloud adapter saves stop IDs, not GPS trails. See [account docs](../auth/REA
    `vendor/` by `tools/sync-webapps.js`). The style ships its tour sources
    empty; the page fills them after every `style.load`. **All map styling
    lives in the style file, never in the page.**
-2. Draws the same chrome as the phone app: progress chip + stop picker,
-   the round button stack (⌂ home, ◎ locate, ☀/☾ day-night, 🚶/🚲, 2D/3D,
-   ⛶ extents, + −), the distance pill, the ⓘ credits drawer, the banner,
+2. Draws a progress chip and stop picker. The right-hand button switches
+   between walking and biking routes. The left side has the shared zoom,
+   compass, GPS, Map layers and Parking controls. Map layers also holds the
+   tour’s day/night switch. Both tours retain the distance pill, credits drawer, banner,
    the bottom card, and the full-story page (addressed by the URL hash so
    the phone's back button closes it).
 3. Runs the GPS watch only after the visitor taps ◎ (that is when the

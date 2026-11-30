@@ -1,0 +1,36 @@
+.utility-map {
+  --surface: var(--background, #fbfcf8); --text: var(--foreground, #202d29); --muted: #53665e;
+  --border: #bdc9c2; --finish-raised: var(--surface); --finish-hover: #e6eee9;
+  --finish-selected: #dceee8; --accent: #146b58;
+}
+:root[data-theme="dark"] .utility-map {
+  --surface: #1a2926; --text: #e5f1e9; --muted: #b4c6ba; --border: #52635a;
+  --finish-hover: #34443e; --finish-selected: #304b42; --accent: #8ad5b7;
+}
+.utility-map .maplibregl-ctrl-group button { min-height: 0; padding: 0; }
+.utility-map .map-layers-panel, .utility-map .parking-key, .utility-location-status {
+  position: absolute; z-index: 12; box-sizing: border-box; overflow: auto;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: 0 3px 15px #0003; font: 13px/1.4 system-ui, sans-serif;
+}
+.utility-map .map-layers-panel {
+  top: calc(var(--utility-inset, var(--site-header-height, 0px)) + 10px);
+  left: 52px; right: auto; width: min(320px, calc(100% - 64px));
+  max-height: calc(100% - var(--utility-inset, var(--site-header-height, 0px)) - 22px); padding: 12px;
+}
+.utility-map .parking-key {
+  top: calc(var(--utility-inset, var(--site-header-height, 0px)) + 10px);
+  left: 52px; max-height: calc(100% - var(--utility-inset, var(--site-header-height, 0px)) - 22px);
+}
+.utility-map .map-layers-panel[hidden], .utility-map .parking-key[hidden], .utility-location-status:empty { display: none; }
+.utility-map .catalog-heading, .utility-appearance { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.utility-map .catalog-heading h2 { margin: 0; font: 650 18px/1.3 system-ui, sans-serif; }
+.utility-map .catalog-close, .utility-appearance button {
+  min-width: 32px; min-height: 32px; padding: 0; font: 20px/1 system-ui, sans-serif;
+  color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px;
+}
+.utility-map .map-layer-sources a { display: block; }
+.utility-location-status { bottom: 12px; left: 12px; padding: 6px 10px; }
+#parcel-workspace .utility-map { --utility-inset: calc(var(--site-header-height, 0px) + var(--header-height, 0px)); }
+.shopmap:not(.panel-closed) .utility-map :is(.map-layers-panel, .parking-key) { z-index: 15; }
+.austin-map-surface #chip, .austin-map-surface #picker { left: 54px; right: 68px; max-width: 420px; }

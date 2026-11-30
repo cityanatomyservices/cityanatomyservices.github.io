@@ -34,8 +34,10 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
     ['Geofences','/geofences/manage/','_top'],
     ['What Can I Build Here?','/what-can-i-build-here/','_top'],
     ['The 1885 Murder Tour','/apps/1885/','_top'],
-    ['Moontower Tour','/apps/moontower/','_top']
+    ['Moontower Tour','/apps/moontower/','_top'],
+    ['Merch','/merch/','_top']
   ]);
+  assert.ok(await paidCard.locator('section').evaluateAll(sections => sections.every(section => section.querySelector('p')?.textContent.trim())));
   await paidCard.getByRole('button',{name:'Close Paid Features'}).click();
   assert.equal(await paidCard.isVisible(),false);
   await paidButton.press('Enter');
@@ -100,8 +102,31 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   await page.goto(base+'/apps/austin-pizza/');await page.locator('.pro-app-gate p').filter({hasText:'Sign in'}).waitFor();
   assert.equal(await page.locator('#app-window').isHidden(),true);
   await page.goto(base+'/apps/austin-pizza/map.html');const catalog=page;await catalog.locator('[data-map-ui-ready=true]').waitFor();
-  assert.deepEqual(await catalog.locator('#stack > button').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlApps','ctrlMedia','ctrlDayPlan','ctrlChat','ctrlExplore','ctrlLocate','ctrlTilt','ctrlSatellite','ctrlExtent']);
-  assert.equal(await catalog.locator('#ctrlMapLayers').count(),0);await catalog.locator('#ctrlMedia').click();assert.equal(await catalog.locator('#media-panel').isVisible(),true);
-  console.log(`${width}px: catalog map retains its existing button order and Media menu.`);await context.close();
+  assert.deepEqual(await catalog.locator('#stack > button').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlApps','ctrlMedia','ctrlDayPlan','ctrlChat','ctrlExplore']);
+  assert.equal(await catalog.locator('.maplibregl-ctrl-top-left #map-utilities button').count(),3);await catalog.locator('#ctrlMedia').click();assert.equal(await catalog.locator('#media-panel').isVisible(),true);
+  console.log(`${width}px: catalog map has the shared left controls and its Media menu.`);
+  for (const tour of ['1885murdertour', 'moontowertour']) {
+    await page.goto(base + '/' + tour + '/app.html?standalone');
+    await page.locator('[data-map-ui-ready=true]').waitFor();
+    const left = page.locator('.maplibregl-ctrl-top-left');
+    assert.equal(await left.getByRole('button').count(), 6);
+    assert.deepEqual(await page.locator('#stack button').evaluateAll(buttons => buttons.map(b => b.id)), ['btn-travel']);
+    await left.getByRole('button', {name:'Map layers'}).click();
+    await page.locator('#layerZipCodes').check();
+    await page.waitForFunction(() => !!austinMap.getLayer('boundary-zip-line'));
+    await page.getByRole('button', {name:'Close Map layers'}).click();
+    for (const mode of ['bike', 'foot']) {
+      await page.getByRole('button', {name:mode === 'bike' ? /Switch to biking paths/i : /Switch to walking paths/i}).click();
+      await page.waitForFunction(async expected => {
+        const data = await austinMap.getSource('routes')?.getData();
+        return data?.features.length && data.features.every(feature => feature.properties.mode === expected);
+      }, mode);
+    }
+    console.log(`${width}px: ${tour} displayed walking and biking routes with the shared left controls.`);
+  }
+  await page.goto(base + '/merch/');
+  await page.getByRole('heading', {name:'Merch', exact:true}).waitFor();
+  assert.ok(await page.locator('main p').textContent());
+  await context.close();
  }
 }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}}})().catch(e=>{console.error(e.stack);process.exitCode=1;});

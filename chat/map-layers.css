@@ -1,4 +1,4 @@
-/* Main map only; the other maps retain their current controls. */
+/* Shared view and boundary controls. */
 .map-layers-panel { width: min(340px, calc(100% - 80px)); }
 .map-layers-group { display: grid; gap: 8px; border: 0; margin: 14px 0 0; padding: 0; min-width: 0; }
 .map-layers-group legend { padding: 0 0 8px; color: var(--muted); font-size: 11px; font-weight: 650; }

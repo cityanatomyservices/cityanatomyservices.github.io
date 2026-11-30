@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-30 – Shared map controls and Merch
+
+Austin.chat maps share zoom, compass, GPS, Map layers and Parking on the left. The two historic tours have one walking/biking button on the right. Their route sources switch between the original foot and bike paths. The home Paid Features card ends with a link to the new `/merch/` page.
+
+The shared markup lives in `shared/map-utilities.html`. The desktop and phone browser check in `tools/explore/check-map-layers.cjs` exercises both tours’ routes, the catalog map controls, all five card entries and the Merch page.
+
 ## 2026-11-30 – Tour links in Paid Features
 
 The home map’s Paid Features card now links to The 1885 Murder Tour at `/apps/1885/` and Moontower Tour at `/apps/moontower/`. Both open in the full site. The desktop and phone check in `tools/explore/check-map-layers.cjs` covers all four links in the card.

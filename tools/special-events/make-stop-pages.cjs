@@ -58,7 +58,7 @@ async function generate(){
 <script id="stop-data" type="application/json">${json(one)}</script>
 <script src="/chat/copy.js?v=20261028i"></script><script src="/chat/config.js?v=20261029a"></script><script src="/chat/auth.js?v=20261122v"></script>
 <script src="/chat/locate.js?v=20261108b"></script><script src="/chat/chat.js?v=20261109a"></script><script src="/chat/panel.js?v=20261109a"></script><script src="/chat/room.js?v=20261122v"></script>
-<script src="/special-events/model.js?v=20261109c"></script><script src="/special-events/stop-page.js?v=${version}"></script>
+<script src="/special-events/model.js?v=20261109c"></script><script src="/special-events/stop-page.js?v=20261130a"></script>
 `+foot;
     const dir=(base+n+'/').slice(1);out.set(dir+'index.html',Buffer.from(html));
     const options={errorCorrectionLevel:'M',margin:4,scale:8};
@@ -75,7 +75,7 @@ async function generate(){
 <label class="stop-search">Find a stop<input id="stop-search" type="search" placeholder="Studio, stop number or address" autocomplete="off"></label><p id="stop-count" role="status">${rows.length} studio stops</p>
 <ul id="stop-directory">${rows.map(r=>`<li><div><a href="${r.number}/"><strong>Stop ${r.number} · ${escape(r.title)}</strong></a><p>${escape(r.address)}</p></div><a class="stop-qr-link" href="${r.number}/qr.png" download="austin-studio-stop-${r.number}.png" aria-label="Download QR for stop ${r.number}">QR ↓</a></li>`).join('\n')}</ul></div>
 <section id="stop-expired" hidden><h2>This Studio Tour has ended</h2><p>These temporary studio chats are now closed.</p><a href="/">Explore Austin.Chat</a></section></article></main>
-<script id="stop-data" type="application/json">${json({expiresAt:record.expiresAt})}</script><script src="/special-events/stop-page.js?v=${version}"></script>`+foot));
+<script id="stop-data" type="application/json">${json({expiresAt:record.expiresAt})}</script><script src="/special-events/stop-page.js?v=20261130a"></script>`+foot));
   return {files:out,rows};
 }
 async function main(){

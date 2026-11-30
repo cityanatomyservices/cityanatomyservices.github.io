@@ -385,7 +385,8 @@ function boot() {
 
   function setLocationEnabled(on) {
     locationEnabled = on;
-    $('btn-locate').classList.toggle('active', on);
+    $('ctrlLocate')?.classList.toggle('is-on', on);
+    $('ctrlLocate')?.setAttribute('aria-pressed', String(on));
     if (on) {
       watch.start();
       wakeLock.acquire();
@@ -426,7 +427,7 @@ function boot() {
   async function locate() {
     if (locating) return;
     locating = true;
-    $('btn-locate').classList.add('busy');
+    $('ctrlLocate')?.setAttribute('aria-busy', 'true');
     picker.hide();
     chipChevron();
     if (pickTimer) { clearTimeout(pickTimer); pickTimer = null; }
@@ -446,7 +447,7 @@ function boot() {
       banner.show(err && err.code === PERMISSION_DENIED ? COPY.locationDenied : COPY.noFix);
     } finally {
       locating = false;
-      $('btn-locate').classList.remove('busy');
+      $('ctrlLocate')?.removeAttribute('aria-busy');
     }
   }
 
@@ -547,12 +548,7 @@ function boot() {
   visits.onChange(() => { if (picker.open) picker.show(); });
 
   // ------------------------------------------------------------ buttons
-  $('btn-home').setAttribute('aria-label', COPY.home);
-  $('btn-locate').setAttribute('aria-label', COPY.locate);
-  $('btn-locate').addEventListener('click', locate);
-
   const modeBtn = $('btn-mode');
-  modeBtn.hidden = !dayAvailable;
   function renderMode() {
     modeBtn.textContent = mapMode === 'night' ? '☀' : '☾';
     modeBtn.setAttribute('aria-label', mapMode === 'night' ? COPY.toDay : COPY.toNight);
@@ -568,7 +564,8 @@ function boot() {
   const travelBtn = $('btn-travel');
   function renderTravel() {
     travelBtn.textContent = travelMode === 'foot' ? '🚶' : '🚲';
-    travelBtn.setAttribute('aria-label', travelMode === 'foot' ? COPY.toBike : COPY.toFoot);
+    travelBtn.title = travelMode === 'foot' ? COPY.toBike : COPY.toFoot;
+    travelBtn.setAttribute('aria-label', travelBtn.title);
   }
   travelBtn.addEventListener('click', () => {
     travelMode = travelMode === 'foot' ? 'bike' : 'foot';
@@ -577,22 +574,8 @@ function boot() {
   });
   renderTravel();
 
-  const tiltBtn = $('btn-tilt');
-  function renderTilt() {
-    tiltBtn.textContent = tilted ? '2D' : '3D';
-    tiltBtn.classList.toggle('active', tilted);
-    tiltBtn.setAttribute('aria-label', tilted ? COPY.to2d : COPY.to3d);
-  }
-  tiltBtn.addEventListener('click', () => {
-    tilted = !tilted;
-    renderTilt();
-    map.easeTo({ pitch: tilted ? FLY_PITCH : 0, duration: 600 });
-  });
-  renderTilt();
-
   // Every tower in frame, flat and north-up: the way back after wandering.
-  $('btn-extents').setAttribute('aria-label', COPY.extents);
-  $('btn-extents').addEventListener('click', () => {
+  function showExtent() {
     picker.hide();
     chipChevron();
     if (pickTimer) { clearTimeout(pickTimer); pickTimer = null; }
@@ -600,14 +583,15 @@ function boot() {
     setActive(null);
     const cam = map.cameraForBounds(towerBounds, { padding: EXTENT_PADDING, bearing: 0 });
     if (cam) map.easeTo({ ...cam, pitch: 0, duration: 1600 });
+  }
+
+  window.AustinMapUI.mount(map, {
+    tour: true, locate, extent: showExtent, appearance: dayAvailable ? modeBtn : null,
+    setTilt(on) {
+      tilted = on;
+      map.easeTo({ pitch: on ? FLY_PITCH : 0, duration: 600 });
+    }
   });
-
-  $('btn-zoom-in').setAttribute('aria-label', COPY.zoomIn);
-  $('btn-zoom-in').addEventListener('click', () => map.zoomTo(map.getZoom() + 1, { duration: 250 }));
-  $('btn-zoom-out').setAttribute('aria-label', COPY.zoomOut);
-  $('btn-zoom-out').addEventListener('click', () => map.zoomTo(map.getZoom() - 1, { duration: 250 }));
-
-  window.AustinMapUI?.mount(map);
   $('btn-info').setAttribute('aria-label', COPY.aboutOpen);
   $('btn-info').addEventListener('click', drawer.open);
   $('drawer-title').textContent = COPY.aboutTitle;

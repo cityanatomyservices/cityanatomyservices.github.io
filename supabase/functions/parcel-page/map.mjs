@@ -64,7 +64,7 @@ export function mountMap(onPick) {
 
   map.addControl(new maplibregl.ScaleControl({ maxWidth: 120, unit: 'imperial' }), 'bottom-left');
 
-  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+  import('/shared/map-utilities.mjs?v=20261130a').then(ui => ui.mountUtilities(map, { beforeLayer: 'parcels-fill' }));
   window.austinMap = map;
   // --- Zoom-hint banner -----------------------------------------------------
   const zoomHint = document.getElementById('zoom-hint');
