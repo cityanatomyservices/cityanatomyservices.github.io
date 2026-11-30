@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-11-30 – Tour links in Paid Features
+
+The home map’s Paid Features card now links to The 1885 Murder Tour at `/apps/1885/` and Moontower Tour at `/apps/moontower/`. Both open in the full site. The desktop and phone check in `tools/explore/check-map-layers.cjs` covers all four links in the card.
+
 ## 2026-11-29 – Transparent site header
 
 Maps extend behind the social links, account button, Austin.Chat wordmark and theme switch. Each control has its own light or dark background. Visitors can pan the map through the spaces between controls. Reading pages scroll beneath the header, and email preference pages use a transparent header around their home link.

@@ -23,7 +23,7 @@ The main map's left-hand **P** button independently toggles City street parking
 and zones plus OpenStreetMap lots/garages. Parking starts off and has no Day
 Planner selections or edits. See [parking sources and refresh](../tools/parking/README.md).
 
-The main map’s right column has **Around me now**, **Day Plan** and **Paid Features**. Paid Features opens a card linking to **Geofences** and **What Can I Build Here?**. GPS and Map are small square MapLibre controls under the zoom/compass on
+The main map’s right column has **Around me now**, **Day Plan** and **Paid Features**. Paid Features opens a card linking to **Geofences**, **What Can I Build Here?**, **The 1885 Murder Tour** and **Moontower Tour**. GPS and Map are small square MapLibre controls under the zoom/compass on
 the left. Day Plan → Create New Day → Places contains the former Explore
 categories, filters and listings, including Free classifieds, Special Events and Pro Tier Apps.
 The parcel link in Paid Features opens the parcel map and

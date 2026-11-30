@@ -32,7 +32,9 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   assert.equal(page.url(),homeURL);
   assert.deepEqual(await paidCard.getByRole('link').evaluateAll(links=>links.map(a=>[a.textContent,a.pathname,a.target])),[
     ['Geofences','/geofences/manage/','_top'],
-    ['What Can I Build Here?','/what-can-i-build-here/','_top']
+    ['What Can I Build Here?','/what-can-i-build-here/','_top'],
+    ['The 1885 Murder Tour','/apps/1885/','_top'],
+    ['Moontower Tour','/apps/moontower/','_top']
   ]);
   await paidCard.getByRole('button',{name:'Close Paid Features'}).click();
   assert.equal(await paidCard.isVisible(),false);
