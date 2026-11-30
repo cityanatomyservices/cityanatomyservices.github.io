@@ -64,7 +64,9 @@ export function mountMap(onPick) {
 
   map.addControl(new maplibregl.ScaleControl({ maxWidth: 120, unit: 'imperial' }), 'bottom-left');
 
-  import('/shared/map-utilities.mjs?v=20261130a').then(ui => ui.mountUtilities(map, { beforeLayer: 'parcels-fill' }));
+  // This browser bundle is loaded from a blob URL after the parcel access check.
+  const utilities = new URL('/shared/map-utilities.mjs?v=20261130a', location.origin);
+  import(utilities.href).then(ui => ui.mountUtilities(map, { beforeLayer: 'parcels-fill' }));
   window.austinMap = map;
   // --- Zoom-hint banner -----------------------------------------------------
   const zoomHint = document.getElementById('zoom-hint');
