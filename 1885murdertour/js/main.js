@@ -10,11 +10,11 @@
 import { COPY, CREDITS } from './copy.js?v=20261031d';
 import { stopDisplayName } from './names.js';
 import { esc } from '../../webtour/text.js';
-import { evaluatePosition, metersToStop } from '../../webtour/engine.js';
+import { evaluatePosition } from '../../webtour/engine.js';
 import { createStore } from '../../webtour/store.js?v=20261122v';
 import { createDistanceSession, advanceDistance, resetDistanceSession, clearLastReading, formatMiles } from '../../webtour/distance.js';
 import { PERMISSION_DENIED, createWatch, createWakeLock, geolocationAvailable, getFix } from '../../webtour/geo.js';
-import { createCard } from './card.js?v=20261201b';
+import { createCard } from './card.js?v=20261201c';
 import { createStory } from './story.js';
 import { createBanner, createDrawer, createPicker, tapOrHold } from '../../webtour/controls.js';
 
@@ -38,12 +38,10 @@ function boot() {
   // ------------------------------------------------------------- data
   const stops = [...stopsJson.features].sort((a, b) => a.properties.order - b.properties.order);
   const stopById = (id) => stops.find((s) => s.properties.id === id);
-  const mollieSmith = stopById('stop-01-mollie-smith');
-  if (mollieSmith) Object.assign(mollieSmith.properties, {
-    page_url: '/apps/1885/1molliesmith/',
-    video_path: '1885/1molliesmith.mp4',
-    video_poster: 'media/mollie-smith-poster.jpg',
-  });
+  for (const { properties } of stops) {
+    const slug = new URL(properties.page_url).pathname.split('/').filter(Boolean).pop();
+    properties.page_url = '/apps/1885/' + slug + '/';
+  }
   const stories = (storiesJson && storiesJson.stops) || {};
   // A "day" file that never synced is written as {} by the app; no version
   // means no day mode, and the ☀ button stays hidden.
@@ -64,7 +62,6 @@ function boot() {
   let tilted = true;
   let locationEnabled = false;
   let locating = false;
-  let checkingIn = false;
   let tracking = false;
   let distance = createDistanceSession();
   let counters = {};      // geofence debounce, per stop id
@@ -76,11 +73,6 @@ function boot() {
   window.addEventListener('austin:tour-save-error',event=>banner.show(event.detail));
   const drawer = createDrawer($('drawer'), $('drawer-backdrop'), CREDITS);
   const picker = createPicker($('picker'), stops, { rows: pickerRows, onPick: pickStop });
-  const card = createCard($('card'), {
-    onClose: () => setActive(null),
-    onReadStory: (stop) => openStory(stop.properties.id),
-    onImHere: imHere,
-  });
   const story = createStory($('story'), {
     onBack: closeStory,
     onBackToMap: closeStory,
@@ -97,6 +89,7 @@ function boot() {
     fitBoundsOptions: { padding: EXTENT_PADDING },
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
+  const card = createCard($('card'), map);
 
   // What the style's stop layers read: `lit` = visited (the series-wide word
   // for "done"), `corner` = the label text, drawn verbatim by the style.
@@ -190,16 +183,11 @@ function boot() {
     if (!id) { card.hide(); return; }
     const stop = stopById(id);
     if (!stop) return;
-    card.show(stop, { visited: store.isDone(id), checkingIn });
-  }
-
-  function refreshCard() {
-    if (card.stopId) setActive(card.stopId);
+    card.show(stop);
   }
 
   // Fly to a stop from the picker, then open its card once the flight
-  // lands (a card riding along a flight reads badly). The offset parks the
-  // stop in the top part of the screen so the card never covers it.
+  // lands. The card follows the selected stop when the camera moves.
   function pickStop(stop) {
     picker.hide();
     chipChevron();
@@ -216,32 +204,10 @@ function boot() {
   }
 
   // ------------------------------------------------------------ arrive
-  // The single arrival path: geofence fire, "I'm here" on the card, or
-  // "I'm here" on the story page. Visited is terminal.
+  // Geofence arrivals and the legacy story page share the progress store.
   function arrive(id, { openCard = true } = {}) {
     store.markDone(id);
     if (openCard) setActive(id);
-  }
-
-  // Verified check-in: "I'm here" counts only inside the geofence, because
-  // the tour exists to get people OUT to the sites. GPS accuracy (capped at
-  // 50 m) is added as grace so a good-faith check-in at the curb still lands.
-  async function imHere(stop) {
-    if (checkingIn) return;
-    checkingIn = true;
-    refreshCard();
-    try {
-      const fix = await getFix();
-      const meters = metersToStop(fix, stop);
-      const grace = Math.min(fix.accuracyM || 0, 50);
-      if (meters <= stop.properties.geofence_radius_m + grace) arrive(stop.properties.id);
-      else banner.show(COPY.tooFar(formatMiles(meters)));
-    } catch {
-      banner.show(COPY.noFixCheckIn);
-    } finally {
-      checkingIn = false;
-      refreshCard();
-    }
   }
 
   // ---------------------------------------------------------------- GPS
@@ -398,7 +364,6 @@ function boot() {
   store.onChange(() => {
     redrawStops();
     renderChip();
-    refreshCard();
     if (picker.open) picker.show();
     if (story.open && story.stopId) renderStory(story.stopId);
   });

@@ -13,16 +13,13 @@ https://austin1885.city/annihilatortour/ and is what the home page previews.
 
 - The midnight-1885 map (night, with the day toggle), the walking / biking
   routes, the eight stops with the owner's case numbers as labels.
-- Free-roam geofences: standing inside a stop's radius for three readings
-  opens its card and records the visit. "I'm here" is **verified**: it only
-  counts inside the geofence (plus GPS accuracy, capped at 50 m), because
-  the tour exists to get people out to the sites.
-- The Mollie Smith card plays the stop video from Supabase and links to
-  `/apps/1885/1molliesmith/`. Other stops have the original card (name,
-  date, address, the austin1885.city page pill, the
-  full story, visited / I'm here), the stop picker in case order, the
-  full-story page (historian sections, labelled lore, the site today,
-  survivors, next stop), the walked-distance pill, the credits drawer.
+- Standing inside a stop's geofence for three readings opens its card and
+  records the visit. Stops also open from the map and the stop picker.
+- The first seven cards play the reference tour’s animated WebPs, in tour
+  order, from `tour-videos/1885/map-clips/v8/` in Supabase Storage. Replay
+  restarts a downloaded clip. Oakwood Cemetery has its own memorial card.
+- Each card links to its description at `/apps/1885/<stop-slug>/`. The pages
+  share `apps/1885/stop-story.css`.
 - Progress survives reloads (localStorage key
   `cityanatomy:1885murdertour:tour-v1`).
 
@@ -40,4 +37,4 @@ https://austin1885.city/annihilatortour/ and is what the home page previews.
 
 - The story page is a URL hash (`#stop-03-mary-ramey`), so a story can be
   linked to and the browser's back button closes it.
-- No in-app browser sheet: the stop's austin1885.city page opens in a new tab.
+- Full-story links in map cards open the Austin.chat description in the current tab.

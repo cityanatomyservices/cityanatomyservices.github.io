@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – All 1885 stop stories and map clips
+
+All eight stops link to their own local description under `/apps/1885/`. The first seven popups play the matching map-to-city animation from the reference tour, with a replay button. Oakwood Cemetery has a text memorial card. The original animated WebPs are stored in the private `tour-videos` bucket under `1885/map-clips/v8/`, numbered by tour order.
+
 ## 2026-12-01 – Mollie Smith stop video
 
 Stop 1 on the 1885 tour plays its 77-second film inline. The link below the player opens the original stop description at `/apps/1885/1molliesmith/`. The 720p MP4 is stored in the private Supabase bucket `tour-videos` at `1885/1molliesmith.mp4`. Migration 0029 applies the tour’s membership check to playback requests.
