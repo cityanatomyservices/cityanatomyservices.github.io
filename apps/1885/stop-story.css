@@ -1,0 +1,16 @@
+.stop-story { width: 100%; }
+.stop-story h1 { margin-bottom: .5rem; }
+.stop-story h2 { font-size: 1.35rem; margin-top: 1.75rem; }
+.stop-story p, .stop-story dd { color: var(--text); }
+.stop-story dl { padding: 1rem 1.25rem; border-left: 3px solid var(--accent); background: var(--surface); }
+.stop-story dt { font-weight: 700; }
+.stop-story dd { margin: .25rem 0 .75rem; }
+.stop-story dd:last-child { margin-bottom: 0; }
+.stop-story a { text-decoration: underline; text-underline-offset: .2em; }
+.stop-story .advisory, .stop-story .lore {
+  padding: .8rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+.stop-story .lore h3 { margin: 0 0 .5rem; }
+.stop-story .lore p { margin: 0; }
