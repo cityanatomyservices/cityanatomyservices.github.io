@@ -1,0 +1,63 @@
+.games {
+  width: 100%;
+}
+
+.list-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+}
+
+.list-links a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.games section {
+  margin-top: 2.5rem;
+  padding-top: 1.75rem;
+  border-top: 2px solid var(--accent);
+}
+
+.games h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.25;
+  scroll-margin-top: 1rem;
+}
+
+.games h3 {
+  margin: 2rem 0 .75rem;
+  font-size: 1.2rem;
+}
+
+.games p {
+  color: var(--text);
+}
+
+.mechanics {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  margin: 0;
+  padding: 0 1rem 0 3.25rem;
+}
+
+.mechanics li {
+  padding: .9rem 0 .9rem .35rem;
+}
+
+.mechanics li + li {
+  border-top: 1px solid var(--border);
+}
+
+.mechanics li::marker {
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.mechanics p {
+  margin: .25rem 0 0;
+  line-height: 1.55;
+}

@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – GeofenceGames
+
+The public reading page at `/geofencegames/` contains the 20 reusable spatial game mechanics and 25 spatial chat game mechanics from the supplied document. Each list has a direct section link and retains its five categories and original numbering.
+
 ## 2026-11-30 – Shared map controls and Merch
 
 Austin.chat maps share zoom, compass, GPS, Map layers and Parking on the left. The two historic tours have one walking/biking button on the right. Their route sources switch between the original foot and bike paths. The home Paid Features card ends with a link to the new `/merch/` page.

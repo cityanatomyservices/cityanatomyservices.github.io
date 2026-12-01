@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico?v=20261031f" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261031f" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20261031f" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261031f" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeofenceGames · Austin.Chat</title>
+  <meta name="description" content="Explore 20 reusable spatial game mechanics and 25 spatial chat game mechanics for location-based games on Austin.chat." />
+  <link rel="canonical" href="https://austin.chat/geofencegames/" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="/style.css?v=20261129g" rel="stylesheet" />
+  <link rel="stylesheet" href="/appearance.css?v=20261129g" />
+  <link rel="stylesheet" href="./style.css?v=20261201a" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
+  <script src="/shared/visit.js?v=20261109g"></script>
+  <script src="/shared/session.js?v=20261122v"></script>
+  <script src="/shared/member.js?v=20261122v"></script>
+  <script src="/shared/preferences.js?v=20261104a"></script>
+  <script src="/shared/favorite-button.js?v=20261122v"></script>
+</head>
+<body>
+  <main class="page-main">
+    <article class="page-body games">
+      <h1>GeofenceGames</h1>
+      <nav class="list-links" aria-label="Game mechanics lists">
+        <a href="#spatial-game-mechanics">20 spatial game mechanics</a>
+        <a href="#spatial-chat-mechanics">25 spatial chat mechanics</a>
+      </nav>
+
+      <section aria-labelledby="spatial-game-mechanics">
+        <h2 id="spatial-game-mechanics">20 Reusable Spatial Game Mechanics</h2>
+        <p>These are the fundamental building blocks for a configurable game engine using <strong>PostGIS, Supabase Realtime, MapLibre, and geofence-controlled chat</strong>.</p>
+        <p>Each mechanic should be independently configurable and combinable with the others. The objective is to let you create new games by defining rules rather than writing new application code.</p>
+
+        <h3>1. Spatial mechanics</h3>
+        <ol class="mechanics" start="1">
+          <li><strong>Enter / Exit Trigger</strong><p>Crossing a geofence boundary activates an event, such as unlocking a clue, changing status, or awarding points.</p></li>
+          <li><strong>Dwell / Hold</strong><p>A player must remain inside a geofence for a specified duration to capture territory, charge an ability, or complete a task.</p></li>
+          <li><strong>Proximity Trigger</strong><p>Two or more players approaching within a specified distance activate an event, such as exchanging an object or revealing their identities.</p></li>
+          <li><strong>Moving Geofence</strong><p>A geofence follows a player, vehicle, or moving virtual object. Useful for pedicabs, escorts, moving safe zones, and pursuit games.</p></li>
+          <li><strong>Dynamic Boundary</strong><p>A geofence expands, contracts, moves, or changes shape according to game rules.</p></li>
+          <li><strong>Hidden / Nested Zones</strong><p>Geofences can be invisible until discovered or contain smaller zones that activate additional challenges.</p></li>
+        </ol>
+
+        <h3>2. Time and sequencing mechanics</h3>
+        <ol class="mechanics" start="7">
+          <li><strong>Countdown / Expiration</strong><p>A zone, opportunity, or virtual object exists for a limited period before disappearing or changing state.</p></li>
+          <li><strong>Scheduled / Pulsing Zone</strong><p>A geofence activates and deactivates according to a schedule or recurring interval.</p></li>
+          <li><strong>Sequential Dependency</strong><p>Completing an action in one geofence unlocks another geofence, clue, or task.</p></li>
+          <li><strong>Simultaneous Presence</strong><p>Two or more players must occupy designated geofences at the same time to activate an event. They can be in the same zone or different zones.</p></li>
+        </ol>
+
+        <h3>3. Chat and communication mechanics</h3>
+        <ol class="mechanics" start="11">
+          <li><strong>Geofence-Gated Chat</strong><p>Entering a designated location unlocks access to a private, public, or team-specific chat channel.</p></li>
+          <li><strong>Proximity Chat</strong><p>Players can communicate only when within a configurable distance of one another.</p></li>
+          <li><strong>Communication Interference</strong><p>Entering certain zones restricts, delays, or modifies game chat. Players may lose access to private channels or be forced onto public channels.</p></li>
+          <li><strong>Location-Bound Messages</strong><p>Players leave messages, clues, or virtual objects attached to specific locations. Other players discover them when they enter the associated geofence.</p></li>
+          <li><strong>Information Asymmetry / Interception</strong><p>Different players receive different information based on their roles and locations. Certain zones or abilities permit temporary access to otherwise restricted information.</p></li>
+        </ol>
+
+        <h3>4. Player and team mechanics</h3>
+        <ol class="mechanics" start="16">
+          <li><strong>Virtual Inventory / Transfer</strong><p>Players collect, carry, exchange, and deposit virtual objects, including keys, evidence, packages, and power-ups.</p></li>
+          <li><strong>Territory Control</strong><p>Players or teams capture and defend geofences. Ownership can depend on presence, accumulated time, or completed challenges.</p></li>
+          <li><strong>Role-Based Abilities</strong><p>Players receive different permissions or abilities based on their assigned role: Navigator, Agent, Informant, Defender, Courier, or Interceptor.</p></li>
+        </ol>
+
+        <h3>5. Environmental and commercial mechanics</h3>
+        <ol class="mechanics" start="19">
+          <li><strong>State-Dependent Map Mutation</strong><p>Player actions change the shared game map by revealing locations, activating barriers, changing territory ownership, or creating new geofences.</p></li>
+          <li><strong>Merchant Interaction / Reward Trigger</strong><p>A participating business can activate a challenge, verify a visit, distribute a virtual item, or authorize a promotional reward through a geofence, QR code, or staff-controlled action.</p></li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="spatial-chat-mechanics">
+        <h2 id="spatial-chat-mechanics">25 Spatial Chat Game Mechanics</h2>
+        <p>I think the better approach is to treat <strong>chat itself as a spatial object</strong>.</p>
+        <p>Instead of having a game with a chat attached, imagine that every chat has properties: a geographic boundary, membership rules, visibility, a lifespan, and relationships to other chats.</p>
+        <p>A player might enter a geofence and discover a chat room. Another player might be able to read that room but not respond. A third might be able to send messages into it without knowing who receives them. Two separate chat rooms might become connected temporarily.</p>
+        <p>That gives you a much richer set of mechanics.</p>
+
+        <h3>1. Geographic chat access</h3>
+        <ol class="mechanics" start="1">
+          <li><strong>Geofence Chat</strong><p>Entering a zone unlocks its chat. Leaving removes access. Each location becomes a different conversation.</p></li>
+          <li><strong>Overlapping Chats</strong><p>Standing where two geofences overlap gives access to both chats. Players can act as intermediaries between groups.</p></li>
+          <li><strong>Nested Chats</strong><p>A large geofence contains smaller private rooms. For example, everyone in a park shares a public chat, but people near a particular monument unlock a secret channel.</p></li>
+          <li><strong>Moving Chats</strong><p>A chat follows a player, vehicle, or virtual object. Anyone within its moving geofence can join. A pedicab could carry a mobile chat room through Austin.</p></li>
+          <li><strong>Hidden Chats</strong><p>A chat exists at a location but is invisible until a player discovers its geofence or receives an invitation.</p></li>
+        </ol>
+
+        <h3>2. Chat connections and communication networks</h3>
+        <p>These are particularly interesting because the players themselves can change how information travels.</p>
+        <ol class="mechanics" start="6">
+          <li><strong>Chat Bridges</strong><p>A player standing in a designated geofence connects two otherwise isolated chat rooms. Leaving breaks the connection.</p></li>
+          <li><strong>Relay Chains</strong><p>A message must travel through several players occupying different geofences. No individual can communicate directly with the final recipient.</p></li>
+          <li><strong>One-Way Chats</strong><p>Players in Zone A can send messages to Zone B, but Zone B cannot reply unless someone activates a separate return channel.</p></li>
+          <li><strong>Selective Chat Links</strong><p>A zone grants access to only certain other chats. A player might communicate with two neighboring locations but not with the rest of the game.</p></li>
+          <li><strong>Communication Hubs</strong><p>A central geofence connects several local chats. Whoever controls the hub determines which groups can communicate.</p></li>
+        </ol>
+
+        <h3>3. Time-dependent chat mechanics</h3>
+        <ol class="mechanics" start="11">
+          <li><strong>Timed Chat Windows</strong><p>A private chat opens for thirty seconds every five minutes. Players must coordinate what to communicate before the window closes.</p></li>
+          <li><strong>Expiring Messages</strong><p>Messages disappear after a specified interval. Players have limited time to interpret and act on the information.</p></li>
+          <li><strong>Delayed Delivery</strong><p>A message sent from one geofence reaches another only after a countdown or a player completes a required action.</p></li>
+          <li><strong>Scheduled Chat Mergers</strong><p>Separate chat rooms gradually merge as the game progresses, allowing previously isolated teams to exchange information.</p></li>
+          <li><strong>Chat Cooldowns</strong><p>After using a special communication channel, players must wait before they can use it again.</p></li>
+        </ol>
+
+        <h3>4. Information, secrecy, and espionage</h3>
+        <ol class="mechanics" start="16">
+          <li><strong>Chat Interception</strong><p>A player occupying an interception zone can temporarily read messages traveling between two other chats.</p></li>
+          <li><strong>Read-Only Access</strong><p>A player can observe a chat without participating. Another location or role may unlock the ability to respond.</p></li>
+          <li><strong>Anonymous Communication</strong><p>Messages sent from certain geofences conceal the sender's game identity. Players must determine who is communicating with them.</p></li>
+          <li><strong>Chat Jamming</strong><p>A geofence temporarily blocks outgoing messages, restricts channels, or forces communication through a public room.</p></li>
+          <li><strong>Message Transformation</strong><p>Messages crossing a particular zone are altered according to game rules—for example, translated into a cipher or stripped of certain information.</p></li>
+        </ol>
+
+        <h3>5. Cooperative and multiplayer chat mechanics</h3>
+        <ol class="mechanics" start="21">
+          <li><strong>Simultaneous Chat Unlock</strong><p>Two players must occupy separate geofences at the same time to activate a shared private chat.</p></li>
+          <li><strong>Chat-Controlled Switches</strong><p>A player in one geofence sends a command through chat that activates or changes a geofence elsewhere. Another player must be physically present to complete the action.</p></li>
+          <li><strong>Message-Carrying Players</strong><p>A player receives a message in one geofence and must physically transport it to another before it can be delivered.</p></li>
+          <li><strong>Chat Voting / Consensus</strong><p>Players in different geofences must agree on a decision through their available chat links. The decision changes the shared map or game state.</p></li>
+          <li><strong>Role-Dependent Chat Permissions</strong><p>Different roles have different communication abilities. A Handler can monitor several channels, a Courier can carry messages, and an Interceptor can access restricted communications.</p></li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <script src="/shell.js?v=20261129g"></script>
+</body>
+</html>
