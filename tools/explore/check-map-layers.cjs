@@ -110,7 +110,17 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
     await page.locator('[data-map-ui-ready=true]').waitFor();
     const left = page.locator('.maplibregl-ctrl-top-left');
     assert.equal(await left.getByRole('button').count(), 6);
-    assert.deepEqual(await page.locator('#stack button').evaluateAll(buttons => buttons.map(b => b.id)), ['btn-travel']);
+    const is1885 = tour === '1885murdertour';
+    assert.deepEqual(await page.locator('#stack button').evaluateAll(buttons => buttons.map(b => b.id)), is1885 ? ['btn-travel', 'btn-tilt'] : ['btn-travel']);
+    if (is1885) {
+      const travel = await page.locator('#btn-travel').boundingBox();
+      const tilt = await page.locator('#btn-tilt').boundingBox();
+      assert.ok(tilt.x === travel.x && tilt.y >= travel.y + travel.height);
+      await page.getByRole('button', {name:/Switch to tilted 3D view/}).click();
+      await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() > 50);
+      await page.getByRole('button', {name:/Switch to flat 2D view/}).click();
+      await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() === 0);
+    }
     await left.getByRole('button', {name:'Map layers'}).click();
     await page.locator('#layerZipCodes').check();
     await page.waitForFunction(() => !!austinMap.getLayer('boundary-zip-line'));

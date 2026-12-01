@@ -33,7 +33,7 @@ const rpc=(member,name,body)=>json(api+'/rest/v1/rpc/'+name,body,headers(member.
  const routes=process.env.MAP_ROUTES?.split(',')||['/apps/austin-pizza/','/apps/moontower/','/apps/1885/','/maps/datacenters/','/maps/aisd/','/maps/models/','/maps/budget/','/maps/news/','/maps/moontower-demo/'];
  for(const route of routes){const errors=[];const listener=e=>errors.push(e.message);page.on('pageerror',listener);await page.goto(base+route);await page.getByRole('button',{name:/^(Sign In|Account)$/}).waitFor();assert.equal(await page.locator('.nav-toggle,.menu-toggle').count(),0);const f=await(await page.locator('#app-window').elementHandle()).contentFrame();await f.locator('[data-map-ui-ready=true]').waitFor();if(await f.locator('.intro-nav').isVisible())await f.locator('.intro-nav').click();
   if(route==='/apps/moontower/'||route==='/apps/1885/'){
-    assert.equal(await f.locator('#stack button').count(),1);
+    assert.equal(await f.locator('#stack button').count(),route==='/apps/1885/' ? 2 : 1);
     await f.getByRole('button',{name:/Switch to biking paths/i}).click();
     await f.getByRole('button',{name:/Switch to walking paths/i}).click();
   }else{

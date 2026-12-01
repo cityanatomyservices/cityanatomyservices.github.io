@@ -425,6 +425,21 @@ function boot() {
   });
   renderTravel();
 
+  const tiltBtn = $('btn-tilt');
+  function renderTilt() {
+    const is3D = map.getPitch() > 1;
+    tiltBtn.textContent = is3D ? '2D' : '3D';
+    tiltBtn.title = is3D ? COPY.to2d : COPY.to3d;
+    tiltBtn.setAttribute('aria-label', tiltBtn.title);
+  }
+  function setTilt(on) {
+    tilted = on;
+    map.easeTo({ pitch: on ? PICK_PITCH : 0, duration: 600 });
+  }
+  tiltBtn.addEventListener('click', () => setTilt(map.getPitch() <= 1));
+  map.on('pitchend', renderTilt);
+  renderTilt();
+
   // Every stop in frame, flat and north-up: the way back after wandering.
   function showExtent() {
     setActive(null);
@@ -433,11 +448,7 @@ function boot() {
   }
 
   window.AustinMapUI.mount(map, {
-    tour: true, locate, extent: showExtent, appearance: dayAvailable ? modeBtn : null,
-    setTilt(on) {
-      tilted = on;
-      map.easeTo({ pitch: on ? PICK_PITCH : 0, duration: 600 });
-    }
+    tour: true, locate, extent: showExtent, appearance: dayAvailable ? modeBtn : null, setTilt
   });
   $('btn-info').setAttribute('aria-label', COPY.aboutOpen);
   $('btn-info').addEventListener('click', drawer.open);

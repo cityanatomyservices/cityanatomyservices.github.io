@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – 1885 tour map view
+
+The 1885 Murder Tour has a 3D/2D button directly below the walking/biking button. It shares the tilt action with Map layers and updates its label when the camera pitch changes.
+
 ## 2026-12-01 – GeofenceGames
 
 The public reading page at `/geofencegames/` contains the 20 reusable spatial game mechanics and 25 spatial chat game mechanics from the supplied document. Each list has a direct section link and retains its five categories and original numbering.
