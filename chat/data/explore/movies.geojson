@@ -1,21 +1,21 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-01T18:08:35.411507+00:00",
+ "generated": "2026-12-01T21:07:23.806359+00:00",
  "sources": [
   {
    "name": "Alamo Drafthouse",
    "url": "https://drafthouse.com/austin",
-   "ok": true,
-   "failures": 0,
-   "count": 525,
-   "error": ""
+   "ok": false,
+   "failures": 1,
+   "count": 521,
+   "error": "'NoneType' object is not subscriptable"
   },
   {
    "name": "Bullock Museum IMAX",
    "url": "https://www.thestoryoftexas.com/calendar/",
    "ok": true,
    "failures": 0,
-   "count": 65,
+   "count": 62,
    "error": ""
   },
   {
@@ -78,45 +78,6 @@
       "start": "2026-12-01T22:50:00-06:00",
       "url": "https://drafthouse.com/austin/show/focker-in-law",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-80e62955995c4a1fe066",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-80e62955995c4a1fe066",
-    "title": "HDR By Barco: HEXED",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T12:15:00-06:00",
-    "end": "2026-12-01T12:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T12:15:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://drafthouse.com/austin/show/hdr-hexed",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T12:15:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hdr-hexed",
-      "format": "HDR"
      }
     ]
    }
@@ -286,60 +247,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-30735ac5daf3a7fbd755",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-30735ac5daf3a7fbd755",
-    "title": "Club Kid",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T12:30:00-06:00",
-    "end": "2026-12-01T22:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T22:15:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://austin.violetcrown.com/movie/club-kid/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T12:30:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367404/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T15:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367405/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T19:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367407/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T22:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367757/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-d089952efbbe065f83d3",
    "geometry": {
     "type": "Point",
@@ -398,60 +305,6 @@
       "start": "2026-12-01T21:15:00-06:00",
       "url": "https://drafthouse.com/austin/show/hexed",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-615e18eb8a6c6a23434b",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-615e18eb8a6c6a23434b",
-    "title": "The Hunger Games: Sunrise On The Reaping",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T12:30:00-06:00",
-    "end": "2026-12-01T21:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T21:30:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T12:30:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385756/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T14:40:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385757/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T18:50:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385761/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T21:30:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385762/",
-      "format": ""
      }
     ]
    }
@@ -688,45 +541,6 @@
       "start": "2026-12-01T22:00:00-06:00",
       "url": "https://drafthouse.com/austin/show/bitter-christmas",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-0001fa4c7a3fad9b1305",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-0001fa4c7a3fad9b1305",
-    "title": "Deep in the Heart: A Texas Wildlife Story",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T13:00:00-06:00",
-    "end": "2026-12-01T13:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T13:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T13:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
-      "format": "IMAX"
      }
     ]
    }
@@ -1052,55 +866,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-e1e3aec0d9a6b1c90e85",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-e1e3aec0d9a6b1c90e85",
-    "title": "I Play Rocky",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T13:35:00-06:00",
-    "end": "2026-12-01T22:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T22:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T13:35:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4385765/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T15:55:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4385760/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-01T22:00:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4385764/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-91469626692113cd294b",
    "geometry": {
     "type": "Point",
@@ -1209,123 +974,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-cdd05fe4a2985b038bd4",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-cdd05fe4a2985b038bd4",
-    "title": "Lost Wolves of Yellowstone",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T14:00:00-06:00",
-    "end": "2026-12-01T14:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T14:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T14:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
-      "format": "IMAX"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-9ac274e1b64290a9f374",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-9ac274e1b64290a9f374",
-    "title": "EBENEZER",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T14:30:00-06:00",
-    "end": "2026-12-01T14:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T14:30:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://drafthouse.com/austin/show/ebenezer-a-christmas-carol",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 130 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T14:30:00-06:00",
-      "url": "https://drafthouse.com/austin/show/ebenezer-a-christmas-carol",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-fc6bd7cf136d53a96d8d",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-fc6bd7cf136d53a96d8d",
-    "title": "WILD HORSE NINE",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T14:30:00-06:00",
-    "end": "2026-12-01T14:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T14:30:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 131 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T14:30:00-06:00",
-      "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-0e9918aecb3964f491b9",
    "geometry": {
     "type": "Point",
@@ -1424,45 +1072,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-e6d7e358bbcc0bc48590",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-e6d7e358bbcc0bc48590",
-    "title": "HDR By Barco: FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T15:00:00-06:00",
-    "end": "2026-12-01T15:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T15:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://drafthouse.com/austin/show/hdr-focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T15:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hdr-focker-in-law",
-      "format": "HDR"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-c7361e626d09557dcb6a",
    "geometry": {
     "type": "Point",
@@ -1506,45 +1115,6 @@
       "start": "2026-12-01T21:00:00-06:00",
       "url": "https://drafthouse.com/austin/show/hexed",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-8f7f985f02f043a44f2c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-8f7f985f02f043a44f2c",
-    "title": "Horse Power",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-01T15:00:00-06:00",
-    "end": "2026-12-01T15:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-01",
-    "expires": "2026-12-01T15:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
-    "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-01T15:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
-      "format": "IMAX 3D"
      }
     ]
    }
@@ -1688,6 +1258,55 @@
   },
   {
    "type": "Feature",
+   "id": "movie-30735ac5daf3a7fbd755",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7481387,
+     30.2657646
+    ]
+   },
+   "properties": {
+    "id": "movie-30735ac5daf3a7fbd755",
+    "title": "Club Kid",
+    "venue": "Violet Crown Austin",
+    "address": "434 West 2nd St., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-01T15:15:00-06:00",
+    "end": "2026-12-01T22:15:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-01",
+    "expires": "2026-12-01T22:15:00-06:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
+    "url": "https://austin.violetcrown.com/movie/club-kid/",
+    "source": "Violet Crown Austin",
+    "tags": [
+     "dine-in"
+    ],
+    "conditions": "R · Dining and drinks available; charged separately. Check ticket availability.",
+    "showtimes": [
+     {
+      "start": "2026-12-01T15:15:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367405/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-01T19:15:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367407/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-01T22:15:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4367757/",
+      "format": ""
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "movie-057d1e33907e0b464f02",
    "geometry": {
     "type": "Point",
@@ -1771,6 +1390,50 @@
   },
   {
    "type": "Feature",
+   "id": "movie-e1e3aec0d9a6b1c90e85",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7481387,
+     30.2657646
+    ]
+   },
+   "properties": {
+    "id": "movie-e1e3aec0d9a6b1c90e85",
+    "title": "I Play Rocky",
+    "venue": "Violet Crown Austin",
+    "address": "434 West 2nd St., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-01T15:55:00-06:00",
+    "end": "2026-12-01T22:00:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-01",
+    "expires": "2026-12-01T22:00:00-06:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
+    "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
+    "source": "Violet Crown Austin",
+    "tags": [
+     "dine-in"
+    ],
+    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
+    "showtimes": [
+     {
+      "start": "2026-12-01T15:55:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4385760/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-01T22:00:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4385764/",
+      "format": ""
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "movie-2e96e5340b227a9c4808",
    "geometry": {
     "type": "Point",
@@ -1792,7 +1455,7 @@
     "endKnown": false,
     "day": "2026-12-01",
     "expires": "2026-12-01T16:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -1831,7 +1494,7 @@
     "endKnown": false,
     "day": "2026-12-01",
     "expires": "2026-12-01T16:30:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/wild-horse-nine/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2142,6 +1805,50 @@
   },
   {
    "type": "Feature",
+   "id": "movie-615e18eb8a6c6a23434b",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7481387,
+     30.2657646
+    ]
+   },
+   "properties": {
+    "id": "movie-615e18eb8a6c6a23434b",
+    "title": "The Hunger Games: Sunrise On The Reaping",
+    "venue": "Violet Crown Austin",
+    "address": "434 West 2nd St., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-01T18:50:00-06:00",
+    "end": "2026-12-01T21:30:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-01",
+    "expires": "2026-12-01T21:30:00-06:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
+    "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
+    "source": "Violet Crown Austin",
+    "tags": [
+     "dine-in"
+    ],
+    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
+    "showtimes": [
+     {
+      "start": "2026-12-01T18:50:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385761/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-01T21:30:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4385762/",
+      "format": ""
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "movie-58bd5dd623393b31bdd6",
    "geometry": {
     "type": "Point",
@@ -2358,7 +2065,7 @@
     "endKnown": false,
     "day": "2026-12-01",
     "expires": "2026-12-01T21:00:00-06:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/you-can-see-everything/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2630,8 +2337,8 @@
     "end": "2026-12-02T21:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2689,8 +2396,8 @@
     "end": "2026-12-02T22:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2748,8 +2455,8 @@
     "end": "2026-12-02T22:15:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/club-kid/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2876,8 +2583,8 @@
     "end": "2026-12-02T11:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -3868,8 +3575,8 @@
     "end": "2026-12-02T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4064,8 +3771,8 @@
     "end": "2026-12-02T21:15:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/you-can-see-everything/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -4201,8 +3908,8 @@
     "end": "2026-12-02T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4480,8 +4187,8 @@
     "end": "2026-12-02T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4680,8 +4387,8 @@
     "end": "2026-12-02T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/hunger-games-sunrise-on-the-reaping-202611/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4851,8 +4558,8 @@
     "end": "2026-12-02T16:15:01-06:00",
     "endKnown": false,
     "day": "2026-12-02",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/wild-horse-nine/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -5749,8 +5456,8 @@
     "end": "2026-12-03T11:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -6293,8 +6000,8 @@
     "end": "2026-12-03T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -6944,8 +6651,8 @@
     "end": "2026-12-03T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -7248,8 +6955,8 @@
     "end": "2026-12-03T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -7664,8 +7371,8 @@
     "end": "2026-12-03T21:45:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://austin.violetcrown.com/movie/behemoth/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -7708,8 +7415,8 @@
     "end": "2026-12-03T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-03",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/hunger-games-sunrise-on-the-reaping-202611/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -8485,8 +8192,8 @@
     "end": "2026-12-04T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-04",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -9426,8 +9133,8 @@
     "end": "2026-12-04T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-04",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -9961,8 +9668,8 @@
     "end": "2026-12-04T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-04",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -10275,8 +9982,8 @@
     "end": "2026-12-04T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-04",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -11433,8 +11140,8 @@
     "end": "2026-12-05T16:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-05",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/polar-express-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -12900,8 +12607,8 @@
     "end": "2026-12-05T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-05",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -13032,8 +12739,8 @@
     "end": "2026-12-05T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-05",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -13149,8 +12856,8 @@
     "end": "2026-12-05T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-05",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -13867,8 +13574,8 @@
     "end": "2026-12-06T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-06",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -14337,8 +14044,8 @@
     "end": "2026-12-06T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-06",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15353,8 +15060,8 @@
     "end": "2026-12-06T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-06",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15588,8 +15295,8 @@
     "end": "2026-12-06T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-06",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -16765,8 +16472,8 @@
     "end": "2026-12-07T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-07",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17359,8 +17066,8 @@
     "end": "2026-12-07T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-07",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17972,8 +17679,8 @@
     "end": "2026-12-07T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-07",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18276,8 +17983,8 @@
     "end": "2026-12-07T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-07",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18593,8 +18300,8 @@
     "end": "2026-12-07T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-07",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -19345,8 +19052,8 @@
     "end": "2026-12-08T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-08",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -20081,8 +19788,8 @@
     "end": "2026-12-08T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-08",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -20704,8 +20411,8 @@
     "end": "2026-12-08T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-08",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -20993,8 +20700,8 @@
     "end": "2026-12-08T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-08",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -21320,8 +21027,8 @@
     "end": "2026-12-08T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-08",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -22273,8 +21980,8 @@
     "end": "2026-12-09T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -22911,8 +22618,8 @@
     "end": "2026-12-09T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -23460,8 +23167,8 @@
     "end": "2026-12-09T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -23749,8 +23456,8 @@
     "end": "2026-12-09T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24442,8 +24149,8 @@
     "end": "2026-12-09T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/george-michael-faith-tour-20261209/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24803,8 +24510,8 @@
     "end": "2026-12-10T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24847,8 +24554,8 @@
     "end": "2026-12-10T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24886,8 +24593,8 @@
     "end": "2026-12-10T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24930,8 +24637,8 @@
     "end": "2026-12-10T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25164,8 +24871,8 @@
     "end": "2026-12-11T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25208,8 +24915,8 @@
     "end": "2026-12-11T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25286,8 +24993,8 @@
     "end": "2026-12-11T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25369,8 +25076,8 @@
     "end": "2026-12-11T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25525,8 +25232,8 @@
     "end": "2026-12-11T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25642,8 +25349,8 @@
     "end": "2026-12-12T16:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/polar-express-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25842,8 +25549,8 @@
     "end": "2026-12-12T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25920,8 +25627,8 @@
     "end": "2026-12-12T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25959,8 +25666,8 @@
     "end": "2026-12-12T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26198,8 +25905,8 @@
     "end": "2026-12-12T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26276,8 +25983,8 @@
     "end": "2026-12-13T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26359,8 +26066,8 @@
     "end": "2026-12-13T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26598,8 +26305,8 @@
     "end": "2026-12-13T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26676,8 +26383,8 @@
     "end": "2026-12-13T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27027,8 +26734,8 @@
     "end": "2026-12-13T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27066,8 +26773,8 @@
     "end": "2026-12-14T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27149,8 +26856,8 @@
     "end": "2026-12-14T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27227,8 +26934,8 @@
     "end": "2026-12-14T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27266,8 +26973,8 @@
     "end": "2026-12-14T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27344,8 +27051,8 @@
     "end": "2026-12-14T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-02T06:08:35.411507+00:00",
-    "checked": "2026-12-01T18:08:35.411507+00:00",
+    "expires": "2026-12-02T09:07:23.806359+00:00",
+    "checked": "2026-12-01T21:07:23.806359+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
