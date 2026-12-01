@@ -14,7 +14,7 @@ import { evaluatePosition, metersToStop } from '../../webtour/engine.js';
 import { createStore } from '../../webtour/store.js?v=20261122v';
 import { createDistanceSession, advanceDistance, resetDistanceSession, clearLastReading, formatMiles } from '../../webtour/distance.js';
 import { PERMISSION_DENIED, createWatch, createWakeLock, geolocationAvailable, getFix } from '../../webtour/geo.js';
-import { createCard } from './card.js';
+import { createCard } from './card.js?v=20261201b';
 import { createStory } from './story.js';
 import { createBanner, createDrawer, createPicker, tapOrHold } from '../../webtour/controls.js';
 
@@ -38,6 +38,12 @@ function boot() {
   // ------------------------------------------------------------- data
   const stops = [...stopsJson.features].sort((a, b) => a.properties.order - b.properties.order);
   const stopById = (id) => stops.find((s) => s.properties.id === id);
+  const mollieSmith = stopById('stop-01-mollie-smith');
+  if (mollieSmith) Object.assign(mollieSmith.properties, {
+    page_url: '/apps/1885/1molliesmith/',
+    video_path: '1885/1molliesmith.mp4',
+    video_poster: 'media/mollie-smith-poster.jpg',
+  });
   const stories = (storiesJson && storiesJson.stops) || {};
   // A "day" file that never synced is written as {} by the app; no version
   // means no day mode, and the ☀ button stays hidden.

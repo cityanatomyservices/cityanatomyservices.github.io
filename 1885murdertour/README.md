@@ -17,7 +17,9 @@ https://austin1885.city/annihilatortour/ and is what the home page previews.
   opens its card and records the visit. "I'm here" is **verified**: it only
   counts inside the geofence (plus GPS accuracy, capped at 50 m), because
   the tour exists to get people out to the sites.
-- The stop card (name, date, address, the austin1885.city page pill, the
+- The Mollie Smith card plays the stop video from Supabase and links to
+  `/apps/1885/1molliesmith/`. Other stops have the original card (name,
+  date, address, the austin1885.city page pill, the
   full story, visited / I'm here), the stop picker in case order, the
   full-story page (historian sections, labelled lore, the site today,
   survivors, next stop), the walked-distance pill, the credits drawer.

@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – Mollie Smith stop video
+
+Stop 1 on the 1885 tour plays its 77-second film inline. The link below the player opens the original stop description at `/apps/1885/1molliesmith/`. The 720p MP4 is stored in the private Supabase bucket `tour-videos` at `1885/1molliesmith.mp4`. Migration 0029 applies the tour’s membership check to playback requests.
+
 ## 2026-12-01 – 1885 tour map view
 
 The 1885 Murder Tour has a 3D/2D button directly below the walking/biking button. It shares the tilt action with Map layers and updates its label when the camera pitch changes.

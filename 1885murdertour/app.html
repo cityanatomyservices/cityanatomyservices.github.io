@@ -98,6 +98,12 @@
   .kicker { color: var(--amber); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
   .close { border: 0; background: none; color: var(--dim); font-size: 18px; line-height: 22px; padding: 0 4px; }
   .card-body { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  .video-card { position: relative; display: grid; gap: 8px; }
+  .video-card video { width: 100%; aspect-ratio: 16 / 9; max-height: 46vh; border-radius: 6px; background: #000; }
+  .video-close { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; border-radius: 50%;
+                 color: #fff; background: rgba(0,0,0,.8); }
+  .video-description { justify-self: start; padding: .5rem 0; color: var(--amber); text-underline-offset: .2em; }
+  .video-retry { background: var(--ink); border: 1px solid var(--border); padding: .6rem; border-radius: 6px; }
   .name { font-family: var(--serif); font-size: 20px; }
   .date { color: var(--dim); font-size: 15px; }
   .address { font-size: 14px; opacity: .85; }
@@ -214,6 +220,6 @@
   <script src="/shared/member.js?v=20261122v"></script>
   <script src="/shared/preferences.js?v=20261104a"></script>
   <script src="/shared/favorite-button.js?v=20261122v"></script>
-  <script type="module" src="js/main.js?v=20261201a"></script>
+  <script type="module" src="js/main.js?v=20261201b"></script>
 </body>
 </html>

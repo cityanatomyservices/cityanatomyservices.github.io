@@ -1,9 +1,7 @@
 // The stop card at the bottom of the map: the same card the app shows when
 // a stop is tapped or its geofence fires. Plain DOM, no framework.
 //
-// Every word in it is either the owner's stop data (vendor/stops.js) or a
-// label from copy.js. The page link goes to the stop's own page on
-// austin1885.city, which the owner edits freely - those URLs never change.
+// Stops with a hosted film open an inline player and their description link.
 
 import { COPY } from './copy.js';
 import { esc, formatDate } from '../../webtour/text.js';
@@ -13,6 +11,34 @@ import { stopDisplayName } from './names.js';
 // handlers: { onClose(), onReadStory(stop), onImHere(stop) }
 export function createCard(el, handlers) {
   let current = null; // the stop shown, or null
+
+  function renderVideo(p) {
+    el.innerHTML = `
+      <div class="video-card">
+        <video controls playsinline preload="metadata" poster="${esc(p.video_poster)}" aria-label="${esc(p.victim)} stop video"></video>
+        <button class="close video-close" type="button" aria-label="${esc(COPY.closeCard)}">✕</button>
+        <button class="video-retry" type="button" hidden>Video unavailable. Retry playback</button>
+        <a class="video-description" href="${esc(p.page_url)}" target="_top">Read about ${esc(p.victim)}</a>
+      </div>`;
+    const video = el.querySelector('video');
+    const retry = el.querySelector('.video-retry');
+    el.querySelector('.close').addEventListener('click', handlers.onClose);
+    video.addEventListener('error', () => { retry.hidden = false; });
+    async function loadVideo() {
+      retry.hidden = true;
+      try {
+        await window.AustinSession.ready();
+        const { data, error } = await window.AustinSession.client().storage
+          .from('tour-videos').createSignedUrl(p.video_path, 15 * 60);
+        if (error || !data?.signedUrl) throw new Error('Video unavailable');
+        if (el.contains(video)) video.src = data.signedUrl;
+      } catch {
+        retry.hidden = false;
+      }
+    }
+    retry.addEventListener('click', loadVideo);
+    loadVideo();
+  }
 
   function render(stop, { visited, checkingIn }) {
     const p = stop.properties;
@@ -42,11 +68,16 @@ export function createCard(el, handlers) {
     get stopId() { return current ? current.properties.id : null; },
     // Show a stop (or re-draw the one already open with fresh state).
     show(stop, state) {
+      // Progress updates for an open stop must not interrupt its film.
+      if (stop.properties.video_path && current?.properties.id === stop.properties.id) return;
+      el.querySelector('video')?.pause();
       current = stop;
-      render(stop, state);
+      if (stop.properties.video_path) renderVideo(stop.properties);
+      else render(stop, state);
       el.hidden = false;
     },
     hide() {
+      el.querySelector('video')?.pause();
       current = null;
       el.hidden = true;
       el.innerHTML = '';
