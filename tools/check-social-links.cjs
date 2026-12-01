@@ -5,11 +5,12 @@ const {executablePath} = require('./browser.cjs');
 
 const origin = new URL(process.argv[2] || 'http://127.0.0.1:18977').origin;
 const names = ['YouTube', 'TikTok', 'X', 'Substack', 'Patreon'];
+const tiktokProfile = 'https://www.tiktok.com/@austin.chat';
 const frameScripts = new Set(['/shell.js', '/ticker/ticker.js', '/ticker/model.js',
   '/chat/explore/config.js', '/chat/explore/model.js']);
 async function frameOnly(route) {
   const request = route.request(), url = new URL(request.url());
-  if (url.href === 'https://x.com/anatomycity' && request.isNavigationRequest()) {
+  if (url.href === tiktokProfile && request.isNavigationRequest()) {
     return route.fulfill({contentType: 'text/html', body: 'Social link test destination'});
   }
   if (url.origin !== origin) return route.abort();
@@ -59,6 +60,8 @@ async function check(browser, width, touch) {
     assert.equal(await button.getAttribute('aria-expanded'), 'true');
     assert.deepEqual(await links.allTextContents().then(values => values.map(v => v.trim())), names);
     const destinations = await links.evaluateAll(rows => rows.map(a => a.href));
+    const tiktok = menu.getByRole('link', {name: 'TikTok', exact: true});
+    assert.equal(await tiktok.getAttribute('href'), tiktokProfile);
     assert.ok(await links.evaluateAll(rows => rows.every(a => a.protocol === 'https:' && a.target === '_blank' && a.relList.contains('noopener'))));
     assert.deepEqual(await map.boundingBox(), before, 'opening the dropdown must not resize the map');
     if (touch) {
@@ -72,8 +75,8 @@ async function check(browser, width, touch) {
       await page.locator('.brand-center').hover(); await menu.waitFor({state:'hidden'});
       await button.hover();
       const opened = page.waitForEvent('popup');
-      await menu.getByRole('link', {name: 'X', exact: true}).click();
-      const popup = await opened; await popup.waitForURL('https://x.com/anatomycity');
+      await tiktok.click();
+      const popup = await opened; await popup.waitForURL(tiktokProfile);
       await popup.close(); await menu.waitFor({state: 'hidden'});
       await button.focus(); await page.keyboard.press('Enter'); await page.keyboard.press('Tab');
       assert.ok(await links.first().evaluate(a => a === document.activeElement));

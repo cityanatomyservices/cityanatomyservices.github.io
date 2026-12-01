@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – TikTok profile
+
+The shared Links menu, reading-page footer, map Media menu, and credit drawers for the 1885 and Moontower tours link to `https://www.tiktok.com/@austin.chat`.
+
 ## 2026-12-01 – 1885 tour map layout
 
 The 1885 map opens closer around all eight stops. Its bottom bar groups stops visited, distance tracking, the walk/bike route toggle, the 2D/3D view toggle, and tour information. Each toggle switches modes with one tap. The stop picker opens upward. The ticker appears on the stop description pages only within this tour.

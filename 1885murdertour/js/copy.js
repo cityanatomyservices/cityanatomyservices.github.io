@@ -81,7 +81,7 @@ export const CREDITS = [
   { label: 'MapLibre', detail: 'map engine', url: 'https://maplibre.org' },
   { label: 'Original historical research', detail: 'stop locations & narratives', url: 'https://atxmapdata.github.io' },
   { label: 'City Anatomy', detail: 'austin.chat', url: 'https://austin.chat' },
-  { label: 'TikTok', detail: '@anatomy.city', url: 'https://www.tiktok.com/@anatomy.city' },
+  { label: 'TikTok', detail: '@austin.chat', url: 'https://www.tiktok.com/@austin.chat' },
   { label: 'X', detail: '@anatomycity', url: 'https://x.com/anatomycity' },
   { label: 'Substack', detail: '@austindotchat', url: 'https://austindotchat.substack.com/' },
   { label: 'Patreon', detail: '/cityanatomy', url: 'https://www.patreon.com/cityanatomy' },
