@@ -132,9 +132,9 @@
     if (event.target.closest('a')) { socialButton.focus(); closeLinks(); }
   });
 
-  // The 1885 map uses its bottom edge for the tour controls.
+  // The two walking tours use their bottom edge for the tour controls.
   const pagePath = location.pathname.replace(/\/(?:index\.html)?$/, '');
-  if (pagePath !== '/apps/1885') {
+  if (!['/apps/1885', '/apps/moontower'].includes(pagePath)) {
     const tickerStyle = document.createElement('link');
     tickerStyle.rel = 'stylesheet';
     tickerStyle.href = '/ticker/ticker.css?v=20261028f';

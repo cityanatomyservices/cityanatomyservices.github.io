@@ -21,15 +21,17 @@ is what the home page previews.
   geofence really fired (three readings inside the radius), kept separately
   from the lit list. The approach pulse breathes on the nearest unlit tower
   within 400 m.
-- The tower card, the picker grouped by leg, the tower's story page, the
-  camera that follows you after ◎ until you drag, the walked-distance pill,
-  the credits drawer, hold-the-chip-to-reset.
-- Progress survives reloads (localStorage keys
-  `cityanatomy:moontowertour:tour-v1` and `...:visits-v1`).
+- The bottom bar shows physical visits, distance tracking, walking/biking
+  routes, 2D/3D view, and credits. The picker groups towers by leg and
+  shows how many are lit. Holding the visit counter can reset lighting.
+- Each popup plays its tower's animated WebP from the private Supabase
+  bucket `tour-videos`, under `moontower/map-clips/v1/<tower-id>.webp`.
+  The animations use the showcase's map, light pools, and tower models.
+  Each story at `/apps/moontower/<tower-id>/` uses the original tower data.
 
 ## Files
 
-- `index.html` — markup and all styling; palette = the app's `palette.ts`.
+- `app.html` — tour markup and styles; palette = the app's `palette.ts`.
 - `js/main.js` — wiring: map, GPS, engine, strike, chrome.
 - `js/strike.js` — the pools of light, the strike keyframes, the pulse frames.
 - `js/card.js`, `js/story.js`, `js/status.js` — the card, the story page,
@@ -40,8 +42,7 @@ is what the home page previews.
 
 ## Deliberate differences from the phone app
 
-- The story page is a URL hash (`#tower-01-22nd-nueces`), so it can be
-  linked to and the browser's back button closes it.
+- Earlier hash links such as `#tower-01-22nd-nueces` still open the in-map story.
 - A picker flight parks the tower in the upper part of the screen so the
   card that opens never covers it (the phone app centres it).
 - No 3D tower models: those belong to the `/moontower/` showcase

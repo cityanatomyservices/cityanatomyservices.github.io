@@ -15,6 +15,7 @@
 <script src="vendor/style-day.js"></script>
 <script src="vendor/stops.js"></script>
 <script src="vendor/routes.js"></script>
+<link href="/webtour/tour-bar.css?v=20261201f" rel="stylesheet">
 <style>
   /* The app's arclight palette (src/modules/moontowertour/palette.ts):
      ink, raised ink, hairline border, moonlight text, dim moonlight, arc. */
@@ -30,6 +31,9 @@
     --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     --control: 44px;   /* side of the round map buttons */
     --safe-top: env(safe-area-inset-top, 0px);
+    --tour-bar-height: calc(48px + var(--safe-bottom));
+    --tour-accent: var(--accent);
+    --tour-text: var(--text);
     --safe-bottom: env(safe-area-inset-bottom, 0px);
   }
   * { box-sizing: border-box; }
@@ -38,32 +42,13 @@
   button { font: inherit; color: inherit; cursor: pointer; }
   #map { position: absolute; inset: 0; }
   /* Chrome fades up once the map has drawn, so nothing floats over a black box. */
-  .chrome { opacity: 0; transition: opacity .6s ease; }
-  body.ready .chrome { opacity: 1; }
+  body { display: flow-root; }
 
   /* ---- shared surfaces -------------------------------------------------- */
   .raised { background: var(--raised); border: 1px solid var(--border);
             box-shadow: 0 2px 6px rgba(0,0,0,.5); }
-  .round { width: var(--control); height: var(--control); border-radius: 999px;
-           display: grid; place-items: center; font-size: 20px; font-weight: 700;
-           text-decoration: none; padding: 0; }
-  a.round { color: var(--text); }
-  .round.active { color: var(--accent); }
-  .round.busy { color: var(--accent); animation: pulse 1s infinite alternate; }
   @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
-  .round:active, .pill:active, .picker-row:active { opacity: .7; }
-  .hint { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
-
-  /* ---- top-left: progress chip + tower picker --------------------------- */
-  #chip { position: absolute; left: 52px; max-width: calc(100% - 120px); top: calc(var(--safe-top) + 12px); z-index: 3;
-          display: flex; align-items: baseline; gap: 8px; border-radius: 999px;
-          padding: 10px 16px; font-size: 14px; user-select: none; -webkit-user-select: none;
-          touch-action: manipulation; }
-  #chip-count { color: var(--accent); font-weight: 700; }
-  #chip-chevron { font-size: 16px; font-weight: 700; }
-  #picker { position: absolute; left: 52px; right: 72px; top: calc(var(--safe-top) + 64px);
-            z-index: 3; max-width: 420px; max-height: 55vh; overflow: auto;
-            border-radius: 14px; padding: 6px 0; }
+  #chip { user-select: none; touch-action: manipulation; }
   .picker-leg { padding: 8px 14px 4px; color: var(--dim); font-size: 10px; font-weight: 700;
                 letter-spacing: .12em; text-transform: uppercase; }
   .picker-row { display: flex; align-items: center; gap: 10px; width: 100%;
@@ -74,19 +59,6 @@
   .picker-name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .picker-corner { font-size: 11px; color: var(--dim); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  /* ---- top-right: the control stack ------------------------------------- */
-  #stack { position: absolute; right: 12px; top: calc(var(--safe-top) + 12px); z-index: 3;
-           display: flex; flex-direction: column; gap: 12px; }
-
-  /* ---- bottom-left: distance pill + credits ----------------------------- */
-  #distance { position: absolute; left: 10px; bottom: calc(var(--safe-bottom) + 64px); z-index: 3;
-              display: flex; align-items: baseline; gap: 8px; border-radius: 999px;
-              padding: 10px 16px; font-size: 14px; color: var(--dim); user-select: none;
-              -webkit-user-select: none; touch-action: manipulation; }
-  #distance .pill-value { font-weight: 700; }
-  #distance.active .pill-glyph, #distance.active .pill-value { color: var(--accent); }
-  #btn-info { position: absolute; left: 10px; bottom: calc(var(--safe-bottom) + 12px); z-index: 3; }
-
   /* ---- banner ------------------------------------------------------------ */
   #banner { position: absolute; left: 52px; right: 68px; top: calc(var(--safe-top) + 64px); z-index: 4;
             display: flex; align-items: flex-start; gap: 10px; border-radius: 8px;
@@ -95,15 +67,27 @@
   .banner-close { border: 0; background: none; color: var(--dim); font-size: 15px; padding: 0 4px; }
 
   /* ---- the tower card ---------------------------------------------------- */
-  #card { position: absolute; left: 12px; right: 12px; bottom: calc(var(--safe-bottom) + 12px); z-index: 5;
-          max-width: 520px; max-height: 60vh; overflow: auto; border-radius: 10px; padding: 16px; }
-  .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
-  .kicker { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-  .close { border: 0; background: none; color: var(--dim); font-size: 18px; line-height: 22px; padding: 0 4px; }
-  .card-body { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
-  .name { font-family: var(--serif); font-size: 20px; }
-  .corner { font-size: 14px; }
-  .meta { font-size: 13px; color: var(--dim); }
+  #card-bounds { position: absolute; z-index: 5; pointer-events: none;
+    inset: calc(max(var(--site-header-height, 0px), var(--safe-top)) + 12px) 12px calc(var(--tour-bar-height) + 8px); }
+  #card { position: absolute; width: min(340px, 82vw, 100%); max-height: 100%; overflow: auto;
+    pointer-events: auto; border-radius: 6px; padding: 14px 16px; font-family: var(--serif);
+    box-shadow: 0 8px 30px rgba(0,0,0,.6); }
+  #card .clip { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+    border: 1px solid var(--border); border-radius: 4px; background: var(--ink); }
+  #card .clip-row { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; }
+  #card .clip-caption { color: var(--dim); font-size: 13px; font-style: italic; }
+  #card .replay { background: none; border: 1px solid var(--border); border-radius: 4px;
+    padding: 4px 9px; color: var(--accent); font-size: 14px; }
+  #card .replay:hover { border-color: var(--accent); }
+  #card h2 { margin: 0 1.2em 2px 0; color: var(--accent); font-size: 20px; line-height: 1.2; font-weight: normal; }
+  #card .stop-number { color: var(--dim); font-variant-numeric: tabular-nums; }
+  #card p { margin: 0 0 8px; }
+  #card .card-date { color: var(--dim); font-size: 14px; }
+  #card .card-address { font-size: 15px; }
+  #card .card-blurb { font-size: 14px; line-height: 1.45; }
+  #card .card-story { color: var(--accent); font-size: 15px; text-underline-offset: .18em; }
+  #card .card-close { position: absolute; top: 4px; right: 6px; width: 32px; height: 32px;
+    border: 1px solid var(--border); border-radius: 50%; color: var(--text); background: var(--ink); }
   .honest { font-family: var(--serif); font-style: italic; font-size: 14px; line-height: 20px; color: var(--dim); }
   .read-story { border: 0; background: none; padding: 4px 0; color: var(--accent); font-size: 14px; font-weight: 600; letter-spacing: .02em; }
   .lit-tag { border: 1px solid var(--accent); border-radius: 999px; padding: 4px 12px; margin-top: 8px;
@@ -111,6 +95,7 @@
   .lit-tag.centered { align-self: center; padding: 6px 16px; }
   .light { align-self: stretch; margin-top: 8px; padding: 12px 16px; border: 1.5px solid var(--accent); border-radius: 8px;
            background: none; color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: .02em; text-align: center; }
+  #card .light { display: block; width: 100%; padding: 7px 10px; }
   .light.striking { opacity: .7; animation: pulse .3s infinite alternate; }
 
   /* ---- the tower's story page ------------------------------------------- */
@@ -166,33 +151,29 @@
 <body>
   <div id="map"></div>
 
-  <!-- Progress chip: "3 of 17 towers lit". Tap for the tower list, hold to reset. -->
-  <button id="chip" class="chrome raised" type="button" aria-expanded="false">
-    <span><span id="chip-count">0</span> of <span id="chip-total">0</span> <span id="chip-label"></span></span>
-    <span id="chip-hint" class="hint"></span>
-    <span id="chip-chevron" aria-hidden="true">▾</span>
-  </button>
-  <div id="picker" class="chrome raised" hidden></div>
-
-  <div id="stack" class="chrome">
-    <button id="btn-travel" class="round raised" type="button">🚶</button>
-  </div>
   <button id="btn-mode" type="button" hidden></button>
 
-  <!-- Walked distance: tap to start/pause, hold to reset. -->
-  <button id="distance" class="chrome raised pill" type="button">
-    <span class="pill-glyph">⇢</span>
-    <span class="pill-value" hidden></span>
-    <span class="pill-hint hint"></span>
-  </button>
-  <button id="btn-info" class="chrome round raised" type="button">ⓘ</button>
+  <div id="tour-bar" role="group" aria-label="Tour controls">
+    <button id="chip" type="button" aria-expanded="false" aria-controls="picker">
+      <span><span id="chip-count">0</span> of <span id="chip-total">17</span> <span id="chip-label">stops visited</span></span>
+      <span id="chip-chevron" aria-hidden="true">▴</span>
+    </button>
+    <div id="picker" class="raised" hidden></div>
+    <button id="distance" type="button">
+      <span class="pill-value" hidden></span>
+      <span class="pill-hint">Track distance</span>
+    </button>
+    <button id="btn-travel" type="button" aria-label="Switch to biking paths">🚶</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to tilted 3D view">3D</button>
+    <button id="btn-info" type="button" aria-label="About the tour">ⓘ</button>
+  </div>
 
   <div id="banner" class="raised" hidden>
     <span class="banner-text"></span>
     <button class="banner-close" type="button">✕</button>
   </div>
 
-  <div id="card" class="raised" hidden></div>
+  <div id="card-bounds"><section id="card" class="raised" aria-label="Tower stop" hidden></section></div>
   <div id="story" hidden></div>
 
   <button id="drawer-backdrop" type="button" hidden></button>
@@ -212,6 +193,6 @@
   <script src="/shared/member.js?v=20261122v"></script>
   <script src="/shared/preferences.js?v=20261104a"></script>
   <script src="/shared/favorite-button.js?v=20261122v"></script>
-  <script type="module" src="js/main.js?v=20261201e"></script>
+  <script type="module" src="js/main.js?v=20261201f"></script>
 </body>
 </html>

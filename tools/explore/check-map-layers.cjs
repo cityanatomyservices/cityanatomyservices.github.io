@@ -110,36 +110,31 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
     await page.locator('[data-map-ui-ready=true]').waitFor();
     const left = page.locator('.maplibregl-ctrl-top-left');
     assert.equal(await left.getByRole('button').count(), 6);
-    const is1885 = tour === '1885murdertour';
-    if (is1885) {
-      const bar = page.getByRole('group', {name: 'Tour controls'});
-      const barBox = await bar.boundingBox();
-      assert.ok(Math.abs(barBox.y + barBox.height - page.viewportSize().height) < 2);
-      const buttons = bar.locator(':scope > button');
-      assert.deepEqual(await buttons.evaluateAll(items => items.map(item => item.id)),
-        ['chip', 'distance', 'btn-travel', 'btn-tilt', 'btn-info']);
-      let previousRight = 0;
-      for (const button of await buttons.all()) {
-        const box = await button.boundingBox();
-        assert.ok(box.width >= 44 && box.height >= 44);
-        assert.ok(box.y >= barBox.y && box.y + box.height <= barBox.y + barBox.height);
-        assert.ok(box.x >= previousRight && box.x + box.width <= page.viewportSize().width);
-        previousRight = box.x + box.width;
-      }
-      const stops = bar.locator('#chip');
-      await stops.click();
-      assert.equal(await bar.locator('.picker-row').count(), 8);
-      const pickerBox = await bar.locator('#picker').boundingBox();
-      assert.ok(pickerBox.y + pickerBox.height <= barBox.y);
-      await stops.press('Escape');
-      assert.equal(await stops.getAttribute('aria-expanded'), 'false');
-      await bar.getByRole('button', {name:/Switch to tilted 3D view/}).click();
-      await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() > 50);
-      await bar.getByRole('button', {name:/Switch to flat 2D view/}).click();
-      await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() === 0);
-    } else {
-      assert.deepEqual(await page.locator('#stack button').evaluateAll(items => items.map(item => item.id)), ['btn-travel']);
+    const bar = page.getByRole('group', {name: 'Tour controls'});
+    const barBox = await bar.boundingBox();
+    assert.ok(Math.abs(barBox.y + barBox.height - page.viewportSize().height) < 2);
+    const buttons = bar.locator(':scope > button');
+    assert.deepEqual(await buttons.evaluateAll(items => items.map(item => item.id)),
+      ['chip', 'distance', 'btn-travel', 'btn-tilt', 'btn-info']);
+    let previousRight = 0;
+    for (const button of await buttons.all()) {
+      const box = await button.boundingBox();
+      assert.ok(box.width >= 44 && box.height >= 44);
+      assert.ok(box.y >= barBox.y && box.y + box.height <= barBox.y + barBox.height);
+      assert.ok(box.x >= previousRight && box.x + box.width <= page.viewportSize().width);
+      previousRight = box.x + box.width;
     }
+    const stops = bar.locator('#chip');
+    await stops.click();
+    assert.equal(await bar.locator('.picker-row').count(), tour === '1885murdertour' ? 8 : 17);
+    const pickerBox = await bar.locator('#picker').boundingBox();
+    assert.ok(pickerBox.y + pickerBox.height <= barBox.y);
+    await stops.press('Escape');
+    assert.equal(await stops.getAttribute('aria-expanded'), 'false');
+    await bar.getByRole('button', {name:/Switch to tilted 3D view/}).click();
+    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() > 50);
+    await bar.getByRole('button', {name:/Switch to flat 2D view/}).click();
+    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() === 0);
     await left.getByRole('button', {name:'Map layers'}).click();
     await page.locator('#layerZipCodes').check();
     await page.waitForFunction(() => !!austinMap.getLayer('boundary-zip-line'));

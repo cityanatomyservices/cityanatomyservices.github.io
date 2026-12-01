@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – Moontower tour map and stories
+
+The Moontower map fits all 17 stops on opening and shares the 1885 tour’s bottom controls and anchored popup layout. Each tower card plays its own animated map from the private `tour-videos/moontower/map-clips/v1/` folder and links to the tower’s story at `/apps/moontower/<tower-id>/`. The bar counts physical visits. The picker also shows towers lit, and the card still lets visitors light a tower.
+
 ## 2026-12-01 – TikTok profile
 
 The shared Links menu, reading-page footer, map Media menu, and credit drawers for the 1885 and Moontower tours link to `https://www.tiktok.com/@austin.chat`.

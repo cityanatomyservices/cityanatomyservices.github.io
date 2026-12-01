@@ -14,7 +14,7 @@ const head=(title,url)=>`<!doctype html>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
 <script src="/shared/visit.js?v=20261109g"></script><script src="/shared/session.js?v=20261122v"></script>
 <script src="/shared/member.js?v=20261122v"></script><script src="/shared/preferences.js?v=20261104a"></script><script src="/shared/favorite-button.js?v=20261122v"></script>`;
-const foot=`<script src="/shell.js?v=20261201e"></script></body></html>\n`;
+const foot=`<script src="/shell.js?v=20261201f"></script></body></html>\n`;
 const csv=value=>'"'+String(value??'').replace(/"/g,'""')+'"';
 async function generate(){
   const registry=JSON.parse(fs.readFileSync(path.join(root,'special-events/registry.json'),'utf8'));

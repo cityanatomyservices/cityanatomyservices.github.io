@@ -9,14 +9,14 @@
 // and the visitor's own location dot, all drawn only in the style's reserved
 // arc colours.
 
-import { COPY, CREDITS } from './copy.js?v=20261201e';
+import { COPY, CREDITS } from './copy.js?v=20261201f';
 import { esc } from '../../webtour/text.js';
 import { evaluatePosition, nearestPendingStop, ringCoordinates } from '../../webtour/engine.js';
 import { createStore } from '../../webtour/store.js?v=20261122v';
 import { createDistanceSession, advanceDistance, resetDistanceSession, clearLastReading, formatMiles } from '../../webtour/distance.js';
 import { PERMISSION_DENIED, createWatch, createWakeLock, geolocationAvailable, getFix } from '../../webtour/geo.js';
 import { createBanner, createDrawer, createPicker, tapOrHold } from '../../webtour/controls.js';
-import { createCard } from './card.js';
+import { createCard } from './card.js?v=20261201f';
 import { createStory } from './story.js';
 import { buildIllumination, RING_RADII_M, scheduleStrike, buzz, NEARBY_PULSE_FRAMES, NEARBY_PULSE_STEP_MS } from './strike.js';
 
@@ -61,14 +61,6 @@ function boot() {
   const lats = towers.map((t) => t.geometry.coordinates[1]);
   const towerBounds = [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
 
-  // Opening view: over the downtown cluster (the biggest bunch of towers),
-  // tilted like the picker flights. Zoom-to-extents gives the overview.
-  const downtown = towers.filter((t) => t.properties.leg === 'downtown');
-  const DOWNTOWN_CENTER = downtown.length
-    ? [downtown.reduce((s, t) => s + t.geometry.coordinates[0], 0) / downtown.length,
-       downtown.reduce((s, t) => s + t.geometry.coordinates[1], 0) / downtown.length]
-    : [-97.7431, 30.2705];
-  const OPENING_ZOOM = 14.2;
   const FLY_ZOOM = 16.3;
   const FLY_PITCH = 57;      // beyond this the horizon washes out
   const FLY_MS = 2200;
@@ -107,11 +99,6 @@ function boot() {
   window.addEventListener('austin:tour-save-error',event=>banner.show(event.detail));
   const drawer = createDrawer($('drawer'), $('drawer-backdrop'), CREDITS);
   const picker = createPicker($('picker'), towers, { rows: pickerRows, onPick: pickTower });
-  const card = createCard($('card'), {
-    onClose: () => setActive(null),
-    onReadStory: (t) => openStory(t.properties.id),
-    onLight: (t) => lightTower(t.properties.id),
-  });
   const story = createStory($('story'), {
     onBack: closeStory,
     onBackToMap: closeStory,
@@ -123,11 +110,12 @@ function boot() {
   const map = new maplibregl.Map({
     container: 'map',
     style: cloneStyle(STYLE.night),
-    center: DOWNTOWN_CENTER,
-    zoom: OPENING_ZOOM,
-    pitch: FLY_PITCH,
+    bounds: towerBounds,
+    fitBoundsOptions: { padding: { top: 70, right: 24, bottom: 64, left: 24 } },
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
+
+  const card = createCard($('card'), map, lightTower);
 
   // The style's "towers" contract: every tower with `lit` merged in.
   function towersWithLit() {
@@ -360,8 +348,8 @@ function boot() {
       lastReading = reading;
       setData('user', userDot());
       if (following) map.easeTo({ center: [reading.longitude, reading.latitude], duration: 500 });
-      const isPending = (id) => store.isDone(id) || nearbyIds.has(id);
-      const result = evaluatePosition(reading, towers, isPending, counters);
+      const alreadyHandled = (id) => nearbyIds.has(id) || (visits.isDone(id) && store.isDone(id));
+      const result = evaluatePosition(reading, towers, alreadyHandled, counters);
       counters = result.counters;
       if (result.fired[0]) arrive(result.fired[0]);
       const near = nearestPendingStop(reading, towers, store.isDone, APPROACH_RADIUS_M);
@@ -457,6 +445,7 @@ function boot() {
     const value = pill.querySelector('.pill-value');
     const hint = pill.querySelector('.pill-hint');
     pill.classList.toggle('active', tracking);
+    pill.setAttribute('aria-pressed', String(tracking));
     if (tracking || distance.totalMeters > 0) {
       value.textContent = formatMiles(distance.totalMeters);
       value.hidden = false;
@@ -490,20 +479,20 @@ function boot() {
   // -------------------------------------------------- progress + picker
   const chip = $('chip');
   chip.title = COPY.progressHint;
-  $('chip-hint').textContent = COPY.progressResetHint;
   function renderChip() {
-    $('chip-count').textContent = String(store.doneIds.length);
+    $('chip-count').textContent = String(visits.doneIds.length);
     $('chip-total').textContent = String(towers.length);
     $('chip-label').textContent = COPY.progressLabel;
-    chip.setAttribute('aria-label', store.doneIds.length + ' of ' + towers.length + ' ' + COPY.progressLabel);
+    chip.setAttribute('aria-label', visits.doneIds.length + ' of ' + towers.length + ' ' + COPY.progressLabel);
   }
   function chipChevron() {
-    $('chip-chevron').textContent = picker.open ? '▴' : '▾';
+    $('chip-chevron').textContent = picker.open ? '▾' : '▴';
     chip.setAttribute('aria-expanded', String(picker.open));
   }
   // Rows grouped by leg: the ✦ marks a tower whose geofence really fired.
   function pickerRows() {
-    return legGroups.map((g) => `
+    const litSummary = '<div class="picker-leg">' + store.doneIds.length + ' of ' + towers.length + ' towers lit</div>';
+    return litSummary + legGroups.map((g) => `
       <div class="picker-leg">${esc(g.leg)}</div>
       ${g.towers.map((t) => {
         const p = t.properties;
@@ -521,7 +510,11 @@ function boot() {
   tapOrHold(chip, {
     onTap() {
       if (picker.open) picker.hide();
-      else picker.show();
+      else {
+        if (pickTimer) { clearTimeout(pickTimer); pickTimer = null; }
+        card.hide();
+        picker.show();
+      }
       chipChevron();
     },
     // Hold: confirm, then back to a fresh start. The strike is cancelled
@@ -535,17 +528,23 @@ function boot() {
       store.reset();
     },
   });
+  $('tour-bar').addEventListener('keydown', event => {
+    if (event.key === 'Escape' && picker.open) {
+      picker.hide();
+      chipChevron();
+      chip.focus();
+    }
+  });
   renderChip();
 
   store.onChange(() => {
     redrawTowers();
     redrawPulse();
-    renderChip();
     refreshCard();
     refreshStory();
     if (picker.open) picker.show();
   });
-  visits.onChange(() => { if (picker.open) picker.show(); });
+  visits.onChange(() => { renderChip(); if (picker.open) picker.show(); });
 
   // ------------------------------------------------------------ buttons
   const modeBtn = $('btn-mode');
@@ -574,6 +573,21 @@ function boot() {
   });
   renderTravel();
 
+  const tiltBtn = $('btn-tilt');
+  function renderTilt() {
+    const is3D = map.getPitch() > 1;
+    tiltBtn.textContent = is3D ? '2D' : '3D';
+    tiltBtn.title = is3D ? COPY.to2d : COPY.to3d;
+    tiltBtn.setAttribute('aria-label', tiltBtn.title);
+  }
+  function setTilt(on) {
+    tilted = on;
+    map.easeTo({ pitch: on ? FLY_PITCH : 0, duration: 600 });
+  }
+  tiltBtn.addEventListener('click', () => setTilt(map.getPitch() <= 1));
+  map.on('pitchend', renderTilt);
+  renderTilt();
+
   // Every tower in frame, flat and north-up: the way back after wandering.
   function showExtent() {
     picker.hide();
@@ -587,10 +601,7 @@ function boot() {
 
   window.AustinMapUI.mount(map, {
     tour: true, locate, extent: showExtent, appearance: dayAvailable ? modeBtn : null,
-    setTilt(on) {
-      tilted = on;
-      map.easeTo({ pitch: on ? FLY_PITCH : 0, duration: 600 });
-    }
+    setTilt
   });
   $('btn-info').setAttribute('aria-label', COPY.aboutOpen);
   $('btn-info').addEventListener('click', drawer.open);
@@ -600,10 +611,7 @@ function boot() {
   $('banner').querySelector('.banner-close').setAttribute('aria-label', COPY.dismiss);
 
   // -------------------------------------------------------------- story
-  // The story page is addressed by the URL hash (#tower-01-22nd-nueces), so
-  // a tower's story can be linked to and the phone's back button closes it.
-  // Opening from the map pushes ONE history entry.
-  let pushedStory = false;
+  // Older shared links can still open the in-map story by its tower ID.
 
   function renderStory(id) {
     const tower = towerById(id);
@@ -615,26 +623,15 @@ function boot() {
     if (story.open && story.stopId) renderStory(story.stopId);
   }
 
-  function openStory(id) {
-    const url = location.pathname + location.search + '#' + id;
-    if (story.open) history.replaceState(null, '', url);
-    else { history.pushState(null, '', url); pushedStory = true; }
-    renderStory(id);
-  }
-
   function closeStory() {
-    if (pushedStory) {
-      history.back(); // the hashchange handler below does the hiding
-    } else {
-      history.replaceState(null, '', location.pathname + location.search);
-      story.hide();
-    }
+    history.replaceState(null, '', location.pathname + location.search);
+    story.hide();
   }
 
   function applyHash() {
     const id = decodeURIComponent(location.hash.replace(/^#/, ''));
     if (id) renderStory(id);
-    else { story.hide(); pushedStory = false; }
+    else story.hide();
   }
   window.addEventListener('hashchange', applyHash);
   applyHash(); // a link straight to a story opens on it

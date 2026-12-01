@@ -31,13 +31,11 @@ The cloud adapter saves stop IDs, not GPS trails. See [account docs](../auth/REA
    `vendor/` by `tools/sync-webapps.js`). The style ships its tour sources
    empty; the page fills them after every `style.load`. **All map styling
    lives in the style file, never in the page.**
-2. Draws a progress chip and stop picker. The right-hand route button switches
-   between walking and biking paths. On the 1885 tour, a 3D/2D button sits
-   directly below it. The left side has the shared zoom,
-   compass, GPS, Map layers and Parking controls. Map layers also holds the
-   tour’s day/night switch. Both tours retain the distance pill, credits drawer, banner,
-   the bottom card, and the full-story page (addressed by the URL hash so
-   the phone's back button closes it).
+2. Both maps fit the tour's stops on opening. The bottom bar contains the
+   visit count, upward-opening picker, distance tracking, walking/biking
+   routes, 2D/3D view, and credits. Zoom, compass, GPS, Map layers and
+   Parking are on the left. Stop cards follow their marker, replay a clip
+   when available, and link to a description on Austin.chat.
 3. Runs the GPS watch only after the visitor taps ◎ (that is when the
    browser asks permission). Foreground only: the watch pauses while the
    tab is hidden. Needs https (or localhost).

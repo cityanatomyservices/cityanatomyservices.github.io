@@ -14,7 +14,7 @@ import { evaluatePosition } from '../../webtour/engine.js';
 import { createStore } from '../../webtour/store.js?v=20261122v';
 import { createDistanceSession, advanceDistance, resetDistanceSession, clearLastReading, formatMiles } from '../../webtour/distance.js';
 import { PERMISSION_DENIED, createWatch, createWakeLock, geolocationAvailable, getFix } from '../../webtour/geo.js';
-import { createCard } from './card.js?v=20261201c';
+import { createCard } from './card.js?v=20261201f';
 import { createStory } from './story.js';
 import { createBanner, createDrawer, createPicker, tapOrHold } from '../../webtour/controls.js';
 

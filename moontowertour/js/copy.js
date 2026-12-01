@@ -10,15 +10,14 @@ export const COPY = {
   // Page title = the app's splash title (the owner's).
   title: 'Moontower',
 
-  // Progress chip: "3 of 17 towers lit". Hold to reset.
-  progressLabel: 'towers lit',
-  progressHint: 'Opens the tower list. Long press to reset all tour progress.',
-  progressResetHint: 'hold to reset',
-  resetProgressTitle: 'Reset tour progress?',
-  resetProgressBody: 'Every tower goes back to unlit and saved progress is erased. This cannot be undone.',
+  // The chip counts physical visits. Hold to reset the separate lighting progress.
+  progressLabel: 'stops visited',
+  progressHint: 'Opens the tower list. Long press to reset tower lighting.',
+  resetProgressTitle: 'Reset tower lighting?',
+  resetProgressBody: 'Every tower goes back to unlit. This cannot be undone.',
 
   // Walked-distance pill.
-  distanceIdle: 'track distance',
+  distanceIdle: 'Track distance',
   distanceResetHint: 'hold to reset',
   distanceStart: 'Start distance tracking',
   distanceHint: 'Tap to start or pause tracking. Long press to reset the walked distance.',
