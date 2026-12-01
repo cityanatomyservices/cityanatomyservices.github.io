@@ -186,15 +186,12 @@
 
     // Opening neighborhood view and street zoom used when choosing a place.
     const V = CFG.views;
-    // the whole neighborhood fitted on screen, `neighborhood.zoom` only a
-    // cap — the SAME fit the room flight (onRoom, below) makes, so the
-    // opening move and the later flight to your room land on one view
-    // instead of zooming in and then back out (owner 2026-10-23)
     const neighborhoodView = (duration) => {
       const target = (window.ChatRoom && window.ChatRoom.room) || byId(CFG.openView.room);
+      const openingZoomOffset = event ? 0 : 1;
       setTilt(true);
-      if (target) flyTo(boundsOf([target]), 60, V.neighborhood.zoom, duration);
-      else map.easeTo({ zoom: V.neighborhood.zoom, pitch: V.neighborhood.pitch, bearing: 0, duration });
+      if (target) flyTo(boundsOf([target]), 60, V.neighborhood.zoom, duration, openingZoomOffset);
+      else map.easeTo({ zoom: V.neighborhood.zoom + openingZoomOffset, pitch: V.neighborhood.pitch, bearing: 0, duration });
     };
     let satelliteOn = false;
     $('ctrlSatellite').addEventListener('click', () => {
@@ -225,9 +222,9 @@
     // a flight to a box that keeps the current tilt: the box fitted on
     // screen, then `fitCloser` levels nearer (owner 2026-10-23: one level
     // closer than the plain fit), never past `maxZoom`
-    const flyTo = (b, padding, maxZoom, duration = 900) => {
+    const flyTo = (b, padding, maxZoom, duration = 900, zoomOffset = 0) => {
       const cam = map.cameraForBounds(b, { padding, maxZoom, bearing: 0 });
-      if (cam) map.easeTo({ ...cam, zoom: Math.min(cam.zoom + CFG.fitCloser, maxZoom), pitch: tilted ? CFG.pitch : 0, duration });
+      if (cam) map.easeTo({ ...cam, zoom: Math.min(cam.zoom + CFG.fitCloser, maxZoom) + zoomOffset, pitch: tilted ? CFG.pitch : 0, duration });
     };
 
     map.on('load', () => {

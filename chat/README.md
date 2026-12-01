@@ -25,7 +25,7 @@ Planner selections or edits. See [parking sources and refresh](../tools/parking/
 
 The main map’s right column has **Around me now**, **Day Plan** and **Paid Features**. Paid Features opens a card with links and descriptions for **Geofences**, **What Can I Build Here?**, **The 1885 Murder Tour**, **Moontower Tour** and **Merch**. GPS, Map layers and Parking are small square MapLibre controls under the zoom/compass on
 the left. Day Plan → Create New Day → Places contains the former Explore
-categories, filters and listings, including Free classifieds, Special Events and Pro Tier Apps.
+categories, filters and listings, including Free classifieds and Special Events.
 The parcel link in Paid Features opens the parcel map and
 [City Hall](city-hall/README.md). The Pro Tier Apps catalog retains its categories and favorites.
 Classifieds retains the sign-in requirement, ad editing and category
@@ -87,7 +87,7 @@ Media panel. Other maps still create their existing Media menu.
 Zoom and compass use the same MapLibre control as the planner, positioned
 top left. Day Plan expands the full [planner editor](../planner/README.md) on
 this same map, including dated days, scheduling, routing and exports;
-Places → Pro Tier Apps opens the catalog categories. Collapsing the editor keeps
+Collapsing the editor keeps
 its current map view; Places and Add stops restore discovery. `/dayplan/` redirects
 to the main map with `?planner=1`, preserving existing bookmarks.
 The shared header opens the Google/email-code account dialog; the hamburger is removed. Opening one map panel closes the others.

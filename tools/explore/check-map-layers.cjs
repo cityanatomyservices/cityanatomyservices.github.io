@@ -53,9 +53,10 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   assert.equal(await f.locator('#ctrlTilt').getAttribute('aria-pressed'),'true');assert.equal(await f.evaluate(()=>chatMap.getLayoutProperty('satellite','visibility')),'none');
   assert.ok(await f.evaluate(()=>chatMap.getPitch()>50));
   await f.evaluate(()=>{window.boundaryErrors=[];chatMap.on('error',e=>{if(/boundary-|zipcodes|council_districts/.test(e.error?.message||''))boundaryErrors.push(e.error.message);});});
-  await f.evaluate(()=>PlanPanel.browse());await f.locator('#ctrlProApps').click();
-  await f.waitForFunction(()=>document.querySelectorAll('#pro-apps-panel [data-pro-app]').length===9);
-  assert.equal(await f.locator('#pro-apps-panel [data-pro-app][href]').count(),0,'Guests cannot open paid apps');
+  await f.evaluate(()=>PlanPanel.browse());
+  await f.locator('#plan-panel #ctrlClassifieds').waitFor();
+  assert.equal(await f.locator('#plan-panel #ctrlProApps').count(),0);
+  assert.ok(await f.locator('#plan-panel #ctrlSpecialEvents').isVisible());
   await f.locator('#plan-panel-close').click();
   for(const [control,panel] of [['ctrlDayPlan','plan-panel'],['ctrlAroundMe','around-dialog']]){
    await layersOpen(f);await f.locator('#'+control).click();assert.equal(await f.locator('#map-layers-panel').isHidden(),true);assert.equal(await f.locator('#'+panel).isVisible(),true);

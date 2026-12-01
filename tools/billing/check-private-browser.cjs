@@ -19,14 +19,12 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
    assert.equal(await page.locator('.pro-app-gate').isHidden(),true);
    console.log('Protected app opened: '+url);
   }
-  await page.goto('https://austin.chat/',{waitUntil:'domcontentloaded'});
-  const frame=await(await page.locator('#app-window').elementHandle()).contentFrame();
-  await frame.locator('#ctrlExplore').click();await frame.locator('#ctrlProApps').click();await frame.waitForFunction(()=>document.querySelectorAll('[data-pro-app][href]').length===9);
-  await frame.locator('#pro-apps-panel details').first().evaluate(e=>e.open=true);
+  await page.goto('https://austin.chat/apps/',{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===9);
   await page.screenshot({path:path.join(os.tmpdir(),'austin-pro-apps-live.png')});
   assert.deepEqual(await page.evaluate(()=>caches.keys()),[]);
   await page.evaluate(()=>AustinSession.client().auth.signOut());
-  await frame.waitForFunction(()=>document.querySelectorAll('[data-pro-app][href]').length===0);
+  await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===0);
   await page.goto('https://austin.chat/apps/1885/',{waitUntil:'domcontentloaded'});
   await page.locator('.pro-app-gate p').filter({hasText:'Sign in'}).waitFor();
   assert.equal(await page.locator('#app-window').isHidden(),true);

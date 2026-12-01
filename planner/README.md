@@ -19,7 +19,7 @@ The editor's day picker shows current and future dates, including empty days.
 Creation asks for a date once in an inline form, then guides Places, Times,
 Travel and Review. There is no date popup or per-stop date field. The Places step
 reuses the same Explore panel from the opening card: category cards, filters,
-listings, Neighborhood Businesses, City Hall, Classifieds, Special Events and Pro Tier Apps.
+listings, Neighborhood Businesses, City Hall, Classifieds and Special Events.
 Filters, active categories and results are preserved when moving between these
 views. Its existing checkboxes add stops; a sticky Set stop times action continues the
 wizard. Selected stops remain available in a collapsed list above the categories.
