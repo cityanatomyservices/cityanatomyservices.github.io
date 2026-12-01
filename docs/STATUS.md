@@ -2,7 +2,7 @@
 
 ## 2026-12-01 – 1885 tour map layout
 
-The 1885 map opens closer around all eight stops. Its bottom bar groups stops visited, distance tracking, and tour information. The stop picker opens upward. The tour map omits the site ticker; the stop description pages retain it.
+The 1885 map opens closer around all eight stops. Its bottom bar groups stops visited, distance tracking, the walk/bike route toggle, the 2D/3D view toggle, and tour information. Each toggle switches modes with one tap. The stop picker opens upward. The ticker appears on the stop description pages only within this tour.
 
 ## 2026-12-01 – All 1885 stop stories and map clips
 

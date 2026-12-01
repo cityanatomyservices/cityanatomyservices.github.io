@@ -28,7 +28,6 @@
     --amber: #e8a13c;
     --serif: Georgia, 'Times New Roman', serif;
     --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    --control: 44px;   /* side of the round map buttons */
     --safe-top: env(safe-area-inset-top, 0px);
     --safe-bottom: env(safe-area-inset-bottom, 0px);
     --tour-bar-height: calc(48px + var(--safe-bottom));
@@ -41,27 +40,16 @@
   body { display: flow-root; }
   button { font: inherit; color: inherit; cursor: pointer; }
   #map { position: absolute; inset: 0; }
-  /* Chrome fades up once the map has drawn, so nothing floats over a black box. */
-  .chrome { opacity: 0; transition: opacity .6s ease; }
-  body.ready .chrome { opacity: 1; }
-
   /* ---- shared surfaces -------------------------------------------------- */
   .raised { background: var(--raised); border: 1px solid var(--border);
             box-shadow: 0 2px 6px rgba(0,0,0,.5); }
-  .round { width: var(--control); height: var(--control); border-radius: 999px;
-           display: grid; place-items: center; font-size: 20px; font-weight: 700;
-           text-decoration: none; padding: 0; }
-  a.round { color: var(--parchment); }
-  .round.active { color: var(--amber); }
-  .round.busy { color: var(--amber); animation: pulse 1s infinite alternate; }
-  @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
-  .round:active, .pill:active, .picker-row:active { opacity: .7; }
-  /* ---- bottom bar: stops, walking distance and credits ------------------- */
+  #tour-bar button:active { opacity: .7; }
+  /* ---- bottom bar: tour progress, route and map controls ----------------- */
   #tour-bar { position: absolute; inset: auto 0 0; z-index: 6; height: var(--tour-bar-height);
     display: flex; justify-content: center; align-items: center;
     padding: 0 max(4px, env(safe-area-inset-right)) var(--safe-bottom) max(4px, env(safe-area-inset-left));
     background: var(--raised); border-top: 1px solid var(--border); }
-  #tour-bar > button { min-height: 44px; padding: 0 clamp(5px, 2vw, 18px);
+  #tour-bar > button { min-width: 44px; min-height: 44px; padding: 0 clamp(5px, 2vw, 18px);
     border: 0; background: none; color: var(--parchment); font-size: 14px; line-height: 1.15; }
   #tour-bar > button ~ button { border-left: 1px solid var(--border); }
   #tour-bar > button:focus-visible { outline: 2px solid var(--amber); outline-offset: -3px; }
@@ -76,7 +64,13 @@
   #distance .pill-value { font-weight: 700; }
   #distance.active .pill-value { color: var(--amber); }
   #distance.active .pill-hint { color: var(--dim); font-size: 12px; }
-  #tour-bar #btn-info { min-width: 44px; font-size: 20px; }
+  #tour-bar #btn-travel, #tour-bar #btn-info { font-size: 20px; }
+  #tour-bar #btn-tilt { font-weight: 700; }
+  @media (max-width: 420px) {
+    #chip { flex: none; white-space: nowrap; }
+    #chip-label { display: block; }
+    #tour-bar > button { padding-inline: 5px; }
+  }
   .picker-row { display: flex; align-items: center; gap: 10px; width: 100%;
                 padding: 9px 14px; border: 0; background: none; text-align: left; }
   .picker-glyph { width: 18px; text-align: center; color: var(--dim); font-size: 14px; }
@@ -84,10 +78,6 @@
   .picker-text { display: flex; flex-direction: column; min-width: 0; }
   .picker-name { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .picker-corner { font-size: 11px; color: var(--dim); margin-top: 1px; }
-
-  /* ---- top-right: the control stack ------------------------------------- */
-  #stack { position: absolute; right: 12px; top: calc(var(--safe-top) + 12px); z-index: 3;
-           display: flex; flex-direction: column; gap: 12px; }
 
   /* ---- banner ------------------------------------------------------------ */
   #banner { position: absolute; left: 52px; right: 68px; top: calc(var(--safe-top) + 64px); z-index: 4;
@@ -185,10 +175,6 @@
 <body>
   <div id="map"></div>
 
-  <div id="stack" class="chrome">
-    <button id="btn-travel" class="round raised" type="button">🚶</button>
-    <button id="btn-tilt" class="round raised" type="button">3D</button>
-  </div>
   <button id="btn-mode" type="button" hidden></button>
 
   <div id="tour-bar" role="group" aria-label="Tour controls">
@@ -201,6 +187,8 @@
       <span class="pill-value" hidden></span>
       <span class="pill-hint">Track distance</span>
     </button>
+    <button id="btn-travel" type="button" aria-label="Switch to biking paths">🚶</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to tilted 3D view">3D</button>
     <button id="btn-info" type="button" aria-label="About the tour">ⓘ</button>
   </div>
 
