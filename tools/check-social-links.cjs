@@ -104,6 +104,12 @@ async function check(browser, width, touch) {
         assert.ok(Math.abs(box.y + box.height - ticker.y) <= 1, path + ' map reaches ticker');
       }
     }
+    await page.goto(origin + '/apps/1885/');
+    assert.equal(await page.locator('#austin-ticker,script[src^="/ticker/"]').count(), 0);
+    const tourMap = await page.locator('.map-hero').boundingBox();
+    assert.ok(Math.abs(tourMap.y + tourMap.height - 844) <= 1, '1885 map reaches bottom');
+    await page.goto(origin + '/apps/1885/1molliesmith/');
+    await page.locator('.ticker-bar').waitFor();
     await page.goto(origin + '/contact/');
     assert.deepEqual(await page.locator('.home-footer a').evaluateAll(rows => rows.map(a=>a.href)), destinations);
     assert.equal((await page.locator('.page-main').boundingBox()).y, 0);

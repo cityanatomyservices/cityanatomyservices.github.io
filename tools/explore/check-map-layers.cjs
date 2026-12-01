@@ -113,6 +113,17 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
     const is1885 = tour === '1885murdertour';
     assert.deepEqual(await page.locator('#stack button').evaluateAll(buttons => buttons.map(b => b.id)), is1885 ? ['btn-travel', 'btn-tilt'] : ['btn-travel']);
     if (is1885) {
+      const bar = page.getByRole('group', {name: 'Tour controls'});
+      const barBox = await bar.boundingBox();
+      assert.ok(Math.abs(barBox.y + barBox.height - page.viewportSize().height) < 2);
+      assert.ok(await bar.locator('#distance').isVisible());
+      const stops = bar.locator('#chip');
+      await stops.click();
+      assert.equal(await bar.locator('.picker-row').count(), 8);
+      const pickerBox = await bar.locator('#picker').boundingBox();
+      assert.ok(pickerBox.y + pickerBox.height <= barBox.y);
+      await stops.press('Escape');
+      assert.equal(await stops.getAttribute('aria-expanded'), 'false');
       const travel = await page.locator('#btn-travel').boundingBox();
       const tilt = await page.locator('#btn-tilt').boundingBox();
       assert.ok(tilt.x === travel.x && tilt.y >= travel.y + travel.height);

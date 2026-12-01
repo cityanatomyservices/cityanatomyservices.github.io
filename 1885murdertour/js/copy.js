@@ -11,11 +11,11 @@ export const COPY = {
   title: 'The 1885 Murder Tour',
 
   // Progress chip: "3 of 8 sites visited".
-  progressLabel: 'sites visited',
+  progressLabel: 'stops visited',
   progressHint: 'Opens the stop list.',
 
   // Walked-distance pill.
-  distanceIdle: 'track distance',
+  distanceIdle: 'Track distance',
   distanceResetHint: 'hold to reset',
   distanceStart: 'Start distance tracking',
   distanceHint: 'Tap to start or pause tracking. Long press to reset the walked distance.',

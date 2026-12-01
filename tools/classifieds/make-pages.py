@@ -32,7 +32,7 @@ for slug, title in [('', 'Free classifieds'), *CATEGORIES]:
     <div id="classifieds-host"></div>
     <noscript>Enable JavaScript, then create an account or sign in to use free classifieds.</noscript>
   </main>
-  <script src="/shell.js?v=20261129g"></script>
+  <script src="/shell.js?v=20261201d"></script>
   <script src="/classifieds/model.js?v=20261104a"></script>
   <script src="/classifieds/client.js?v=20261122v"></script>
   <script src="/classifieds/ui.js?v=20261104a"></script>

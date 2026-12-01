@@ -132,22 +132,25 @@
     if (event.target.closest('a')) { socialButton.focus(); closeLinks(); }
   });
 
-  // The ticker sits at the bottom of the map's flex layout.
-  const tickerStyle = document.createElement('link');
-  tickerStyle.rel = 'stylesheet';
-  tickerStyle.href = '/ticker/ticker.css?v=20261028f';
-  document.head.append(tickerStyle);
-  const ticker = document.createElement('aside');
-  ticker.id = 'austin-ticker';
-  ticker.className = 'austin-ticker';
-  ticker.setAttribute('aria-label', 'Austin news, weather and events');
-  document.body.append(ticker);
+  // The 1885 map uses its bottom edge for the tour controls.
+  const pagePath = location.pathname.replace(/\/(?:index\.html)?$/, '');
+  if (pagePath !== '/apps/1885') {
+    const tickerStyle = document.createElement('link');
+    tickerStyle.rel = 'stylesheet';
+    tickerStyle.href = '/ticker/ticker.css?v=20261028f';
+    document.head.append(tickerStyle);
+    const ticker = document.createElement('aside');
+    ticker.id = 'austin-ticker';
+    ticker.className = 'austin-ticker';
+    ticker.setAttribute('aria-label', 'Austin news, weather and events');
+    document.body.append(ticker);
+    const tickerScript = document.createElement('script');
+    tickerScript.src = '/ticker/ticker.js?v=20261129c';
+    document.body.append(tickerScript);
+  }
   if (!document.querySelector('.map-hero, #stop-map, #geofence-map')) {
     document.body.insertAdjacentHTML('beforeend', `<footer class="page-footer home-footer"><div class="social-icons">${socialLinks(false)}</div></footer>`);
   }
-  const tickerScript = document.createElement('script');
-  tickerScript.src = '/ticker/ticker.js?v=20261129c';
-  document.body.append(tickerScript);
 
   // ── the day / night button ───────────────────────────────────────────────
   // It says WHERE A CLICK TAKES YOU, not where you are (owner, 2026-09-10).

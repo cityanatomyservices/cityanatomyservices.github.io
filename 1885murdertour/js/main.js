@@ -7,7 +7,7 @@
 // style). ALL map styling stays in the style file, never here. The one thing
 // the page adds to the map is the visitor's own location dot.
 
-import { COPY, CREDITS } from './copy.js?v=20261031d';
+import { COPY, CREDITS } from './copy.js?v=20261201d';
 import { stopDisplayName } from './names.js';
 import { esc } from '../../webtour/text.js';
 import { evaluatePosition } from '../../webtour/engine.js';
@@ -86,7 +86,7 @@ function boot() {
     container: 'map',
     style: cloneStyle(STYLE.night),
     bounds: stopBounds,
-    fitBoundsOptions: { padding: EXTENT_PADDING },
+    fitBoundsOptions: { padding: { top: 70, right: 24, bottom: 64, left: 24 } },
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
   const card = createCard($('card'), map);
@@ -292,6 +292,7 @@ function boot() {
     const value = pill.querySelector('.pill-value');
     const hint = pill.querySelector('.pill-hint');
     pill.classList.toggle('active', tracking);
+    pill.setAttribute('aria-pressed', String(tracking));
     if (tracking || distance.totalMeters > 0) {
       value.textContent = formatMiles(distance.totalMeters);
       value.hidden = false;
@@ -351,13 +352,20 @@ function boot() {
     chip.setAttribute('aria-label', store.doneIds.length + ' of ' + stops.length + ' ' + COPY.progressLabel);
   }
   function chipChevron() {
-    $('chip-chevron').textContent = picker.open ? '▴' : '▾';
+    $('chip-chevron').textContent = picker.open ? '▾' : '▴';
     chip.setAttribute('aria-expanded', String(picker.open));
   }
   chip.addEventListener('click', () => {
     if (picker.open) picker.hide();
-    else picker.show();
+    else { card.hide(); picker.show(); }
     chipChevron();
+  });
+  $('tour-bar').addEventListener('keydown', event => {
+    if (event.key === 'Escape' && picker.open) {
+      picker.hide();
+      chipChevron();
+      chip.focus();
+    }
   });
   renderChip();
 

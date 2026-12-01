@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-01 – 1885 tour map layout
+
+The 1885 map opens closer around all eight stops. Its bottom bar groups stops visited, distance tracking, and tour information. The stop picker opens upward. The tour map omits the site ticker; the stop description pages retain it.
+
 ## 2026-12-01 – All 1885 stop stories and map clips
 
 All eight stops link to their own local description under `/apps/1885/`. The first seven popups play the matching map-to-city animation from the reference tour, with a replay button. Oakwood Cemetery has a text memorial card. The original animated WebPs are stored in the private `tour-videos` bucket under `1885/map-clips/v8/`, numbered by tour order.

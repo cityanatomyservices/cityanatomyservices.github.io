@@ -31,10 +31,14 @@
     --control: 44px;   /* side of the round map buttons */
     --safe-top: env(safe-area-inset-top, 0px);
     --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --tour-bar-height: calc(48px + var(--safe-bottom));
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: var(--ink); color: var(--parchment);
                font-family: var(--sans); overflow: hidden; }
+  /* The shared frame allows visible overflow. Contain child margins so
+     the map and its bottom bar still fit the iframe exactly. */
+  body { display: flow-root; }
   button { font: inherit; color: inherit; cursor: pointer; }
   #map { position: absolute; inset: 0; }
   /* Chrome fades up once the map has drawn, so nothing floats over a black box. */
@@ -52,17 +56,27 @@
   .round.busy { color: var(--amber); animation: pulse 1s infinite alternate; }
   @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
   .round:active, .pill:active, .picker-row:active { opacity: .7; }
-  .hint { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
-
-  /* ---- top-left: progress chip + stop picker ---------------------------- */
-  #chip { position: absolute; left: 52px; max-width: calc(100% - 120px); top: calc(var(--safe-top) + 12px); z-index: 3;
-          display: flex; align-items: baseline; gap: 8px; border-radius: 999px;
-          padding: 10px 16px; font-size: 14px; }
+  /* ---- bottom bar: stops, walking distance and credits ------------------- */
+  #tour-bar { position: absolute; inset: auto 0 0; z-index: 6; height: var(--tour-bar-height);
+    display: flex; justify-content: center; align-items: center;
+    padding: 0 max(4px, env(safe-area-inset-right)) var(--safe-bottom) max(4px, env(safe-area-inset-left));
+    background: var(--raised); border-top: 1px solid var(--border); }
+  #tour-bar > button { min-height: 44px; padding: 0 clamp(5px, 2vw, 18px);
+    border: 0; background: none; color: var(--parchment); font-size: 14px; line-height: 1.15; }
+  #tour-bar > button ~ button { border-left: 1px solid var(--border); }
+  #tour-bar > button:focus-visible { outline: 2px solid var(--amber); outline-offset: -3px; }
+  #chip { display: flex; align-items: center; gap: 6px; }
   #chip-count { color: var(--amber); font-weight: 700; }
   #chip-chevron { font-size: 16px; font-weight: 700; }
-  #picker { position: absolute; left: 52px; right: 72px; top: calc(var(--safe-top) + 64px);
-            z-index: 3; max-width: 420px; max-height: 55vh; overflow: auto;
-            border-radius: 14px; padding: 6px 0; }
+  #tour-bar #picker { position: absolute; bottom: calc(100% + 6px); left: 50%; right: auto; transform: translateX(-50%);
+    width: min(360px, calc(100% - 24px)); max-height: min(55vh, calc(100vh - var(--site-header-height, 0px) - var(--tour-bar-height) - 24px));
+    overflow: auto; overscroll-behavior: contain; border-radius: 12px; padding: 6px 0; }
+  #distance { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+    user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+  #distance .pill-value { font-weight: 700; }
+  #distance.active .pill-value { color: var(--amber); }
+  #distance.active .pill-hint { color: var(--dim); font-size: 12px; }
+  #tour-bar #btn-info { min-width: 44px; font-size: 20px; }
   .picker-row { display: flex; align-items: center; gap: 10px; width: 100%;
                 padding: 9px 14px; border: 0; background: none; text-align: left; }
   .picker-glyph { width: 18px; text-align: center; color: var(--dim); font-size: 14px; }
@@ -75,15 +89,6 @@
   #stack { position: absolute; right: 12px; top: calc(var(--safe-top) + 12px); z-index: 3;
            display: flex; flex-direction: column; gap: 12px; }
 
-  /* ---- bottom-left: distance pill + credits ----------------------------- */
-  #distance { position: absolute; left: 10px; bottom: calc(var(--safe-bottom) + 64px); z-index: 3;
-              display: flex; align-items: baseline; gap: 8px; border-radius: 999px;
-              padding: 10px 16px; font-size: 14px; color: var(--dim); user-select: none;
-              -webkit-user-select: none; touch-action: manipulation; }
-  #distance .pill-value { font-weight: 700; }
-  #distance.active .pill-glyph, #distance.active .pill-value { color: var(--amber); }
-  #btn-info { position: absolute; left: 10px; bottom: calc(var(--safe-bottom) + 12px); z-index: 3; }
-
   /* ---- banner ------------------------------------------------------------ */
   #banner { position: absolute; left: 52px; right: 68px; top: calc(var(--safe-top) + 64px); z-index: 4;
             display: flex; align-items: flex-start; gap: 10px; border-radius: 8px;
@@ -93,7 +98,7 @@
 
   /* ---- the stop card ----------------------------------------------------- */
   #card-bounds { position: absolute; z-index: 5; pointer-events: none;
-    inset: calc(max(var(--site-header-height, 0px), var(--safe-top)) + 12px) 12px calc(var(--safe-bottom) + 12px); }
+    inset: calc(max(var(--site-header-height, 0px), var(--safe-top)) + 12px) 12px calc(var(--tour-bar-height) + 8px); }
   #card { position: absolute; width: min(340px, 82vw, 100%); max-height: 100%; overflow: auto;
     pointer-events: auto; border-radius: 6px; padding: 14px 16px; font-family: var(--serif);
     box-shadow: 0 8px 30px rgba(0,0,0,.6); }
@@ -180,26 +185,24 @@
 <body>
   <div id="map"></div>
 
-  <!-- Progress chip: "3 of 8 sites visited", opens the stop picker. -->
-  <button id="chip" class="chrome raised" type="button" aria-expanded="false">
-    <span><span id="chip-count">0</span> of <span id="chip-total">0</span> <span id="chip-label"></span></span>
-    <span id="chip-chevron" aria-hidden="true">▾</span>
-  </button>
-  <div id="picker" class="chrome raised" hidden></div>
-
   <div id="stack" class="chrome">
     <button id="btn-travel" class="round raised" type="button">🚶</button>
     <button id="btn-tilt" class="round raised" type="button">3D</button>
   </div>
   <button id="btn-mode" type="button" hidden></button>
 
-  <!-- Walked distance: tap to start/pause, hold to reset. -->
-  <button id="distance" class="chrome raised pill" type="button">
-    <span class="pill-glyph">⇢</span>
-    <span class="pill-value" hidden></span>
-    <span class="pill-hint hint"></span>
-  </button>
-  <button id="btn-info" class="chrome round raised" type="button">ⓘ</button>
+  <div id="tour-bar" role="group" aria-label="Tour controls">
+    <button id="chip" type="button" aria-expanded="false" aria-controls="picker">
+      <span><span id="chip-count">0</span> of <span id="chip-total">8</span> <span id="chip-label">stops visited</span></span>
+      <span id="chip-chevron" aria-hidden="true">▴</span>
+    </button>
+    <div id="picker" class="raised" hidden></div>
+    <button id="distance" type="button">
+      <span class="pill-value" hidden></span>
+      <span class="pill-hint">Track distance</span>
+    </button>
+    <button id="btn-info" type="button" aria-label="About the tour">ⓘ</button>
+  </div>
 
   <div id="banner" class="raised" hidden>
     <span class="banner-text"></span>
@@ -226,6 +229,6 @@
   <script src="/shared/member.js?v=20261122v"></script>
   <script src="/shared/preferences.js?v=20261104a"></script>
   <script src="/shared/favorite-button.js?v=20261122v"></script>
-  <script type="module" src="js/main.js?v=20261201c"></script>
+  <script type="module" src="js/main.js?v=20261201d"></script>
 </body>
 </html>
