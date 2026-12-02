@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-02 – Austin Tejano Trails
+
+The public tour at `/apps/tejano-trail/` includes 40 distinct locations from the City’s Tejano Trails web map (ArcGIS item `c53d4bd5b8dc4bd1ae48a0031e26f367`). It uses the English records in the historic locations layer, plus the mapped arts and facilities, parks and recreation centers. Coordinates and the two walking outlines and Music Legends outline are from the City. The numbers are Austin.chat references. Each stop has an on-site story and a replayable map preview rendered from OpenFreeMap/OpenMapTiles street data, credited to OpenStreetMap. Visits are stored on the device when distance tracking is enabled. The catalog lists the tour under Walking and Biking Apps.
+
 ## 2026-12-01 – Homepage map and Day Planner
 
 The homepage opens one zoom level closer to downtown on each screen size. The Day Planner’s place picker includes Classifieds and Special Events. The Pro apps are available in the Apps directory.

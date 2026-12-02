@@ -132,9 +132,9 @@
     if (event.target.closest('a')) { socialButton.focus(); closeLinks(); }
   });
 
-  // The two walking tours use their bottom edge for the tour controls.
+  // Full-screen tours use their bottom edge for the tour controls.
   const pagePath = location.pathname.replace(/\/(?:index\.html)?$/, '');
-  if (!['/apps/1885', '/apps/moontower'].includes(pagePath)) {
+  if (!['/apps/1885', '/apps/moontower', '/apps/tejano-trail'].includes(pagePath)) {
     const tickerStyle = document.createElement('link');
     tickerStyle.rel = 'stylesheet';
     tickerStyle.href = '/ticker/ticker.css?v=20261028f';

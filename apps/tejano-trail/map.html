@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Austin Tejano Trails</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="trail.css">
+  <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js" defer></script>
+  <script src="/shared/map-ui.js?v=20261202a" defer></script>
+</head>
+<body>
+  <div id="map" aria-label="Austin Tejano Trails map"></div>
+  <div id="key"><h1>Austin Tejano Trails</h1><span id="route-name">Walking loops 1A &amp; 1B</span></div>
+  <div id="card-bounds"><section id="card" aria-label="Trail stop" hidden></section></div>
+  <p id="message" role="status" hidden></p>
+  <div id="tour-bar" role="group" aria-label="Tour controls">
+    <button id="chip" aria-expanded="false" aria-controls="picker"><span><b id="chip-count">0</b> of <span id="chip-total">40</span><span id="chip-label">stops visited</span></span><span aria-hidden="true">▴</span></button>
+    <div id="picker" aria-label="Choose a stop" hidden></div>
+    <button id="distance" aria-pressed="false"><span class="pill-value" hidden></span><span class="pill-hint">Track distance</span></button>
+    <button id="btn-travel" aria-label="Show the Music Legends route">Walk</button>
+    <button id="btn-tilt" aria-label="Switch to 3D view">3D</button>
+    <button id="btn-info" aria-label="About Austin Tejano Trails">ⓘ</button>
+  </div>
+  <dialog id="about">
+    <form method="dialog"><button class="x" aria-label="Close tour information">×</button></form>
+    <h2>Austin Tejano Trails</h2>
+    <p>East Austin neighbors created the Tejano Healthy Walking Trail to share the history of their homes, schools, churches and gathering places. Start at the East Austin Neighborhood Center, or choose any stop.</p>
+    <p><strong>Walk</strong> shows the City’s Phase 1A and 1B loops. Tap it for <strong>Music</strong>, the Trail of Tejano Music Legends, a longer route that can be explored by bike. The lines follow the City’s mapped outlines. All 40 locations stay available in both views, including sites beyond the loops.</p>
+    <p>Tap a numbered pin or use the stop list to explore. A circle with a + groups nearby pins. Turn on <strong>Track distance</strong> to count nearby stops while the tour is open. Visits are saved in this browser. View private homes and school sites from public sidewalks.</p>
+    <a href="stop/" target="_top">Browse all stop stories</a>
+    <h3>Trail sources</h3>
+    <p><a href="https://www.tejanotrails.com/phase1sites/" target="_blank" rel="noopener">Austin Tejano Trails organizers’ guide</a><br>
+    <a href="https://experience.arcgis.com/experience/40ba1597400647f7b16cccc3eb753e94/" target="_blank" rel="noopener">City of Austin Tejano Trails map</a><br>
+    <a href="https://www.austintexas.gov/macc/tejano-trails" target="_blank" rel="noopener">Cultural center trail history and guides</a></p>
+    <small>Locations and route outlines courtesy of Austin Tejano Trails, Austin Parks and Recreation and Oakwood Chapel staff. Pin numbers are Austin.chat map references. Stop preview maps use © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> via OpenFreeMap and OpenMapTiles.</small>
+  </dialog>
+  <script type="module" src="map.js"></script>
+</body>
+</html>
