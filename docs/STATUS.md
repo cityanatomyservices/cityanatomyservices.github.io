@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-02 – Red River After Dark
+
+The public tour at `/apps/red-river-after-dark/` runs south from Symphony Square through Cheer Up Charlies, Stubb’s / One Knite and The 13th Floor to Barbarella. Its five address records come from the Red River Cultural District’s [Cultural Currents atlas](https://storymaps.arcgis.com/stories/bde66c372d29446385508d4efc301eb3). Each pin is placed on the mapped Red River sidewalk near the venue. The 541 m walking route follows OpenStreetMap sidewalks and crossings. The 491 m cycling route follows the street. Geofences initially use a 28 m radius with three consecutive fixes reporting accuracy of 28 m or better. The user will test the locations in person. The information panel shows GPS accuracy and distance to the nearest pin. Check-ins and solved clues are local to the device, and tracked distance stays in the current tab.
+
 ## 2026-12-02 – Austin Tejano Trails
 
 The public tour at `/apps/tejano-trail/` includes 40 distinct locations from the City’s Tejano Trails web map (ArcGIS item `c53d4bd5b8dc4bd1ae48a0031e26f367`). It uses the English records in the historic locations layer, plus the mapped arts and facilities, parks and recreation centers. Coordinates and the two walking outlines and Music Legends outline are from the City. The numbers are Austin.chat references. Each stop has an on-site story and a replayable map preview rendered from OpenFreeMap/OpenMapTiles street data, credited to OpenStreetMap. Visits are stored on the device when distance tracking is enabled. The catalog lists the tour under Walking and Biking Apps.

@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@650;750&family=DM+Sans:wght@400;550;700&display=swap');
+body .page-main {background:#10101d;color:#f9eef6;min-height:75vh}
+.page-main .river-story {font:16px/1.6 'DM Sans',system-ui,sans-serif;max-width:42rem;width:100%;color:#f9eef6;padding-block:clamp(1rem,4vw,3rem)}
+.river-story h1 {font:750 clamp(34px,7vw,52px)/1.04 'Barlow Condensed','Arial Narrow',sans-serif;color:#fff4fb;letter-spacing:.015em;margin:.25rem 0}
+.river-story a {color:#82f6e0;text-decoration:underline;text-underline-offset:.17em}
+.river-story .eyebrow {text-transform:uppercase;color:#ff87bd;font-weight:700;margin:2rem 0 .35rem;font-size:13px;letter-spacing:.045em}
+.river-story .address,.river-story small {color:#c9bfce}.river-story .address {margin:.35rem 0}
+.river-story figure {position:relative;margin:1.25rem 0}.river-story figure img {display:block;width:100%;height:auto;border:1px solid #59445e;border-radius:6px}
+.river-story .pin {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #ff85bd;box-shadow:0 0 12px #ff469c65;background:#35182c;color:#fff5fb;width:30px;height:30px;display:grid;place-items:center;font-weight:700}
+.river-story .credit {position:absolute;bottom:2px;left:3px;background:#171222dd;color:#efdeed;padding:1px 4px;font:10px/1.5 system-ui,sans-serif}
+.river-story ol {padding-left:1.5rem}.river-story li {padding:.55rem}.river-story small {display:block}
