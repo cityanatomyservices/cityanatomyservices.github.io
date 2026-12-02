@@ -2,6 +2,8 @@
 
 ## 2026-12-02 – Red River After Dark
 
+The tour opens in its 52-degree 3D view with extruded buildings. The bottom bar initially offers 2D.
+
 The public tour at `/apps/red-river-after-dark/` runs south from Symphony Square through Cheer Up Charlies, Stubb’s / One Knite and The 13th Floor to Barbarella. Its five address records come from the Red River Cultural District’s [Cultural Currents atlas](https://storymaps.arcgis.com/stories/bde66c372d29446385508d4efc301eb3). Each pin is placed on the mapped Red River sidewalk near the venue. The 541 m walking route follows OpenStreetMap sidewalks and crossings. The 491 m cycling route follows the street. Geofences initially use a 28 m radius with three consecutive fixes reporting accuracy of 28 m or better. The user will test the locations in person. The information panel shows GPS accuracy and distance to the nearest pin. Check-ins and solved clues are local to the device, and tracked distance stays in the current tab.
 
 ## 2026-12-02 – Austin Tejano Trails

@@ -257,14 +257,15 @@ async function mount() {
 
   const bounds = new maplibregl.LngLatBounds();
   for (const path of routes.features) for (const xy of path.geometry.coordinates) bounds.extend(xy);
-  map = new maplibregl.Map({container:'map',style:nightStyle(),bounds,maxPitch:65,attributionControl:{compact:true}});
+  const tourPitch = 52;
+  map = new maplibregl.Map({container:'map',style:nightStyle(),bounds,pitch:tourPitch,maxPitch:65,attributionControl:{compact:true}});
   popup = createStopPopup($('card'),map);
-  function extent(ms = 500) {
+  function extent(ms = 500, pitch = 0) {
     const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--site-header-height')) || 50;
     map.fitBounds(bounds,{padding:{top:header+113,right:60,bottom:122,left:60},maxZoom:17.45,
-      pitch:0,bearing:0,duration:duration(ms),retainPadding:false});
+      pitch,bearing:0,duration:duration(ms),retainPadding:false});
   }
-  extent(0);
+  extent(0,tourPitch);
   function setMode() {
     const bike = mode === 'bike';
     const meters = routes.features.find(f => f.properties.mode === mode).properties.meters;
@@ -275,14 +276,15 @@ async function mount() {
     for (const id of ['route-halo','route-ink']) if (map.getLayer(id)) map.setFilter(id,['==',['get','mode'],mode]);
   }
   $('btn-travel').onclick = () => {mode = mode === 'walk' ? 'bike' : 'walk';setMode();};
-  function tilt(pitched) {map.easeTo({pitch:pitched ? 52 : 0,duration:duration(450)});}
+  function tilt(pitched) {map.easeTo({pitch:pitched ? tourPitch : 0,duration:duration(450)});}
   $('btn-tilt').onclick = () => tilt(map.getPitch() <= 1);
-  map.on('pitchend',() => {
+  function syncTilt() {
     const pitched = map.getPitch() > 1;
     $('btn-tilt').textContent = pitched ? '2D' : '3D';
     $('btn-tilt').setAttribute('aria-label',pitched ? 'Switch to 2D view' : 'Switch to 3D view');
     if (map.getLayer('night-buildings')) map.setLayoutProperty('night-buildings','visibility',pitched ? 'visible' : 'none');
-  });
+  }
+  map.on('pitchend',syncTilt);
   for (const stop of stops) {
     const node = button('',() => openStop(stop),'map-stop' + (stop.number <= 2 ? ' west' : ''));
     node.dataset.stop = stop.id;
@@ -304,7 +306,8 @@ async function mount() {
     window.AustinMapUI?.mount(map,{tour:true,locate,extent:() => {popup.hide();extent();},setTilt:tilt,beforeLayer:'route-halo'});
     const stop = byId.get(new URLSearchParams(location.search).get('stop'));
     if (stop) openStop(stop);
-    else extent(0);
+    else extent(0,map.getPitch());
+    syncTilt();
   });
 }
 mount().catch(() => {notify('The map could not load. Open tour information for the stop stories.');});
