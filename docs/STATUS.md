@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-03 – Walk/Bike Tours in Paid Features
+
+On the home map, Paid Features → Walk/Bike Tours opens a right-side drawer. It lists Moontower, The 1885 Murder Tour, Austin Tejano Trails and Red River After Dark, with their catalog access levels. Back or Escape returns to Paid Features. The catalog page generator maintains the tour links.
+
 ## 2026-12-03 – Feed refresh and workflow checks
 
 Explore imports confirmed Hideout Annex shows and skips tickets marked for the closed Congress Avenue venue. The [theater FAQ](https://hideouttheatre.com/about/faq/) confirms the move. The two curated free activities were rechecked against the [City's visitor information](https://www.austintexas.gov/parks/plan-your-visit-austin-nature-science-center) and the [Blanton's hours and admission](https://blantonmuseum.org/visit/) on December 3.

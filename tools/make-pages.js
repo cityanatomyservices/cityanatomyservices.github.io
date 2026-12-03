@@ -19,6 +19,18 @@ const reports = JSON.parse(fs.readFileSync(path.join(root, 'apps', 'reports', 'r
 
 const apps = (home.chips.find((c) => c.label === 'Apps') || { cards: [] }).cards;
 const tourChatPages = new Map(apps.filter(a => a.tourChat).map(a => [(a.kind || 'apps') + '/' + a.slug, a.slug]));
+// The home map ships the tour links with the card so it can open immediately.
+const mapPage = path.join(root, 'chat', 'index.html');
+const mapHtml = fs.readFileSync(mapPage, 'utf8');
+const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const tourLinks = apps.filter(app => app.category === 'Walking and Biking Apps').map(app => {
+  const href = '/' + encodeURIComponent(app.kind || 'apps') + '/' + encodeURIComponent(app.slug) + '/';
+  return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span><small>${app.requiredPlan === 'pro' ? 'Pro' : 'Free'}</small></a></li>`;
+});
+const tourList = /(<ul id="walk-bike-tour-list">)[\s\S]*?(\n      <\/ul>)/;
+if (!tourList.test(mapHtml)) throw new Error('Walk/Bike Tours list missing from chat/index.html');
+const updatedMap = mapHtml.replace(tourList, (_, start, end) => [start, ...tourLinks].join('\n') + end);
+if (updatedMap !== mapHtml) fs.writeFileSync(mapPage, updatedMap);
 const pages = [
   ...apps.filter((a) => a.slug).map((a) => (a.kind || 'apps') + '/' + a.slug),
   ...reports.map((r) => (home.reportsKind || 'maps') + '/' + r.id)

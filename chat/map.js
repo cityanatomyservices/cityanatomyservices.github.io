@@ -38,6 +38,7 @@
   const paidFeatures = $('ctrlPaidFeatures');
   if (paidFeatures) {
     paidFeatures.addEventListener('click', () => $('paid-features-dialog').showModal());
+    $('open-walk-bike-tours')?.addEventListener('click', () => $('walk-bike-tours').showModal());
     paidFeatures.disabled = false;
   }
   // Chat in the control stack opens the existing neighborhood card.

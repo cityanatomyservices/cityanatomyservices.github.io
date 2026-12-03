@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../topicmap/style.css?v=20261130b" />
   <link rel="stylesheet" href="./panel.css?v=20261023e" />
   <link rel="stylesheet" href="./style.css?v=20261109g" />
-  <link rel="stylesheet" href="./neighborhood.css?v=20261129g" />
+  <link rel="stylesheet" href="./neighborhood.css?v=20261203a" />
   <link rel="stylesheet" href="./explore/explore.css?v=20261104a" />
   <link rel="stylesheet" href="../appearance.css?v=20261028h" />
   <link rel="stylesheet" href="./map-layers.css?v=20261130a" />
@@ -159,17 +159,26 @@
       <p>Search an Austin address to explore its zoning, permits and related City Hall meetings.</p>
     </section>
     <section>
-      <h3><a href="/apps/1885/" target="_top">The 1885 Murder Tour</a></h3>
-      <p>Explore eight stops connected to Austin’s Servant Girl Murders and read the history of each site.</p>
-    </section>
-    <section>
-      <h3><a href="/apps/moontower/" target="_top">Moontower Tour</a></h3>
-      <p>Follow walking or biking routes to Austin’s moonlight towers and light them on the map.</p>
+      <h3><button type="button" id="open-walk-bike-tours" aria-haspopup="dialog" aria-controls="walk-bike-tours">Walk/Bike Tours <span aria-hidden="true">›</span></button></h3>
     </section>
     <section>
       <h3><a href="/merch/" target="_top">Merch</a></h3>
       <p>Find updates on merchandise inspired by Austin.chat’s maps and tours.</p>
     </section>
+  </dialog>
+  <dialog class="home-map-card" id="walk-bike-tours" aria-labelledby="walk-bike-tours-title">
+    <header>
+      <h2 id="walk-bike-tours-title">Walk/Bike Tours</h2>
+      <form method="dialog"><button class="tour-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="walk-bike-tours-title">
+      <ul id="walk-bike-tour-list">
+        <li><a href="/apps/moontower/" target="_top"><span>Moontower</span><small>Pro</small></a></li>
+        <li><a href="/apps/1885/" target="_top"><span>The 1885 Murder Tour</span><small>Pro</small></a></li>
+        <li><a href="/apps/tejano-trail/" target="_top"><span>Austin Tejano Trails</span><small>Free</small></a></li>
+        <li><a href="/apps/red-river-after-dark/" target="_top"><span>Red River After Dark</span><small>Free</small></a></li>
+      </ul>
+    </nav>
   </dialog>
   <dialog class="home-map-card" id="around-dialog" aria-labelledby="around-title">
     <header><h2 id="around-title">Around me now</h2><button class="map-card-close" id="around-close" type="button" aria-label="Close Around me now">×</button></header>
@@ -279,6 +288,6 @@
   <script type="module" src="./around-me.mjs?v=20261129d"></script>
   <!-- End home map only -->
   <script src="./parking.js?v=20261115b"></script>
-  <script src="./map.js?v=20261201g"></script>
+  <script src="./map.js?v=20261203a"></script>
 </body>
 </html>

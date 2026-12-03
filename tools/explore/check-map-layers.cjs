@@ -33,11 +33,22 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   assert.deepEqual(await paidCard.getByRole('link').evaluateAll(links=>links.map(a=>[a.textContent,a.pathname,a.target])),[
     ['Geofences','/geofences/manage/','_top'],
     ['What Can I Build Here?','/what-can-i-build-here/','_top'],
-    ['The 1885 Murder Tour','/apps/1885/','_top'],
-    ['Moontower Tour','/apps/moontower/','_top'],
     ['Merch','/merch/','_top']
   ]);
-  assert.ok(await paidCard.locator('section').evaluateAll(sections => sections.every(section => section.querySelector('p')?.textContent.trim())));
+  assert.ok(await paidCard.locator('section:has(h3 a)').evaluateAll(sections => sections.every(section => section.querySelector('p')?.textContent.trim())));
+  const toursButton=paidCard.getByRole('button',{name:'Walk/Bike Tours'});
+  const toursDrawer=f.getByRole('dialog',{name:'Walk/Bike Tours'});
+  await toursButton.click();
+  const tourCards=require('../../home.json').chips.find(chip=>chip.label==='Apps').cards.filter(app=>app.category==='Walking and Biking Apps');
+  assert.deepEqual(await toursDrawer.getByRole('link').evaluateAll(links=>links.map(a=>[a.querySelector('span').textContent,a.pathname,a.target,a.querySelector('small').textContent])),
+    tourCards.map(app=>[app.title,'/'+app.kind+'/'+app.slug+'/','_top',app.requiredPlan==='pro'?'Pro':'Free']));
+  await toursDrawer.getByRole('button',{name:'Back to Paid Features'}).click();
+  assert.ok(await toursButton.evaluate(b=>b===document.activeElement));
+  await toursButton.press('Enter');
+  await toursDrawer.waitFor();
+  await page.keyboard.press('Escape');
+  await toursDrawer.waitFor({state:'hidden'});
+  assert.ok(await paidCard.isVisible());
   await paidCard.getByRole('button',{name:'Close Paid Features'}).click();
   assert.equal(await paidCard.isVisible(),false);
   await paidButton.press('Enter');
