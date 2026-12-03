@@ -193,10 +193,8 @@ def hideout(now):
             times = card.find(cls='em-event-time')
             if not times: continue  # Ignore date-only popup previews of old shows.
             if not card.find('a', attr=('href', 'https://hideouttheatre.com/events/categories/shows/')): continue
-            place = first(card, cls='em-event-location')
-            if not place.find('a', attr=('href', 'https://hideouttheatre.com/locations/hideout-annex/')):
-                raise ValueError('Hideout show has a different venue; verify its address')
-            day = first(card, cls='em-event-date').text()
+            # Range cards sell a ticket for the first showtime. Do not infer repeats.
+            day = re.split(r'\s*[-–]\s*(?=[A-Z][a-z]{2}\.)', first(card, cls='em-event-date').text())[0]
             day = re.sub(r'(\d)(st|nd|rd|th)\b', r'\1', day)
             day = datetime.strptime(day, '%a. %b %d, %Y').strftime('%B %d, %Y')
             clock = re.sub(r'\s*\(C[DS]T\)', '', times[0].text())
@@ -204,8 +202,15 @@ def hideout(now):
             start, end = local(day, start_time), local(day, end_time)
             if end <= start: end += timedelta(days=1)
             if not soon(start, end, now): continue
-            title = first(card, 'img').attrs['alt']
+            place = first(card, cls='em-event-location')
             url = first(card, 'a', 'em-item-read-more').attrs['href']
+            if place.find('a', attr=('href', 'https://hideouttheatre.com/locations/upstairs/')):
+                # The theater's FAQ confirms it vacated 617 Congress in March 2026.
+                print(f'Skipping Hideout show listed at the closed Congress venue: {url}')
+                continue
+            if not place.find('a', attr=('href', 'https://hideouttheatre.com/locations/hideout-annex/')):
+                raise ValueError(f'Hideout show has a different venue; verify its address: {url}')
+            title = first(card, 'img').attrs['alt']
             rows.append(fixed_row(title, 'live-comedy', start, end, url, 'The Hideout Theatre — Annex', '5555 N Lamar Blvd Austin TX',
                                   description='Hideout Annex · Suite B103. '+place.text()))
     return rows

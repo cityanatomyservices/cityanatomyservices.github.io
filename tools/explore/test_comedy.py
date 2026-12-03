@@ -91,13 +91,14 @@ class Comedy(unittest.TestCase):
 
     def test_hideout_current_annex_and_explicit_times(self):
         html='''<div class="em-calendar"><div class="em-event">
-        <img alt="Late improv"><div class="em-event-date">Fri. Oct 30th, 2026</div>
+        <img alt="Late improv"><div class="em-event-date">Fri. Oct 30th, 2026-Fri. Nov 6th, 2026</div>
         <div class="em-event-time">11:30 pm (CDT)-12:30 am (CDT)</div>
         <div class="em-event-location"><a href="https://hideouttheatre.com/locations/hideout-annex/">Hideout Annex – back</a></div>
         <a href="https://hideouttheatre.com/events/categories/shows/">Shows</a>
         <a class="em-item-read-more" href="https://hideouttheatre.com/events/test/">More Info</a>
         </div></div>'''
-        with patch.object(c,'get_page',side_effect=[Page(html).root,Page('<div class="em-calendar"></div>').root]):
+        retired=html.replace('/locations/hideout-annex/', '/locations/upstairs/')
+        with patch.object(c,'get_page',side_effect=[Page(retired+html).root,Page('<div class="em-calendar"></div>').root]):
             rows=c.hideout(NOW)
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['address'],'5555 N Lamar Blvd Austin TX')
