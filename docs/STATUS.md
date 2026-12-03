@@ -1,6 +1,12 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
-## 2026-12-02 – Individual tour chats
+## 2026-12-03 – Feed refresh and workflow checks
+
+Explore imports confirmed Hideout Annex shows and skips tickets marked for the closed Congress Avenue venue. The [theater FAQ](https://hideouttheatre.com/about/faq/) confirms the move. The two curated free activities were rechecked against the [City's visitor information](https://www.austintexas.gov/parks/plan-your-visit-austin-nature-science-center) and the [Blanton's hours and admission](https://blantonmuseum.org/visit/) on December 3.
+
+The weekly business directory refresh tries the current Overpass endpoints and can read [BBBike's Austin OSM extract](https://download.bbbike.org/osm/bbbike/Austin/) if both are unavailable. It checks the extract's geographic coverage and source date and runs the directory's usual validation before publishing.
+
+## 2026-12-03 – Individual tour chats
 
 1885, Moontower, Austin Tejano Trails and Red River After Dark each have a right-side Chat button and a separate room. Visitors tap Chat to join. No GPS fix is needed, and the Pro rooms use the same access check as their maps. Migration 0030 and the rollback tests in `tests/tour-chat/rooms.sql` cover room isolation, ticket ownership, membership, duplicate sends, and guest/registered history.
 

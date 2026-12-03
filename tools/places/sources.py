@@ -3,7 +3,6 @@ import json
 import re
 import subprocess
 import sys
-import time
 import urllib.parse
 import urllib.request
 from datetime import date, timedelta
@@ -26,25 +25,19 @@ def download(cache, bounds, categories, today):
     box = f'{s},{w},{n},{e}'
     parts = [f'nwr["{key}"~"^({"|".join(values)})$"]({box});' for key, values in categories.items() if key not in ('groups', '_comment')]
     query = '[out:json][timeout:180];(' + ''.join(parts) + ');out center tags;'
-    error = None
-    for attempt in range(2):
-        for mirror in ('https://overpass.kumi.systems/api/interpreter', 'https://overpass-api.de/api/interpreter'):
-            try:
-                print('Downloading OpenStreetMap:', mirror, flush=True)
-                osm = get_json(mirror, urllib.parse.urlencode({'data': query}).encode(), 240)
-                if osm.get('remark') or len(osm.get('elements', [])) < 2000:
-                    raise ValueError('Incomplete or unexpectedly small Overpass response')
-                (cache / 'osm.json').write_text(json.dumps(osm))
-                error = None
-                break
-            except Exception as exc:
-                error = exc
-                print('Overpass retry:', exc, flush=True)
-        if error is None:
+    for mirror in ('https://overpass.private.coffee/api/interpreter', 'https://overpass-api.de/api/interpreter'):
+        try:
+            print('Downloading OpenStreetMap:', mirror, flush=True)
+            osm = get_json(mirror, urllib.parse.urlencode({'data': query}).encode(), 240)
+            if osm.get('remark') or len(osm.get('elements', [])) < 2000:
+                raise ValueError('Incomplete or unexpectedly small Overpass response')
             break
-        time.sleep(5 * (attempt + 1))
-    if error:
-        raise RuntimeError('OpenStreetMap refresh failed; keeping published files') from error
+        except Exception as exc:
+            print('Overpass unavailable:', exc, flush=True)
+    else:
+        from osm_extract import load_extract
+        osm = load_extract(cache, bounds, categories, today)
+    (cache / 'osm.json').write_text(json.dumps(osm))
 
     since = (today - timedelta(days=365)).isoformat()
     rows, offset = [], 0
