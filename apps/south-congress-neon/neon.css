@@ -1,0 +1,12 @@
+:root {
+  --tour-accent:#ffca79; --pink:#ffba66; --aqua:#73f4df;
+  --walk-line:#ffb75f; --bike-line:#71eedc; --raised:#211a29; --border:#675048;
+}
+.marquee {background:linear-gradient(130deg,#392428f5,#21172df8);border-color:#97674f;border-left-color:var(--pink)}
+.marquee em {font-size:1.35em;line-height:.95;color:#ffca79;letter-spacing:.095em;text-shadow:0 0 12px #ff7b3d77}
+.marquee-hint {display:block;color:#f2e0cb;font-size:11px;margin-top:3px}
+.map-stop:not(.visited) .number {color:#ffe3b3;border-color:#ffc478;background:#3d2328;box-shadow:0 0 0 3px #fba55035,0 0 11px #ff984d66}
+.preview {container-type:inline-size;aspect-ratio:2 / 1}
+.preview img {position:absolute;max-width:none;width:var(--crop-width);left:var(--crop-left);top:var(--crop-top);height:auto}
+.preview.full-sign img {inset:0;width:100%;height:100%;object-fit:contain}
+.photo-credit {position:absolute;bottom:4px;left:4px;color:#fff;background:#171222e8;border-radius:3px;padding:2px 4px;font-size:10px}

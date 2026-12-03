@@ -48,7 +48,7 @@
   }
 
   Promise.all([
-    fetch('/home.json?v=20261202b').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    fetch('/home.json?v=20261203b').then((r) => (r.ok ? r.json() : null)).catch(() => null),
     fetch('/apps/reports/reports.json?v=20261104e').then((r) => (r.ok ? r.json() : [])).catch(() => []),
     window.siteFolder(kind).catch(() => [])
   ]).then(([data, reports, folder]) => {

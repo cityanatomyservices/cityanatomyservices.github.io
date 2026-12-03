@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-03 – South Congress Neon
+
+The free [South Congress Neon photo hunt](https://austin.chat/apps/south-congress-neon/) is in the homepage Walk/Bike Tours menu. Its five stops run south from Austin Motel through the Continental Club, Home Slice Pizza and Allens Boots to Magnolia Cafe. Each stop pairs a cropped sign photo with an arrival question, a full-photo reveal and a [story with the photo credit](https://austin.chat/apps/south-congress-neon/stop/).
+
+The 916 m walk follows sidewalks and crossings. The 851 m bike route follows southbound South Congress. Both use [OpenStreetMap data](https://www.openstreetmap.org/copyright) from the November 28 Austin extract. Check-ins use three consecutive readings within 28 m and reported accuracy of 28 m or better. All five check-ins and answers were tested with simulated GPS. Sign visibility and phone GPS at the sidewalk pins still need a field test. The tour has a separate free chat room, registered by migration 0031. The five-room delivery and access tests passed in a rolled-back database transaction.
+
 ## 2026-12-03 – Walk/Bike Tours in Paid Features
 
 On the home map, Paid Features → Walk/Bike Tours opens a right-side drawer. It lists Moontower, The 1885 Murder Tour, Austin Tejano Trails and Red River After Dark, with their catalog access levels. Back or Escape returns to Paid Features. The catalog page generator maintains the tour links.

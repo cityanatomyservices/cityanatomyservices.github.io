@@ -59,7 +59,7 @@ for (const page of pages) {
   if (!isFramed(file)) { console.log(page + '/ (own page, kept)'); continue; }
   fs.mkdirSync(dir, { recursive: true });
   const room = tourChatPages.get(page);
-  const html = room ? template.replace('</body>',
+  const html = room ? template.replace('<body>', '<body data-walk-bike-tour>').replace('</body>',
     `  <script src="/webtour/map-chat.js?v=20261202d" data-tour-room="${room}"></script>\n</body>`) : template;
   fs.writeFileSync(file, html);
   console.log(page + '/');

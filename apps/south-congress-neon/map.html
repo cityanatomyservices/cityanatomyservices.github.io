@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-austin-map data-progress-key="austin-south-congress-neon-v1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17122a">
+  <title>South Congress Neon</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/clue-tour.css?v=20261203b">
+  <link rel="stylesheet" href="neon.css">
+  <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js" defer></script>
+  <script src="/shared/map-ui.js?v=20261203b" defer></script>
+</head>
+<body>
+  <div id="map" aria-label="Five South Congress sidewalk sign clues"></div>
+  <header class="marquee">
+    <h1>South Congress <em>Neon</em></h1>
+    <span id="route-name">Walking route</span>
+    <span class="marquee-hint">Tap a pin for its photo clue</span>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Sign clue" hidden></section></div>
+  <p id="message" role="status" hidden></p>
+  <div id="tour-bar" role="group" aria-label="Tour controls">
+    <button id="chip" aria-expanded="false" aria-controls="picker"><span><b id="chip-count">0</b> / 5<span id="chip-label">stops visited</span></span><span aria-hidden="true">▴</span></button>
+    <div id="picker" aria-label="Choose a sign" hidden></div>
+    <button id="distance" aria-pressed="false"><span class="pill-value" hidden></span><span class="pill-hint">Start tracking</span></button>
+    <button id="btn-travel" aria-label="Show bike route">Walk</button>
+    <button id="btn-tilt" aria-label="Switch to 2D view">2D</button>
+    <button id="btn-info" aria-label="How to play">ⓘ</button>
+  </div>
+  <dialog id="about">
+    <form method="dialog"><button class="x" aria-label="Close information">×</button></form>
+    <h2>South Congress Neon</h2>
+    <p>Start near the Austin Motel and follow the glow south to Magnolia Cafe. Five sidewalk signs make up this dusk photo hunt.</p>
+    <h3>Play with friends</h3>
+    <p>Tap a numbered pin to see a piece of a real sign. Take turns spotting it. At the pin, start tracking to unlock a question about the scene. Solve it to reveal the whole photograph. Use <strong>Chat</strong> to give the next team a one-line hint.</p>
+    <p>The walking route uses sidewalks and crossings. The bike route follows South Congress. Park and walk to each pin, using the marked crossings for stops across the avenue. You can play every stop from the sidewalk.</p>
+    <p>Check-ins need three location readings within 28 metres of the pin, with accuracy of 28 metres or better. Keep the map open while tracking.</p>
+    <p id="gps-status"></p><p id="progress-summary" aria-live="polite"></p>
+    <button type="button" id="reset" hidden>Reset this tour on this device</button>
+    <div id="confirm-reset" hidden><p>Clear these five stops, answers and tracked distance on this device?</p><button type="button" id="cancel-reset">Keep progress</button> <button type="button" id="clear-progress">Clear progress</button></div>
+    <p><a href="stop/" target="_top">All five sign stories and photo credits</a></p>
+    <small>Routes and sidewalk locations use © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</small>
+  </dialog>
+  <script type="module" src="/webtour/clue-tour.js?v=20261203b"></script>
+</body>
+</html>

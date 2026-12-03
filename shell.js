@@ -134,7 +134,7 @@
 
   // Full-screen tours use their bottom edge for the tour controls.
   const pagePath = location.pathname.replace(/\/(?:index\.html)?$/, '');
-  if (!['/apps/1885', '/apps/moontower', '/apps/tejano-trail', '/apps/red-river-after-dark'].includes(pagePath)) {
+  if (!document.body.hasAttribute('data-walk-bike-tour') && !['/apps/1885', '/apps/moontower', '/apps/tejano-trail', '/apps/red-river-after-dark'].includes(pagePath)) {
     const tickerStyle = document.createElement('link');
     tickerStyle.rel = 'stylesheet';
     tickerStyle.href = '/ticker/ticker.css?v=20261028f';
