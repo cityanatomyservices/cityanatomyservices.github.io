@@ -18,6 +18,7 @@ const home = JSON.parse(fs.readFileSync(path.join(root, 'home.json'), 'utf8'));
 const reports = JSON.parse(fs.readFileSync(path.join(root, 'apps', 'reports', 'reports.json'), 'utf8'));
 
 const apps = (home.chips.find((c) => c.label === 'Apps') || { cards: [] }).cards;
+const tourChatPages = new Map(apps.filter(a => a.tourChat).map(a => [(a.kind || 'apps') + '/' + a.slug, a.slug]));
 const pages = [
   ...apps.filter((a) => a.slug).map((a) => (a.kind || 'apps') + '/' + a.slug),
   ...reports.map((r) => (home.reportsKind || 'maps') + '/' + r.id)
@@ -45,7 +46,10 @@ for (const page of pages) {
   const file = path.join(dir, 'index.html');
   if (!isFramed(file)) { console.log(page + '/ (own page, kept)'); continue; }
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(file, template);
+  const room = tourChatPages.get(page);
+  const html = room ? template.replace('</body>',
+    `  <script src="/webtour/map-chat.js?v=20261202d" data-tour-room="${room}"></script>\n</body>`) : template;
+  fs.writeFileSync(file, html);
   console.log(page + '/');
 }
 console.log(pages.length + ' framed pages');

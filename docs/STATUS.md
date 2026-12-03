@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-02 – Individual tour chats
+
+1885, Moontower, Austin Tejano Trails and Red River After Dark each have a right-side Chat button and a separate room. Visitors tap Chat to join. No GPS fix is needed, and the Pro rooms use the same access check as their maps. Migration 0030 and the rollback tests in `tests/tour-chat/rooms.sql` cover room isolation, ticket ownership, membership, duplicate sends, and guest/registered history.
+
 ## 2026-12-02 – Red River After Dark
 
 The tour opens in its 52-degree 3D view with extruded buildings. The bottom bar initially offers 2D.

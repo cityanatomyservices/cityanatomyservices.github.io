@@ -104,7 +104,13 @@ Pictures require explicit display consent. Guests keep visit-only nicknames.
 Favorite actions beside businesses and Explore listings save privately through
 the account module and never enter a chat room or change map visibility.
 
-## How an app joins (what the two tours do)
+## Tour-specific chat
+
+The 1885, Moontower, Tejano Trails and Red River After Dark catalog pages have a right-side Chat button. Their public frames load `webtour/map-chat.js` when `tourChat` is enabled in `home.json`. The button mounts inside the active tour map and uses the parent frame's Austin.chat session. These rooms use a catalog slug and do not request location. The 1885 and Moontower endpoints also enforce their tour membership on the server.
+
+Migration `0030_tour_chat.sql` defines the room allowlist, short-lived chat visits and message delivery. Registered messages remain in their own room for up to 30 days. Guest messages are visible to visits that were open when they were sent, for up to 10 minutes. The panel leaves on close or when the page is hidden. Abandoned visits expire after 45 seconds. The room tests in `tests/tour-chat/rooms.sql` run in a rolled-back transaction.
+
+## How an app joins neighborhood chat
 
 1. In the app's HTML: the `--chat-*` colour variables in `:root` (from the
    app's own palette), `/chat/panel.css`, a Visible button and a Chat button
@@ -112,8 +118,7 @@ the account module and never enter a chat room or change map visibility.
    words), and the chat window markup (copy it from `index.html`).
 2. The script tags, in this order: supabase-js, `/chat/copy.js`, `config.js`,
    `/shared/visit.js`, `/shared/session.js`, `auth.js`, `locate.js`, `chat.js`, `panel.js`, `room.js`.
-3. One line of its own: `ChatRoom.load().then((g) => ChatRoom.start(g, { ids: { visibleBtn: '…', chatBtn: '…' } }))`
-   (`1885murdertour/js/chat.js`, `moontowertour/js/chat.js`).
+3. One line of its own: `ChatRoom.load().then((g) => ChatRoom.start(g, { ids: { visibleBtn: '…', chatBtn: '…' } }))`.
 
 Guest nicknames, credentials and visibility are temporary. The home map and
 planner share them while switching within the same page visit; refresh/reopen
