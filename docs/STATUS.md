@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – German History map colors
+
+The German tour uses a charcoal basemap with silver-gray 3D buildings, a red walking line and a gold cycling line. Its title panel and controls use black, red and gold. The map colors are defined in the German tour's `style.js` and `atlas.css`. Browser checks covered the German map on phone and desktop, including both travel modes, map keys, districts and stop cards. The Black History tour retains its original palette.
+
 ## 2026-12-04 – Homepage web analytics
 
 The root `index.html` includes the owner's Cloudflare Web Analytics snippet before the closing body tag. It measures visits to the homepage. The German History tour was published and checked on Austin.chat before this separate change.
