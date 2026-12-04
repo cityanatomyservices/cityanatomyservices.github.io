@@ -1,7 +1,7 @@
 # Austin now
 
-The shared `shell.js` loads a 42px ticker immediately above the footer on
-Austin.chat's framed pages. Click **Austin now** or the up arrow to browse,
+The Austin.chat homepage loads a 42px ticker below its map. Click
+**Austin now** or the up arrow to browse,
 filter the selected categories, or expand enabled Austin-area stock quotes. All item links
 open a new tab. The ticker scrolls by default, including while hovered or focused;
 the pause button, active dragging, and expanded reader stop it. Returning after

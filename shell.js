@@ -1,8 +1,7 @@
 // shell.js — THE FRAME AROUND EVERY PAGE (owner, 2026-10-22: "keep it looking
 // exactly the same as the homepage except what is in the center").
 //
-// The shared header holds account, social links and theme controls. The ticker
-// follows the main content. Reading pages also retain their social footer.
+// The shared header holds account, social links and theme controls.
 (function () {
   // ── day / night, before anything paints ──────────────────────────────────
   // Day is the default (owner, 2026-09-10); night is remembered once chosen.
@@ -16,10 +15,10 @@
     { name: "Substack", href: "https://austindotchat.substack.com/", icon: "M22 3H2v2.4h20V3zm0 4.6H2V10h20V7.6zM2 12.2V21l10-5.6L22 21v-8.8H2z" },
     { name: "Patreon", href: "https://www.patreon.com/cityanatomy", icon: "M15.4.5a8.1 8.1 0 1 0 0 16.2 8.1 8.1 0 0 0 0-16.2zM.5.5h3.8v23H.5z" }
   ];
-  function socialLinks(showNames) {
+  function socialLinks() {
     return profiles.map(({ name, href, icon }) => `
       <a href="${href}" aria-label="${name}" rel="me noopener" target="_blank">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="${icon}"/></svg>${showNames ? `<span>${name}</span>` : ''}
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="${icon}"/></svg><span>${name}</span>
       </a>`).join('');
   }
 
@@ -31,7 +30,7 @@
         <button class="social-toggle" type="button" aria-label="Social links" aria-expanded="false" aria-controls="social-links">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 .1l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7-.1l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg>
         </button>
-        <nav class="social-panel" id="social-links" aria-label="Austin.Chat social media" hidden>${socialLinks(true)}</nav>
+        <nav class="social-panel" id="social-links" aria-label="Austin.Chat social media" hidden>${socialLinks()}</nav>
       </div>
       <button class="sign-in-button" type="button" aria-haspopup="dialog" aria-controls="account-dialog" aria-expanded="false" disabled>Sign In</button>
     </div>
@@ -131,26 +130,6 @@
   panel.addEventListener('click', event => {
     if (event.target.closest('a')) { socialButton.focus(); closeLinks(); }
   });
-
-  // Full-screen tours use their bottom edge for the tour controls.
-  const pagePath = location.pathname.replace(/\/(?:index\.html)?$/, '');
-  if (!document.body.hasAttribute('data-walk-bike-tour') && !['/apps/1885', '/apps/moontower', '/apps/tejano-trail', '/apps/red-river-after-dark'].includes(pagePath)) {
-    const tickerStyle = document.createElement('link');
-    tickerStyle.rel = 'stylesheet';
-    tickerStyle.href = '/ticker/ticker.css?v=20261028f';
-    document.head.append(tickerStyle);
-    const ticker = document.createElement('aside');
-    ticker.id = 'austin-ticker';
-    ticker.className = 'austin-ticker';
-    ticker.setAttribute('aria-label', 'Austin news, weather and events');
-    document.body.append(ticker);
-    const tickerScript = document.createElement('script');
-    tickerScript.src = '/ticker/ticker.js?v=20261129c';
-    document.body.append(tickerScript);
-  }
-  if (!document.querySelector('.map-hero, #stop-map, #geofence-map')) {
-    document.body.insertAdjacentHTML('beforeend', `<footer class="page-footer home-footer"><div class="social-icons">${socialLinks(false)}</div></footer>`);
-  }
 
   // ── the day / night button ───────────────────────────────────────────────
   // It says WHERE A CLICK TAKES YOU, not where you are (owner, 2026-09-10).

@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – Map stories and interior page footers
+
+The homepage owns the Austin now ticker in its root index.html. All pages using the shared header, including the eight walking and biking tours, their stop pages, related guides and future pages from the templates, use the upper-left Links button for social profiles. Map controls and story navigation stay with their pages.
+
 ## 2026-12-04 – Scottish Austin
 
 [Scottish Austin](https://austin.chat/apps/austin-scottish-history/) is in Paid Features → Walk/Bike Tours. Its 18 illustrated stops cover seven outings with distinct walking and cycling lines, 3D buildings and seven sourced district and park outlines. Saltire blue and white, a woven map fill and an original piper print distinguish it from the other history tours. The two longer outings are the 2.0-mile downtown walk and the 4.3-mile ride from Capitol City Marble Works to Reed Park. A dotted pedestrian approach serves the Capitol grounds when cycling. Single-site outings use public approaches and identify scheduled venues on the stop pages.

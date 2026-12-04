@@ -69,9 +69,9 @@ The steps, in order:
 ## The frame: shell.js (2026-10-22)
 
 Every page is a small HTML file holding only its centre (`<main>`), with
-`/shell.js` loaded at the end of `<body>`. That script draws the header
-(hamburger, Austin.Chat, day/night button, the menu) and the social footer,
-so the frame lives in one file and every page looks the same. The menu opens
+`/shell.js` loaded at the end of `<body>`. That script draws the shared header
+with social links, account controls, the Austin.Chat home link and the theme switch.
+The root `index.html` owns the homepage ticker. The menu opens
 one level at a time and folds up when closed. To add a plain page: copy
 `contact/index.html`, replace the centre, keep the `shell.js` line.
 

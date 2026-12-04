@@ -92,31 +92,37 @@ async function check(browser, width, touch) {
     await page.getByRole('button', {name: 'Austin now', exact: true}).click();
     await page.locator('.ticker-panel:visible').first().waitFor();
 
-    for (const path of ['/', '/maps/datacenters/', '/apps/austin-pizza/', '/what-can-i-build-here/',
-      '/geofences/', '/geofences/manage/', '/maps/austin-studio-tour/stops/1/']) {
+    const viewportBottom = page.viewportSize().height;
+    const ticker = await page.locator('#austin-ticker').boundingBox();
+    assert.ok(Math.abs(ticker.y + ticker.height - viewportBottom) <= 1, 'homepage ticker reaches bottom');
+    const homeMap = await map.boundingBox();
+    assert.ok(Math.abs(homeMap.y + homeMap.height - ticker.y) <= 1, 'homepage map reaches ticker');
+
+    const interiorBars = '#austin-ticker, .page-footer, script[src^="/ticker/"], link[href^="/ticker/"]';
+    for (const path of ['/maps/datacenters/', '/apps/austin-pizza/', '/what-can-i-build-here/',
+      '/geofences/', '/geofences/manage/', '/maps/austin-studio-tour/stops/1/', '/apps/1885/', '/apps/moontower/']) {
       const response = await page.goto(origin + path);
       // Expired studio stops are deliberately excluded from the published artifact.
       if (path.includes('/stops/') && response.status() === 404) continue;
       assert.equal(response.status(), 200, path);
-      await page.locator('.ticker-bar').waitFor();
-      assert.equal(await page.locator('.home-footer').count(), 0, path);
-      const ticker = await page.locator('#austin-ticker').boundingBox();
-      assert.ok(Math.abs(ticker.y + ticker.height - 844) <= 1, path + ' ticker reaches bottom');
+      await button.waitFor();
+      assert.equal(await page.locator(interiorBars).count(), 0, path);
       if (await map.count()) {
         const box = await map.boundingBox();
-        assert.ok(Math.abs(box.y + box.height - ticker.y) <= 1, path + ' map reaches ticker');
+        assert.ok(Math.abs(box.y + box.height - viewportBottom) <= 1, path + ' map reaches bottom');
       }
     }
-    for (const tour of ['1885', 'moontower']) {
-      await page.goto(origin + '/apps/' + tour + '/');
-      assert.equal(await page.locator('#austin-ticker,script[src^="/ticker/"]').count(), 0);
-      const tourMap = await page.locator('.map-hero').boundingBox();
-      assert.ok(Math.abs(tourMap.y + tourMap.height - 844) <= 1, tour + ' map reaches bottom');
+    for (const path of ['/apps/1885/1molliesmith/', '/apps/moontower/tower-01-22nd-nueces/',
+      '/apps/tejano-trail/stop/', '/apps/red-river-after-dark/stop/one-knite/', '/apps/south-congress-neon/stop/austin-motel/',
+      '/apps/austin-black-history/communities/', '/apps/austin-german-history/immigration/',
+      '/apps/austin-scottish-history/stop/capitol-cutters/', '/apps/austin-scottish-history/stonecutters/', '/contact/']) {
+      assert.equal((await page.goto(origin + path)).status(), 200, path);
+      await button.waitFor();
+      assert.equal(await page.locator(interiorBars).count(), 0, path);
+      await button.click();
+      await menu.waitFor();
+      assert.deepEqual(await links.evaluateAll(rows => rows.map(a => a.href)), destinations, path);
     }
-    await page.goto(origin + '/apps/1885/1molliesmith/');
-    await page.locator('.ticker-bar').waitFor();
-    await page.goto(origin + '/contact/');
-    assert.deepEqual(await page.locator('.home-footer a').evaluateAll(rows => rows.map(a=>a.href)), destinations);
     assert.equal((await page.locator('.page-main').boundingBox()).y, 0);
     assert.ok((await page.locator('h1').boundingBox()).y >= (await header.boundingBox()).height);
     console.log(width + 'px passed social menu, map space, ticker and reading-page checks.');

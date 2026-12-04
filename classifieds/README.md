@@ -10,9 +10,8 @@ as `/classifieds/for-sale/`. Anonymous visitors see only a create-account/sign-i
 message in the box and on category pages. Categories and ads require a registered,
 confirmed account at the database boundary as well as in the UI.
 
-Standalone pages grow with their ads and owner editor. The news strip and
-social footer follow all content, staying at the viewport bottom on short
-pages and below the last ad on long pages, including after pagination.
+Standalone pages grow with their ads and owner editor, including after
+pagination. Social links are in the shared header.
 
 Owner's final direction (2026-11-02): a self-managed notice board, called
 classifieds. **No email field, automatic email disclosure or content policing.**
