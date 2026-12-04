@@ -1,16 +1,1 @@
-:root body .page-main{background:#fbf4df;color:#1c382f;padding:0 0 3rem}
-.atlas-reader{max-width:57rem;margin:0 auto;padding:clamp(1.1rem,4vw,3rem);font:1.07rem/1.65 system-ui,sans-serif;color:#1c382f}
-.atlas-reader a{color:#085d4c;text-underline-offset:.19em}.atlas-reader a:hover{color:#9a402c}
-.atlas-reader a:focus-visible{outline:3px solid #ad5328;outline-offset:3px}
-.atlas-reader h1,.atlas-reader h2,.atlas-reader h3{font-family:Georgia,serif;color:#163f33;line-height:1.08;margin:0 0 .5em;letter-spacing:-.035em}
-.atlas-reader h1{font-size:clamp(2.35rem,7vw,4rem)}.atlas-reader h2{font-size:clamp(1.5rem,5vw,2.3rem)}.atlas-reader p{margin:.6em 0 1em}
-.atlas-reader .reader-nav{display:flex;gap:1.3rem;flex-wrap:wrap;margin:0 0 2rem;font-weight:650;font-size:.89rem}
-.atlas-reader .chapter{border-top:5px solid var(--accent,#efae37);padding-top:.65rem;font-size:.82rem;font-weight:750;color:#684631;letter-spacing:.035em}
-.atlas-reader .place-address{font-size:1rem;color:#4c6054}.atlas-reader figure{margin:1.3rem 0 1.8rem}.atlas-reader figure img{display:block;width:100%;height:auto;max-height:32rem;object-fit:contain;background:#e8ddbd;border-radius:6px}
-.atlas-reader figcaption,.atlas-reader .fine{font-size:.84rem;color:#455c4f;line-height:1.45;margin:.5rem 0}.atlas-reader .prose,.atlas-reader .sources{max-width:66ch}
-.atlas-reader .sources,.atlas-reader section.outing,.atlas-reader section.community{margin:2rem 0;padding-top:1rem;border-top:1px solid #c4bda1}
-.atlas-reader .sources ul{padding-left:1.25rem}.atlas-reader .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;margin-top:2rem;border-top:2px solid #dfaa4d;padding-top:1rem}
-.atlas-reader .cover{width:100%;max-height:27rem;object-fit:cover;object-position:50% 48%;border-radius:6px}
-.atlas-reader .stop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem;padding:0;list-style:none}
-.atlas-reader .stop-grid a{display:flex;align-items:center;gap:.65rem;padding:.55rem;text-decoration:none;background:#fff9e8;border:1px solid #d4cfb3;border-radius:5px;font-weight:650;line-height:1.25;min-height:60px}
-.atlas-reader .stop-grid img{width:58px;height:47px;object-fit:cover;border-radius:3px}.atlas-reader .community{scroll-margin:65px;border-left:5px solid var(--accent);padding:0 0 0 1rem!important;border-top:0!important}
+@import url('/webtour/heritage-reader.css?v=20261204g');

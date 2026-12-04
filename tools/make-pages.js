@@ -61,7 +61,14 @@ for (const page of pages) {
   const room = tourChatPages.get(page);
   const html = room ? template.replace('<body>', '<body data-walk-bike-tour>').replace('</body>',
     `  <script src="/webtour/map-chat.js?v=20261202d" data-tour-room="${room}"></script>\n</body>`) : template;
-  fs.writeFileSync(file, html);
+  const entry = apps.find(a => (a.kind || 'apps') + '/' + a.slug === page);
+  const share = entry?.shareImage;
+  const attr = value => escapeText(value).replaceAll('"', '&quot;');
+  const head = share ? '<title>' + escapeText(entry.title) + ' · Austin.Chat</title>\n  ' + [
+    ['og:title', entry.title], ['og:type', 'website'], ['og:description', entry.blurb],
+    ['og:image', 'https://austin.chat' + share], ['og:url', 'https://austin.chat/' + page + '/']
+  ].map(([property,content]) => '<meta property="' + property + '" content="' + attr(content) + '">').join('\n  ') : '';
+  fs.writeFileSync(file, share ? html.replace('<title>Austin.Chat</title>', head) : html);
   console.log(page + '/');
 }
 console.log(pages.length + ' framed pages');

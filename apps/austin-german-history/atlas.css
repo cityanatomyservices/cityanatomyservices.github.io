@@ -1,0 +1,21 @@
+@import url('/webtour/heritage-atlas.css?v=20261204g');
+:root{--pine:#2c2928;--ink:#252625;--paper:#fff9e9;--ochre:#e8ae36;--tour-accent:#ffcf63;--tour-text:#fff8e8;--border:#776a55;--dim:#e9d9b8;--raised:#302c2b}
+#mast{border:1px solid #3b3532;border-radius:3px;box-shadow:3px 4px 0 #2c282b20}
+#mast .art{height:132px;object-position:43% 51%}
+.mast-copy{border-top:5px solid #a63437;padding:11px 15px}
+#mast h1,.card-head h2,.dialog-head h2{font-family:Georgia,'Times New Roman',serif;color:#262322}
+#mast h1{font-size:30px;letter-spacing:-1.2px}
+#mast button{background:#302b29;border-bottom:2px solid #dba334;border-radius:2px}
+#route-detail{color:#59483c}#tour-bar{background:#292727;border-top-color:#d9aa4e}
+.map-key{background:#f7ecce;color:#403d38}.map-key .selected-key{background:#aa2838}
+.card-head,.dialog-head{border-top-color:var(--accent,#ac3338)}.story-link{background:#802b34}.story-link:hover{background:#642531}
+#card{border-color:#67534c}.card-head small{color:#794536}.card-summary{color:#35312e}
+#results button:hover{background:#f3e6c9}#tabs [aria-pressed=true]{color:#862737;box-shadow:inset 0 -3px #ab3039}
+#browse a,#about a,.pop-credit{color:#73313a}.route-choice span:last-child{color:#faca61}
+#mast .map-key{border-color:#b7aaa0}.story-link:focus-visible,.close:focus-visible{outline-color:#d79217}
+@media(max-width:650px){#mast .art{height:auto;width:66px;object-position:32% 56%}.mast-copy{padding:6px 8px;border-top:0;border-left:4px solid #a52d35}#mast h1{font-size:19px;letter-spacing:-.7px}#mast button{margin:5px 0 2px}}
+@media(max-height:540px){#mast .art{height:48px}#mast h1{font-size:19px}}
+
+.guide-links{display:flex;gap:12px;flex-wrap:wrap;padding:9px 16px 3px}.guide-links a{font-size:.82rem}
+
+.next-door{display:block;width:100%;text-align:left;background:#f3e7cc;color:#71303a;border:0;border-bottom:1px solid #d7c9b1;padding:9px 14px;font-weight:650;font-size:13px}

@@ -106,7 +106,7 @@ the account module and never enter a chat room or change map visibility.
 
 ## Tour-specific chat
 
-The 1885, Moontower, Tejano Trails, Red River After Dark, South Congress Neon and Austin Black History catalog pages have a right-side Chat button. Their public frames load `webtour/map-chat.js` when `tourChat` is enabled in `home.json`. The button mounts inside the active tour map and uses the parent frame's Austin.chat session. These rooms use a catalog slug and do not request location. The 1885 and Moontower endpoints also enforce their tour membership on the server.
+The 1885, Moontower, Tejano Trails, Red River After Dark, South Congress Neon, Austin Black History and Austin German History catalog pages have a right-side Chat button. Their public frames load `webtour/map-chat.js` when `tourChat` is enabled in `home.json`. The button mounts inside the active tour map and uses the parent frame's Austin.chat session. These rooms use a catalog slug and do not request location. The 1885 and Moontower endpoints also enforce their tour membership on the server.
 
 Migration `0030_tour_chat.sql` defines short-lived chat visits and message delivery. Migration `0031_tour_chat_catalog.sql` stores each room's catalog slug and Pro access flag in `tour_chat_private.rooms`. Register new tour rooms there when enabling their Chat buttons. Registered messages remain in their own room for up to 30 days. Guest messages are visible to visits that were open when they were sent, for up to 10 minutes. The panel leaves on close or when the page is hidden. Abandoned visits expire after 45 seconds. The room tests in `tests/tour-chat/rooms.sql` run in a rolled-back transaction.
 

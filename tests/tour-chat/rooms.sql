@@ -25,7 +25,7 @@ declare
   va uuid:=gen_random_uuid(); vb uuid:=gen_random_uuid(); vc uuid:=gen_random_uuid(); vp uuid:=gen_random_uuid();
   ta uuid; tb uuid; tc uuid; tp uuid; req uuid:=gen_random_uuid();
   msg text:='tour-qa-'||req::text; r jsonb; room text; other_room text;
-  rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history'];
+  rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history'];
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');
   perform set_config('request.jwt.claims',jsonb_build_object('sub',a,'is_anonymous',true)::text,true);

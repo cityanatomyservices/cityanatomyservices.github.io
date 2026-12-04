@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – Austin German History
+
+The free [Austin German History tour](https://austin.chat/apps/austin-german-history/) is in Walk/Bike Tours. Its seven outings cover 26 public viewing points with illustrations, 3D buildings, seven mapped districts or grounds and a dedicated free chat room. The guide includes [six migration chapters and cultural calendars](https://austin.chat/apps/austin-german-history/immigration/) and a [business directory](https://austin.chat/apps/austin-german-history/businesses/) that distinguishes current operators from historic trades. Informational area boundaries come from Austin GIS and OpenStreetMap. Three short blue dotted walking approaches connect bicycle routes to Capitol and university pedestrian areas.
+
+The source is apps/austin-german-history/tour.json. Regenerate its reading pages with node tools/make-heritage-pages.cjs austin-german-history. Both history tours use the shared heritage atlas modules in webtour and keep separate progress and chat. Migration 0033 adds the German tour room. Browser checks covered the history tours at 320, 390 and 1300 pixels, and the seven-room chat checks used a rolled-back transaction. GPS was simulated. The outings still need a field test.
+
 ## 2026-12-04 – Austin Black History
 
 The free [Austin Black History tour](https://austin.chat/apps/austin-black-history/) opens on East 11th Street at the home map’s neighborhood scale with 3D buildings. Paid Features → Walk/Bike Tours lists it. Seven outings have separate walking and cycling lines from the November 28 Austin OpenStreetMap extract. The [31 stop stories](https://austin.chat/apps/austin-black-history/stop/) cover land, public life, education, Black-owned businesses, civil rights and neighborhood leadership. The [community atlas](https://austin.chat/apps/austin-black-history/communities/) credits the approximate polygons to Austin Parks and Recreation’s Oakwood Cemetery Chapel. Clarksville east and west are separate outlines.

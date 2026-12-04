@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#25272c"><title>Austin German History · Walking and biking tour</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f"><link rel="stylesheet" href="atlas.css">
+<script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script><script defer src="/shared/map-ui.js?v=20261204g"></script>
+</head>
+<body>
+<div id="map" aria-label="Map of Austin’s German heritage, historic districts and tour stops"></div>
+<header id="mast" class="marquee">
+ <img class="art" src="media/garten-print.webp" alt="">
+ <div class="mast-copy"><h1>Austin <em>German History</em></h1><button id="routes-button" class="route-choice" aria-haspopup="dialog"><span id="route-name">Gardens & halls</span><span aria-hidden="true">⌄</span></button><span id="route-detail"></span></div>
+<div class="map-key"><span><i class="route-key"></i>Route</span><span><i class="selected-key"></i>Outing stop</span><span><i class="boundary-key"></i>District / park</span></div>
+</header>
+<div id="card-bounds"><section id="card" hidden aria-label="Map story"></section></div>
+<p id="notice" role="status" hidden></p>
+<div id="tour-bar" role="group" aria-label="Tour controls">
+ <button id="chip" aria-haspopup="dialog"><b id="chip-count">0</b><span> / <b id="stop-total">…</b><span id="chip-label"> stops visited</span></span> ▴</button>
+ <button id="distance" aria-pressed="false"><span class="pill-value" hidden></span><span class="pill-hint">Track distance</span></button>
+ <button id="btn-travel" aria-label="Switch to biking route">Walk</button><button id="btn-tilt" aria-label="Switch to 2D view">2D</button><button id="btn-info" aria-label="Tour information">ⓘ</button>
+</div>
+<dialog id="browse" aria-labelledby="browse-title"><div class="dialog-head"><h2 id="browse-title">Explore the tour</h2><form method="dialog"><button class="close" aria-label="Close directory">×</button></form></div>
+ <nav id="tabs" aria-label="Directory sections"><button data-tab="outings">Outings</button><button data-tab="stops">Stops</button><button data-tab="areas">Areas</button></nav>
+ <div class="guide-links"><a href="immigration/" target="_top">Immigration timeline</a><a href="businesses/" target="_top">Businesses then and now</a></div>
+ <input id="search" type="search" aria-label="Find a stop" placeholder="Find a stop or street" hidden><div id="results"></div>
+ <footer><button id="overview">View citywide map</button><a href="stop/" target="_top">Story directory ↗</a></footer></dialog>
+<dialog id="about" aria-labelledby="about-title"><div class="dialog-head"><h2 id="about-title">About the tour</h2><form method="dialog"><button class="close" aria-label="Close information">×</button></form></div><img src="media/garten-print.webp" alt="Contemporary illustration of a group singing together beneath an Austin live oak">
+ <div class="about-copy"><p>Begin between the Capitol and the university, where German-speaking Austinites built a school, a beer garden and a hall for gymnastics and opera. Choose an outing from the map title to explore another part of town.</p><p>Tap a gold-ringed pin to see a stop on your outing. Tap a group to zoom in, or a colored area to see a historic district or park. The shaded shapes follow City and OpenStreetMap records for those places. German-speaking residents lived across the city.</p><p>Switch Walk or Bike for a street route. Dotted blue lines mark short walking approaches from the bike route to a campus or grounds stop. Track distance optionally records your visits on this device. Stop cards identify active venues, former business sites and exterior viewpoints. Check each venue’s visiting information before going inside.</p><div id="themes" aria-label="Stop themes"></div><p><a href="immigration/" target="_top">Immigration timeline</a> · <a href="businesses/" target="_top">Businesses then and now</a> · <a href="areas/" target="_top">Districts and parks</a></p><small>District and park data from the <a href="https://www.arcgis.com/home/item.html?id=57aebb6308e245bb8ac725855af896a3" target="_blank" rel="noopener">City of Austin</a>. Routes and streets © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Original AI-assisted tour poster inspired by Jugendstil printmaking. The ink-black, red and gold palette recalls the <a href="https://www.bundestag.de/en/parliament/symbols/flag/flag-199494" target="_blank" rel="noopener">colors adopted in Frankfurt in 1848</a>.</small></div></dialog>
+<noscript><a href="stop/" target="_top">Read all Austin German History stories</a></noscript>
+<script type="module" src="atlas.js?v=20261204g"></script></body></html>
