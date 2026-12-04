@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-04T16:57:51.422013+00:00",
+  "generated": "2026-12-04T23:53:46.209122+00:00",
   "sources": [
     {
       "name": "KUT",
       "publisher": "kut",
       "url": "https://www.kut.org/austin.rss",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "KXAN",
       "publisher": "kxan",
       "url": "https://www.kxan.com/news/local/austin/feed/",
       "ok": true,
-      "count": 3
+      "count": 8
     },
     {
       "name": "Austin Chronicle news",
       "publisher": "chronicle",
       "url": "https://www.austinchronicle.com/category/news/feed/",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Austin Chronicle culture",
@@ -34,7 +34,7 @@
       "publisher": "current",
       "url": "https://austincurrent.org/feed/",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Community Impact · Austin area",
@@ -48,7 +48,7 @@
       "publisher": "kvue",
       "url": "https://www.kvue.com/feeds/syndication/rss/news/local",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Austin Monthly",
@@ -61,7 +61,7 @@
       "name": "The Daily Texan",
       "publisher": "daily-texan",
       "url": "https://thedailytexan.com/category/news/feed/",
-      "ok": true,
+      "ok": false,
       "count": 2
     },
     {
@@ -69,7 +69,7 @@
       "publisher": "city",
       "url": "https://www.austintexas.gov/site/news/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "KUT housing",
@@ -95,29 +95,83 @@
   ],
   "items": [
     {
-      "title": "Sarkisian focused on SEC championship, not CFP implications",
-      "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-focused-on-sec-championship-not-cfp-implications/",
+      "title": "Austin approves regulations for large-scale data centers, sets ‘no negative impact’ standard",
+      "url": "https://www.kut.org/austin/2026-12-04/austin-approves-regulations-for-large-scale-data-centers-sets-no-negative-impact-standard",
+      "source": "KUT",
+      "category": "headlines",
+      "published": "2026-12-04T17:54:43+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kut"
+    },
+    {
+      "title": "No. 3 Texas seeks first SEC title, elusive win over No. 1 Georgia",
+      "url": "https://www.kxan.com/sports-general/horns-report/no-3-texas-seeks-first-sec-title-elusive-win-over-no-1-georgia/",
       "source": "KXAN",
       "category": "headlines",
-      "published": "2026-12-04T14:00:00+00:00",
+      "published": "2026-12-04T23:25:58+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kxan"
     },
     {
-      "title": "Restaurant Crashes: Could safety barriers prevent injuries and deaths in Texas?",
-      "url": "https://www.kxan.com/cause-and-effect/restaurant-crashes-could-safety-barriers-prevent-injuries-and-deaths-in-texas/",
+      "title": "Texas State secures $10M for shooter response training",
+      "url": "https://www.kxan.com/news/local/texas-state-secures-10m-for-shooter-response-training/",
       "source": "KXAN",
       "category": "headlines",
-      "published": "2026-12-04T13:00:00+00:00",
+      "published": "2026-12-04T22:51:46+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kxan"
     },
     {
-      "title": "Showers arriving this weekend with cooler weather",
-      "url": "https://www.kxan.com/weather/forecast/showers-arriving-this-weekend-with-cooler-weather/",
+      "title": "Austin's Dell Seton Medical Center to end kidney transplant program",
+      "url": "https://www.kxan.com/news/local/austin/austins-dell-seton-medical-center-to-end-kidney-transplant-program/",
       "source": "KXAN",
       "category": "headlines",
-      "published": "2026-12-04T12:17:55+00:00",
+      "published": "2026-12-04T21:35:59+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "Temperatures, rain totals, severe storms: Explore Austin's 2026 weather data",
+      "url": "https://www.kxan.com/weather/austin-2026-weather-data/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-04T21:13:17+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "MAP: Where have Austin's fatal crashes occurred in 2026?",
+      "url": "https://www.kxan.com/news/local/austin/austin-traffic-fatality-map-2026/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-04T20:52:31+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "All Elite Wrestling returns to Central Texas for multiple shows",
+      "url": "https://www.kxan.com/entertainment-news/all-elite-wrestling-returns-to-central-texas-for-multiple-shows/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-04T19:11:14+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "East Austin nonprofit theatre calls on community for financial support after city funding falls through",
+      "url": "https://www.kxan.com/news/local/austin/arts-culture/east-austin-nonprofit-theatre-calls-on-community-for-financial-support-after-city-funding-falls-through/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-04T18:47:09+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "Texas Supreme Court signals Secretary of State can block Democrat from sitting in Texas House",
+      "url": "https://www.kxan.com/news/texas-politics/texas-supreme-court-signals-secretary-of-state-can-block-democrat-from-sitting-in-texas-house/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-04T18:16:42+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kxan"
     },
@@ -131,137 +185,155 @@
       "publisher": "chronicle"
     },
     {
-      "title": "Buddy’s Burger opens first Leander location",
-      "url": "https://communityimpact.com/leander-liberty-hill/business/buddy-s-burger-opens-first-leander-location/",
+      "title": "Austin expands park surveillance amid AI privacy concerns",
+      "url": "https://austincurrent.org/2026/12/04/austin-expands-park-surveillance-amid-ai-privacy-concerns/",
+      "source": "Austin Current",
+      "category": "headlines",
+      "published": "2026-12-04T19:48:26+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "current"
+    },
+    {
+      "title": "5 years later: Prescribed burns return to Bastrop State Park",
+      "url": "https://communityimpact.com/bastrop-cedar-creek/government/5-years-later-prescribed-burns-return-to-bastrop-state-park/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:04:23+00:00",
+      "published": "2026-12-04T23:40:00+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "Liberty Hill ISD dates to know ahead of winter break",
-      "url": "https://communityimpact.com/leander-liberty-hill/education/liberty-hill-isd-dates-to-know-ahead-of-winter-break/",
+      "title": "How should Bastrop County prepare for disasters?",
+      "url": "https://communityimpact.com/bastrop-cedar-creek/government/how-should-bastrop-county-prepare-for-disasters/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:03:13+00:00",
+      "published": "2026-12-04T23:25:00+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "30 senior living options in the Round Rock, Pflugerville, Hutto area",
-      "url": "https://communityimpact.com/round-rock/business/30-senior-living-options-in-the-round-rock-pflugerville-hutto-area/",
+      "title": "Academy, PetSmart, T.J. Maxx officially headed to Headwaters commercial development in Dripping Springs",
+      "url": "https://communityimpact.com/southwest-austin-dripping-springs/development/academy-petsmart-t-j-maxx-officially-headed-to-headwaters-commercial-development-in-dripping-springs/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:00:00+00:00",
+      "published": "2026-12-04T23:01:00+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "The Great British Baking Company brings a slice of UK cuisine to Dripping Springs",
-      "url": "https://communityimpact.com/southwest-austin-dripping-springs/business/the-great-british-baking-company-brings-a-slice-of-uk-cuisine-to-dripping-springs/",
+      "title": "Texas updates state water plan ahead of 2027 legislative session",
+      "url": "https://communityimpact.com/central-austin/texas-legislature/texas-updates-state-water-plan-ahead-of-2027-legislative-session/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:00:00+00:00",
+      "published": "2026-12-04T22:46:04+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "Data center proposal paused for reconsideration in Georgetown",
-      "url": "https://communityimpact.com/georgetown/development/data-center-proposal-paused-for-reconsideration-in-georgetown/",
+      "title": "11 things to do in Cedar Park to wrap up 2026 and kick off the new year",
+      "url": "https://communityimpact.com/cedar-park/events/11-things-to-do-in-cedar-park-to-wrap-up-2026-and-kick-off-the-new-year/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:00:00+00:00",
+      "published": "2026-12-04T22:44:28+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "Taco Clem opens 2 new locations in Kyle",
-      "url": "https://communityimpact.com/san-marcos-buda-kyle/dining/taco-clem-opens-2-new-locations-in-kyle/",
+      "title": "24 senior living options in the Northwest Austin, Cedar Park, Leander and Liberty Hill corridor",
+      "url": "https://communityimpact.com/cedar-park/development/24-senior-living-options-in-the-northwest-austin-cedar-park-leander-and-liberty-hill-corridor/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:00:00+00:00",
+      "published": "2026-12-04T22:38:51+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "Jump Party USA opens trampoline and sports park in Kyle",
-      "url": "https://communityimpact.com/san-marcos-buda-kyle/business/jump-party-usa-opens-trampoline-and-sports-park-in-kyle/",
+      "title": "Co-working space for high school students to open in New Braunfels",
+      "url": "https://communityimpact.com/new-braunfels/business/co-working-space-for-high-school-students-to-open-in-new-braunfels/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T12:00:00+00:00",
+      "published": "2026-12-04T22:24:18+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
     },
     {
-      "title": "Melt n Dip to open first Austin-area shop in Cedar Park",
-      "url": "https://communityimpact.com/cedar-park/dining/melt-n-dip-to-open-first-austin-area-shop-in-cedar-park/",
+      "title": "Tiny Texan Exchange moving to larger space in Hutto",
+      "url": "https://communityimpact.com/pflugerville-hutto/business/tiny-texan-exchange-moving-to-larger-space-in-hutto/",
       "source": "Community Impact · Austin area",
       "category": "headlines",
-      "published": "2026-12-04T11:56:00+00:00",
+      "published": "2026-12-04T20:12:00+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "community-impact"
+    },
+    {
+      "title": "Arrests made in deadly July 4 shooting outside North Austin sports bar",
+      "url": "https://www.kvue.com/article/news/crime/2-people-arrested-july-4-deadly-shooting-north-austin-sports-bar/269-d592c766-f8f9-4e36-b402-dc26495e6de1",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-04T23:13:22+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kvue"
+    },
+    {
+      "title": "Round Rock Police Department ending partnership with Flock Safety",
+      "url": "https://www.kvue.com/article/news/police/round-rock-texas-police-ending-flock-camera-partnership/269-a421966d-366f-4fe6-a989-0649c6eea0a3",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-04T23:08:13+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kvue"
+    },
+    {
+      "title": "New CDC-backed center at UT Austin aims to improve flu forecasting, save lives",
+      "url": "https://www.kvue.com/article/news/health/ut-austin-flu-forecasting-center/269-7df4d6d9-779e-49c3-9a7e-71aeb009a87b",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-04T22:53:15+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kvue"
+    },
+    {
+      "title": "Who is Buck Caples? Parolee killed in Montgomery County standoff had violent criminal history",
+      "url": "https://www.kvue.com/article/news/crime/buck-caples-montgomery-county-standoff-deadly-shooting/285-47bf5302-ec8d-4eed-a3b2-f37f5a7c3566",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-04T22:35:41+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kvue"
+    },
+    {
+      "title": "Austin's South Lamar Boulevard to undergo years of construction in upcoming redesign",
+      "url": "https://www.kvue.com/article/money/economy/boomtown-2040/austin-texas-south-lamar-boulevard-construction-redesign/269-be12f559-20c3-4a74-9876-e92a941174dc",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-04T22:21:22+00:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "kvue"
     },
     {
       "title": "Kyle man sentenced for murder and continuous sexual abuse of a child",
       "url": "https://www.kvue.com/article/news/crime/hays-county-man-sentenced-murder-sexual-abuse-child/269-f102dec9-5789-4d80-8bb3-2be2bcbf3eaa",
       "source": "KVUE",
       "category": "headlines",
-      "published": "2026-12-04T16:50:31+00:00",
+      "published": "2026-12-04T22:19:05+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kvue"
     },
     {
-      "title": "Forecast: 80s for Friday, but a big cooldown arrives early next week",
-      "url": "https://www.kvue.com/article/weather/forecast/austin-weather-central-texas-forecast/269-43840919",
+      "title": "San Antonio woman sentenced to 60 years in prison in adopted son's death",
+      "url": "https://www.kvue.com/article/news/crime/san-antonio-woman-60-years-prison-adopted-sons-death/273-608501df-6cec-4aec-a591-e4ca36044822",
       "source": "KVUE",
       "category": "headlines",
-      "published": "2026-12-04T16:25:55+00:00",
+      "published": "2026-12-04T21:57:09+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kvue"
     },
     {
-      "title": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says",
-      "url": "https://www.kvue.com/article/news/local/texas/harris-county-deputy-killed-motorcycle-crash-north-texas/285-9e457416-29d3-41b6-93b0-e379246df278",
+      "title": "Austin City Council approves contract for AI surveillance cameras in city parks",
+      "url": "https://www.kvue.com/article/news/politics/austin-mayor-and-council/austin-city-council-ai-surveillance-camera-parks/269-6f678642-9501-4732-9a98-c70ab186b6ce",
       "source": "KVUE",
       "category": "headlines",
-      "published": "2026-12-04T15:51:49+00:00",
-      "expires": "2026-12-05T00:00:00-06:00",
-      "publisher": "kvue"
-    },
-    {
-      "title": "Former Uvalde School Police Chief's lawyers seek names of Border Patrol witnesses",
-      "url": "https://www.kvue.com/article/news/local/they-were-right-there-arredondos-lawyers-seek-names-border-patrol-witnesses/503-2da4762a-6959-4e55-b071-0d8495fba48d",
-      "source": "KVUE",
-      "category": "headlines",
-      "published": "2026-12-04T14:26:16+00:00",
-      "expires": "2026-12-05T00:00:00-06:00",
-      "publisher": "kvue"
-    },
-    {
-      "title": "'Dora Doe' was found dead along an Oklahoma highway in 1994. Now, investigators finally know her name",
-      "url": "https://www.kvue.com/article/news/local/texas-missing/dora-doe-identified-maria-charlotte-kohls/285-3c135682-63cf-4357-9a61-ec31a7a85da6",
-      "source": "KVUE",
-      "category": "headlines",
-      "published": "2026-12-04T13:42:20+00:00",
-      "expires": "2026-12-05T00:00:00-06:00",
-      "publisher": "kvue"
-    },
-    {
-      "title": "Links mentioned on KVUE News",
-      "url": "https://www.kvue.com/article/news/news-links-on-kvue/269-44048917",
-      "source": "KVUE",
-      "category": "headlines",
-      "published": "2026-12-04T11:57:15+00:00",
-      "expires": "2026-12-05T00:00:00-06:00",
-      "publisher": "kvue"
-    },
-    {
-      "title": "Crews put out fire early Friday at Saltgrass Steak House at Hill Country Galleria in Bee Cave",
-      "url": "https://www.kvue.com/article/news/local/fire-saltgrass-steak-house-hill-country-galleria-friday-bee-cave-lake-travis-resue/269-a3a8b8ea-88f9-4287-ab21-483c821ba1fb",
-      "source": "KVUE",
-      "category": "headlines",
-      "published": "2026-12-04T11:48:04+00:00",
+      "published": "2026-12-04T21:35:44+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "kvue"
     },
@@ -282,6 +354,15 @@
       "published": "2026-12-04T07:08:50+00:00",
       "expires": "2026-12-05T00:00:00-06:00",
       "publisher": "daily-texan"
+    },
+    {
+      "title": "Traffic Fatality in the1900 block of East Howard Lane",
+      "url": "https://www.austintexas.gov/police/news/traffic-fatality-the1900-block-east-howard-lane",
+      "source": "City of Austin",
+      "category": "city",
+      "published": "2026-12-04T00:00:00-06:00",
+      "expires": "2026-12-05T00:00:00-06:00",
+      "publisher": "city"
     },
     {
       "title": "New System Simplifies Short-Term Rental Licensing in Austin",
