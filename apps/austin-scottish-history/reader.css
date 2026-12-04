@@ -1,0 +1,16 @@
+@import url('/webtour/heritage-reader.css?v=20261204g');
+:root body .page-main { background: #f5f6f2; color: #18334c; }
+.atlas-reader { color: #18334c; }
+.atlas-reader a { color: #145883; }
+.atlas-reader h1, .atlas-reader h2, .atlas-reader h3 { color: #163450; }
+.atlas-reader .chapter { color: #374d6b; border-color: var(--accent,#427398); }
+.atlas-reader .reader-nav { border-bottom: 1px solid #bbcbd3; padding-bottom: 1rem; }
+.atlas-reader figure img { background: #e5ebea; }
+.atlas-reader .place-address, .atlas-reader .fine, .atlas-reader figcaption { color: #526270; }
+.atlas-reader .stop-grid a { background: #fbfcf9; border-color: #bdcdd6; }
+.atlas-reader .stop-grid a:hover { background: #e8f1f5; }
+.atlas-reader .cover { object-position: 50% 40%; }
+.atlas-reader .stop-status { font-size: .95rem; color: #435769; }
+.atlas-reader .culture { border-top: 1px solid #b3c9d4; padding: 1rem 0; }
+.atlas-reader .culture h2 { margin-bottom: .35em; }
+.atlas-reader :focus-visible { outline: 3px solid #a02e70; outline-offset: 3px; }

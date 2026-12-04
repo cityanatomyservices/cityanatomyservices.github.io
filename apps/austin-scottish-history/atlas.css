@@ -1,0 +1,69 @@
+@import url('/webtour/heritage-atlas.css?v=20261204g');
+:root {
+  --navy: #133556;
+  --pine: #174b71;
+  --ink: #152f48;
+  --paper: #fcfbf6;
+  --ochre: #94d8ff;
+  --tour-accent: #a5dfff;
+  --tour-text: #f6f8f5;
+  --border: #738da4;
+  --dim: #c4d8e2;
+  --raised: #163756;
+  --weft: repeating-linear-gradient(90deg, transparent 0 11px, #5296b24a 11px 22px, #071f384d 22px 27px, #edead67a 27px 28px, transparent 28px 39px, #983d5fbb 39px 41px, transparent 41px 54px);
+  --warp: repeating-linear-gradient(0deg, #0d345575 0 9px, #2161519c 9px 20px, transparent 20px 26px, #aac5d3a6 26px 27px, transparent 27px 42px, #254560a6 42px 54px);
+}
+html, body { background: #dbe8ec; }
+#mast {
+  background: var(--navy); color: var(--paper); border: 1px solid #526c83; border-radius: 5px;
+  box-shadow: 0 3px 15px #16294045;
+}
+#mast .art { height: 136px; object-position: 48% 42%; }
+.mast-copy {
+  border: 0; padding: 17px 14px 10px;
+  background: var(--weft) top / 100% 9px no-repeat, var(--warp) top / 100% 9px no-repeat, var(--navy);
+}
+#mast h1 { color: var(--paper); font-size: 31px; letter-spacing: -.045em; }
+#mast h1 em { color: #c4e8ff; }
+#mast button { color: var(--navy); background: #eff5f7; border-radius: 3px; }
+#mast button:hover { background: #cee7f5; }
+.route-choice span:last-child { color: var(--pine); }
+#route-detail { color: #e1eaf1; }
+#mast .map-key { background: #f2f5f1; color: #263d54; border-color: #bdccd3; }
+.map-key .selected-key { background: #12598b; border-color: #68c7ff; box-shadow: 0 0 0 1px var(--navy); }
+.boundary-key { border-color: #5c738b; background: repeating-linear-gradient(90deg,#d6e1e5 0 3px,#abbfc8 3px 4px); }
+#tour-bar { border-top: 3px solid #a2cddd; background: var(--navy); }
+#tour-bar::before {
+  content: ''; position: absolute; pointer-events: none; bottom: 100%; left: 0; right: 0; height: 3px;
+  background: var(--weft), var(--warp), var(--navy);
+}
+#notice { background: var(--navy); color: white; }
+.dialog-head { border-top: 7px solid transparent; background: var(--weft) 0 -7px / 100% 7px no-repeat border-box, var(--warp) 0 -7px / 100% 7px no-repeat border-box; border-top-color: #416e89; }
+#card, dialog { border-color: #738b9e; }
+dialog::backdrop { background: #152d4b60; }
+.card-head { border-top-color: var(--accent, var(--navy)); }
+.card-head small { color: #414f6c; }
+.close, .card-close { color: var(--navy); background: var(--paper); border-color: #a4b4bf; }
+.card-image.document { background: #e4e8ea; }
+.card-summary small, #results small, .about-copy small { color: #4e6172; }
+.story-link { color: #fff; background: #174d77; }
+.story-link:hover { background: #153d5d; }
+#tabs, #browse footer, #results button, .selected-outing { border-color: #d2dce1; }
+#tabs button { color: #45596a; }
+#tabs [aria-pressed=true] { color: var(--navy); box-shadow: inset 0 -3px var(--pine); }
+#results button:hover { background: #e9eff4; }
+#browse a, #about a, .pop-credit { color: #255b83; }
+#search { border-color: #92a8b9; background: #fff; }
+.guide-links { display: flex; flex-wrap: wrap; gap: 12px; padding: 9px 16px 3px; }
+button:focus-visible, a:focus-visible { outline-color: #a02e70; }
+#mast :focus-visible { outline-color: #a5dfff; }
+@media(max-width:650px) {
+  #mast .art { height: auto; width: 66px; object-position: 22% 44%; }
+  .mast-copy { padding: 6px 8px 6px 14px; border: 0; background: var(--weft) left / 7px 100% no-repeat, var(--warp) left / 7px 100% no-repeat, var(--navy); }
+  #mast h1 { font-size: 20px; letter-spacing: -.035em; }
+  #mast button { margin: 5px 0 2px; }
+}
+@media(max-height:540px) {
+  #mast .art { height: 48px; }
+  #mast h1 { font-size: 19px; }
+}

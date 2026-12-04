@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – Scottish Austin
+
+[Scottish Austin](https://austin.chat/apps/austin-scottish-history/) is in Paid Features → Walk/Bike Tours. Its 18 illustrated stops cover seven outings with distinct walking and cycling lines, 3D buildings and seven sourced district and park outlines. Saltire blue and white, a woven map fill and an original piper print distinguish it from the other history tours. The two longer outings are the 2.0-mile downtown walk and the 4.3-mile ride from Capitol City Marble Works to Reed Park. A dotted pedestrian approach serves the Capitol grounds when cycling. Single-site outings use public approaches and identify scheduled venues on the stop pages.
+
+Story text, visitor notes, photo credits and the two themed readers are in apps/austin-scottish-history/tour.json. Run `node tools/make-heritage-pages.cjs austin-scottish-history` to regenerate all 22 reading pages. Routes use the November 28 Austin OpenStreetMap extract. Migration 0034 registers the separate free chat room. The eight-room delivery and isolation test passed in a rolled-back transaction. Browser checks cover 320, 390 and 1300 pixels, including optional check-ins using simulated GPS. Route distances and public approaches still need a field test.
+
 ## 2026-12-04 – German History map colors
 
 The German tour uses a charcoal basemap with silver-gray 3D buildings, a red walking line and a gold cycling line. Its title panel and controls use black, red and gold. The map colors are defined in the German tour's `style.js` and `atlas.css`. Browser checks covered the German map on phone and desktop, including both travel modes, map keys, districts and stop cards. The Black History tour retains its original palette.

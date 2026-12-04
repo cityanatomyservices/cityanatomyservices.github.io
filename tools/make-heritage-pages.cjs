@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const slug = process.argv[2] || 'austin-black-history';
-if (!['austin-black-history','austin-german-history'].includes(slug)) throw Error('Unknown heritage tour');
+if (!['austin-black-history','austin-german-history','austin-scottish-history'].includes(slug)) throw Error('Unknown heritage tour');
 const base = '/apps/'+slug+'/';
 const dir = path.join(__dirname,'..',base.slice(1));
 const read = name => JSON.parse(fs.readFileSync(path.join(dir,name),'utf8'));
@@ -26,7 +26,9 @@ function page(folder,pageTitle,content) {
   fs.writeFileSync(path.join(output,'index.html'),head+'  <link rel="stylesheet" href="'+base+'reader.css">\n</head>\n<body><main class="page-main"><article class="atlas-reader">\n'+content+'\n</article></main>\n'+shell+'\n</body></html>\n');
 }
 function nav(mapLink=base) {
-  return '<nav class="reader-nav" aria-label="Tour navigation">'+[link(mapLink,'← Tour map'),link(base+'stop/','Story directory'),link(base+areaPath+'/',guide?'Districts and parks':'Community atlas'),...(guide?[link(base+'immigration/','Immigration timeline'),link(base+'businesses/','Businesses then and now')]:[])].join(' ')+'</nav>';
+  const extras = guide?.chapters?.map(chapter => link(base+chapter.path+'/',chapter.title))
+    || (guide ? [link(base+'immigration/','Immigration timeline'),link(base+'businesses/','Businesses then and now')] : []);
+  return '<nav class="reader-nav" aria-label="Tour navigation">'+[link(mapLink,'← Tour map'),link(base+'stop/','Story directory'),link(base+areaPath+'/',guide?'Districts and parks':'Community atlas'),...extras].join(' ')+'</nav>';
 }
 function ordered(o) {return routes.find(r=>r.properties.route===o.id).properties.stops;}
 function list(ids) {
@@ -62,15 +64,25 @@ if (!guide) {
   page('communities','Community atlas',nav()+'<h1>Freedom communities</h1><p>After emancipation, Black families bought land, built homes and established schools, churches and businesses across Austin. Explore the community areas recorded by the City of Austin’s Oakwood Cemetery Chapel. These outlines approximate historic settlement areas. The City maps eastern and western Clarksville separately.</p><p>'+link(city,'Explore the City’s Freedom Communities in Austin atlas')+'</p>'+
   areas.sort((a,b)=>a.title.localeCompare(b.title)).map(a=>'<section class="community" id="'+a.id+'" style="--accent:'+a.color+'"><h2>'+esc(a.title)+'</h2><p>'+esc(a.description)+'</p><p>'+link(base+'?community='+a.id,'See the community outline on the map')+(byId.has(a.related)?' · '+link(story(a.related),'Read a related story about '+byId.get(a.related).name):'')+'</p></section>').join(''));
 } else {
-  germanGuides();
+  areaGuide();
+  if (guide.chapters) {
+    for (const chapter of guide.chapters) {
+      page(chapter.path,chapter.title,nav()+'<h1>'+esc(chapter.title)+'</h1><p>'+esc(chapter.intro)+'</p>'+
+        chapter.sections.map(section=>'<section class="culture"><h2>'+esc(section.title)+'</h2><p>'+esc(section.text)+'</p>'+list(section.stops)+sources(section.sources)+'</section>').join(''));
+    }
+  } else {
+    germanGuides();
+  }
 }
 
 function sources(refs) {
   return '<ul>'+refs.map(([label,url])=>'<li>'+link(url,label)+'</li>').join('')+'</ul>';
 }
-function germanGuides() {
+function areaGuide() {
   page('areas',guide.areasTitle,nav()+'<h1>'+esc(guide.areasTitle)+'</h1><p>'+esc(guide.areasIntro)+'</p>'+
     areas.sort((a,b)=>a.title.localeCompare(b.title)).map(a=>'<section class="community" id="'+a.id+'" style="--accent:'+a.color+'"><h2>'+esc(a.title)+'</h2><p>'+esc(a.description)+'</p><p>'+link(base+'?area='+a.id,'Show the outline on the map')+' · '+link(story(a.related),byId.get(a.related).name)+'</p>'+sources(a.sources)+'</section>').join(''));
+}
+function germanGuides() {
   page('immigration','Immigration timeline',nav()+'<h1>How German-speaking families came to Austin</h1><p>A letter sent home, an organized crossing and a flight from political repression brought people to Texas under different circumstances. These six chapters connect that regional history with places you can visit in Austin.</p>'+
     eras.map(e=>'<section class="era"><p class="period">'+esc(e.period)+'</p><h2>'+esc(e.name)+'</h2><p>'+esc(e.paragraph)+'</p>'+list(e.stops)+sources(e.sources)+'</section>').join('')+
     '<section id="calendar"><h2>Hear the traditions in Austin</h2><p>For a visit that includes a concert, seasonal festival or performance, check the organizers’ current programs.</p>'+sources(guide.calendars)+'</section>');
