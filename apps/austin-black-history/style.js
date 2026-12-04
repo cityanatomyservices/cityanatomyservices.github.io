@@ -46,7 +46,8 @@ export function addTourLayers(map, areas, stops, routes) {
     type:'Feature',properties:{id:properties.id,title:properties.title},geometry:{type:'Point',coordinates:properties.labelAt}
   }))});
   geo('outings',routes);
-  geo('stops',{type:'FeatureCollection',features:stops});
+  map.addSource('stops',{type:'geojson',data:{type:'FeatureCollection',features:stops},cluster:true,clusterMaxZoom:12,clusterRadius:23});
+  const individual=['!',['has','point_count']], cluster=['has','point_count'];
   const add = (id,type,source,paint,extra={},before) => map.addLayer({id,type,source,paint,...extra},before);
   const round = {'line-join':'round','line-cap':'round'};
   const color = ['get','color'];
@@ -61,9 +62,13 @@ export function addTourLayers(map, areas, stops, routes) {
     'text-max-width':12,'text-size':['interpolate',['linear'],['zoom'],11,10,15,14]}});
   add('outing-pins','circle','stops',{'circle-color':'#ffc64d','circle-stroke-width':1,'circle-stroke-color':'#745629',
     'circle-radius':['interpolate',['linear'],['zoom'],10,12,13,15,16,18]});
+  add('groups','circle','stops',{'circle-radius':17,'circle-color':'#263e53','circle-stroke-color':'#ffcf63','circle-stroke-width':2.5},{filter:cluster});
+  add('group-count','symbol','stops',{'text-color':'#fff8da'},{filter:cluster,layout:{
+    'text-field':['concat',['to-string',['get','point_count']],'\nstops'],'text-font':['Noto Sans Bold'],'text-size':9.5,
+    'text-line-height':1.05,'text-allow-overlap':true,'text-ignore-placement':true}});
   add('pins','circle','stops',{'circle-color':color,'circle-stroke-color':'#fff8df','circle-stroke-width':2.5,
-    'circle-radius':['interpolate',['linear'],['zoom'],10,8,13,11,16,14]});
-  add('numbers','symbol','stops',{'text-color':'#fffdf0'},{layout:{'text-field':['to-string',['get','number']],
+    'circle-radius':['interpolate',['linear'],['zoom'],10,8,13,11,16,14]},{filter:individual});
+  add('numbers','symbol','stops',{'text-color':'#fffdf0'},{filter:individual,layout:{'text-field':['to-string',['get','number']],
     'text-font':['Noto Sans Bold'],'text-allow-overlap':true,'text-ignore-placement':true,'text-size':12}});
   add('stop-names','symbol','stops',{'text-color':'#243b32','text-halo-color':'#fff7dc','text-halo-width':2.2},{
     minzoom:14.25,layout:{'text-field':['get','name'],'text-font':['Noto Sans Bold'],'text-size':12,'text-max-width':13,

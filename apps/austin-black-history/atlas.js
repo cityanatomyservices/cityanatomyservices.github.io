@@ -1,4 +1,4 @@
-import { heritageStyle, addTourLayers } from './style.js';
+import { heritageStyle, addTourLayers } from './style.js?v=20261204b';
 import { createStopPopup } from '/webtour/stop-popup.js';
 import { createWatch, createWakeLock, geolocationAvailable } from '/webtour/geo.js';
 import { advanceDistance, clearLastReading, createDistanceSession, formatMiles } from '/webtour/distance.js';
@@ -164,10 +164,15 @@ async function start() {
     addTourLayers(map,areas,pins,routes);
     ready=true; syncRoute(); syncTilt();
     window.AustinMapUI.mount(map,{tour:true,extent:citywide,setTilt,beforeLayer:'community-fill'});
-    const hitLayers=['stop-names','numbers','pins','area-names','community-fill'];
+    const hitLayers=['stop-names','numbers','pins','group-count','groups','area-names','community-fill'];
     const hitAt=p=>map.queryRenderedFeatures(p,{layers:hitLayers});
-    map.on('click',e=>{
+    map.on('click',async e=>{
       const hits=hitAt(e.point), stop=hits.find(f=>f.source==='stops');
+      if(stop?.properties.cluster) {
+        popup.hide();
+        const zoom=await map.getSource('stops').getClusterExpansionZoom(stop.properties.cluster_id);
+        fly(stop.geometry.coordinates,zoom+.15); return;
+      }
       if(stop) { showStop(stopById.get(stop.properties.id),false); return; }
       const area=hits.find(f=>areaById.has(f.properties.id));
       if(area) { showArea(areaById.get(area.properties.id),e.lngLat.toArray(),false); return; }
