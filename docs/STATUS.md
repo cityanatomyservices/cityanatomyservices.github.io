@@ -1,5 +1,12 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – Austin Black History
+
+The free [Austin Black History tour](https://austin.chat/apps/austin-black-history/) opens on East 11th Street at the home map’s neighborhood scale with 3D buildings. Paid Features → Walk/Bike Tours lists it. Seven outings have separate walking and cycling lines from the November 28 Austin OpenStreetMap extract. The [31 stop stories](https://austin.chat/apps/austin-black-history/stop/) cover land, public life, education, Black-owned businesses, civil rights and neighborhood leadership. The [community atlas](https://austin.chat/apps/austin-black-history/communities/) credits the approximate polygons to Austin Parks and Recreation’s Oakwood Cemetery Chapel. Clarksville east and west are separate outlines.
+
+Edit tour.json for stories, image credits, outing titles and sources. Run node tools/make-heritage-pages.cjs to regenerate the static pages. Registration and frame/menu generation use home.json and node tools/make-pages.js. Migration 0032 registers the separate free chat room. All six rooms passed the transactional delivery and isolation checks. Browser checks cover the menu, markers, 3D/2D, both travel modes, chat, story and community links, all 31 images and optional GPS check-ins. Routes have not been field-tested.
+
+
 ## 2026-12-03 – South Congress Neon
 
 The free [South Congress Neon photo hunt](https://austin.chat/apps/south-congress-neon/) is in the homepage Walk/Bike Tours menu. Its five stops run south from Austin Motel through the Continental Club, Home Slice Pizza and Allens Boots to Magnolia Cafe. Each stop pairs a cropped sign photo with an arrival question, a full-photo reveal and a [story with the photo credit](https://austin.chat/apps/south-congress-neon/stop/).

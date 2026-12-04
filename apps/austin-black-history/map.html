@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12483d"><title>Austin Black History · Walking and biking tour</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f"><link rel="stylesheet" href="atlas.css">
+<script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script><script defer src="/shared/map-ui.js?v=20261204a"></script>
+</head>
+<body>
+<div id="map" aria-label="Map of Austin’s Black heritage, freedom communities and tour stops"></div>
+<header id="mast" class="marquee">
+ <img class="art" src="media/tour-print.webp" alt="">
+ <div class="mast-copy"><h1>Austin <em>Black History</em></h1><button id="routes-button" class="route-choice" aria-haspopup="dialog"><span id="route-name">The East End</span><span aria-hidden="true">⌄</span></button><span id="route-detail"></span></div>
+<div class="map-key"><span><i class="route-key"></i>Route</span><span><i class="selected-key"></i>Outing stop</span><span><i class="boundary-key"></i>Historic area</span></div>
+</header>
+<div id="card-bounds"><section id="card" hidden aria-label="Map story"></section></div>
+<p id="notice" role="status" hidden></p>
+<div id="tour-bar" role="group" aria-label="Tour controls">
+ <button id="chip" aria-haspopup="dialog"><b id="chip-count">0</b><span> / 31<span id="chip-label"> stops visited</span></span> ▴</button>
+ <button id="distance" aria-pressed="false"><span class="pill-value" hidden></span><span class="pill-hint">Track distance</span></button>
+ <button id="btn-travel" aria-label="Switch to biking route">Walk</button><button id="btn-tilt" aria-label="Switch to 2D view">2D</button><button id="btn-info" aria-label="Tour information">ⓘ</button>
+</div>
+<dialog id="browse" aria-labelledby="browse-title"><div class="dialog-head"><h2 id="browse-title">Explore the tour</h2><form method="dialog"><button class="close" aria-label="Close directory">×</button></form></div>
+ <nav id="tabs" aria-label="Directory sections"><button data-tab="outings">Outings</button><button data-tab="stops">Stops</button><button data-tab="areas">Communities</button></nav>
+ <input id="search" type="search" aria-label="Find a stop" placeholder="Find a stop or street" hidden><div id="results"></div>
+ <footer><button id="overview">View citywide map</button><a href="stop/" target="_top">Story directory ↗</a></footer></dialog>
+<dialog id="about" aria-labelledby="about-title"><div class="dialog-head"><h2 id="about-title">About the tour</h2><form method="dialog"><button class="close" aria-label="Close information">×</button></form></div><img src="media/tour-print.webp" alt="Original illustration of friends exploring Austin on foot and by bicycle">
+ <div class="about-copy"><p>Explore 31 places through seven walking or cycling outings. Start on East 11th Street, or choose an outing from the map title. Every story is available wherever you are.</p><p>Tap a numbered stop to read its story. A gold ring marks a stop on the selected outing. Tap a colored area to learn about a historic freedom community. The City of Austin’s outlines are approximate. The two Clarksville areas show how the railroad changed the settlement.</p><p>Walk and Bike follow different paths on public streets and paths. Optional distance tracking counts visits and saves them on this device. Use public sidewalks at homes and schools. Check crossings and access on the ground.</p><div id="themes" aria-label="Stop themes"></div><p><a href="stop/" target="_top">All stories and image credits</a> · <a href="communities/" target="_top">Community atlas</a></p><small>Historic areas from <a href="https://storymaps.arcgis.com/stories/5cd6871ce4d84213b5079623a6c24917" target="_blank" rel="noopener">Austin Parks and Recreation, Oakwood Cemetery Chapel</a>. Routes and streets © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Tour cover is an original AI-assisted contemporary illustration.</small></div></dialog>
+<noscript><a href="stop/" target="_top">Read all Austin Black History stories</a></noscript>
+<script type="module" src="atlas.js"></script></body></html>
