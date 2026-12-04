@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-04 – Homepage web analytics
+
+The root `index.html` includes the owner's Cloudflare Web Analytics snippet before the closing body tag. It measures visits to the homepage. The German History tour was published and checked on Austin.chat before this separate change.
+
 ## 2026-12-04 – Austin German History
 
 The free [Austin German History tour](https://austin.chat/apps/austin-german-history/) is in Walk/Bike Tours. Its seven outings cover 26 public viewing points with illustrations, 3D buildings, seven mapped districts or grounds and a dedicated free chat room. The guide includes [six migration chapters and cultural calendars](https://austin.chat/apps/austin-german-history/immigration/) and a [business directory](https://austin.chat/apps/austin-german-history/businesses/) that distinguishes current operators from historic trades. Informational area boundaries come from Austin GIS and OpenStreetMap. Three short blue dotted walking approaches connect bicycle routes to Capitol and university pedestrian areas.
