@@ -23,12 +23,17 @@
   <main class="page-main">
     <article class="atlas-reader" id="story">
       <nav class="reader-nav" aria-label="Tour navigation"><a id="back" href="../">← Tour map</a><a id="directory-link" href="./" hidden>Story directory</a></nav>
+      <script>
+        // Make the return link usable before the story and map data arrive.
+        const requestedSite = new URLSearchParams(location.search).get('site');
+        if (requestedSite) document.getElementById('back').href = '../?stop=' + encodeURIComponent(requestedSite);
+      </script>
       <p id="category" class="chapter">Austin Tejano Trails</p>
       <h1 id="title">Trail stops</h1>
       <div id="details"></div>
     </article>
   </main>
   <script src="/shell.js?v=20261204t"></script>
-  <script type="module" src="story.js?v=20261205a"></script>
+  <script type="module" src="story.js?v=20261205b"></script>
 </body>
 </html>

@@ -20,6 +20,7 @@ function preview(stop) {
 }
 
 function renderDirectory(stops, stories, unknown) {
+  $('back').href = '../';
   const intro = element('p', unknown ? 'Choose a stop from the trail directory.' :
     'Explore East Austin through the people who built its schools, made its music and organized for a place to call home. The 40 stories follow the numbers on the map.');
   const cover = element('img');
@@ -63,7 +64,6 @@ function renderStory(stop, stops, story) {
   document.title = stop.name + ' · Austin Tejano Trails · Austin.Chat';
   $('category').textContent = 'Stop ' + stop.number + ' of ' + stops.length + ' · ' + (story?.period || stop.category);
   $('title').textContent = stop.name;
-  $('back').href = '../?stop=' + encodeURIComponent(stop.id);
   $('directory-link').hidden = false;
 
   const address = element('p', stop.address);
