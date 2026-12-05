@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T07:40:25.187232+00:00",
+  "generated": "2026-12-05T17:10:59.879064+00:00",
   "sources": [
     {
       "name": "KUT",
@@ -13,7 +13,7 @@
       "publisher": "kxan",
       "url": "https://www.kxan.com/news/local/austin/feed/",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Austin Chronicle news",
@@ -48,7 +48,7 @@
       "publisher": "kvue",
       "url": "https://www.kvue.com/feeds/syndication/rss/news/local",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Austin Monthly",
@@ -61,7 +61,7 @@
       "name": "The Daily Texan",
       "publisher": "daily-texan",
       "url": "https://thedailytexan.com/category/news/feed/",
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     {
@@ -93,5 +93,24 @@
       "count": 0
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Warm, humid with showers ahead of tonight's storms",
+      "url": "https://www.kxan.com/weather/forecast/warm-humid-with-showers-ahead-of-tonights-storms/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-05T12:32:09+00:00",
+      "expires": "2026-12-06T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "Forecast: Storms move through overnight before cooler weather arrives",
+      "url": "https://www.kvue.com/article/weather/forecast/austin-weather-central-texas-forecast/269-43840919",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-05T14:28:46+00:00",
+      "expires": "2026-12-06T00:00:00-06:00",
+      "publisher": "kvue"
+    }
+  ]
 }
