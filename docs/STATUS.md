@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-05 – Austin Tejano Trails heritage map and stop histories
+
+The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses the Austin Black History tour’s illustrated masthead, 3D basemap, stop markers, directory and reader styling. Use that format for future maps in this series. Tejano keeps the City’s two walking loops and Music Legends outline, all 40 map and story IDs, original source links, chat room and browser visit history.
+
+The [story directory](https://austin.chat/apps/tejano-trail/stop/) opens the original `?site=` addresses. Update `apps/tejano-trail/stop/stories.json` for histories, visitor notes, sources and photograph credits. The original map records and route geometry remain in `trail.json`. Eleven stops have credited site photographs, and all forty have locator maps. The original East Austin Neighborhood Center citation returns 404. Its story includes the current city directory as well.
+
+Browser checks covered all 40 stories and return addresses, image decoding, both outings, map controls, cluster expansion, saved progress with simulated GPS, and 320, 390 and 1300 pixel layouts.
+
 ## 2026-12-04 – Map stories and interior page footers
 
 The homepage owns the Austin now ticker in its root index.html. All pages using the shared header, including the eight walking and biking tours, their stop pages, related guides and future pages from the templates, use the upper-left Links button for social profiles. Map controls and story navigation stay with their pages.

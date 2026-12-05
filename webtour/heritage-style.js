@@ -39,25 +39,29 @@ export function heritageStyle() {
     ]};
 }
 
-export function addTourLayers(map, areas, stops, routes) {
+export function addTourLayers(map, areas, stops, routes, clusterMaxZoom = 12) {
   const geo = (id, data) => map.addSource(id,{type:'geojson',data});
-  geo('communities',areas);
-  geo('community-centers',{type:'FeatureCollection',features:areas.features.map(({properties})=>({
-    type:'Feature',properties:{id:properties.id,title:properties.title},geometry:{type:'Point',coordinates:properties.labelAt}
-  }))});
+  if (areas) {
+    geo('communities',areas);
+    geo('community-centers',{type:'FeatureCollection',features:areas.features.map(({properties})=>({
+      type:'Feature',properties:{id:properties.id,title:properties.title},geometry:{type:'Point',coordinates:properties.labelAt}
+    }))});
+  }
   geo('outings',routes);
-  map.addSource('stops',{type:'geojson',data:{type:'FeatureCollection',features:stops},cluster:true,clusterMaxZoom:12,clusterRadius:23});
+  map.addSource('stops',{type:'geojson',data:{type:'FeatureCollection',features:stops},cluster:true,clusterMaxZoom,clusterRadius:23});
   const individual=['!',['has','point_count']], cluster=['has','point_count'];
   const add = (id,type,source,paint,extra={},before) => map.addLayer({id,type,source,paint,...extra},before);
   const round = {'line-join':'round','line-cap':'round'};
   const color = ['get','color'];
-  add('community-fill','fill','communities',{'fill-color':color,'fill-opacity':['interpolate',['linear'],['zoom'],11,.39,16,.29]}, {},'footprints');
-  add('community-edge','line','communities',{'line-color':color,'line-width':2.4,'line-opacity':.92,'line-dasharray':[3,2]}, {},'street-names');
+  if (areas) {
+    add('community-fill','fill','communities',{'fill-color':color,'fill-opacity':['interpolate',['linear'],['zoom'],11,.39,16,.29]}, {},'footprints');
+    add('community-edge','line','communities',{'line-color':color,'line-width':2.4,'line-opacity':.92,'line-dasharray':[3,2]}, {},'street-names');
+  }
   add('route-edge','line','outings',{'line-color':'#fff9d8','line-width':['interpolate',['linear'],['zoom'],10,3.7,16,8.5]},
     {layout:round},'street-names');
   add('route-path','line','outings',{'line-color':'#13725e','line-width':['interpolate',['linear'],['zoom'],10,2,16,4.9]},
     {layout:round},'street-names');
-  add('area-names','symbol','community-centers',{'text-color':'#4b5437','text-halo-color':'#fff0cf','text-halo-width':1.9},{
+  if (areas) add('area-names','symbol','community-centers',{'text-color':'#4b5437','text-halo-color':'#fff0cf','text-halo-width':1.9},{
     maxzoom:16,layout:{'text-field':['upcase',['get','title']],'text-font':['Noto Sans Bold'],'text-letter-spacing':.14,
     'text-max-width':12,'text-size':['interpolate',['linear'],['zoom'],11,10,15,14]}});
   add('outing-pins','circle','stops',{'circle-color':'#ffc64d','circle-stroke-width':1,'circle-stroke-color':'#745629',

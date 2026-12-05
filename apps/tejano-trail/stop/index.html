@@ -8,10 +8,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261031f" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Austin Tejano Trails · Austin.Chat</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
   <link href="/style.css?v=20261129g" rel="stylesheet" />
   <link rel="stylesheet" href="/appearance.css?v=20261129g" />
-  <link rel="stylesheet" href="story.css" />
+  <link rel="stylesheet" href="/webtour/heritage-reader.css?v=20261204g" />
+  <link rel="stylesheet" href="story.css?v=20261205a" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
   <script src="/shared/visit.js?v=20261109g"></script>
   <script src="/shared/session.js?v=20261122v"></script>
@@ -21,14 +21,14 @@
 </head>
 <body>
   <main class="page-main">
-    <article class="page-body" id="story">
-      <p><a id="back" href="../">← Back to the trail map</a></p>
-      <p id="category" class="page-kicker">Austin Tejano Trails</p>
+    <article class="atlas-reader" id="story">
+      <nav class="reader-nav" aria-label="Tour navigation"><a id="back" href="../">← Tour map</a><a id="directory-link" href="./" hidden>Story directory</a></nav>
+      <p id="category" class="chapter">Austin Tejano Trails</p>
       <h1 id="title">Trail stops</h1>
       <div id="details"></div>
     </article>
   </main>
   <script src="/shell.js?v=20261204t"></script>
-  <script type="module" src="story.js"></script>
+  <script type="module" src="story.js?v=20261205a"></script>
 </body>
 </html>
