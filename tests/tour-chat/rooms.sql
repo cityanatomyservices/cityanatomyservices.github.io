@@ -25,7 +25,7 @@ declare
   va uuid:=gen_random_uuid(); vb uuid:=gen_random_uuid(); vc uuid:=gen_random_uuid(); vp uuid:=gen_random_uuid();
   ta uuid; tb uuid; tc uuid; tp uuid; req uuid:=gen_random_uuid();
   msg text:='tour-qa-'||req::text; r jsonb; room text; other_room text;
-  rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history'];
+  rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'];
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');
   perform set_config('request.jwt.claims',jsonb_build_object('sub',a,'is_anonymous',true)::text,true);
@@ -51,6 +51,21 @@ begin
   begin perform public.tour_chat('tejano-trail',vb,tb,msg,gen_random_uuid());raise exception 'Left ticket posted';exception when sqlstate 'PT409' then null;end;
   r:=public.tour_chat('tejano-trail',gen_random_uuid());
   assert not exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg),'Guest history replayed';
+  -- Two visible golf maps receive the same guest message. A record map open
+  -- for the same reader has its own visit and sees only that map's feed.
+  vb:=gen_random_uuid(); vc:=gen_random_uuid();
+  tb:=(public.tour_chat('austin-golf',vb)->>'ticket')::uuid;
+  tc:=(public.tour_chat('austin-records',vc)->>'ticket')::uuid;
+  perform set_config('request.jwt.claims',jsonb_build_object('sub',a,'is_anonymous',true)::text,true);
+  va:=gen_random_uuid(); ta:=(public.tour_chat('austin-golf',va)->>'ticket')::uuid;
+  perform pg_sleep(1.05);
+  msg:='golf-qa-'||gen_random_uuid()::text;
+  perform public.tour_chat('austin-golf',va,ta,msg,gen_random_uuid());
+  perform set_config('request.jwt.claims',jsonb_build_object('sub',b,'is_anonymous',true)::text,true);
+  r:=public.tour_chat('austin-golf',vb,tb);
+  assert exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg);
+  r:=public.tour_chat('austin-records',vc,tc);
+  assert not exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg);
   foreach room in array rooms loop
     -- Respect the account-wide one-second send interval when changing rooms.
     if room <> rooms[1] then perform pg_sleep(1.05); end if;

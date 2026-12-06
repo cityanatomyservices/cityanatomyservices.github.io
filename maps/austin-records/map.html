@@ -12,6 +12,12 @@
   <link rel="stylesheet" href="records.css?v=20261206r">
   <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
   <script defer src="/shared/map-ui.js?v=20261204s"></script>
+  <!-- Map chat -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
+  <script defer src="/shared/visit.js?v=20261109g"></script>
+  <script defer src="/shared/session.js?v=20261122v"></script>
+  <script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="austin-records"></script>
+  <!-- End map chat -->
 </head>
 <body>
   <div id="map" aria-label="Austin-area record shops and physical music retailers"></div>
@@ -22,7 +28,7 @@
   </header>
   <div id="card-bounds"><section id="card" aria-label="Shop details" hidden></section></div>
   <p id="notice" role="status" hidden></p>
-  <nav id="tour-bar" aria-label="Shopping map controls">
+  <nav id="tour-bar" data-map-chat-bar aria-label="Shopping map controls">
     <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
     <button id="extent" type="button">Fit map</button>
     <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>

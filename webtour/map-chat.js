@@ -1,26 +1,28 @@
-// Loaded by a tour's public frame. The room is fixed by the catalog at build
-// time. The control lives inside the map so it also works in fullscreen.
+// The catalog fixes the room at build time. Map pages mount directly and older
+// tour frames mount into the active map document.
 (() => {
-  const room = document.currentScript.dataset.tourRoom;
-  const frame = document.getElementById('app-window');
+  const inlineRoom = document.currentScript.dataset.mapRoom;
+  const room = inlineRoom || document.currentScript.dataset.tourRoom;
+  const frame = inlineRoom ? null : document.getElementById('app-window');
   const session = window.AustinSession;
   let mounted;
 
   function attach() {
-    const doc = frame.contentDocument;
+    const doc = inlineRoom ? document : frame.contentDocument;
     if (mounted && mounted.doc === doc) return;
     mounted?.dispose();
     mounted = null;
-    if (!doc?.getElementById('tour-bar') || !doc.getElementById('map')) return;
+    if (!doc || doc.getElementById('tour-chat-window')) return;
+    if (!inlineRoom && (!doc.getElementById('tour-bar') || !doc.getElementById('map'))) return;
     mounted = mount(doc);
   }
 
   function mount(doc) {
     const win = doc.defaultView;
-    const title = frame.title + ' chat';
+    const title = (frame?.title || doc.title) + ' chat';
     const css = doc.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/webtour/map-chat.css?v=20261202d';
+    css.href = '/webtour/map-chat.css?v=20261206c';
     doc.head.append(css);
     const button = doc.createElement('button');
     button.className = 'tour-chat-button';
@@ -35,32 +37,40 @@
     dialog.setAttribute('aria-labelledby','tour-chat-title');
     dialog.innerHTML = '<header><h2 id="tour-chat-title"></h2><button type="button" class="tour-chat-close" aria-label="Close chat">×</button></header>' +
       '<p class="tour-chat-who" role="status"></p><ol role="log" aria-label="Messages" aria-live="polite" aria-relevant="additions"></ol>' +
-      '<p class="tour-chat-empty">No messages yet.</p><form><input aria-label="Message" autocomplete="off" enterkeyhint="send" maxlength="240" placeholder="Message this tour"><button type="submit">Send</button></form>' +
+      '<p class="tour-chat-empty">No messages yet.</p><form><input aria-label="Message" autocomplete="off" enterkeyhint="send" maxlength="240" placeholder="Message this map"><button type="submit">Send</button></form>' +
       '<p class="tour-chat-error" role="status"></p>';
     const find = selector => dialog.querySelector(selector);
     find('h2').textContent = title;
     const close = find('.tour-chat-close'), status = find('.tour-chat-who'), log = find('ol');
     const empty = find('.tour-chat-empty'), form = find('form'), input = find('input');
     const send = find('button[type=submit]'), errorNote = find('.tour-chat-error');
-    doc.body.append(button,dialog);
+    const toolbar = inlineRoom && doc.querySelector('[data-map-chat-bar]');
+    (toolbar || doc.body).append(button);
+    doc.body.append(dialog);
 
-    const badge = doc.querySelector('.marquee,#key');
+    const badge = doc.querySelector('.marquee,#key,#mast');
     function position() {
       const top = badge ? badge.getBoundingClientRect().bottom - doc.body.getBoundingClientRect().top + 8 : 12;
       button.style.top = Math.max(8,top) + 'px';
     }
     const observer = new win.ResizeObserver(position);
-    if (badge) observer.observe(badge);
-    observer.observe(doc.body);
-    position();
+    if (!toolbar) {
+      if (badge) observer.observe(badge);
+      observer.observe(doc.body);
+      position();
+    }
 
     let visit = null;
+    function unread(value) {
+      button.toggleAttribute('data-unread',value);
+      button.setAttribute('aria-label',title + (value ? ' · New messages' : ''));
+    }
     function controls() {
       input.disabled = !visit?.ticket;
       send.disabled = !visit?.ticket || !!visit.pending || !input.value.trim();
     }
     function draw(snapshot) {
-      const who = snapshot.name + ' · ' + snapshot.people + (snapshot.people === 1 ? ' person' : ' people') + ' in chat';
+      const who = snapshot.name + ' · ' + snapshot.people + (snapshot.people === 1 ? ' person' : ' people') + (inlineRoom ? ' on this map' : ' in chat');
       if (status.textContent !== who) status.textContent = who;
       const nearBottom = log.scrollHeight-log.scrollTop-log.clientHeight < 20;
       const ids = new Set(snapshot.messages.map(m => String(m.id)));
@@ -95,6 +105,7 @@
       input.value = '';
       errorNote.textContent = '';
       controls();
+      unread(false);
     }
     async function update(current) {
       if (current !== visit || current.busy) return;
@@ -119,6 +130,8 @@
           if (error.code === '42501') {current.ticket = null;log.replaceChildren();empty.hidden = true;}
           throw Error(error.message || 'Chat could not connect.');
         }
+        if (inlineRoom && current.ticket && !dialog.open && data.messages.some(m => !m.self && !current.knownIds?.has(String(m.id)))) unread(true);
+        current.knownIds = new Set(data.messages.map(m => String(m.id)));
         current.ticket = data.ticket;
         draw(data);
         if (pending) {
@@ -128,7 +141,7 @@
         }
       } catch (error) {
         if (visit !== current) return;
-        status.textContent = 'Reconnecting to tour chat…';
+        status.textContent = 'Reconnecting to map chat…';
         if (pending) errorNote.textContent = 'Message not confirmed. ' + error.message + ' Tap Send to retry.';
         else status.textContent = error.message || 'Chat could not connect. Retrying…';
       } finally {
@@ -136,12 +149,12 @@
         if (visit === current) {
           if (pending) current.pending = null;
           controls();
-          current.timer = setTimeout(() => update(current),current.pending ? 0 : 3500);
+          current.timer = setTimeout(() => update(current),current.pending ? 0 : dialog.open ? 3500 : 12000);
         }
       }
     }
     function begin() {
-      if (visit || !dialog.open || document.hidden) return;
+      if (visit || (!inlineRoom && !dialog.open) || doc.hidden) return;
       visit = {id:crypto.randomUUID(),ticket:null,owner:null,busy:false,pending:null,retry:null};
       status.textContent = 'Connecting…';
       empty.hidden = true;
@@ -162,31 +175,35 @@
       dialog.showModal();
       button.setAttribute('aria-expanded','true');
       close.focus({preventScroll:true});
-      begin();
+      unread(false);
+      if (visit) update(visit); else begin();
     };
     close.onclick = () => dialog.close();
     dialog.onclose = () => {
-      end();
+      if (!inlineRoom) end();
       button.setAttribute('aria-expanded','false');
       button.focus({preventScroll:true});
     };
     function visibility() {
-      if (document.hidden) end(); else begin();
+      if (doc.hidden) end(); else begin();
     }
     const unsubscribe = session.subscribe((_event,auth) => {
-      if (visit?.owner && visit.owner !== auth?.user?.id) {end();dialog.close();}
+      if (visit?.owner && visit.owner !== auth?.user?.id) {end();dialog.close();if (inlineRoom) begin();}
     });
-    document.addEventListener('visibilitychange',visibility);
+    doc.addEventListener('visibilitychange',visibility);
     win.addEventListener('pagehide',end);
+    win.addEventListener('pageshow',begin);
+    if (inlineRoom) begin();
     return {doc,dispose() {
       end();
       unsubscribe();
       observer.disconnect();
-      document.removeEventListener('visibilitychange',visibility);
+      doc.removeEventListener('visibilitychange',visibility);
       win.removeEventListener('pagehide',end);
+      win.removeEventListener('pageshow',begin);
       button.remove();dialog.remove();css.remove();
     }};
   }
-  frame.addEventListener('load',attach);
+  frame?.addEventListener('load',attach);
   attach();
 })();

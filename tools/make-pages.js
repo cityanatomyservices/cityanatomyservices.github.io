@@ -19,6 +19,18 @@ const reports = JSON.parse(fs.readFileSync(path.join(root, 'apps', 'reports', 'r
 
 const apps = (home.chips.find((c) => c.label === 'Apps') || { cards: [] }).cards;
 const tourChatPages = new Map(apps.filter(a => a.tourChat).map(a => [(a.kind || 'apps') + '/' + a.slug, a.slug]));
+// Put map-specific chat inside the map document for framed, standalone and fullscreen visits.
+const sessionIncludes = template.match(/^  <script src="(?:https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase\/supabase-js@[^"]+|\/shared\/(?:visit|session)\.js[^"]*)"><\/script>$/gm);
+if (sessionIncludes?.length !== 3) throw new Error('Map chat needs the shared session scripts from the page template.');
+for (const app of apps.filter(a => a.mapChat)) {
+  const file = path.join(root, app.app);
+  const html = fs.readFileSync(file, 'utf8');
+  const block = ['<!-- Map chat -->', ...sessionIncludes.map(tag => tag.replace('<script src=', '<script defer src=')),
+    `  <script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="${app.slug}"></script>`, '  <!-- End map chat -->'].join('\n');
+  const existing = /<!-- Map chat -->[\s\S]*?<!-- End map chat -->/;
+  const output = existing.test(html) ? html.replace(existing,block) : html.replace('</head>','  '+block+'\n</head>');
+  if (output !== html) fs.writeFileSync(file,output);
+}
 // The home map ships the tour links with the card so it can open immediately.
 const mapPage = path.join(root, 'chat', 'index.html');
 const mapHtml = fs.readFileSync(mapPage, 'utf8');
@@ -59,9 +71,10 @@ for (const page of pages) {
   if (!isFramed(file)) { console.log(page + '/ (own page, kept)'); continue; }
   fs.mkdirSync(dir, { recursive: true });
   const room = tourChatPages.get(page);
-  const html = room ? template.replace('<body>', '<body data-walk-bike-tour>').replace('</body>',
-    `  <script src="/webtour/map-chat.js?v=20261202d" data-tour-room="${room}"></script>\n</body>`) : template;
   const entry = apps.find(a => (a.kind || 'apps') + '/' + a.slug === page);
+  const layout = entry?.category === 'Walking and Biking Apps' ? template.replace('<body>', '<body data-walk-bike-tour>') : template;
+  const html = room ? layout.replace('</body>',
+    `  <script src="/webtour/map-chat.js?v=20261206c" data-tour-room="${room}"></script>\n</body>`) : layout;
   const share = entry?.shareImage;
   const attr = value => escapeText(value).replaceAll('"', '&quot;');
   const head = share ? '<title>' + escapeText(entry.title) + ' · Austin.Chat</title>\n  ' + [

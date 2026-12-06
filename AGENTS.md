@@ -16,5 +16,9 @@ for visitor details, access and current operating status.
 For new business maps, open at street level in a representative shopping
 district with multiple mapped businesses. Load the entire directory on entry
 and keep the full region reachable through Fit map and the filter table.
+Give every new shopping or topic map its own chat room. Set `mapChat: true` on
+its catalog entry, register its unique slug and access level in
+`tour_chat_private.rooms` with a migration, and run `node tools/make-pages.js`.
+On maps with a bottom control bar, add `data-map-chat-bar` to the bar.
 Keep credentials, sign-in codes, private account details, and raw database
 exports out of this public repository.

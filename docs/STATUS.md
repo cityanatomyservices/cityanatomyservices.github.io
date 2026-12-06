@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Map-specific chat for shopping and topic maps
+
+The golf, vintage and record guides have a **Chat** button in their bottom control bars. Tejano Trails retains its floating Chat button. Each page joins its own server-registered room while visible. Visitors can receive messages with the panel closed, see a new-message indicator and leave the room by navigating away or hiding their tab. Direct links and framed maps share the same room.
+
+Enable `mapChat` in the catalog and register the room when adding a shopping or topic map. The page generator writes the chat setup into the map document. Migration `0035_shopping_map_chat.sql` registers the three new rooms. Browser and rolled-back database checks cover same-map delivery, unread messages and separation between maps.
+
 ## 2026-12-06 – Austin Record Shops
 
 [Austin Record Shops](https://austin.chat/maps/austin-records/) opens on the West 12th and North Lamar business district. Waterloo Records and Magic Isle are individually visible on both phone and desktop. All 43 listings load at startup. **Fit map** frames the full directory or the filtered results. The bottom-bar comparison table supports category, neighborhood or town, physical format, genre, condition, shopping features, distance and text search. Future business maps should follow this opening-camera pattern.
