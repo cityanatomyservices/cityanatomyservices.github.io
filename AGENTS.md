@@ -16,6 +16,8 @@ for visitor details, access and current operating status.
 For new business maps, open at street level in a representative shopping
 district with multiple mapped businesses. Load the entire directory on entry
 and keep the full region reachable through Fit map and the filter table.
+Use the `Shopping Apps` catalog category for shopping, golf and other local
+service guides so they appear in Paid Features → Shopping & Services.
 Give every new shopping or topic map its own chat room. Set `mapChat: true` on
 its catalog entry, register its unique slug and access level in
 `tour_chat_private.rooms` with a migration, and run `node tools/make-pages.js`.

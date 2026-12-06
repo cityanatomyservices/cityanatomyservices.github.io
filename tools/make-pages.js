@@ -31,22 +31,33 @@ for (const app of apps.filter(a => a.mapChat)) {
   const output = existing.test(html) ? html.replace(existing,block) : html.replace('</head>','  '+block+'\n</head>');
   if (output !== html) fs.writeFileSync(file,output);
 }
-// The home map ships the tour links with the card so it can open immediately.
+// Ship both Paid Features directories in the home map so they open immediately.
+const shoppingCategory = home.reportsCategory || 'Shopping Apps';
+const catalog = [
+  ...apps.filter(app => app.slug),
+  ...reports.map(report => ({
+    ...report, kind: home.reportsKind || 'maps', slug: report.id, category: shoppingCategory
+  }))
+];
 const mapPage = path.join(root, 'chat', 'index.html');
 const mapHtml = fs.readFileSync(mapPage, 'utf8');
 const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
-const tourLinks = apps.filter(app => app.category === 'Walking and Biking Apps').map(app => {
+function drawerLink(app) {
   const href = '/' + encodeURIComponent(app.kind || 'apps') + '/' + encodeURIComponent(app.slug) + '/';
   return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span><small>${app.requiredPlan === 'pro' ? 'Pro' : 'Free'}</small></a></li>`;
-});
-const tourList = /(<ul id="walk-bike-tour-list">)[\s\S]*?(\n      <\/ul>)/;
-if (!tourList.test(mapHtml)) throw new Error('Walk/Bike Tours list missing from chat/index.html');
-const updatedMap = mapHtml.replace(tourList, (_, start, end) => [start, ...tourLinks].join('\n') + end);
+}
+let updatedMap = mapHtml;
+for (const [id, category] of [
+  ['walk-bike-tour-list', 'Walking and Biking Apps'],
+  ['shopping-services-list', shoppingCategory]
+]) {
+  const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
+  if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');
+  const links = catalog.filter(app => app.category === category).map(drawerLink);
+  updatedMap = updatedMap.replace(list, (_, start, end) => [start, ...links].join('\n') + end);
+}
 if (updatedMap !== mapHtml) fs.writeFileSync(mapPage, updatedMap);
-const pages = [
-  ...apps.filter((a) => a.slug).map((a) => (a.kind || 'apps') + '/' + a.slug),
-  ...reports.map((r) => (home.reportsKind || 'maps') + '/' + r.id)
-];
+const pages = catalog.map(app => (app.kind || 'apps') + '/' + app.slug);
 
 // Folders the owner made by hand (say, one holding a PDF) get the same
 // index.html if they have none yet. Folders of code are skipped.

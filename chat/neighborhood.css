@@ -24,25 +24,26 @@
 #paid-features-dialog h3 { font-size: 16px; }
 #paid-features-dialog a { display: inline-flex; align-items: center; min-height: 36px; color: var(--accent); text-underline-offset: 3px; }
 #paid-features-dialog p { color: var(--muted); }
-#open-walk-bike-tours, #walk-bike-tours .tour-back {
+.feature-menu-button, .feature-back {
   display: flex; align-items: center; min-height: 44px; border: 0; background: transparent;
   color: var(--accent); cursor: pointer; font: inherit;
 }
-#open-walk-bike-tours { width: 100%; justify-content: space-between; padding: 0; }
-#open-walk-bike-tours span { font-size: 24px; }
-#walk-bike-tours {
+.feature-menu-button { width: 100%; justify-content: space-between; padding: 0; }
+.feature-menu-button span { font-size: 24px; }
+.home-map-card.feature-drawer {
   inset: auto 0 0 auto; width: min(360px, calc(100% - 12px)); height: var(--card-space);
   max-height: 100%; border-radius: 14px 0 0 14px; overflow-y: auto; overscroll-behavior: contain;
 }
-#walk-bike-tours ul { margin: 0; padding: 0; list-style: none; }
-#walk-bike-tours a {
+.feature-drawer nav { overflow-y: auto; overscroll-behavior: contain; }
+.feature-drawer ul { margin: 0; padding: 0; list-style: none; }
+.feature-drawer a {
   display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px;
   border-top: 1px solid var(--line); color: var(--accent); font-weight: 650; text-underline-offset: 3px;
 }
-#walk-bike-tours small { color: var(--muted); font-weight: 500; }
+.feature-drawer small { color: var(--muted); font-weight: 500; }
 @media (prefers-reduced-motion: no-preference) {
-  #walk-bike-tours[open] { animation: open-tour-drawer 180ms ease-out; }
-  @keyframes open-tour-drawer { from { transform: translateX(100%); } to { transform: translateX(0); } }
+  .feature-drawer[open] { animation: open-feature-drawer 180ms ease-out; }
+  @keyframes open-feature-drawer { from { transform: translateX(100%); } to { transform: translateX(0); } }
 }
 .around-views { display: flex; gap: 14px; border-bottom: 1px solid var(--line); }
 .around-views button { min-height: 40px; padding: 4px 8px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--muted); font: inherit; cursor: pointer; }

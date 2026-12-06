@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Shopping & Services in Paid Features
+
+On the homepage, **Paid Features → Shopping & Services** opens a drawer alongside **Walk/Bike Tours**. It lists ten maps with their catalog access levels. Austin Record Shops, Austin Vintage & Thrift and Austin Golf Guide are free. The seven Pro guides cover regional golf, horseback riding, bicycles, vintage guitars, toys, swimming pools and pizza.
+
+New shopping and service guides belong in the `Shopping Apps` category in `home.json`. Running `node tools/make-pages.js` builds the drawer from that category and `apps/reports/reports.json`. Browser checks covered all ten links, the eight tour entries, keyboard focus and Back navigation on desktop and phone layouts.
+
 ## 2026-12-06 – Map-specific chat for shopping and topic maps
 
 The golf, vintage and record guides have a **Chat** button in their bottom control bars. Tejano Trails retains its floating Chat button. Each page joins its own server-registered room while visible. Visitors can receive messages with the panel closed, see a new-message indicator and leave the room by navigating away or hiding their tab. Direct links and framed maps share the same room.

@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../topicmap/style.css?v=20261130b" />
   <link rel="stylesheet" href="./panel.css?v=20261023e" />
   <link rel="stylesheet" href="./style.css?v=20261109g" />
-  <link rel="stylesheet" href="./neighborhood.css?v=20261203a" />
+  <link rel="stylesheet" href="./neighborhood.css?v=20261206shop" />
   <link rel="stylesheet" href="./explore/explore.css?v=20261104a" />
   <link rel="stylesheet" href="../appearance.css?v=20261028h" />
   <link rel="stylesheet" href="./map-layers.css?v=20261130a" />
@@ -159,17 +159,20 @@
       <p>Search an Austin address to explore its zoning, permits and related City Hall meetings.</p>
     </section>
     <section>
-      <h3><button type="button" id="open-walk-bike-tours" aria-haspopup="dialog" aria-controls="walk-bike-tours">Walk/Bike Tours <span aria-hidden="true">›</span></button></h3>
+      <h3><button type="button" class="feature-menu-button" id="open-walk-bike-tours" aria-haspopup="dialog" aria-controls="walk-bike-tours">Walk/Bike Tours <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-shopping-services" aria-haspopup="dialog" aria-controls="shopping-services">Shopping &amp; Services <span aria-hidden="true">›</span></button></h3>
     </section>
     <section>
       <h3><a href="/merch/" target="_top">Merch</a></h3>
       <p>Find updates on merchandise inspired by Austin.chat’s maps and tours.</p>
     </section>
   </dialog>
-  <dialog class="home-map-card" id="walk-bike-tours" aria-labelledby="walk-bike-tours-title">
+  <dialog class="home-map-card feature-drawer" id="walk-bike-tours" aria-labelledby="walk-bike-tours-title">
     <header>
       <h2 id="walk-bike-tours-title">Walk/Bike Tours</h2>
-      <form method="dialog"><button class="tour-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
     </header>
     <nav aria-labelledby="walk-bike-tours-title">
       <ul id="walk-bike-tour-list">
@@ -181,6 +184,26 @@
         <li><a href="/apps/austin-black-history/" target="_top"><span>Austin Black History</span><small>Free</small></a></li>
         <li><a href="/apps/austin-german-history/" target="_top"><span>Austin German History</span><small>Free</small></a></li>
         <li><a href="/apps/austin-scottish-history/" target="_top"><span>Scottish Austin</span><small>Free</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="shopping-services" aria-labelledby="shopping-services-title">
+    <header>
+      <h2 id="shopping-services-title">Shopping &amp; Services</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="shopping-services-title">
+      <ul id="shopping-services-list">
+        <li><a href="/maps/austin-records/" target="_top"><span>Austin Record Shops</span><small>Free</small></a></li>
+        <li><a href="/maps/austin-vintage/" target="_top"><span>Austin Vintage &amp; Thrift</span><small>Free</small></a></li>
+        <li><a href="/maps/austin-golf/" target="_top"><span>Austin Golf Guide</span><small>Free</small></a></li>
+        <li><a href="/apps/austin-horseback-riding/" target="_top"><span>Recreational Horseback Riding in Greater Austin</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-golf-courses/" target="_top"><span>Golf in the Austin Region</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-bike-shops/" target="_top"><span>E-Bike and Bicycle Shops in Greater Austin</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-vintage-guitar/" target="_top"><span>Vintage and Used Guitar Shops in Greater Austin</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-toy-stores/" target="_top"><span>Toy Stores &amp; Children's Specialty Retailers in Greater Austin</span><small>Pro</small></a></li>
+        <li><a href="/apps/PoolOpenings/" target="_top"><span>Austin Pool Openings</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-pizza/" target="_top"><span>Pizza in Austin</span><small>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -292,6 +315,6 @@
   <script type="module" src="./around-me.mjs?v=20261129d"></script>
   <!-- End home map only -->
   <script src="./parking.js?v=20261115b"></script>
-  <script src="./map.js?v=20261203a"></script>
+  <script src="./map.js?v=20261206shop"></script>
 </body>
 </html>

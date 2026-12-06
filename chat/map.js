@@ -37,8 +37,12 @@
   document.title = COPY.pageTitle;
   const paidFeatures = $('ctrlPaidFeatures');
   if (paidFeatures) {
-    paidFeatures.addEventListener('click', () => $('paid-features-dialog').showModal());
-    $('open-walk-bike-tours')?.addEventListener('click', () => $('walk-bike-tours').showModal());
+    const card = $('paid-features-dialog');
+    paidFeatures.addEventListener('click', () => card.showModal());
+    for (const button of card.querySelectorAll('button[aria-haspopup="dialog"]')) {
+      const drawer = $(button.getAttribute('aria-controls'));
+      button.addEventListener('click', () => drawer.showModal());
+    }
     paidFeatures.disabled = false;
   }
   // Chat in the control stack opens the existing neighborhood card.
