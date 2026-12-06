@@ -29,7 +29,8 @@ for (const report of reports.filter(report => report.guideArt)) {
     ...sessionIncludes.map(tag => tag.trim().replace('<script src=', '<script defer src=')),
     '<script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="' + report.id + '"></script>'
   ].join('\n  ') : '';
-  const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat};
+  const skin = report.guideSkin ? '\n  <link rel="stylesheet" href="/shopmap/' + report.guideArt + '.css?v=20261206fashion1">' : '';
+  const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat, skin};
   const file = path.join(root, 'apps', report.id, 'map.html');
   const html = guideTemplate.replace(/{{(\w+)}}/g, (_, key) => fields[key]);
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== html) fs.writeFileSync(file, html);

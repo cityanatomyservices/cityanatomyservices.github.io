@@ -22,7 +22,7 @@ def main():
         except urllib.error.HTTPError as error:return error.code==404
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         assert all(pool.map(missing,manifest['files'])),'A private resource is still publicly hosted'
-    print('Published site excludes all 45 private app resources.',flush=True)
+    print(f"Published site excludes all {len(manifest['files'])} private app resources.",flush=True)
     original=setup.stripe('whoami','--format','json');activated=False
     try:
         setup.stripe('switch',original['account_id'],'--live','--format','json')

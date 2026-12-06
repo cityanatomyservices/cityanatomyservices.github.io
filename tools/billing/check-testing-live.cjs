@@ -27,7 +27,8 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
   await page.goto('https://austin.chat/apps/moontower/',{waitUntil:'domcontentloaded'});await page.locator('#app-window').waitFor();
   const frame=await(await page.locator('#app-window').elementHandle()).contentFrame();await frame.waitForFunction(()=>document.title==='Moontower'&&document.querySelector('#map'),null,{timeout:60000});assert.equal(await page.locator('.pro-app-gate').isHidden(),true);
   await page.goto('https://austin.chat/apps/',{waitUntil:'domcontentloaded'});
-  await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===9);
-  assert.equal(stripeRequests,0);console.log('Published phone UI passed: GPS center, free creation and QR, live geofence chat, free Pro activation, protected app and all nine menu links. No Stripe navigation.');
+  const expected=Object.keys(require('../../billing/pro-assets.json').apps).length;
+  await page.waitForFunction(n=>document.querySelectorAll('[data-required-plan="pro"][href]').length===n,expected);
+  assert.equal(stripeRequests,0);console.log('Published phone UI passed for GPS, free creation, QR, geofence chat, Pro activation, protected app and all Pro menu links. No Stripe navigation.');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error.message.replace(/https?:\/\/\S+/g,'[private URL]'));process.exitCode=1;});

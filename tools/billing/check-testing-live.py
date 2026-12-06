@@ -31,7 +31,7 @@ def main():
   for app in manifest['apps'].values():
    request=urllib.request.Request(check.BASE+'/functions/v1/pro-app',data=json.dumps({'path':app['entry']}).encode(),headers={'apikey':check.PUBLIC,'Authorization':'Bearer '+token,'Content-Type':'application/json'})
    with urllib.request.urlopen(request,timeout=60) as response:assert response.status==200 and len(response.read())>100
-  print('Real free grants verified: all nine private app entries, owner isolation, repeat activation and zero paid billing rows.',flush=True)
+  print(f"Real free grants verified: all {len(manifest['apps'])} private app entries, owner isolation, repeat activation and zero paid billing rows.",flush=True)
  finally:
   for owner in owners:
    check.configure.query(f"delete from geofence_private.spaces where owner_id='{owner}'")

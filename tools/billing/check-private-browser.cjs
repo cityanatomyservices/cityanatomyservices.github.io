@@ -36,7 +36,7 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
    console.log('Protected app opened: '+url);
   }
   await page.goto('https://austin.chat/apps/',{waitUntil:'domcontentloaded'});
-  await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===9);
+  await page.waitForFunction(n=>document.querySelectorAll('[data-required-plan="pro"][href]').length===n,Object.keys(fixture.apps).length);
   await page.screenshot({path:path.join(os.tmpdir(),'austin-pro-apps-live.png')});
   assert.deepEqual(await page.evaluate(()=>caches.keys()),[]);
   assert.deepEqual(errors,[]);
@@ -50,6 +50,6 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
   await page.locator('.pro-app-gate p').filter({hasText:/Sign in|Activate Pro|included with Pro/}).waitFor();
   assert.equal(await page.locator('#app-window').isHidden(),true);
   assert.deepEqual(errors,[]);
-  console.log('Live Pro catalog enables nine apps; signing out disables Pro links and direct wrapper access. No app content cached.');
+  console.log('Live catalog enables all Pro apps; signing out disables Pro links and direct wrapper access. No app content cached.');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error.message);process.exitCode=1;});

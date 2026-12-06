@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap');
+
+:root { --line:#d3d0cb; --blue:#612733; --ochre:#612733; }
+html,body { background:var(--paper,#f7f5f0); }
+#mast,dialog,#card { border-radius:1px; }
+#mast .art,.guide-art { object-position:50% 13%; }
+#mast h1,.dialog-head h2,.card-head h2,.guide-copy h3 {
+  font-family:'Instrument Serif',Baskerville,Georgia,serif;
+  font-weight:400; letter-spacing:-.025em;
+}
+#mast h1 { font-size:2.35rem; line-height:.98; }
+.mast-copy,.dialog-head { border-image:none; border-color:var(--accent); }
+.mast-copy { border-top-width:2px; }
+.mast-detail { font-size:.77rem; }
+#tour-bar { border-top-width:2px; }
+#bar-count,#filters select,#filters input,#show-map { border-radius:2px; }
+#compare::backdrop { background:rgb(26 25 28 / 24%); }
+.close,.card-close { border-color:#979293; }
+.dialog-head h2 { font-size:2rem; }
+.table-heading p,#filters label,.card-head small { letter-spacing:.025em; }
+.venue-copy dt,tbody th small { color:#4a4649; }
+@media(max-width:650px),(max-height:540px) {
+  #mast h1 { font-size:1.7rem; }
+  .mast-copy { border-left:2px solid var(--accent); border-top:0; }
+}

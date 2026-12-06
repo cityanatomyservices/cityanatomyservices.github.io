@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – High Fashion in Greater Austin
+
+The High Fashion guide opens at Century Oaks Terrace and Agave Lane in The Domain. Its 70 physical shopping stops include 48 in Austin, 19 at San Marcos Premium Outlets and one each in Rollingwood, Bee Cave and Georgetown. The filter table links 93 designer labels to specific shops. Store format distinguishes a fashion house’s own boutique from a concession, multi-brand stockist, resale shop or outlet. Place cards link to the research behind the listing. Resale selections and designer availability can vary by visit.
+
+The directory uses fashion-house locators, branch and stockist pages, shopping-center directories and the December 5 Texas OpenStreetMap extract. The place cards flag approximate building or shopping-center pins. Edit `apps/austin-high-fashion/data.geojson` and `config.js` to maintain listings, filters and camera bounds. Migration `0037_high_fashion_map_chat.sql` registers this guide’s Pro chat room.
+
+The masthead is `shopmap/art/fashion.webp`, generated with the built-in ImageGen tool. The prompt was “Landscape editorial photograph for an Austin high-fashion shopping map. A model strides past a limestone boutique in sculptural black tailoring, carrying a small oxblood leather bag. Warm ivory stone, steel-gray reflections, directional afternoon light, subtle film grain, bold New York fashion-magazine composition. Strong horizontal framing, no lettering or logos.”
+
 ## 2026-12-06 – Seven Greater Austin Pro shopping and service guides
 
 Paid Features → Shopping & Services links to 37 riding facilities, 69 golf venues, 46 bike shops and services, 38 guitar shops and services, 53 toy and game shops, 91 public swimming facilities and 368 pizza locations. Each guide has an illustrated masthead, its own basemap palette, a searchable filter table, regional Fit map and a member chat room. The complete directory loads at entry. The opening camera frames a concentration of distinct venues. Density is based on pins, with booking-only locations and restricted concessions excluded from the calculation.
