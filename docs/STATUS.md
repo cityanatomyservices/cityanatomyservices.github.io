@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin Golf Guide
+
+The [Austin Golf Guide](https://austin.chat/maps/austin-golf/) in Metro Apps opens with 58 outdoor course layouts and six practice-only listings within 35 straight-line miles of downtown Austin. The illustrated map uses fairway greens, white, flag red and lake blue. **Filters & table** opens a comparison sheet over the map. Access, layout, town, distance, weekday green fee and amenities update the table, pins, clusters and course outlines together.
+
+The December 6 review cross-checked OpenStreetMap golf grounds and ranges against operators, municipal golf sites and regional directories. The 58 OpenStreetMap polygons represent 55 listings. GolfATX, private and resort access rules, public tee sheets and price pages informed the visitor notes in `maps/austin-golf/venues.json`. There are 19 published regular weekday green fees, with range-bucket and bay prices recorded separately. Geographic pins may represent course grounds. Directions use the visitor address.
+
+Sun City’s recorded rules limit regular play at Legacy Hills, White Wing and Cowan Creek to residents and their accompanied guests. Its association projected early 2027 completion for The Den. Bastrop River Club is listed for its practice range while the county reports renovation. Check those operators before changing their status. [Sun City rules](https://www.sctexas.org/Files/Library/RULESANDREGULATIONS-2023_1127-SEARCHABLE.PDF#page=32) · [The Den project update](https://fliphtml5.com/mpjcu/September-2026-Sun-Rays_all/19/) · [Bastrop County listing](https://explorebastropcounty.com/listings/bastrop-river-club/)
+
 ## 2026-12-06 – Saltillo and Talavera on the Tejano Trails map
 
 The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses Saltillo clay for the ground, agave greens for parks, and cobalt, terracotta and marigold glazes for buildings. Each building uses its vector tile ID to keep its color in 2D and 3D. Walking loop 1A is solid papel pink, loop 1B is dashed Talavera blue, and the Music Legends route is marigold with a dark outline. Orange rings mark visits.

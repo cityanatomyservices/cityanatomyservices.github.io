@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#104831">
+  <title>Austin Golf Guide</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/heritage-atlas.css?v=20261204g">
+  <link rel="stylesheet" href="golf.css?v=20261206a">
+  <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script defer src="/shared/map-ui.js?v=20261204s"></script>
+</head>
+<body>
+  <div id="map" aria-label="Map of Austin-area golf courses and outdoor driving ranges"></div>
+  <header id="mast">
+    <img class="art" src="fairway.webp?v=20261206a" alt="">
+    <div class="mast-copy">
+      <h1>Austin <em>Golf Guide</em></h1>
+      <p class="mast-detail">Courses &amp; ranges within 35 miles of downtown</p>
+    </div>
+    <div class="map-key" aria-label="Map key"><span><i class="course"></i>Course</span><span><i class="range"></i>Range</span><span><i class="restricted"></i>Restricted</span></div>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Golf venue details" hidden></section></div>
+  <p id="notice" role="status" hidden></p>
+  <nav id="tour-bar" aria-label="Golf map controls">
+    <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
+    <button id="extent" type="button">Fit map</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
+  </nav>
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="dialog-head"><h2 id="compare-title">Find a place to play</h2><form method="dialog"><button class="close" aria-label="Close filters">×</button></form></div>
+    <div class="compare-scroll">
+      <form id="filters">
+        <label>Access<select name="access"><option value="">Any access</option><option value="visitor">Open to visitors</option><option>Municipal</option><option>Private</option><option>Resort guest</option><option>By appointment</option></select></label>
+        <label>Type of outing<select name="play"><option value="">Any outing</option><option value="full">18 holes or more</option><option value="nine">9-hole layout</option><option value="short">Short course / par 3</option><option value="range">Driving range</option><option value="practice">Practice-only listing</option></select></label>
+        <label>From downtown<select name="distance"><option value="">Within 35 miles</option><option value="5">Within 5 miles</option><option value="10">Within 10 miles</option><option value="20">Within 20 miles</option></select></label>
+        <label>Weekday green fee<select name="budget"><option value="">Any price</option><option value="25">$25 or less</option><option value="50">$50 or less</option><option value="75">$75 or less</option><option value="100">$100 or less</option></select></label>
+        <label>Practice &amp; gear<select name="amenity"><option value="">Any amenities</option><option value="clubs">Clubs available</option><option value="light">Lighted range</option><option value="range">Outdoor driving range</option></select></label>
+        <label>Town<select name="town"><option value="">All towns</option></select></label>
+      </form>
+      <div class="table-heading"><p id="result-count" aria-live="polite"></p><button type="button" id="reset">Clear filters</button></div>
+      <div class="table-wrap" tabindex="0" aria-label="Golf comparison table, scroll for more columns">
+        <table><caption class="sr-only">Matching golf venues, nearest downtown Austin first</caption>
+          <thead><tr><th scope="col">Place</th><th scope="col">Access</th><th scope="col">Layout</th><th scope="col">Weekday fee</th><th scope="col">Miles</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" hidden>No places match these choices. Clear a filter or widen the distance.</p>
+    </div>
+    <footer class="sheet-foot"><small>Straight-line miles from downtown. Green fees are per adult round.</small><button id="show-map" type="button">Show on map</button></footer>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title">Planning a golf day</h2><form method="dialog"><button class="close" aria-label="Close guide">×</button></form></div>
+    <img class="guide-art" src="fairway.webp?v=20261206a" alt="Illustration of a red flag on a Hill Country green under a live oak">
+    <div class="guide-copy">
+      <p>For a first visit, open <strong>Filters &amp; table</strong> and choose <strong>Open to visitors</strong>. Try a short course for a quick round, or choose a driving range to practice. Select a place for directions, the operator’s site and visitor details.</p>
+      <p>Green C pins mark visitor courses, blue R pins mark public ranges, and red pins mark restricted access. Tap a numbered circle to zoom in on a group.</p>
+      <h3>Access and cost</h3><p>Public and municipal venues welcome visitors. Private clubs generally require a member host. Resort-guest and appointment listings explain the arrangements on their cards. A course range can have its own access rules.</p>
+      <p>Budget limits use a published regular adult weekday green fee for the listed round. Each card gives the day, walking or riding terms when published, and a link to rates. Dynamic, unconfirmed, member, bucket and hourly bay prices are excluded from this filter. Check the operator for current prices and tee times.</p>
+      <h3>Coverage and sources</h3><p>Outdoor courses, short courses and driving ranges within 35 straight-line miles of downtown Austin. Course ranges appear with their course. Separate layouts at one complex can share a check-in. Driving around Lake Travis can take considerably longer than the distance suggests.</p>
+      <p>Checked December 6, 2026 against course operators, city parks departments, regional directories and mapped golf facilities. Each card links to its sources and location. Course outlines are available where mapped.</p>
+      <p class="sources"><a href="https://www.austintexas.gov/golfatx" target="_blank" rel="noopener">GolfATX</a> · <a href="https://ctx.golf/courses" target="_blank" rel="noopener">Central Texas Golf</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors, ODbL</a></p>
+    </div>
+  </dialog>
+  <script type="module" src="golf.js?v=20261206a"></script>
+</body>
+</html>
