@@ -1,35 +1,114 @@
-// config.js — this shopping app's own settings; the engine is /shopmap/app.js.
-// The data (data.geojson, one Point per place) sits beside this file; the
-// title and subtitle are the owner's words (from the earlier report).
 window.SHOP_CONFIG = {
-  title: "Golf in the Austin Region",
-  subtitle: "Courses, climate, history, and trends",
-  data: './data.geojson?v=20261023g',
-  nameField: "Course",            // the property shown as each place's name
-  categoryField: "Type",     // the property that colours the pins and groups the list
-  // the dropdowns in the side panel (owner: at least three), each narrowing
-  // the pins and the table; a dropdown whose property has no values in the
-  // data is left out until the data has it
-  filters: [
-    { property: "Type", label: "Type" },
-    { property: "Holes", label: "Holes" },
-    { property: "Area", label: "Area" },
-    { property: "Approx. price tier", label: "Price" }
+  "heading": "Greater Austin Golf",
+  "subtitle": "Courses, practice ranges & resort golf",
+  "palette": {
+    "raised": "#183c37",
+    "pine": "#245644",
+    "ink": "#1b302a",
+    "paper": "#fcfbed",
+    "accent": "#e2ad42",
+    "tint": "#e7edcf",
+    "district": "#cfdbb1",
+    "building": "#b6c39b",
+    "park": "#9ec495",
+    "water": "#99c8ce",
+    "border": "#6a8066"
+  },
+  "markers": [
+    "#286343",
+    "#9c4836",
+    "#435b86"
   ],
-  // the table's columns, in this order (the first carries the pin's colour)
-  columns: [
-    { property: "Course", header: "Course" },
-    { property: "Type", header: "Type" },
-    { property: "Holes", header: "Holes" },
-    { property: "Area", header: "Area" }
+  "noun": "Venue",
+  "column": [
+    "access",
+    "Access"
   ],
-  // the rows in a place's popup, in this order (a value that is a web
-  // address becomes a link); empty values are skipped
-  popupFields: [
-    { property: "Holes", label: "Holes" },
-    { property: "Area", label: "Area" },
-    { property: "Approx. price tier", label: "Price tier" },
-    { property: "Designer / notes", label: "Designer / notes" }
+  "filters": [
+    [
+      "kind",
+      "Type"
+    ],
+    [
+      "town",
+      "Town or community"
+    ],
+    [
+      "access",
+      "Playing access"
+    ],
+    [
+      "holes",
+      "Layout"
+    ],
+    [
+      "priceBand",
+      "Published green fee"
+    ],
+    [
+      "facilities",
+      "Practice & amenities"
+    ]
   ],
-  credit: "\u00a9 OpenStreetMap contributors"
+  "details": [
+    [
+      "access",
+      "Access"
+    ],
+    [
+      "holes",
+      "Holes"
+    ],
+    [
+      "facilities",
+      "Facilities"
+    ],
+    [
+      "fee",
+      "Published rate"
+    ],
+    [
+      "history",
+      "Course history"
+    ],
+    [
+      "phone",
+      "Phone"
+    ],
+    [
+      "position",
+      "Map pin"
+    ]
+  ],
+  "visitor": "Use Playing access before choosing a tee time. Resort and private clubs have their own guest rules. Published green fees describe specific rounds and may exclude carts. Range-only listings identify practice facilities.",
+  "coverage": "This guide combines the regional course directory with the researched Austin Golf Guide, municipal and club pages, and mapped course footprints. It also includes Luling and the Horseshoe Bay courses from the original regional itinerary.",
+  "sources": [
+    [
+      "Golf ATX",
+      "https://www.austintexas.gov/golfatx"
+    ],
+    [
+      "Luling municipal golf",
+      "https://www.cityofluling.net/153/Golf-Course"
+    ],
+    [
+      "Horseshoe Bay golf",
+      "https://www.hsbresort.com/golf/"
+    ]
+  ],
+  "outlines": "/maps/austin-golf/outlines.geojson",
+  "slug": "austin-golf-courses",
+  "opening": {
+    "bounds": [
+      [
+        -97.990758,
+        30.3316
+      ],
+      [
+        -97.96544,
+        30.36689
+      ]
+    ],
+    "description": "The map opens near The Hills Signature Course in The Hills, in the area with the highest concentration of mapped locations within 1.5 miles. Fit map shows the full directory or your current matches."
+  }
 };

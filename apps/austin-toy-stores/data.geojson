@@ -1,10 +1,15 @@
 {
  "type": "FeatureCollection",
- "name": "greater-austin-toy-stores-and-childrens-retailers",
- "description": "Greater Austin toy stores and children's retailers, owner research (C:/Dev/austin-toy-stores/...-with-contact-info.csv), built by build.py. `kind`, `focus` and `stock` are sorted from the owner's type and specialties text (kept whole). Pins: OSM objects or address geocodes, not verified entrances.",
  "features": [
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.731627,
+     30.357843
+    ]
+   },
    "properties": {
     "name": "Terra Toys",
     "kind": "Independent / local",
@@ -18,19 +23,22 @@
     "phone": "512-445-4489",
     "website": "https://terratoys.com/",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://terratoys.com/"
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/8285719966",
+    "miles": 6.3
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7316272,
-     30.3578425
-    ]
-   }
+   "id": "terratoys-4f815b5052"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.748063,
+     30.265237
+    ]
+   },
    "properties": {
     "name": "Toy Joy - Downtown",
     "kind": "Independent / local",
@@ -45,18 +53,23 @@
     "website": "https://www.toyjoy.com/service/locations-and-hours/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Phone is Toy Joy's published general store contact.",
-    "source": "https://www.toyjoy.com/service/locations-and-hours/"
+    "town": "Austin",
+    "note": "Phone is Toy Joy's published general store contact.",
+    "position": "Mapped venue",
+    "osm": "node/3248316811",
+    "miles": 0.3
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7480632,
-     30.2652372
-    ]
-   }
+   "id": "toyjoydowntown-da8ec50f8f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.739715,
+     30.330755
+    ]
+   },
    "properties": {
     "name": "Toy Joy - Burnet Road",
     "kind": "Independent / local",
@@ -71,18 +84,23 @@
     "website": "https://www.toyjoy.com/service/locations-and-hours/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Shared company contact; direct branch number not independently verified.",
-    "source": "https://www.toyjoy.com/service/locations-and-hours/"
+    "town": "Austin",
+    "note": "Shared company contact; direct branch number not independently verified.",
+    "position": "Mapped venue",
+    "osm": "node/12926866601",
+    "miles": 4.4
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7397152,
-     30.3307547
-    ]
-   }
+   "id": "toyjoyburnetroad-f3ff83de5a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.705539,
+     30.297771
+    ]
+   },
    "properties": {
     "name": "Toy Joy at Thinkery",
     "kind": "Independent / local",
@@ -97,18 +115,22 @@
     "website": "https://www.toyjoy.com/service/locations-and-hours/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Museum shop; check shop access and museum hours. Shared company phone.",
-    "source": "https://www.toyjoy.com/service/locations-and-hours/"
+    "town": "Austin",
+    "note": "Museum shop; check shop access and museum hours. Shared company phone.",
+    "position": "Original guide location",
+    "miles": 3.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7055385,
-     30.2977711
-    ]
-   }
+   "id": "toyjoyatthinkery-569e1e4dd9"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.664025,
+     30.202234
+    ]
+   },
    "properties": {
     "name": "Toy Joy - Austin Airport",
     "kind": "Independent / local",
@@ -123,18 +145,23 @@
     "website": "https://www.toyjoy.com/service/locations-and-hours/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Gate 12 inside the secure terminal; airside access required. Shared company phone.",
-    "source": "https://www.toyjoy.com/service/locations-and-hours/"
+    "town": "Austin",
+    "note": "Gate 12 inside the secure terminal; airside access required. Shared company phone.",
+    "position": "Mapped venue",
+    "osm": "way/1012564739",
+    "miles": 6.5
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6640249,
-     30.2022341
-    ]
-   }
+   "id": "toyjoyaustinairport-b57bd3ddfa"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.942003,
+     30.309321
+    ]
+   },
    "properties": {
     "name": "Learning Express Toys & Gifts - Bee Cave",
     "kind": "Chain",
@@ -149,18 +176,23 @@
     "website": "https://beecave.learningexpress.com/pages/bee-cave-store-info",
     "status": "Provider or official mall listing reviewed",
     "notes": "Bee Cave shop; central Austin Learning Express listings were not carried forward.",
-    "source": "https://beecave.learningexpress.com/pages/bee-cave-store-info"
+    "town": "Austin",
+    "note": "Bee Cave shop; central Austin Learning Express listings were not carried forward.",
+    "position": "Mapped venue",
+    "osm": "way/759446652",
+    "miles": 12.2
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9420148,
-     30.3092977
-    ]
-   }
+   "id": "learningexpresstoysgiftsbeecave-f038c843b0"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.747777,
+     30.395662
+    ]
+   },
    "properties": {
     "name": "Lakeshore Learning Store - Austin",
     "kind": "Chain",
@@ -175,18 +207,23 @@
     "website": "https://www.lakeshorelearning.com/stores/locator/austin/055/",
     "status": "Official locator found; contact corroborated by supplier and local directory",
     "notes": "Store page blocked automated reading; address and phone corroborated by Teacher Created Resources and local directory.",
-    "source": "https://www.lakeshorelearning.com/stores/locator/austin/055/"
+    "town": "Austin",
+    "note": "Store page blocked automated reading; address and phone corroborated by Teacher Created Resources and local directory.",
+    "position": "Mapped venue",
+    "osm": "node/1249186716",
+    "miles": 8.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7477767,
-     30.3956622
-    ]
-   }
+   "id": "lakeshorelearningstoreaustin-d898385bcd"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.810496,
+     30.256075
+    ]
+   },
    "properties": {
     "name": "LEGO Store - Barton Creek Square",
     "kind": "Chain",
@@ -201,21 +238,25 @@
     "website": "https://www.simon.com/mall/barton-creek-square/stores/lego-store",
     "status": "Provider or official mall listing reviewed",
     "notes": "Upper level Nordstrom wing; coordinates may locate mall rather than exact shop.",
-    "source": "https://www.simon.com/mall/barton-creek-square/stores/lego-store"
+    "town": "Austin",
+    "note": "Upper level Nordstrom wing; coordinates may locate mall rather than exact shop.",
+    "position": "Original guide location",
+    "miles": 4.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8104956,
-     30.2560748
-    ]
-   }
+   "id": "legostorebartoncreeksquare-8cb66f00f6"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.800911,
+     30.474548
+    ]
+   },
    "properties": {
     "name": "Bricks & Minifigs - Austin",
-    "kind": "LEGO",
+    "kind": "LEGO specialist",
     "focus": "LEGO",
     "stock": "New and used",
     "type": "LEGO resale franchise",
@@ -227,21 +268,26 @@
     "website": "https://bricksandminifigs.com/austin-tx/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Official address differs from OSM's 14040 Research listing; current official address used. Census matched ZIP 78750; provider-published ZIP 78717 retained.",
-    "source": "https://bricksandminifigs.com/austin-tx/"
+    "town": "Austin",
+    "note": "Official address differs from OSM's 14040 Research listing; current official address used. Census matched ZIP 78750; provider-published ZIP 78717 retained.",
+    "position": "Mapped venue",
+    "osm": "node/8515735701",
+    "miles": 14.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8007925,
-     30.4761464
-    ]
-   }
+   "id": "bricksminifigsaustin-097e461c6c"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.687532,
+     30.518504
+    ]
+   },
    "properties": {
     "name": "Bricks & Minifigs - Round Rock",
-    "kind": "LEGO",
+    "kind": "LEGO specialist",
     "focus": "LEGO",
     "stock": "New and used",
     "type": "LEGO resale franchise",
@@ -252,22 +298,24 @@
     "phone": "512-305-3759",
     "website": "https://bricksandminifigs.com/roundrock-tx/",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://bricksandminifigs.com/roundrock-tx/"
+    "town": "Round Rock",
+    "position": "Original guide location",
+    "miles": 17.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6875322,
-     30.5185038
-    ]
-   }
+   "id": "bricksminifigsroundrock-d8d9b63b28"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.817367,
+     30.230797
+    ]
+   },
    "properties": {
     "name": "Bricks & Minifigs - South Austin",
-    "kind": "LEGO",
+    "kind": "LEGO specialist",
     "focus": "LEGO",
     "stock": "New and used",
     "type": "LEGO resale franchise",
@@ -278,22 +326,25 @@
     "phone": "512-774-3774",
     "website": "https://bricksandminifigs.com/southaustin-tx/",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://bricksandminifigs.com/southaustin-tx/"
+    "town": "Sunset Valley",
+    "position": "Mapped venue",
+    "osm": "node/14336171860",
+    "miles": 5.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.818778,
-     30.2316698
-    ]
-   }
+   "id": "bricksminifigssouthaustin-b7c0659c04"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.923921,
+     30.307697
+    ]
+   },
    "properties": {
     "name": "Bricks & Minifigs - Bee Cave",
-    "kind": "LEGO",
+    "kind": "LEGO specialist",
     "focus": "LEGO",
     "stock": "New and used",
     "type": "LEGO resale franchise",
@@ -304,19 +355,21 @@
     "phone": "512-243-5042",
     "website": "https://bricksandminifigs.com/beecave-tx/",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://bricksandminifigs.com/beecave-tx/"
+    "town": "Bee Cave",
+    "position": "Original guide location",
+    "miles": 11.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.923921,
-     30.3076967
-    ]
-   }
+   "id": "bricksminifigsbeecave-780f937968"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.806523,
+     30.258931
+    ]
+   },
    "properties": {
     "name": "Build-A-Bear Workshop - Barton Creek Square",
     "kind": "Chain",
@@ -330,19 +383,22 @@
     "phone": "512-347-0620",
     "website": "https://www.buildabear.com/locations?StoreID=128",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://www.buildabear.com/locations?StoreID=128"
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/8272949960",
+    "miles": 3.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8065226,
-     30.2589313
-    ]
-   }
+   "id": "buildabearworkshopbartoncreeksquare-fc2e2c807a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.807557,
+     30.469487
+    ]
+   },
    "properties": {
     "name": "Build-A-Bear Workshop - Lakeline Mall",
     "kind": "Chain",
@@ -356,19 +412,22 @@
     "phone": "512-401-0850",
     "website": "https://www.buildabear.com/locations?StoreID=82",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://www.buildabear.com/locations?StoreID=82"
+    "town": "Cedar Park",
+    "position": "Mapped venue",
+    "osm": "node/5339576561",
+    "miles": 14.5
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8075573,
-     30.4694875
-    ]
-   }
+   "id": "buildabearworkshoplakelinemall-65dac81e12"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.98448,
+     29.826034
+    ]
+   },
    "properties": {
     "name": "Build-A-Bear Workshop - San Marcos",
     "kind": "Chain",
@@ -382,19 +441,22 @@
     "phone": "512-214-6018",
     "website": "https://www.buildabear.com/locations?StoreID=328",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://www.buildabear.com/locations?StoreID=328"
+    "town": "San Marcos",
+    "position": "Mapped venue",
+    "osm": "node/8648254188",
+    "miles": 33.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9844804,
-     29.8260341
-    ]
-   }
+   "id": "buildabearworkshopsanmarcos-6294192720"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.987448,
+     29.823619
+    ]
+   },
    "properties": {
     "name": "Disney Store - San Marcos",
     "kind": "Chain",
@@ -409,18 +471,22 @@
     "website": "https://stores.disneystore.com/tx/san-marcos/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Outlet mall address; exact shop entrance not geocoded.",
-    "source": "https://stores.disneystore.com/tx/san-marcos/"
+    "town": "San Marcos",
+    "note": "Outlet mall address; exact shop entrance not geocoded.",
+    "position": "Original guide location",
+    "miles": 34.0
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9874477,
-     29.8236189
-    ]
-   }
+   "id": "disneystoresanmarcos-a2344ced8a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.810496,
+     30.256075
+    ]
+   },
    "properties": {
     "name": "Toys R Us - Barton Creek Square",
     "kind": "Chain",
@@ -431,22 +497,25 @@
     "general_area": "Southwest Austin / Barton Creek Square",
     "address": "2901 S Capital of Texas Hwy Space H03A, Austin, TX 78746",
     "city": "Austin",
-    "phone": "",
     "website": "https://www.goretailgroup.com/store-locator/toysrus/TR3404",
     "status": "Provider or official mall listing reviewed",
     "notes": "Separate store from Toys R Us at Macy's; no direct phone verified. Confirm seasonal status before a special trip.",
-    "source": "https://www.goretailgroup.com/store-locator/toysrus/TR3404"
+    "town": "Austin",
+    "note": "Separate store from Toys R Us at Macy's; no direct phone verified. Confirm seasonal status before a special trip.",
+    "position": "Original guide location",
+    "miles": 4.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8104956,
-     30.2560748
-    ]
-   }
+   "id": "toysrusbartoncreeksquare-5eea472f25"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.810496,
+     30.256075
+    ]
+   },
    "properties": {
     "name": "Toys R Us at Macy's - Barton Creek",
     "kind": "Chain",
@@ -461,18 +530,22 @@
     "website": "https://www.simon.com/mall/barton-creek-square/stores/toys-r-us-at-macys",
     "status": "Provider or official mall listing reviewed",
     "notes": "Inside Macy's; phone is the host department store. Separate from Go! Retail-operated Toys R Us.",
-    "source": "https://www.simon.com/mall/barton-creek-square/stores/toys-r-us-at-macys"
+    "town": "Austin",
+    "note": "Inside Macy's; phone is the host department store. Separate from Go! Retail-operated Toys R Us.",
+    "position": "Original guide location",
+    "miles": 4.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8104956,
-     30.2560748
-    ]
-   }
+   "id": "toysrusatmacysbartoncreek-b771256cf4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.987411,
+     29.825012
+    ]
+   },
    "properties": {
     "name": "Go! Games & Toys - Tanger San Marcos",
     "kind": "Chain",
@@ -487,18 +560,22 @@
     "website": "https://www.tanger.com/sanmarcos/stores/go-games-and-toys/11713",
     "status": "Provider or official mall listing reviewed",
     "notes": "Mall page lists shop; confirm current opening schedule before visiting.",
-    "source": "https://www.tanger.com/sanmarcos/stores/go-games-and-toys/11713"
+    "town": "San Marcos",
+    "note": "Mall page lists shop; confirm current opening schedule before visiting.",
+    "position": "Original guide location",
+    "miles": 33.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9874114,
-     29.8250124
-    ]
-   }
+   "id": "gogamestoystangersanmarcos-81ab7410c4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.676895,
+     30.637252
+    ]
+   },
    "properties": {
     "name": "All Things Kids",
     "kind": "Independent / local",
@@ -513,18 +590,23 @@
     "website": "https://www.allthingskids.us/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Address corroborated by Hello Georgetown and OSM.",
-    "source": "https://www.allthingskids.us/"
+    "town": "Georgetown",
+    "note": "Address corroborated by Hello Georgetown and OSM.",
+    "position": "Mapped venue",
+    "osm": "node/8570265289",
+    "miles": 25.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.676895,
-     30.637252
-    ]
-   }
+   "id": "allthingskids-2f0a2d30f2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.807414,
+     30.280161
+    ]
+   },
    "properties": {
     "name": "Kinda Krazy Kids & Kompany",
     "kind": "Independent / local",
@@ -538,19 +620,21 @@
     "phone": "512-347-0488",
     "website": "https://www.kindakrazykids.com/location-hours.html",
     "status": "Provider or official mall listing reviewed",
-    "notes": "",
-    "source": "https://www.kindakrazykids.com/location-hours.html"
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 3.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8074145,
-     30.2801607
-    ]
-   }
+   "id": "kindakrazykidskompany-ec66411475"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.805382,
+     30.336256
+    ]
+   },
    "properties": {
     "name": "Dearly",
     "kind": "Independent / local",
@@ -565,18 +649,22 @@
     "website": "https://welovedearly.com/pages/visit-us",
     "status": "Provider or official mall listing reviewed",
     "notes": "Suite G207; shop suggests rear parking to avoid stairs.",
-    "source": "https://welovedearly.com/pages/visit-us"
+    "town": "Austin",
+    "note": "Suite G207; shop suggests rear parking to avoid stairs.",
+    "position": "Original guide location",
+    "miles": 6.0
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8053818,
-     30.3362563
-    ]
-   }
+   "id": "dearly-750d0f0815"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.750071,
+     30.306581
+    ]
+   },
    "properties": {
     "name": "Alexa James Baby",
     "kind": "Independent / local",
@@ -591,18 +679,22 @@
     "website": "https://www.alexajbaby.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Primarily children's apparel and gifts with selected toys.",
-    "source": "https://www.alexajbaby.com/"
+    "town": "Austin",
+    "note": "Primarily children's apparel and gifts with selected toys.",
+    "position": "Original guide location",
+    "miles": 2.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.750071,
-     30.3065808
-    ]
-   }
+   "id": "alexajamesbaby-5298a58971"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.744816,
+     30.302686
+    ]
+   },
    "properties": {
     "name": "Picket Fences Baby & Big Kids",
     "kind": "Independent / local",
@@ -617,18 +709,22 @@
     "website": "https://picketfencesbaby.com/contact-us/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Children's boutique; toy inventory not independently confirmed in this pass. Call for specific toys.",
-    "source": "https://picketfencesbaby.com/contact-us/"
+    "town": "Austin",
+    "note": "Children's boutique; toy inventory not independently confirmed in this pass. Call for specific toys.",
+    "position": "Original guide location",
+    "miles": 2.5
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7448163,
-     30.3026857
-    ]
-   }
+   "id": "picketfencesbabybigkids-d8dfcc9f85"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.740148,
+     30.332906
+    ]
+   },
    "properties": {
     "name": "Kids-N-Cats Unique Gifts",
     "kind": "Independent / local",
@@ -643,18 +739,22 @@
     "website": "https://kids-n-cats.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Mixed gift shop; large plush selection.",
-    "source": "https://kids-n-cats.com/"
+    "town": "Austin",
+    "note": "Mixed gift shop; large plush selection.",
+    "position": "Original guide location",
+    "miles": 4.5
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7401478,
-     30.3329061
-    ]
-   }
+   "id": "kidsncatsuniquegifts-9d6ef94619"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.752257,
+     30.275211
+    ]
+   },
    "properties": {
     "name": "Whole Earth Provision Co. - Central",
     "kind": "Independent / local",
@@ -669,18 +769,22 @@
     "website": "https://shop.wholeearthprovision.com/info/store-locations",
     "status": "Provider or official mall listing reviewed",
     "notes": "Toy assortment corroborated by March 2026 Austin Moms feature.",
-    "source": "https://shop.wholeearthprovision.com/info/store-locations"
+    "town": "Austin",
+    "note": "Toy assortment corroborated by March 2026 Austin Moms feature.",
+    "position": "Original guide location",
+    "miles": 0.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7522566,
-     30.2752114
-    ]
-   }
+   "id": "wholeearthprovisioncocentral-acd71da38f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.797976,
+     30.231248
+    ]
+   },
    "properties": {
     "name": "Whole Earth Provision Co. - Westgate",
     "kind": "Independent / local",
@@ -695,18 +799,22 @@
     "website": "https://shop.wholeearthprovision.com/info/store-locations",
     "status": "Provider or official mall listing reviewed",
     "notes": "Toy assortment corroborated by March 2026 Austin Moms feature.",
-    "source": "https://shop.wholeearthprovision.com/info/store-locations"
+    "town": "Austin",
+    "note": "Toy assortment corroborated by March 2026 Austin Moms feature.",
+    "position": "Original guide location",
+    "miles": 4.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7979755,
-     30.2312479
-    ]
-   }
+   "id": "wholeearthprovisioncowestgate-877f074e97"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.753869,
+     30.271585
+    ]
+   },
    "properties": {
     "name": "BookPeople",
     "kind": "Independent / local",
@@ -721,18 +829,22 @@
     "website": "https://bookpeople.com/about-us",
     "status": "Provider or official mall listing reviewed",
     "notes": "Bookstore with children's toy and gift section; not a dedicated toy store.",
-    "source": "https://bookpeople.com/about-us"
+    "town": "Austin",
+    "note": "Bookstore with children's toy and gift section; not a dedicated toy store.",
+    "position": "Original guide location",
+    "miles": 0.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7538693,
-     30.2715847
-    ]
-   }
+   "id": "bookpeople-4fd65e7533"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.781768,
+     30.243215
+    ]
+   },
    "properties": {
     "name": "Monkey See Monkey Do!",
     "kind": "Independent / local",
@@ -747,18 +859,23 @@
     "website": "https://shopmsmd.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Moved from South Congress. Current address supported by 2026 reporting, Roadtrippers and OSM. Mixed all-ages and adult novelty selection.",
-    "source": "https://shopmsmd.com/"
+    "town": "Austin",
+    "note": "Moved from South Congress. Current address supported by 2026 reporting, Roadtrippers and OSM. Mixed all-ages and adult novelty selection.",
+    "position": "Mapped venue",
+    "osm": "node/14246927286",
+    "miles": 2.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7817675,
-     30.243215
-    ]
-   }
+   "id": "monkeyseemonkeydo-5d846fe477"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.750873,
+     30.631368
+    ]
+   },
    "properties": {
     "name": "Batcity Toys",
     "kind": "Independent / local",
@@ -773,18 +890,22 @@
     "website": "https://batcitytoys.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Current Georgetown address replaces older Austin listings; collector-oriented.",
-    "source": "https://batcitytoys.com/"
+    "town": "Georgetown",
+    "note": "Current Georgetown address replaces older Austin listings; collector-oriented.",
+    "position": "Original guide location",
+    "miles": 25.2
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7508731,
-     30.6313681
-    ]
-   }
+   "id": "batcitytoys-43a052f03f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.701818,
+     30.298762
+    ]
+   },
    "properties": {
     "name": "Toy Dojo",
     "kind": "Independent / local",
@@ -799,18 +920,23 @@
     "website": "https://toydojo.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Collector-oriented; address verified on official site, phone corroborated by Cylex and Manta.",
-    "source": "https://toydojo.com/"
+    "town": "Austin",
+    "note": "Collector-oriented; address verified on official site, phone corroborated by Cylex and Manta.",
+    "position": "Mapped venue",
+    "osm": "node/8843329480",
+    "miles": 3.3
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7018181,
-     30.2987617
-    ]
-   }
+   "id": "toydojo-cce691196b"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.796587,
+     30.462598
+    ]
+   },
    "properties": {
     "name": "Wonko's Toys and Games",
     "kind": "Independent / local",
@@ -825,18 +951,23 @@
     "website": "https://www.wonkos.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Gaming-focused shop; not a general preschool toy store.",
-    "source": "https://www.wonkos.com/"
+    "town": "Austin",
+    "note": "Gaming-focused shop; not a general preschool toy store.",
+    "position": "Mapped venue",
+    "osm": "node/13286392966",
+    "miles": 13.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.796587,
-     30.4625975
-    ]
-   }
+   "id": "wonkostoysandgames-580290295d"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.890372,
+     30.023149
+    ]
+   },
    "properties": {
     "name": "LionHeart Hobby & Games",
     "kind": "Independent / local",
@@ -851,18 +982,23 @@
     "website": "https://lionhearthobby.com/",
     "status": "Provider or official mall listing reviewed",
     "notes": "Official site lists Suite 101; OSM uses Suite 103. Point represents the building, not exact unit.",
-    "source": "https://lionhearthobby.com/"
+    "town": "Kyle",
+    "note": "Official site lists Suite 101; OSM uses Suite 103. Point represents the building, not exact unit.",
+    "position": "Mapped venue",
+    "osm": "node/10888604305",
+    "miles": 19.0
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8903715,
-     30.0231495
-    ]
-   }
+   "id": "lionhearthobbygames-3ff6b26299"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.701811,
+     30.418903
+    ]
+   },
    "properties": {
     "name": "HobbyTown - Austin North",
     "kind": "Chain",
@@ -877,18 +1013,22 @@
     "website": "https://www.hobbytown.com/austin-n-tx/l128",
     "status": "Provider or official mall listing reviewed",
     "notes": "Address and phone corroborated by Horizon Hobby dealer listing; older-child and hobby focus.",
-    "source": "https://www.hobbytown.com/austin-n-tx/l128"
+    "town": "Austin",
+    "note": "Address and phone corroborated by Horizon Hobby dealer listing; older-child and hobby focus.",
+    "position": "Original guide location",
+    "miles": 10.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7018107,
-     30.4189031
-    ]
-   }
+   "id": "hobbytownaustinnorth-d1e006d1c1"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.093588,
+     29.995366
+    ]
+   },
    "properties": {
     "name": "Wimberley Puzzle Company",
     "kind": "Independent / local",
@@ -903,15 +1043,446 @@
     "website": "https://wimberleypuzzlecompany.com/",
     "status": "Retail presence indexed; address and phone directory corroborated",
     "notes": "Official indexed page mentions Wimberley retail store; address and phone from claimed business listing. Confirm current walk-in hours.",
-    "source": "https://wimberleypuzzlecompany.com/"
+    "town": "Wimberley",
+    "note": "Official indexed page mentions Wimberley retail store; address and phone from claimed business listing. Confirm current walk-in hours.",
+    "position": "Mapped venue",
+    "osm": "node/12244285862",
+    "miles": 28.1
    },
+   "id": "wimberleypuzzlecompany-3346fedc82"
+  },
+  {
+   "type": "Feature",
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -98.0935878,
-     29.9953662
+     -97.940102,
+     29.883284
     ]
-   }
+   },
+   "properties": {
+    "name": "Got Toys",
+    "town": "San Marcos",
+    "address": "202 N LBJ Dr",
+    "kind": "Independent / local",
+    "website": "https://www.gottoysinc.com/",
+    "note": "Downtown toy and novelty shop near the square.",
+    "position": "Census street address",
+    "focus": "Classic & novelty toys",
+    "stock": "Ask shop",
+    "miles": 29.0
+   },
+   "id": "gottoys-ab64059bf9"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.98481,
+     29.82473
+    ]
+   },
+   "properties": {
+    "name": "Toys“R”Us – Tanger San Marcos",
+    "town": "San Marcos",
+    "address": "4015 Interstate 35 S",
+    "kind": "Chain",
+    "website": "https://www.tanger.com/sanmarcos/stores/toys-r-us/13013",
+    "note": "Standalone outlet-center shop. Use the center directory for the entrance.",
+    "position": "Street address",
+    "focus": "General toys",
+    "stock": "Ask shop",
+    "miles": 33.8
+   },
+   "id": "toysrustangersanmarcos-e4f9b62db3"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.572426,
+     30.582433
+    ]
+   },
+   "properties": {
+    "name": "Hutto Hobby",
+    "town": "Hutto",
+    "address": "3333 County Road 119 Suite 30",
+    "kind": "Hobby & games",
+    "website": "https://www.huttohobby.com/",
+    "note": "Board games, puzzles, miniatures and trading cards.",
+    "position": "Street address",
+    "focus": "Tabletop & puzzles",
+    "stock": "Ask shop",
+    "miles": 24.0
+   },
+   "id": "huttohobby-3870ddda35"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.731272,
+     30.356465
+    ]
+   },
+   "properties": {
+    "name": "Dragon’s Lair Comics & Fantasy",
+    "town": "Austin",
+    "address": "2438 W Anderson Ln Ste B1",
+    "kind": "Hobby & games",
+    "website": "https://www.dlair.net/austin/contact/",
+    "note": "Games, miniatures, comics and collectibles beside other Anderson Lane toy shops.",
+    "position": "Census street address",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 6.2
+   },
+   "id": "dragonslaircomicsfantasy-ac6b29657c"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.731151,
+     30.318347
+    ]
+   },
+   "properties": {
+    "name": "Outlaw Moon Games & Toys",
+    "town": "Austin",
+    "address": "5002 N Lamar Blvd",
+    "kind": "Hobby & games",
+    "website": "https://www.catanstudio.com/host/outlaw-moon-games-toys/",
+    "note": "Vintage games, toys and tabletop shopping. Confirm current inventory before traveling for a particular item.",
+    "position": "Census street address",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 3.6
+   },
+   "id": "outlawmoongamestoys-d736c8d19c"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.73452,
+     30.343814
+    ]
+   },
+   "properties": {
+    "name": "Toybrary Austin",
+    "town": "Austin",
+    "address": "2001 Justin Ln",
+    "kind": "Toy library",
+    "website": "https://toybraryaustin.com/contact/",
+    "note": "Lending library and play space for young children. Check membership and drop-in options.",
+    "position": "Mapped venue",
+    "focus": "Toy lending",
+    "stock": "Loan",
+    "osm": "node/13686488701",
+    "miles": 5.3
+   },
+   "id": "toybraryaustin-f2a47f9297"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.319855,
+     30.110984
+    ]
+   },
+   "properties": {
+    "name": "The Hobby Hub / Force of Will Gaming",
+    "town": "Bastrop",
+    "address": "1009 Main St",
+    "kind": "Hobby & games",
+    "website": "https://www.forceofwillgaming.com/the-hobby-hub",
+    "note": "Downtown shop with trading cards, board games and organized play.",
+    "position": "Mapped venue",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "osm": "node/11049576734",
+    "miles": 27.5
+   },
+   "id": "thehobbyhubforceofwillgaming-49d52efbc4"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.669837,
+     29.872071
+    ]
+   },
+   "properties": {
+    "name": "Memento Magica Hobbies & Games",
+    "town": "Lockhart",
+    "address": "1101 S Main St Ste 102",
+    "kind": "Hobby & games",
+    "website": "https://riftbound.org/events/stores/memento-magica-hobbies-games-llc-lockhart",
+    "note": "Tabletop and trading-card shop. Check the event listing for organized play.",
+    "position": "Census street address",
+    "focus": "Trading card games",
+    "stock": "Ask shop",
+    "miles": 27.6
+   },
+   "id": "mementomagicahobbiesgames-742216467c"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.821344,
+     30.233021
+    ]
+   },
+   "properties": {
+    "name": "Bat City Games & Comics",
+    "town": "Austin",
+    "address": "5001 West US Highway 290 Service Road",
+    "website": "https://batcitygc.com/",
+    "source": "https://www.openstreetmap.org/node/6315342722",
+    "osm": "node/6315342722",
+    "position": "Mapped venue",
+    "phone": "+1-512-276-2870",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 5.2
+   },
+   "id": "batcitygamescomics-7339088619"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.724537,
+     30.371509
+    ]
+   },
+   "properties": {
+    "name": "Emerald Tavern Games and Cafe",
+    "town": "Austin",
+    "address": "9012 Research Boulevard",
+    "website": "https://www.emeraldtaverngames.com/",
+    "source": "https://www.openstreetmap.org/node/7255870318",
+    "osm": "node/7255870318",
+    "position": "Mapped venue",
+    "phone": "+1-512-994-4649",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & puzzles",
+    "stock": "Ask shop",
+    "miles": 7.3
+   },
+   "id": "emeraldtaverngamesandcafe-ff461e21ef"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.690613,
+     30.560212
+    ]
+   },
+   "properties": {
+    "name": "Warhammer",
+    "town": "Round Rock",
+    "address": "200 University Boulevard",
+    "website": "https://www.warhammer.com/en-US/store-finder",
+    "source": "https://www.openstreetmap.org/node/8295108713",
+    "osm": "node/8295108713",
+    "position": "Mapped venue",
+    "phone": "+1-512-763-1700",
+    "kind": "Hobby & games",
+    "focus": "Tabletop miniatures",
+    "stock": "Ask shop",
+    "miles": 20.5
+   },
+   "id": "warhammer-3ebda0bcb7"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.716687,
+     30.336977
+    ]
+   },
+   "properties": {
+    "name": "Tanuki Games",
+    "town": "Austin",
+    "website": "https://www.tanukigamesatx.com/",
+    "source": "https://www.openstreetmap.org/node/9291469745",
+    "osm": "node/9291469745",
+    "position": "Mapped venue",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & puzzles",
+    "stock": "Ask shop",
+    "miles": 5.1
+   },
+   "id": "tanukigames-b5e656e918"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.697719,
+     30.416146
+    ]
+   },
+   "properties": {
+    "name": "Mothership Books and Games",
+    "town": "Austin",
+    "address": "2121 West Parmer Lane",
+    "website": "https://mothershipatx.com/",
+    "source": "https://www.openstreetmap.org/node/11244878855",
+    "osm": "node/11244878855",
+    "position": "Mapped venue",
+    "phone": "+1-512-291-7399",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 10.6
+   },
+   "id": "mothershipbooksandgames-f56b15c2f4"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.815172,
+     30.52891
+    ]
+   },
+   "properties": {
+    "name": "Black Castle Gamez",
+    "town": "Cedar Park",
+    "address": "1335 East Whitestone Boulevard",
+    "website": "https://blackcastlegamez.com/",
+    "source": "https://www.openstreetmap.org/node/13186276459",
+    "osm": "node/13186276459",
+    "position": "Mapped venue",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 18.6
+   },
+   "id": "blackcastlegamez-891160797f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.715386,
+     30.361733
+    ]
+   },
+   "properties": {
+    "name": "Pixel Haven Games & Collectibles",
+    "town": "Austin",
+    "address": "8557 Research Boulevard",
+    "website": "https://atxpixelhaven.com/",
+    "source": "https://www.openstreetmap.org/node/13483850804",
+    "osm": "node/13483850804",
+    "position": "Mapped venue",
+    "phone": "+1-970-576-4785",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 6.7
+   },
+   "id": "pixelhavengamescollectibles-b57c65c078"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.57254,
+     30.582806
+    ]
+   },
+   "properties": {
+    "name": "Treasure Trove Hobby Store",
+    "town": "Hutto",
+    "address": "3333 County Road 119",
+    "website": "https://cm.huttochamber.com/list/member/treasure-trove-hobby-store-5345",
+    "source": "https://www.openstreetmap.org/node/13753059983",
+    "osm": "node/13753059983",
+    "position": "Mapped venue",
+    "phone": "+1-737-306-0708",
+    "kind": "Hobby & games",
+    "focus": "Tabletop & collectibles",
+    "stock": "Ask shop",
+    "miles": 24.1
+   },
+   "id": "treasuretrovehobbystore-e47748c912"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.802929,
+     30.467962
+    ]
+   },
+   "properties": {
+    "name": "Collectors Crossroads",
+    "town": "Cedar Park",
+    "address": "11066 Pecan Park Boulevard",
+    "website": "https://collectorscrossroads.com/",
+    "source": "https://www.openstreetmap.org/way/29159524",
+    "osm": "way/29159524",
+    "position": "Mapped venue",
+    "phone": "+1-512-593-5930",
+    "kind": "Independent / local",
+    "focus": "Collectibles",
+    "stock": "Ask shop",
+    "miles": 14.3
+   },
+   "id": "collectorscrossroads-54348eb969"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.742953,
+     30.324811
+    ]
+   },
+   "properties": {
+    "name": "Pat's Games",
+    "town": "Austin",
+    "address": "2308 Hancock Drive",
+    "website": "https://www.patsgames.com/",
+    "source": "https://www.openstreetmap.org/way/1555189998",
+    "osm": "way/1555189998",
+    "position": "Mapped venue",
+    "phone": "+1-512-786-1861",
+    "kind": "Hobby & games",
+    "focus": "Trading card games",
+    "stock": "Ask shop",
+    "miles": 4.0
+   },
+   "id": "patsgames-ac05763742"
   }
  ]
 }

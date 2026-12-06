@@ -1,39 +1,108 @@
-// config.js — this shopping app's own settings; the engine is /shopmap/app.js.
-// The data (data.geojson, one Point per place) sits beside this file; the
-// title and subtitle are the owner's words (from the earlier report).
 window.SHOP_CONFIG = {
-  title: "E-Bike and Bicycle Shops in Greater Austin",
-  subtitle: "Independent, chain, and e-bike specialist shops across the metro",
-  data: './data.geojson?v=20261023j',
-  nameField: "name",            // the property shown as each place's name
-  categoryField: "kind",     // the property that colours the pins and groups the list
-  // the dropdowns in the side panel (owner: at least three), each narrowing
-  // the pins and the table; a dropdown whose property has no values in the
-  // data is left out until the data has it
-  filters: [
-    { property: "kind", label: "Type" },
-    { property: "ebikes", label: "E-bikes" },
-    { property: "service", label: "Service" },
-    { property: "city", label: "Area" }
+  "heading": "Bicycle & E-Bike Shops",
+  "subtitle": "New bikes, tune-ups, rentals & community workshops",
+  "palette": {
+    "raised": "#172f50",
+    "pine": "#174c6c",
+    "ink": "#162b3d",
+    "paper": "#f7fbf3",
+    "accent": "#b6d44d",
+    "tint": "#e2eded",
+    "district": "#bed6df",
+    "building": "#9eb7ca",
+    "park": "#adc9ad",
+    "water": "#90bacc",
+    "border": "#60778b"
+  },
+  "markers": [
+    "#245684",
+    "#68710c",
+    "#9b423a",
+    "#31655d",
+    "#704d81",
+    "#865c27"
   ],
-  // the table's columns, in this order (the first carries the pin's colour)
-  columns: [
-    { property: "name", header: "Shop" },
-    { property: "kind", header: "Type" },
-    { property: "city", header: "Area" }
+  "noun": "Shop",
+  "column": [
+    "service",
+    "Repair service"
   ],
-  // the rows in a place's popup, in this order (a value that is a web
-  // address becomes a link); empty values are skipped
-  popupFields: [
-    { property: "type", label: "Type" },
-    { property: "specialties", label: "Specialties" },
-    { property: "general_area", label: "Area" },
-    { property: "address", label: "Address" },
-    { property: "phone", label: "Phone" },
-    { property: "website", label: "Website" },
-    { property: "status", label: "Verified" },
-    { property: "notes", label: "Notes" },
-    { property: "source", label: "Source" }
+  "filters": [
+    [
+      "kind",
+      "Type"
+    ],
+    [
+      "town",
+      "Town or community"
+    ],
+    [
+      "ebikes",
+      "E-bikes"
+    ],
+    [
+      "service",
+      "Repair service"
+    ],
+    [
+      "offer",
+      "What you need"
+    ]
   ],
-  credit: "\u00a9 OpenStreetMap contributors"
+  "details": [
+    [
+      "specialties",
+      "Specialties"
+    ],
+    [
+      "ebikes",
+      "E-bikes"
+    ],
+    [
+      "service",
+      "Repair service"
+    ],
+    [
+      "offer",
+      "Visit for"
+    ],
+    [
+      "phone",
+      "Phone"
+    ],
+    [
+      "position",
+      "Map pin"
+    ]
+  ],
+  "visitor": "For e-bike service, ask whether the mechanic supports your motor and battery system. Rentals, volunteer workshops and appointment services are listed separately from ordinary retail visits.",
+  "coverage": "Coverage includes Austin and surrounding communities from Taylor and Georgetown to Bastrop and San Marcos. We compared the earlier directory with shop locators, visitor guides, Texas State’s campus workshop and OpenStreetMap.",
+  "sources": [
+    [
+      "Austin bike directory",
+      "https://bicycleaustin.info/eqp/shops.html"
+    ],
+    [
+      "Texas State Bike Cave",
+      "https://sustainability.txst.edu/involvement/sustainability-micromobility-lab/bike-cave.html"
+    ],
+    [
+      "Austin-area outdoor retailers",
+      "https://www.austintexas.org/things-to-do/shop/outdoor-retail/"
+    ]
+  ],
+  "slug": "austin-bike-shops",
+  "opening": {
+    "bounds": [
+      [
+        -97.758625,
+        30.267078
+      ],
+      [
+        -97.753327,
+        30.272258
+      ]
+    ],
+    "description": "The map opens near REI Austin Downtown - Bike Shop in Austin, in the area with the highest concentration of mapped locations within 0.55 miles. Fit map shows the full directory or your current matches."
+  }
 };

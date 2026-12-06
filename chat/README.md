@@ -108,6 +108,8 @@ the account module and never enter a chat room or change map visibility.
 
 ## Tour-specific chat
 
+The seven Pro Shopping & Services guides also mount chat in their bottom bar. Migration `0036_pro_shopping_map_chat.sql` registers a separate Pro room for each catalog ID, including the case-sensitive `PoolOpenings`. The Pro Golf in the Austin Region map and the free Austin Golf Guide have separate rooms.
+
 Shopping and topic maps use `mapChat: true` on their catalog entry. The page generator installs the shared session and chat scripts in the map document so the same room works on direct links, framed pages and in fullscreen. A control bar with `data-map-chat-bar` gets the Chat button. Other maps use a floating button. A visible map joins only its own catalog room, shows an unread indicator for incoming messages and leaves when the page is hidden. On these maps, closing the panel keeps the visit active. Migration `0035_shopping_map_chat.sql` registers the golf, vintage and record guides. Tejano Trails uses its existing room.
 
 The 1885, Moontower, Red River After Dark, South Congress Neon, Austin Black History, Austin German History and Scottish Austin catalog pages have a right-side Chat button. Their public frames load `webtour/map-chat.js` when `tourChat` is enabled in `home.json`. The button mounts inside the active tour map and uses the parent frame's Austin.chat session. These rooms use a catalog slug and do not request location. The 1885 and Moontower endpoints also enforce their tour membership on the server.

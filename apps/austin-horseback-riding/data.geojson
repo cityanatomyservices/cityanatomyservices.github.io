@@ -1,15 +1,20 @@
 {
  "type": "FeatureCollection",
- "name": "austin-area-horseback-riding",
- "description": "Austin-area horseback riding, owner research (C:\\Dev\\austin-horseback-riding\\...-with-contact-info.csv), built by build.py. `riding`, `style` and `camps` are sorted from the owner's type_of_riding text (kept whole in `types`). Pins are approximate, not arena entrances.",
  "features": [
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.769395,
+     30.165213
+    ]
+   },
    "properties": {
     "name": "Lone Star Ranch / Texas Trail Rides",
     "riding": "Trail rides",
     "style": "Western",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "Guided trail rides; Western ranch riding",
     "general_area": "Southeast Austin / Bluff Springs",
     "address": "8601 Bluff Springs Rd, Austin, TX 78744",
@@ -17,23 +22,33 @@
     "phone": "512-697-9722",
     "website": "https://www.lonestarranchtexas.com/experiences/trail-rides/",
     "notes": "Reservations required; distinct from Lone Star Stables.",
-    "source": "https://www.lonestarranchtexas.com/modules-2/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.769395,
-     30.165213
+    "source": "https://www.lonestarranchtexas.com/modules-2/",
+    "town": "Austin",
+    "note": "Reservations required; distinct from Lone Star Stables.",
+    "position": "Original guide location",
+    "kind": "Trail rides",
+    "program": "Guided trail rides; Western ranch riding",
+    "miles": 7.2,
+    "activities": [
+     "Guided trail rides"
     ]
-   }
+   },
+   "id": "lonestarranchtexastrailrides-512e5a5e2a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.570271,
+     30.269403
+    ]
+   },
    "properties": {
     "name": "Southern Trails - Austin",
     "riding": "Trail rides",
-    "style": "Not stated",
-    "camps": "No",
+    "style": "Ask provider",
+    "camps": "Ask provider",
     "types": "Guided trail rides; sunset rides; introductory family rides",
     "general_area": "East Austin / Decker Lake",
     "address": "15701 Decker Lake Rd, Manor, TX 78653",
@@ -41,23 +56,33 @@
     "phone": "512-649-5558",
     "website": "https://www.southerntrailrides.com/",
     "notes": "Austin-area branch only; book ahead.",
-    "source": "https://www.southerntrailrides.com/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.570271,
-     30.269403
+    "source": "https://www.southerntrailrides.com/contact",
+    "town": "Manor",
+    "note": "Austin-area branch only; book ahead.",
+    "position": "Original guide location",
+    "kind": "Trail rides",
+    "program": "Guided trail rides; sunset rides; introductory family rides",
+    "miles": 10.3,
+    "activities": [
+     "Guided trail rides"
     ]
-   }
+   },
+   "id": "southerntrailsaustin-03bb0ad8b8"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.529223,
+     30.3618
+    ]
+   },
    "properties": {
     "name": "SunCrest Farm",
     "riding": "Trail rides",
     "style": "English and Western",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "English and Western lessons; trail rides; camps",
     "general_area": "Northeast Austin / Manor",
     "address": "13915 Suncrest Rd, Manor, TX 78653",
@@ -65,23 +90,34 @@
     "phone": "512-797-6220",
     "website": "https://www.suncrestfarm.net/",
     "notes": "By appointment only.",
-    "source": "https://www.suncrestfarm.net/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.529223,
-     30.3618
+    "town": "Manor",
+    "note": "By appointment only.",
+    "position": "Original guide location",
+    "kind": "Trail rides",
+    "program": "English and Western lessons; trail rides; camps",
+    "miles": 14.3,
+    "activities": [
+     "Guided trail rides",
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "suncrestfarm-90fe54341c"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.487573,
+     30.307797
+    ]
+   },
    "properties": {
     "name": "White Fences Equestrian Center",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "Dressage lessons; beginner through advanced; school horses",
     "general_area": "East Austin / Manor",
     "address": "10908 Jones Rd, Manor, TX 78653",
@@ -89,23 +125,32 @@
     "phone": "512-865-8281",
     "website": "https://whitefencesaustin.com/",
     "notes": "Contact for lesson availability.",
-    "source": "https://whitefencesaustin.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.487573,
-     30.307797
+    "town": "Manor",
+    "note": "Contact for lesson availability.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Dressage lessons; beginner through advanced; school horses",
+    "miles": 15.5,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "whitefencesequestriancenter-9cd0e2f6b9"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.781394,
+     30.398003
+    ]
+   },
    "properties": {
     "name": "Tri-Star Farm - Austin",
     "riding": "Lessons & training",
-    "style": "Not stated",
-    "camps": "Yes",
+    "style": "Ask provider",
+    "camps": "Advertised",
     "types": "Riding lessons; camps",
     "general_area": "Northwest Austin / Spicewood Springs",
     "address": "6648 Spicewood Springs Rd, Austin, TX 78759",
@@ -113,23 +158,33 @@
     "phone": "512-956-1662",
     "website": "https://www.tristarfarm.com/",
     "notes": "Austin lesson location; their trail rides are in Coupland and are outside this list.",
-    "source": "https://www.tristarfarm.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.781394,
-     30.398003
+    "town": "Austin",
+    "note": "Austin lesson location; their trail rides are in Coupland and are outside this list.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Riding lessons; camps",
+    "miles": 9.3,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "tristarfarmaustin-90c9481f18"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.734701,
+     30.415975
+    ]
+   },
    "properties": {
     "name": "Switch Willo Stables",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "English hunter/jumper lessons; camps; competition training",
     "general_area": "Northwest Austin",
     "address": "4829 Switch Willo, Austin, TX 78727",
@@ -137,23 +192,34 @@
     "phone": "512-565-5983",
     "website": "https://www.switchwillostable.com/",
     "notes": "Phone is the riding-lesson contact.",
-    "source": "https://www.switchwillostable.com/contact-us"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.734701,
-     30.415975
+    "source": "https://www.switchwillostable.com/contact-us",
+    "town": "Austin",
+    "note": "Phone is the riding-lesson contact.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English hunter/jumper lessons; camps; competition training",
+    "miles": 10.3,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "switchwillostables-d05d084d72"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.777838,
+     30.396416
+    ]
+   },
    "properties": {
     "name": "Spicewood Farms",
     "riding": "Lessons & training",
     "style": "English and Western",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "English and Western lessons; boarding",
     "general_area": "Northwest Austin / Spicewood Springs",
     "address": "6607 Spicewood Springs Rd, Austin, TX 78759",
@@ -161,23 +227,33 @@
     "phone": "512-343-6220",
     "website": "https://spicewoodfarms.com/",
     "notes": "Lessons primarily for boarders/lessees; basic walk/trot skills required; age 10+; no guided trail rides or horse rentals. Phone/address supported by directory.",
-    "source": "https://spicewoodfarms.com/Spicewood%20Farms%20Lessons.html"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.777838,
-     30.396416
+    "source": "https://spicewoodfarms.com/Spicewood%20Farms%20Lessons.html",
+    "town": "Austin",
+    "note": "Lessons primarily for boarders/lessees; basic walk/trot skills required; age 10+; no guided trail rides or horse rentals. Phone/address supported by directory.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English and Western lessons; boarding",
+    "miles": 9.2,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "spicewoodfarms-a94882a8ee"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.694947,
+     30.113557
+    ]
+   },
    "properties": {
     "name": "Scissortail Hill Equestrian",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "Riding lessons; eventing; hunter/jumper; cross-country; camps",
     "general_area": "Southeast Austin / US 183 South",
     "address": "9513 S Highway 183, Austin, TX 78747",
@@ -185,23 +261,34 @@
     "phone": "512-243-2323",
     "website": "https://www.scissortailhillequestrian.com/",
     "notes": "Address from provider; phone from Fun4AustinKids listing.",
-    "source": "https://www.scissortailhillequestrian.com/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.694947,
-     30.113557
+    "source": "https://www.scissortailhillequestrian.com/contact",
+    "town": "Austin",
+    "note": "Address from provider; phone from Fun4AustinKids listing.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Riding lessons; eventing; hunter/jumper; cross-country; camps",
+    "miles": 11.0,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "scissortailhillequestrian-2a067f9381"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.818458,
+     30.097046
+    ]
+   },
    "properties": {
     "name": "Monarch Stables",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "English hunter/jumper lessons; competition training",
     "general_area": "South Austin / Buda",
     "address": "14605 Old San Antonio Rd, Buda, TX 78610",
@@ -209,23 +296,33 @@
     "phone": "512-651-0484",
     "website": "https://www.monarchstablesaustin.com/",
     "notes": "Phone also listed in the 2026 Pin Oak horse-show program.",
-    "source": "https://www.monarchstablesaustin.com/contact-us.html"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.818458,
-     30.097046
+    "source": "https://www.monarchstablesaustin.com/contact-us.html",
+    "town": "Buda",
+    "note": "Phone also listed in the 2026 Pin Oak horse-show program.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English hunter/jumper lessons; competition training",
+    "miles": 12.6,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "monarchstables-6e50c4d8cd"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.998567,
+     30.302455
+    ]
+   },
    "properties": {
     "name": "Bee Cave Riding Center",
     "riding": "Lessons & training",
     "style": "English and Western",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "Hunter/jumper; dressage; Western lessons; camps",
     "general_area": "West Austin / Bee Cave - Hamilton Pool",
     "address": "15740 Hamilton Pool Rd, Austin, TX 78738",
@@ -233,23 +330,34 @@
     "phone": "512-632-7433",
     "website": "https://www.ridinghorses.com/",
     "notes": "Provider website unavailable during research; confirm current programs by phone. Address/phone corroborated by horse-show listing.",
-    "source": "https://texasranches.com/directory/bee-cave-riding-center-ccb02625"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.998567,
-     30.302455
+    "source": "https://texasranches.com/directory/bee-cave-riding-center-ccb02625",
+    "town": "Austin",
+    "note": "Provider website unavailable during research; confirm current programs by phone. Address/phone corroborated by horse-show listing.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Hunter/jumper; dressage; Western lessons; camps",
+    "miles": 15.4,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "beecaveridingcenter-3924686b32"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.010761,
+     30.299063
+    ]
+   },
    "properties": {
     "name": "Madrone Ranch Stables",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "Hunter/jumper lessons; lease program; training",
     "general_area": "Bee Cave / Hamilton Pool area",
     "address": "8801 Madrone Ranch Trl, Austin, TX 78738",
@@ -257,23 +365,32 @@
     "phone": "512-264-7100",
     "website": "https://www.madroneranchstables.com/",
     "notes": "Gated community; arrange access ahead of arrival.",
-    "source": "https://www.madroneranchstables.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -98.010761,
-     30.299063
+    "town": "Austin",
+    "note": "Gated community; arrange access ahead of arrival.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Hunter/jumper lessons; lease program; training",
+    "miles": 16.1,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "madroneranchstables-a4cadbdaa2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.818619,
+     30.467758
+    ]
+   },
    "properties": {
     "name": "Hidden Creek Ranch",
     "riding": "Lessons & training",
-    "style": "Not stated",
-    "camps": "Yes",
+    "style": "Ask provider",
+    "camps": "Advertised",
     "types": "Recreational riding lessons; horsemanship; camps",
     "general_area": "Cedar Park / Shenandoah",
     "address": "1202 Glen Burnie Dr, Cedar Park, TX 78613",
@@ -281,23 +398,33 @@
     "phone": "512-925-1935",
     "website": "https://www.hidden-creek-ranch.com/",
     "notes": "Contact for current lesson availability.",
-    "source": "https://www.hidden-creek-ranch.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.818619,
-     30.467758
+    "town": "Cedar Park",
+    "note": "Contact for current lesson availability.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Recreational riding lessons; horsemanship; camps",
+    "miles": 14.6,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "hiddencreekranch-431147b576"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.63557,
+     30.49744
+    ]
+   },
    "properties": {
     "name": "Paul Cates Stable",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "English saddle-seat lessons; American Saddlebreds; camps",
     "general_area": "Southeast Round Rock / Gattis School",
     "address": "2900 Gattis School Rd, Round Rock, TX 78664",
@@ -305,23 +432,34 @@
     "phone": "512-565-3886",
     "website": "https://paulcatesstable.com/",
     "notes": "No trail rides.",
-    "source": "https://paulcatesstable.com/lessons/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.63557,
-     30.49744
+    "source": "https://paulcatesstable.com/lessons/",
+    "town": "Round Rock",
+    "note": "No trail rides.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English saddle-seat lessons; American Saddlebreds; camps",
+    "miles": 17.2,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "paulcatesstable-d88a4cbbc2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.886684,
+     30.501298
+    ]
+   },
    "properties": {
     "name": "Hearts Therapeutic Riding",
     "riding": "Therapeutic riding",
     "style": "English and Western",
-    "camps": "No",
+    "camps": "Ask provider",
     "types": "Adaptive/therapeutic riding; English and Western pleasure lessons",
     "general_area": "Southwest Leander / Lake Travis",
     "address": "17000 Trails End Cv, Leander, TX 78641",
@@ -329,23 +467,34 @@
     "phone": "737-975-4104",
     "website": "https://www.horsesheartstherapy.com/",
     "notes": "Official footer lists 737-975-4104; contact page also lists 512-968-5857. Scheduled programs; contact for eligibility and availability.",
-    "source": "https://www.horsesheartstherapy.com/contact-us"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.886684,
-     30.501298
+    "source": "https://www.horsesheartstherapy.com/contact-us",
+    "town": "Leander",
+    "note": "Official footer lists 737-975-4104; contact page also lists 512-968-5857. Scheduled programs; contact for eligibility and availability.",
+    "position": "Original guide location",
+    "kind": "Adaptive riding",
+    "program": "Adaptive/therapeutic riding; English and Western pleasure lessons",
+    "miles": 18.3,
+    "activities": [
+     "Lessons",
+     "Adaptive riding"
     ]
-   }
+   },
+   "id": "heartstherapeuticriding-3c590bfbf2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.894946,
+     30.617612
+    ]
+   },
    "properties": {
     "name": "Little Forest Equestrian",
     "riding": "Lessons & training",
-    "style": "Not stated",
-    "camps": "No",
+    "style": "Ask provider",
+    "camps": "Ask provider",
     "types": "Private riding lessons; horsemanship",
     "general_area": "Leander / Oak Creek Road",
     "address": "4225 Oak Creek Rd, Leander, TX 78641",
@@ -353,23 +502,33 @@
     "phone": "512-799-5502",
     "website": "https://littleforestequestrian.com/",
     "notes": "Discipline not specified on reviewed lesson page; contact to arrange lessons.",
-    "source": "https://littleforestequestrian.com/contact-us"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.894946,
-     30.617612
+    "source": "https://littleforestequestrian.com/contact-us",
+    "town": "Leander",
+    "note": "Discipline not specified on reviewed lesson page; contact to arrange lessons.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Private riding lessons; horsemanship",
+    "miles": 25.8,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "littleforestequestrian-fbeade39eb"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.86897,
+     30.44528
+    ]
+   },
    "properties": {
     "name": "Miraval Austin - Equine Program",
     "riding": "Trail rides",
-    "style": "Not stated",
-    "camps": "No",
+    "style": "Ask provider",
+    "camps": "Ask provider",
     "types": "Resort riding experiences; private arena lessons; equine activities",
     "general_area": "Northwest Austin / Lake Travis - Volente",
     "address": "13500 FM 2769, Austin, TX 78726",
@@ -377,23 +536,33 @@
     "phone": "855-234-1672",
     "website": "https://www.miravalresorts.com/austin/experiences/animal-connections",
     "notes": "Resort arrival address, not exact riding arena; equine center is across the road. Booking/package requirements apply; some equine activities are unmounted.",
-    "source": "https://www.miravalresorts.com/austin/experiences/animal-connections"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.86897,
-     30.44528
+    "town": "Austin",
+    "note": "Resort arrival address, not exact riding arena; equine center is across the road. Booking/package requirements apply; some equine activities are unmounted.",
+    "position": "Original guide location",
+    "kind": "Trail rides",
+    "program": "Resort riding experiences; private arena lessons; equine activities",
+    "miles": 14.4,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
     ]
-   }
+   },
+   "id": "miravalaustinequineprogram-5cbd4e674f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.999993,
+     30.219081
+    ]
+   },
    "properties": {
     "name": "Coraggio Equestrian",
     "riding": "Lessons & training",
-    "style": "Not stated",
-    "camps": "No",
+    "style": "Ask provider",
+    "camps": "Ask provider",
     "types": "Individual riding lessons; horse training",
     "general_area": "Southwest Austin / Oak Hill area",
     "address": "12901 Trail End, Austin, TX 78737",
@@ -401,23 +570,33 @@
     "phone": "512-567-9723",
     "website": "https://coraggio.org/",
     "notes": "Confirm lesson-horse availability; no public guided trail ride verified.",
-    "source": "https://coraggio.org/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.999993,
-     30.219081
+    "source": "https://coraggio.org/contact",
+    "town": "Austin",
+    "note": "Confirm lesson-horse availability; no public guided trail ride verified.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Individual riding lessons; horse training",
+    "miles": 15.7,
+    "activities": [
+     "Lessons"
     ]
-   }
+   },
+   "id": "coraggioequestrian-bb2f7abeae"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.805754,
+     30.344849
+    ]
+   },
    "properties": {
     "name": "Lone Star Stables",
     "riding": "Lessons & training",
     "style": "English",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "English hunter/jumper lessons; training; camps",
     "general_area": "West Austin / Westlake",
     "address": "6400 Liveoak Dr, Austin, TX 78746",
@@ -425,23 +604,34 @@
     "phone": "512-567-4984",
     "website": "https://lonestarstablesaustin.com/",
     "notes": "Distinct from Lone Star Ranch / Texas Trail Rides.",
-    "source": "https://lonestarstablesaustin.com/facilities/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.805754,
-     30.344849
+    "source": "https://lonestarstablesaustin.com/facilities/",
+    "town": "Austin",
+    "note": "Distinct from Lone Star Ranch / Texas Trail Rides.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English hunter/jumper lessons; training; camps",
+    "miles": 6.5,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "lonestarstables-3c076d7bac"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.929937,
+     30.183429
+    ]
+   },
    "properties": {
     "name": "Weddle Training Stables",
     "riding": "Lessons & training",
     "style": "English and Western",
-    "camps": "Yes",
+    "camps": "Advertised",
     "types": "English; hunter; Western; Arabian show training; lessons; camps",
     "general_area": "Southwest Austin / FM 1826",
     "address": "12416 FM 1826, Austin, TX 78737",
@@ -449,23 +639,33 @@
     "phone": "512-657-8612",
     "website": "https://www.weddleshowhorse.com/",
     "notes": "Offers riding lessons as well as specialized Arabian and Half-Arabian show training.",
-    "source": "https://www.weddleshowhorse.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.929937,
-     30.183429
+    "town": "Austin",
+    "note": "Offers riding lessons as well as specialized Arabian and Half-Arabian show training.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "English; hunter; Western; Arabian show training; lessons; camps",
+    "miles": 12.6,
+    "activities": [
+     "Lessons",
+     "Camps"
     ]
-   }
+   },
+   "id": "weddletrainingstables-ca19436f17"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.96585,
+     30.196864
+    ]
+   },
    "properties": {
     "name": "Dearth Performance Horses",
     "riding": "Lessons & training",
-    "style": "Not stated",
-    "camps": "No",
+    "style": "Ask provider",
+    "camps": "Ask provider",
     "types": "Riding lessons; Arabian performance-horse training",
     "general_area": "Southwest Austin / FM 1826 area",
     "address": "12830 Daniel Boone Dr, Austin, TX 78737",
@@ -473,15 +673,486 @@
     "phone": "512-790-8628",
     "website": "https://www.dearthperformance.com/",
     "notes": "Address corroborated by business directory; confirm arrival details when booking.",
-    "source": "https://www.dearthperformance.com/"
+    "town": "Austin",
+    "note": "Address corroborated by business directory; confirm arrival details when booking.",
+    "position": "Original guide location",
+    "kind": "Lessons & training",
+    "program": "Riding lessons; Arabian performance-horse training",
+    "miles": 14.2,
+    "activities": [
+     "Lessons"
+    ]
    },
+   "id": "dearthperformancehorses-aa86588f2e"
+  },
+  {
+   "type": "Feature",
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.96585,
-     30.196864
+     -98.190434,
+     30.200424
     ]
-   }
+   },
+   "properties": {
+    "name": "XLR8 Ranch",
+    "town": "Dripping Springs",
+    "address": "100 Plum Creek Lane",
+    "kind": "Trail rides",
+    "website": "https://xlr8ranch.com/",
+    "note": "Arrange a trail ride or lesson with the ranch before arrival.",
+    "position": "Census street address",
+    "program": "Trail rides & lessons",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 27.1,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
+    ]
+   },
+   "id": "xlr8ranch-36004eeb2a"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.56461,
+     30.305289
+    ]
+   },
+   "properties": {
+    "name": "Healing with Horses Ranch",
+    "town": "Manor",
+    "address": "10014 FM 973",
+    "kind": "Adaptive riding",
+    "website": "https://www.healingwithhorsesranch.org/contact-us/",
+    "note": "Apply for a program through the ranch. Use the main entrance for appointments.",
+    "position": "Census street address",
+    "program": "Adaptive riding",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 11.0,
+    "activities": [
+     "Adaptive riding"
+    ]
+   },
+   "id": "healingwithhorsesranch-2398d212c5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.116036,
+     30.254335
+    ]
+   },
+   "properties": {
+    "name": "RED Arena",
+    "town": "Dripping Springs",
+    "address": "2435 W Fitzhugh Rd",
+    "kind": "Adaptive riding",
+    "website": "https://www.redarena.org/contact.html",
+    "note": "Riding visits are by appointment. The operator directs all sessions to its Fitzhugh Road arena.",
+    "position": "Street address",
+    "program": "Adaptive riding",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 22.3,
+    "activities": [
+     "Adaptive riding"
+    ]
+   },
+   "id": "redarena-2849e65dee"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.642962,
+     30.614187
+    ]
+   },
+   "properties": {
+    "name": "ROCK Ride On Center for Kids",
+    "town": "Georgetown",
+    "address": "2050 Rockride Lane",
+    "kind": "Adaptive riding",
+    "website": "https://rockride.org/contact/",
+    "note": "Contact the center about participant eligibility and registration.",
+    "position": "Street address",
+    "program": "Adaptive riding",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 24.7,
+    "activities": [
+     "Adaptive riding"
+    ]
+   },
+   "id": "rockrideoncenterforkids-85253c54d6"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.512104,
+     30.637337
+    ]
+   },
+   "properties": {
+    "name": "P2 Farm & Equestrian Center",
+    "town": "Georgetown",
+    "address": "11188 E State Highway 29",
+    "kind": "Lessons & training",
+    "website": "https://www.psquaredfarm.com/lessons",
+    "note": "Offers private lessons and instructional trail rides for groups. Book ahead.",
+    "position": "Census street address",
+    "program": "Trail rides & lessons",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 29.0,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
+    ]
+   },
+   "id": "p2farmequestriancenter-68862e6d18"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.626034,
+     30.645562
+    ]
+   },
+   "properties": {
+    "name": "Bella Luna Equestrian",
+    "town": "Georgetown",
+    "address": "4101 E University Ave",
+    "kind": "Lessons & training",
+    "website": "https://www.bellalunaequestrian.com/",
+    "note": "Ask the barn about lesson openings and boarding.",
+    "position": "Mapped venue",
+    "program": "Dressage",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "osm": "node/12228722621",
+    "miles": 27.1,
+    "activities": [
+     "Lessons"
+    ]
+   },
+   "id": "bellalunaequestrian-6ab89f9f4b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.596361,
+     30.669967
+    ]
+   },
+   "properties": {
+    "name": "Towns Mill Equestrian",
+    "town": "Georgetown",
+    "address": "251 S Towns Mill Rd",
+    "kind": "Lessons & training",
+    "website": "https://www.ridingstables.net/stable/towns-mill-equestrian-georgetown-tx/",
+    "note": "A dressage and training barn. Arrange a visit ahead of time.",
+    "position": "Mapped venue",
+    "program": "Dressage",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "osm": "node/12230450666",
+    "miles": 29.2,
+    "activities": [
+     "Lessons"
+    ]
+   },
+   "id": "townsmillequestrian-e98c91f111"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.615773,
+     30.694706
+    ]
+   },
+   "properties": {
+    "name": "Creekside Eventing",
+    "town": "Georgetown",
+    "address": "1101 County Road 140",
+    "kind": "Lessons & training",
+    "website": "https://www.creeksideeventing.com/",
+    "note": "Contact the program before visiting its lesson and training facilities.",
+    "position": "Mapped venue",
+    "program": "Eventing",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "osm": "node/13414180690",
+    "miles": 30.5,
+    "activities": [
+     "Lessons"
+    ]
+   },
+   "id": "creeksideeventing-43daf961f2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.448738,
+     30.162922
+    ]
+   },
+   "properties": {
+    "name": "Hyatt Lost Pines – Renegade Trailhead",
+    "town": "Lost Pines",
+    "address": "575 Hyatt Lost Pines Rd",
+    "kind": "Trail rides",
+    "website": "https://www.hyatt.com/hyatt-regency/en-US/auslp-hyatt-regency-lost-pines-resort-and-spa",
+    "note": "The pin marks the resort arrival address. Confirm availability and the trailhead meeting point when booking.",
+    "position": "Census street address",
+    "program": "Guided rides",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 19.0,
+    "activities": [
+     "Guided trail rides"
+    ]
+   },
+   "id": "hyattlostpinesrenegadetrailhead-54e6ebdb4b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.603531,
+     30.385748
+    ]
+   },
+   "properties": {
+    "name": "RallyWould Equine",
+    "town": "Manor",
+    "address": "13406 Cameron Rd",
+    "kind": "Lessons & training",
+    "website": "https://www.rallywouldequine.com/",
+    "note": "Contact the facility for riding instruction.",
+    "position": "Mapped venue",
+    "program": "Riding lessons",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "osm": "way/1211183284",
+    "miles": 11.7,
+    "activities": [
+     "Lessons"
+    ]
+   },
+   "id": "rallywouldequine-4a6b273fee"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.788197,
+     30.595175
+    ]
+   },
+   "properties": {
+    "name": "Garey Park Equestrian Arena",
+    "town": "Georgetown",
+    "address": "6450 RM 2243",
+    "kind": "Bring your own horse",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/914",
+    "note": "Bring your own horse for equestrian trails and arena access. Check park fees and arena availability.",
+    "position": "Census street address",
+    "program": "Equestrian trails",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 22.8,
+    "activities": [
+     "Bring your own horse"
+    ]
+   },
+   "id": "gareyparkequestrianarena-d1c446a0b1"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.45312,
+     30.094389
+    ]
+   },
+   "properties": {
+    "name": "Liberty Creek Stables",
+    "town": "Cedar Creek",
+    "address": "186 Martin Crossing Dr",
+    "kind": "Trail rides",
+    "website": "https://explorebastropcounty.com/listings/liberty-creek-stables/",
+    "note": "Ask about a trail ride, pony ride or lesson and confirm the meeting point.",
+    "position": "Census street address",
+    "program": "Trail rides & lessons",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 21.0,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
+    ]
+   },
+   "id": "libertycreekstables-ad94b418d5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.458149,
+     30.135624
+    ]
+   },
+   "properties": {
+    "name": "McKinney Roughs Nature Park",
+    "town": "Cedar Creek",
+    "address": "1884 State Highway 71 W",
+    "kind": "Bring your own horse",
+    "website": "https://lcraparks.com/parks/mckinney-roughs-nature-park",
+    "note": "The pin marks the park entrance. Consult the LCRA trail map for designated equestrian parking. A horse-and-rider admission applies.",
+    "position": "Census street address",
+    "program": "Equestrian trails",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 19.3,
+    "activities": [
+     "Bring your own horse"
+    ]
+   },
+   "id": "mckinneyroughsnaturepark-53674ea56b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.954735,
+     30.680643
+    ]
+   },
+   "properties": {
+    "name": "Conner Combined Training",
+    "town": "Liberty Hill",
+    "address": "16750 W State Highway 29",
+    "kind": "Lessons & training",
+    "website": "https://www.connercombined.com/home",
+    "note": "Offers English riding instruction in dressage, show jumping and cross-country. Arrange a lesson with the barn.",
+    "position": "Census street address",
+    "program": "Eventing",
+    "style": "English",
+    "camps": "Ask provider",
+    "miles": 31.2,
+    "activities": [
+     "Lessons"
+    ]
+   },
+   "id": "connercombinedtraining-0f28386cae"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.689483,
+     29.88233
+    ]
+   },
+   "properties": {
+    "name": "Maverick Horseback Riding",
+    "town": "Lockhart",
+    "kind": "Trail rides",
+    "program": "Trail rides & lessons",
+    "website": "https://maverickhorsebackriding.com/about-maverick-horseback-riding/",
+    "note": "The operator sends the ranch address after booking. The pin identifies Lockhart only.",
+    "bookingArea": true,
+    "position": "Booking area only",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 26.8,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
+    ]
+   },
+   "id": "maverickhorsebackriding-492edda6cc"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.099679,
+     29.977672
+    ]
+   },
+   "properties": {
+    "name": "Big Sol Ranch",
+    "town": "Wimberley",
+    "kind": "Trail rides",
+    "program": "Trail rides & lessons",
+    "website": "https://www.visitwimberleytx.org/directory/big-sol-ranch-services/",
+    "note": "Arrange the visit directly for the meeting point. The pin identifies Wimberley only.",
+    "bookingArea": true,
+    "position": "Booking area only",
+    "style": "Ask provider",
+    "camps": "Ask provider",
+    "miles": 29.2,
+    "activities": [
+     "Guided trail rides",
+     "Lessons"
+    ]
+   },
+   "id": "bigsolranch-2bf59331d4"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.314317,
+     30.113285
+    ]
+   },
+   "properties": {
+    "name": "Morning Glory Equestrian Connection",
+    "town": "Bastrop",
+    "kind": "Lessons & training",
+    "program": "Western lessons",
+    "website": "https://explorebastropcounty.com/listings/morning-glory-equestrian-connection/",
+    "note": "The county visitor bureau places this ranch west of Bastrop. Call for directions and lesson availability. The pin identifies the town only.",
+    "bookingArea": true,
+    "position": "Booking area only",
+    "style": "Western",
+    "camps": "Advertised",
+    "miles": 27.7,
+    "activities": [
+     "Lessons",
+     "Camps"
+    ]
+   },
+   "id": "morninggloryequestrianconnection-d39fe65700"
   }
  ]
 }

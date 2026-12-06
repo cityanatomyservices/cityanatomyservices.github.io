@@ -22,6 +22,18 @@ const tourChatPages = new Map(apps.filter(a => a.tourChat).map(a => [(a.kind || 
 // Put map-specific chat inside the map document for framed, standalone and fullscreen visits.
 const sessionIncludes = template.match(/^  <script src="(?:https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase\/supabase-js@[^"]+|\/shared\/(?:visit|session)\.js[^"]*)"><\/script>$/gm);
 if (sessionIncludes?.length !== 3) throw new Error('Map chat needs the shared session scripts from the page template.');
+const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const guideTemplate = fs.readFileSync(path.join(__dirname, 'shop-guide-template.html'), 'utf8');
+for (const report of reports.filter(report => report.guideArt)) {
+  const chat = report.mapChat ? [
+    ...sessionIncludes.map(tag => tag.trim().replace('<script src=', '<script defer src=')),
+    '<script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="' + report.id + '"></script>'
+  ].join('\n  ') : '';
+  const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat};
+  const file = path.join(root, 'apps', report.id, 'map.html');
+  const html = guideTemplate.replace(/{{(\w+)}}/g, (_, key) => fields[key]);
+  if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== html) fs.writeFileSync(file, html);
+}
 for (const app of apps.filter(a => a.mapChat)) {
   const file = path.join(root, app.app);
   const html = fs.readFileSync(file, 'utf8');
@@ -41,7 +53,6 @@ const catalog = [
 ];
 const mapPage = path.join(root, 'chat', 'index.html');
 const mapHtml = fs.readFileSync(mapPage, 'utf8');
-const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 function drawerLink(app) {
   const href = '/' + encodeURIComponent(app.kind || 'apps') + '/' + encodeURIComponent(app.slug) + '/';
   return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span><small>${app.requiredPlan === 'pro' ? 'Pro' : 'Free'}</small></a></li>`;

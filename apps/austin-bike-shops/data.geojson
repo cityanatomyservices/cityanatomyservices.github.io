@@ -1,10 +1,15 @@
 {
  "type": "FeatureCollection",
- "name": "greater-austin-bicycle-and-ebike-shops",
- "description": "Greater Austin bicycle and e-bike shops, owner research (C:/Dev/austin-bicycle-shops/...-with-contact-info.csv), built by build.py. `kind`, `ebikes` and `service` are sorted from the owner's type and specialties text (kept whole). Pins: OSM objects or address geocodes, not verified entrances.",
  "features": [
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.870188,
+     30.200469
+    ]
+   },
    "properties": {
     "name": "ATX Bikes",
     "kind": "Independent",
@@ -18,19 +23,26 @@
     "phone": "512-282-0400",
     "website": "https://www.atxbikes.com/storelocator/",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.atxbikes.com/storelocator/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8701876,
-     30.2004692
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/2793709694",
+    "miles": 8.9,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "atxbikes-77bf50dff5"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.739881,
+     30.329215
+    ]
+   },
    "properties": {
     "name": "Austin Bike Farm",
     "kind": "Independent",
@@ -45,18 +57,27 @@
     "website": "https://www.austinbikefarm.com/service/",
     "status": "Listed on current provider page",
     "notes": "Service department: 512-401-3547.",
-    "source": "https://www.austinbikefarm.com/service/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.739881,
-     30.3292153
+    "town": "Austin",
+    "note": "Service department: 512-401-3547.",
+    "position": "Original guide location",
+    "miles": 4.3,
+    "offer": [
+     "Mountain biking",
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "austinbikefarm-8f4481a958"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.754585,
+     30.259603
+    ]
+   },
    "properties": {
     "name": "Austin Tri Cyclist",
     "kind": "Independent",
@@ -70,19 +91,25 @@
     "phone": "512-494-9252",
     "website": "https://www.austintricyclist.com/",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.austintricyclist.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.754585,
-     30.259603
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/436639712",
+    "miles": 0.9,
+    "offer": [
+     "Contact shop"
     ]
-   }
+   },
+   "id": "austintricyclist-5de9d082a1"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.721238,
+     30.334122
+    ]
+   },
    "properties": {
     "name": "Bicycle House",
     "kind": "Independent",
@@ -97,18 +124,25 @@
     "website": "https://www.bicyclehouseatx.com/contact",
     "status": "Listed on current provider page",
     "notes": "Current official address replaces older 6318 Burnet Road listings.",
-    "source": "https://www.bicyclehouseatx.com/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7212382,
-     30.3341221
+    "town": "Austin",
+    "note": "Current official address replaces older 6318 Burnet Road listings.",
+    "position": "Original guide location",
+    "miles": 4.8,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "bicyclehouse-133e1a5d54"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.79657,
+     30.2177
+    ]
+   },
    "properties": {
     "name": "BIKEALOT",
     "kind": "Independent",
@@ -123,18 +157,26 @@
     "website": "https://www.bikealotaustin.com/contact/our-location-pg141.htm",
     "status": "Listed on current provider page",
     "notes": "Provider uses former road spelling Manchaca; same road as Menchaca.",
-    "source": "https://www.bikealotaustin.com/contact/our-location-pg141.htm"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.79657,
-     30.2177
+    "town": "Austin",
+    "note": "Provider uses former road spelling Manchaca; same road as Menchaca.",
+    "position": "Mapped venue",
+    "osm": "node/3856650621",
+    "miles": 4.7,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "bikealot-f5a633a527"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.711904,
+     30.256702
+    ]
+   },
    "properties": {
     "name": "Brooklyn Bike Doctor ATX",
     "kind": "Independent",
@@ -149,18 +191,26 @@
     "website": "https://www.brooklynbikedoctor.com/",
     "status": "Listed on current provider page",
     "notes": "Contact details corroborated by Tommasini dealer list and OSM.",
-    "source": "https://www.brooklynbikedoctor.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7119038,
-     30.2567021
+    "town": "Austin",
+    "note": "Contact details corroborated by Tommasini dealer list and OSM.",
+    "position": "Mapped venue",
+    "osm": "node/11731502628",
+    "miles": 2.0,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "brooklynbikedoctoratx-a09b627323"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.735186,
+     30.291801
+    ]
+   },
    "properties": {
     "name": "Clown Dog Bikes",
     "kind": "Independent",
@@ -175,18 +225,26 @@
     "website": "https://www.clowndogbikes.com/clown-dog-website-contact",
     "status": "Listed on current provider page",
     "notes": "Text: 512-766-6058.",
-    "source": "https://www.clowndogbikes.com/clown-dog-website-contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.735186,
-     30.291801
+    "town": "Austin",
+    "note": "Text: 512-766-6058.",
+    "position": "Mapped venue",
+    "osm": "node/3852666895",
+    "miles": 1.8,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "clowndogbikes-554efb6711"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.735839,
+     30.305816
+    ]
+   },
    "properties": {
     "name": "Cycle Progression",
     "kind": "Independent",
@@ -201,18 +259,27 @@
     "website": "https://www.cycleprogression.com/",
     "status": "Corroborated; call to confirm",
     "notes": "Website unavailable during research; OSM and current shop-owned Pinkbike profile corroborate listing. Call before visiting.",
-    "source": "https://www.cycleprogression.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.735839,
-     30.305816
+    "town": "Austin",
+    "note": "Website unavailable during research; OSM and current shop-owned Pinkbike profile corroborate listing. Call before visiting.",
+    "position": "Mapped venue",
+    "osm": "node/3849716453",
+    "miles": 2.7,
+    "offer": [
+     "Mountain biking",
+     "Repairs"
     ]
-   }
+   },
+   "id": "cycleprogression-cee77ba2c6"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727169,
+     30.257777
+    ]
+   },
    "properties": {
     "name": "Dogspeed Cycles",
     "kind": "Independent",
@@ -227,18 +294,26 @@
     "website": "https://dogspeedcycles.com/",
     "status": "Listed on current provider page",
     "notes": "Current business at former Cycleast site; not listed separately as Cycleast.",
-    "source": "https://dogspeedcycles.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7271686,
-     30.2577772
+    "town": "Austin",
+    "note": "Current business at former Cycleast site; not listed separately as Cycleast.",
+    "position": "Mapped venue",
+    "osm": "node/7112798561",
+    "miles": 1.2,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "dogspeedcycles-0e1aca0b38"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.6978,
+     30.261058
+    ]
+   },
    "properties": {
     "name": "East Side Pedal Pushers",
     "kind": "Independent",
@@ -253,18 +328,26 @@
     "website": "https://eastsidepedalpushers.org/",
     "status": "Listed on current provider page",
     "notes": "Behind OMG Squee.",
-    "source": "https://eastsidepedalpushers.org/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6977998,
-     30.2610577
+    "town": "Austin",
+    "note": "Behind OMG Squee.",
+    "position": "Mapped venue",
+    "osm": "node/7112798563",
+    "miles": 2.7,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "eastsidepedalpushers-f0014872c4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.734083,
+     30.3143
+    ]
+   },
    "properties": {
     "name": "Electric Avenue - Austin",
     "kind": "E-bike specialist",
@@ -278,19 +361,25 @@
     "phone": "512-608-4090",
     "website": "https://www.electricavenuebike.com/pages/contact",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.electricavenuebike.com/pages/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7340828,
-     30.3142998
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 3.3,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "electricavenueaustin-3841d35c4f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.774927,
+     30.2479
+    ]
+   },
    "properties": {
     "name": "Electric Surf Co",
     "kind": "E-bike specialist",
@@ -304,19 +393,25 @@
     "phone": "512-501-3688",
     "website": "https://electricsurf.com/pages/location",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://electricsurf.com/pages/location"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7749274,
-     30.2478999
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/13463446501",
+    "miles": 2.3,
+    "offer": [
+     "E-bikes"
     ]
-   }
+   },
+   "id": "electricsurfco-2c1f899482"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.737401,
+     30.341915
+    ]
+   },
    "properties": {
     "name": "Empire BMX",
     "kind": "Independent",
@@ -331,18 +426,25 @@
     "website": "https://www.empirebmx.com/pages/contact",
     "status": "Listed on current provider page",
     "notes": "Local customer phone; general/mail-order phone is 512-474-4269.",
-    "source": "https://www.empirebmx.com/pages/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7374011,
-     30.3419147
+    "town": "Austin",
+    "note": "Local customer phone; general/mail-order phone is 512-474-4269.",
+    "position": "Original guide location",
+    "miles": 5.2,
+    "offer": [
+     "BMX"
     ]
-   }
+   },
+   "id": "empirebmx-faed856518"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.755067,
+     30.267628
+    ]
+   },
    "properties": {
     "name": "Mellow Johnny's Bike Shop",
     "kind": "Independent",
@@ -357,18 +459,27 @@
     "website": "https://www.mellowjohnnys.com/",
     "status": "Tourism listing and OSM corroborated",
     "notes": "Current Sandra Muraida Way location; old Nueces Street listings omitted.",
-    "source": "https://www.mellowjohnnys.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.755067,
-     30.2676278
+    "town": "Austin",
+    "note": "Current Sandra Muraida Way location; old Nueces Street listings omitted.",
+    "position": "Mapped venue",
+    "osm": "node/11364449473",
+    "miles": 0.7,
+    "offer": [
+     "Bike rentals",
+     "Repairs"
     ]
-   }
+   },
+   "id": "mellowjohnnysbikeshop-7ce8ebba8b"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.762732,
+     30.214105
+    ]
+   },
    "properties": {
     "name": "MOD BIKES",
     "kind": "E-bike specialist",
@@ -383,18 +494,27 @@
     "website": "https://mod-bikes.com/pages/book-a-service",
     "status": "Listed on current provider page",
     "notes": "Current service-page address used; OSM still lists St. Elmo Road and South 1st Street locations. Service by appointment.",
-    "source": "https://mod-bikes.com/pages/book-a-service"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7604698,
-     30.2132777
+    "town": "Austin",
+    "note": "Current service-page address used; OSM still lists St. Elmo Road and South 1st Street locations. Service by appointment.",
+    "position": "Mapped venue",
+    "osm": "node/11807988392",
+    "miles": 3.9,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "modbikes-aa69663fa6"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.753877,
+     30.271569
+    ]
+   },
    "properties": {
     "name": "REI Austin Downtown - Bike Shop",
     "kind": "Outdoor retailer",
@@ -408,19 +528,24 @@
     "phone": "512-482-3357",
     "website": "https://www.rei.com/stores/austin-downtown",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.rei.com/stores/austin-downtown"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7538769,
-     30.2715692
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 0.7,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "reiaustindowntownbikeshop-83e00994d2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.740595,
+     30.389364
+    ]
+   },
    "properties": {
     "name": "REI Austin Gateway - Bike Shop",
     "kind": "Outdoor retailer",
@@ -434,19 +559,24 @@
     "phone": "512-343-5550",
     "website": "https://www.rei.com/stores/austin-gateway",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.rei.com/stores/austin-gateway"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.740595,
-     30.389364
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 8.4,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "reiaustingatewaybikeshop-7fd71a3c01"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.722079,
+     30.40276
+    ]
+   },
    "properties": {
     "name": "Specialized Austin - Domain Northside",
     "kind": "Chain",
@@ -460,19 +590,25 @@
     "phone": "737-301-3750",
     "website": "https://www.specialized.com/us/en/store-finder/specialized-austin--domain-northside/6865880",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.specialized.com/us/en/store-finder/specialized-austin--domain-northside/6865880"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7220786,
-     30.4027603
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 9.4,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "specializedaustindomainnorthside-f4a5c10548"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.731272,
+     30.356465
+    ]
+   },
    "properties": {
     "name": "Sun & Ski Sports - Austin",
     "kind": "Outdoor retailer",
@@ -486,19 +622,24 @@
     "phone": "512-467-2782",
     "website": "https://www.sunandski.com/stores/austin-17",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.sunandski.com/stores/austin-17"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7312716,
-     30.3564654
+    "town": "Austin",
+    "position": "Original guide location",
+    "miles": 6.2,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "sunskisportsaustin-e9130e4aa2"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.752511,
+     30.242571
+    ]
+   },
    "properties": {
     "name": "The Meteor Bike Shop - Austin",
     "kind": "Independent",
@@ -513,18 +654,26 @@
     "website": "https://themeteorcafe.com/bike",
     "status": "Listed on current provider page",
     "notes": "Bike-shop phone from official page overrides older OSM number.",
-    "source": "https://themeteorcafe.com/bike"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7525114,
-     30.2425708
+    "town": "Austin",
+    "note": "Bike-shop phone from official page overrides older OSM number.",
+    "position": "Mapped venue",
+    "osm": "node/1537315149",
+    "miles": 1.8,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "themeteorbikeshopaustin-955f20b6b9"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.719864,
+     30.314043
+    ]
+   },
    "properties": {
     "name": "The Peddler Bike Shop - Austin",
     "kind": "Independent",
@@ -538,19 +687,25 @@
     "phone": "512-220-6766",
     "website": "https://www.peddlerbike.com/storelocator/",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://www.peddlerbike.com/storelocator/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7198644,
-     30.3140427
+    "town": "Austin",
+    "position": "Mapped venue",
+    "osm": "node/1199569350",
+    "miles": 3.5,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "thepeddlerbikeshopaustin-ea411aef47"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.92717,
+     30.307613
+    ]
+   },
    "properties": {
     "name": "Trek Bicycle Bee Cave",
     "kind": "Chain",
@@ -565,18 +720,27 @@
     "website": "https://www.trekbikes.com/us/en_US/retail/bee_cave/",
     "status": "Listed on current provider page",
     "notes": "OSM postal code differs; address and phone from Trek store roster.",
-    "source": "https://www.trekbikes.com/us/en_US/retail/bee_cave/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9271698,
-     30.3076129
+    "town": "Austin",
+    "note": "OSM postal code differs; address and phone from Trek store roster.",
+    "position": "Mapped venue",
+    "osm": "way/602736129",
+    "miles": 11.3,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "trekbicyclebeecave-d9ba628789"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.758271,
+     30.259765
+    ]
+   },
    "properties": {
     "name": "Trek Bicycle Lamar",
     "kind": "Chain",
@@ -591,18 +755,27 @@
     "website": "https://www.trekbikes.com/us/en_US/retail/lamar/",
     "status": "Listed on current provider page",
     "notes": "Former Bicycle Sport Shop location.",
-    "source": "https://www.trekbikes.com/us/en_US/retail/lamar/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7582712,
-     30.2597651
+    "town": "Austin",
+    "note": "Former Bicycle Sport Shop location.",
+    "position": "Mapped venue",
+    "osm": "node/5771939715",
+    "miles": 1.0,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "trekbicyclelamar-6fcab8e3b1"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.769956,
+     30.487557
+    ]
+   },
    "properties": {
     "name": "Trek Bicycle Parmer",
     "kind": "Chain",
@@ -617,18 +790,27 @@
     "website": "https://www.trekbikes.com/us/en_US/retail/parmer/",
     "status": "Listed on current provider page",
     "notes": "Former Bicycle Sport Shop location.",
-    "source": "https://www.trekbikes.com/us/en_US/retail/parmer/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7699559,
-     30.4875567
+    "town": "Austin",
+    "note": "Former Bicycle Sport Shop location.",
+    "position": "Mapped venue",
+    "osm": "node/4009599772",
+    "miles": 15.3,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "trekbicycleparmer-c8a32bafb9"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.744759,
+     30.402587
+    ]
+   },
    "properties": {
     "name": "Trek Bicycle Research",
     "kind": "Chain",
@@ -643,18 +825,27 @@
     "website": "https://www.trekbikes.com/us/en_US/retail/research/",
     "status": "Listed on current provider page",
     "notes": "Former Bicycle Sport Shop location.",
-    "source": "https://www.trekbikes.com/us/en_US/retail/research/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.744759,
-     30.4025871
+    "town": "Austin",
+    "note": "Former Bicycle Sport Shop location.",
+    "position": "Mapped venue",
+    "osm": "way/72463781",
+    "miles": 9.4,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "trekbicycleresearch-1e01eb3ccf"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.684452,
+     30.278932
+    ]
+   },
    "properties": {
     "name": "Yellow Bike Project",
     "kind": "Nonprofit",
@@ -669,18 +860,26 @@
     "website": "https://austinyellowbike.org/support-us/",
     "status": "Listed on current provider page",
     "notes": "Community shop; consult current retail and workshop schedule.",
-    "source": "https://austinyellowbike.org/support-us/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6844522,
-     30.278932
+    "town": "Austin",
+    "note": "Community shop; consult current retail and workshop schedule.",
+    "position": "Mapped venue",
+    "osm": "node/6786826186",
+    "miles": 3.6,
+    "offer": [
+     "Used bikes"
     ]
-   }
+   },
+   "id": "yellowbikeproject-cd736df85d"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.322903,
+     30.112978
+    ]
+   },
    "properties": {
     "name": "Mike's Bikes - Bastrop",
     "kind": "Independent",
@@ -695,18 +894,27 @@
     "website": "https://www.mikesbikesbtx.com/contact-location",
     "status": "Listed on current provider page",
     "notes": "Local Bastrop business; not assumed affiliated with the national Mike's Bikes chain. Store operates from an Airstream trailer at Fisherman's Park.",
-    "source": "https://www.mikesbikesbtx.com/contact-location"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.3229028,
-     30.1129778
+    "town": "Bastrop",
+    "note": "Local Bastrop business; not assumed affiliated with the national Mike's Bikes chain. Store operates from an Airstream trailer at Fisherman's Park.",
+    "position": "Original guide location",
+    "miles": 27.3,
+    "offer": [
+     "Bike rentals",
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "mikesbikesbastrop-321088778b"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.844319,
+     30.079911
+    ]
+   },
    "properties": {
     "name": "Buda Bike Company",
     "kind": "Independent",
@@ -721,18 +929,26 @@
     "website": "https://www.budabikecompany.com/pages/contact",
     "status": "Conflicting status; call to confirm",
     "notes": "Official site lists this shop; conflicting closure reports found, so confirm by phone before visiting or publishing. Status not resolved by a phone call.",
-    "source": "https://www.budabikecompany.com/pages/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8443103,
-     30.0799165
+    "town": "Buda",
+    "note": "Official site lists this shop; conflicting closure reports found, so confirm by phone before visiting or publishing. Status not resolved by a phone call.",
+    "position": "Mapped venue",
+    "osm": "way/382817843",
+    "miles": 14.3,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "budabikecompany-510e8ac744"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.781072,
+     30.533729
+    ]
+   },
    "properties": {
     "name": "The Peddler Bike Shop - Cedar Park",
     "kind": "Independent",
@@ -747,18 +963,26 @@
     "website": "https://www.peddlerbike.com/storelocator/",
     "status": "Listed on current provider page",
     "notes": "Official store page phone and mailing city override older OSM details.",
-    "source": "https://www.peddlerbike.com/storelocator/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7810721,
-     30.5337294
+    "town": "Cedar Park",
+    "note": "Official store page phone and mailing city override older OSM details.",
+    "position": "Mapped venue",
+    "osm": "node/4009599774",
+    "miles": 18.6,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "thepeddlerbikeshopcedarpark-f225fd52f5"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.08767,
+     30.200977
+    ]
+   },
    "properties": {
     "name": "Canyon Cycles",
     "kind": "Independent",
@@ -772,19 +996,24 @@
     "phone": "512-829-4634",
     "website": "https://canyon-cycles.com/contact-1",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://canyon-cycles.com/contact-1"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -98.0876703,
-     30.2009774
+    "town": "Dripping Springs",
+    "position": "Original guide location",
+    "miles": 21.1,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "canyoncycles-4782a177ba"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.694073,
+     30.619118
+    ]
+   },
    "properties": {
     "name": "Georgetown Bikeology",
     "kind": "Independent",
@@ -799,18 +1028,26 @@
     "website": "https://www.gtbikeology.net/home.html",
     "status": "Listed on current provider page",
     "notes": "Address corroborated by OSM and Roadtrippers; official page lists phone.",
-    "source": "https://www.gtbikeology.net/home.html"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.694073,
-     30.6191177
+    "town": "Georgetown",
+    "note": "Address corroborated by OSM and Roadtrippers; official page lists phone.",
+    "position": "Mapped venue",
+    "osm": "node/11767528606",
+    "miles": 24.5,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "georgetownbikeology-11d214859c"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.693087,
+     30.662639
+    ]
+   },
    "properties": {
     "name": "Georgetown CycleWerx",
     "kind": "Independent",
@@ -825,18 +1062,27 @@
     "website": "https://www.georgetowncyclewerx.com/",
     "status": "Listed on current provider page",
     "notes": "Official phone overrides older OSM number.",
-    "source": "https://www.georgetowncyclewerx.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6930871,
-     30.6626387
+    "town": "Georgetown",
+    "note": "Official phone overrides older OSM number.",
+    "position": "Mapped venue",
+    "osm": "node/11128265713",
+    "miles": 27.5,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "georgetowncyclewerx-5aa4445122"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.889971,
+     30.023462
+    ]
+   },
    "properties": {
     "name": "Kyle Cyclery",
     "kind": "Independent",
@@ -851,18 +1097,26 @@
     "website": "https://kylecyclery.com/",
     "status": "Listed on current provider page",
     "notes": "Appointments available; phone supports texting.",
-    "source": "https://kylecyclery.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8899707,
-     30.023462
+    "town": "Kyle",
+    "note": "Appointments available; phone supports texting.",
+    "position": "Original guide location",
+    "miles": 19.0,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "kylecyclery-6023f10660"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.835724,
+     30.1345
+    ]
+   },
    "properties": {
     "name": "Velorangutan",
     "kind": "Independent",
@@ -877,18 +1131,25 @@
     "website": "https://velorangutan.com/pages/contact-us",
     "status": "Listed on current provider page",
     "notes": "By appointment only. Official location overrides old Woodbury Drive OSM pin.",
-    "source": "https://velorangutan.com/pages/contact-us"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8357245,
-     30.1345002
+    "town": "Manchaca",
+    "note": "By appointment only. Official location overrides old Woodbury Drive OSM pin.",
+    "position": "Original guide location",
+    "miles": 10.7,
+    "offer": [
+     "Contact shop"
     ]
-   }
+   },
+   "id": "velorangutan-d7a21d10f0"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.667589,
+     30.495775
+    ]
+   },
    "properties": {
     "name": "Blur Cycleworks",
     "kind": "Independent",
@@ -903,18 +1164,26 @@
     "website": "https://www.blurcycleworks.com/",
     "status": "Listed on current provider page",
     "notes": "Check e-bike service guidelines for compatibility.",
-    "source": "https://www.blurcycleworks.com/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6675887,
-     30.4957751
+    "town": "Round Rock",
+    "note": "Check e-bike service guidelines for compatibility.",
+    "position": "Original guide location",
+    "miles": 16.4,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "blurcycleworks-c1497c0c7a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.688426,
+     30.52717
+    ]
+   },
    "properties": {
     "name": "Playtri Round Rock",
     "kind": "Chain",
@@ -929,18 +1198,26 @@
     "website": "https://playtristore.com/pages/round-rock-texas-store",
     "status": "Listed on current provider page",
     "notes": "Former Buck's Bikes location; do not duplicate under former name.",
-    "source": "https://playtristore.com/pages/round-rock-texas-store"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6884283,
-     30.5271647
+    "town": "Round Rock",
+    "note": "Former Buck's Bikes location; do not duplicate under former name.",
+    "position": "Mapped venue",
+    "osm": "way/382990316",
+    "miles": 18.3,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "playtriroundrock-08fee26cc4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.675692,
+     30.4944
+    ]
+   },
    "properties": {
     "name": "Venture Sports eBikes",
     "kind": "E-bike specialist",
@@ -954,19 +1231,26 @@
     "phone": "512-540-5045",
     "website": "https://venturesportstx.com/pages/contact",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://venturesportstx.com/pages/contact"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.6756918,
-     30.4943997
+    "town": "Round Rock",
+    "position": "Original guide location",
+    "miles": 16.2,
+    "offer": [
+     "Mountain biking",
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "venturesportsebikes-9454ce748b"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.940507,
+     29.87524
+    ]
+   },
    "properties": {
     "name": "Galaxy Bicycles",
     "kind": "Independent",
@@ -981,18 +1265,26 @@
     "website": "https://galaxy.bike/about",
     "status": "Listed on current provider page",
     "notes": "Formerly The Hub Cyclery; current location opened in 2020.",
-    "source": "https://galaxy.bike/about"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9405072,
-     29.8752412
+    "town": "San Marcos",
+    "note": "Formerly The Hub Cyclery; current location opened in 2020.",
+    "position": "Mapped venue",
+    "osm": "way/1046354030",
+    "miles": 29.5,
+    "offer": [
+     "Repairs"
     ]
-   }
+   },
+   "id": "galaxybicycles-718141e35f"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.962406,
+     29.847491
+    ]
+   },
    "properties": {
     "name": "Trek Bicycle San Marcos",
     "kind": "Chain",
@@ -1006,19 +1298,26 @@
     "phone": "512-396-7433",
     "website": "https://electra.trekbikes.com/us/en_US/retail/san_marcos/",
     "status": "Listed on current provider page",
-    "notes": "",
-    "source": "https://electra.trekbikes.com/us/en_US/retail/san_marcos/"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.9624063,
-     29.8474911
+    "town": "San Marcos",
+    "position": "Mapped venue",
+    "osm": "way/197352384",
+    "miles": 31.8,
+    "offer": [
+     "Repairs",
+     "E-bikes"
     ]
-   }
+   },
+   "id": "trekbicyclesanmarcos-ad98feda0c"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.409319,
+     30.569017
+    ]
+   },
    "properties": {
     "name": "Taylor Bike Company",
     "kind": "Independent",
@@ -1033,15 +1332,184 @@
     "website": "https://taylorbikecompany.com/",
     "status": "Listed on current provider page",
     "notes": "New official address; avoid older 204 N Main St listings. Phone from official policies page.",
-    "source": "https://taylorbikecompany.com/"
+    "town": "Taylor",
+    "note": "New official address; avoid older 204 N Main St listings. Phone from official policies page.",
+    "position": "Mapped venue",
+    "osm": "node/13646579819",
+    "miles": 28.8,
+    "offer": [
+     "Repairs"
+    ]
    },
+   "id": "taylorbikecompany-9773cb7c2a"
+  },
+  {
+   "type": "Feature",
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.4093212,
-     30.5678651
+     -97.762702,
+     30.26292
     ]
-   }
+   },
+   "properties": {
+    "name": "Barton Springs Bike Rental",
+    "town": "Austin",
+    "address": "1707 Barton Springs Rd",
+    "kind": "Rental & tours",
+    "website": "https://www.bartonspringsbikerental.com/contact-us",
+    "note": "Bike and e-bike rentals, guided rides and e-bike sales.",
+    "position": "Census street address",
+    "specialties": "Bike rentals",
+    "ebikes": "Yes",
+    "service": "Ask shop",
+    "miles": 1.2,
+    "offer": [
+     "Bike rentals",
+     "E-bikes"
+    ]
+   },
+   "id": "bartonspringsbikerental-957c67458f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.939152,
+     29.891121
+    ]
+   },
+   "properties": {
+    "name": "The Bike Cave at Texas State",
+    "town": "San Marcos",
+    "address": "207 Pleasant St, Colorado Building Room 100",
+    "kind": "Community workshop",
+    "website": "https://sustainability.txst.edu/involvement/sustainability-micromobility-lab/bike-cave.html",
+    "note": "Campus bicycle workshop. Check workshop access and session hours before bringing a bike.",
+    "position": "Mapped venue",
+    "specialties": "DIY repair",
+    "ebikes": "Ask shop",
+    "service": "Yes",
+    "osm": "node/3736562141",
+    "miles": 28.5,
+    "offer": [
+     "Community workshop",
+     "Repairs"
+    ]
+   },
+   "id": "thebikecaveattexasstate-84fffcc190"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.663968,
+     30.605529
+    ]
+   },
+   "properties": {
+    "name": "Georgetown Free Bikes",
+    "town": "Georgetown",
+    "address": "2055 FM 1460",
+    "kind": "Community workshop",
+    "website": "https://www.georgetownfreebikes.org/",
+    "note": "Volunteer-run bicycle donation and refurbishment program. Contact the group about pickup or donation appointments.",
+    "position": "Mapped venue",
+    "specialties": "Refurbished bikes",
+    "ebikes": "Ask shop",
+    "service": "Yes",
+    "osm": "node/12769439768",
+    "miles": 23.8,
+    "offer": [
+     "Community workshop",
+     "Used bikes",
+     "Repairs"
+    ]
+   },
+   "id": "georgetownfreebikes-5ee32ebbc5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.758075,
+     30.271708
+    ]
+   },
+   "properties": {
+    "name": "Austin Bike Tours and Rentals",
+    "town": "Austin",
+    "address": "503 Walsh St",
+    "kind": "Rental & tours",
+    "website": "https://www.austinbiketoursandrentals.com/contact",
+    "note": "Shared pickup location for Austin Bike Tours and Rentals, YourBikerGang and Bike & Brew ATX. Reserve the bicycle or tour in advance.",
+    "position": "Census street address",
+    "specialties": "Bike rentals",
+    "ebikes": "Ask shop",
+    "service": "Ask shop",
+    "miles": 0.9,
+    "offer": [
+     "Bike rentals"
+    ]
+   },
+   "id": "austinbiketoursandrentals-eebc3bac27"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.688182,
+     30.373845
+    ]
+   },
+   "properties": {
+    "name": "Actual Sales Unlimited – Marketplace Austin",
+    "town": "Austin",
+    "address": "10601 N Lamar Blvd Ste K3",
+    "kind": "E-bike specialist",
+    "website": "https://www.actualsalesunlimited.com/AustinTX",
+    "note": "Electric bikes and trikes at the Marketplace Austin storefront.",
+    "position": "Street address",
+    "specialties": "E-bike sales",
+    "ebikes": "Yes",
+    "service": "Ask shop",
+    "miles": 8.1,
+    "offer": [
+     "E-bikes"
+    ]
+   },
+   "id": "actualsalesunlimitedmarketplaceaustin-bc23d847ec"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.458149,
+     30.135624
+    ]
+   },
+   "properties": {
+    "name": "McKinney Roughs Nature Park – E-MTB rentals",
+    "town": "Cedar Creek",
+    "address": "1884 State Highway 71 W",
+    "kind": "Rental & tours",
+    "website": "https://lcraparks.com/parks/mckinney-roughs-nature-park",
+    "note": "LCRA lists electric mountain bike rentals at the park. Check availability and trail conditions before traveling.",
+    "position": "Census street address",
+    "specialties": "E-bike rentals",
+    "ebikes": "Ask shop",
+    "service": "Ask shop",
+    "miles": 19.3,
+    "offer": [
+     "Bike rentals"
+    ]
+   },
+   "id": "mckinneyroughsnatureparkemtbrentals-6e08f337f9"
   }
  ]
 }

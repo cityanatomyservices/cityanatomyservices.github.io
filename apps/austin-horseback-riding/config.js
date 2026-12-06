@@ -1,37 +1,104 @@
-// config.js — this shopping app's own settings; the engine is /shopmap/app.js.
-// The data (data.geojson, one Point per place) sits beside this file; the
-// title and subtitle are the owner's words (from the earlier report).
 window.SHOP_CONFIG = {
-  title: "Recreational Horseback Riding in Greater Austin",
-  subtitle: "Trail rides, lesson barns, and equine experiences across the region",
-  data: './data.geojson?v=20261023h',
-  nameField: "name",            // the property shown as each place's name
-  categoryField: "riding",      // the property that colours the pins and groups the list
-  // the dropdowns in the side panel (owner: at least three), each narrowing
-  // the pins and the table; a dropdown whose property has no values in the
-  // data is left out until the data has it
-  filters: [
-    { property: "riding", label: "Type" },
-    { property: "style", label: "Discipline" },
-    { property: "camps", label: "Camps" },
-    { property: "city", label: "Area" }
+  "heading": "Horseback Riding",
+  "subtitle": "Trail rides, lesson barns & adaptive riding",
+  "palette": {
+    "raised": "#512b21",
+    "pine": "#733f2d",
+    "ink": "#322621",
+    "paper": "#fff8ec",
+    "accent": "#cf7450",
+    "tint": "#f5e4ca",
+    "district": "#e3c8a7",
+    "building": "#ccac92",
+    "park": "#b6c3a0",
+    "water": "#99c7c0",
+    "border": "#866f60"
+  },
+  "markers": [
+    "#88472c",
+    "#2a6863",
+    "#784567",
+    "#4c6835",
+    "#876114",
+    "#354c64"
   ],
-  // the table's columns, in this order (the first carries the pin's colour)
-  columns: [
-    { property: "name", header: "Name" },
-    { property: "riding", header: "Type" },
-    { property: "city", header: "Area" }
+  "noun": "Riding facility",
+  "column": [
+    "program",
+    "Program"
   ],
-  // the rows in a place's popup, in this order (a value that is a web
-  // address becomes a link); empty values are skipped
-  popupFields: [
-    { property: "types", label: "Riding" },
-    { property: "general_area", label: "Area" },
-    { property: "address", label: "Address" },
-    { property: "phone", label: "Phone" },
-    { property: "website", label: "Website" },
-    { property: "notes", label: "Notes" },
-    { property: "source", label: "Source" }
+  "filters": [
+    [
+      "kind",
+      "Type"
+    ],
+    [
+      "town",
+      "Town or community"
+    ],
+    [
+      "activities",
+      "Program or activity"
+    ],
+    [
+      "style",
+      "Riding style"
+    ],
+    [
+      "camps",
+      "Camps"
+    ]
   ],
-  credit: "\u00a9 OpenStreetMap contributors"
+  "details": [
+    [
+      "program",
+      "Program"
+    ],
+    [
+      "style",
+      "Riding style"
+    ],
+    [
+      "camps",
+      "Camps"
+    ],
+    [
+      "phone",
+      "Phone"
+    ],
+    [
+      "position",
+      "Map pin"
+    ]
+  ],
+  "visitor": "Reserve trail rides and lessons ahead. Bring-your-own-horse parks, adaptive programs and lesson barns have different entry requirements. Booking-area pins identify only the town. The operator gives the meeting point after a reservation.",
+  "coverage": "Greater Austin riding destinations include Travis, Williamson, Hays, Bastrop and Caldwell county communities. We compared the original directory with ranch programs, county visitor listings and OpenStreetMap. Each pin links to a source.",
+  "sources": [
+    [
+      "P2 Farm lessons",
+      "https://www.psquaredfarm.com/lessons"
+    ],
+    [
+      "Bastrop County riding",
+      "https://explorebastropcounty.com/listings/liberty-creek-stables/"
+    ],
+    [
+      "RED Arena visits",
+      "https://www.redarena.org/contact.html"
+    ]
+  ],
+  "slug": "austin-horseback-riding",
+  "opening": {
+    "bounds": [
+      [
+        -97.781944,
+        30.395866
+      ],
+      [
+        -97.777288,
+        30.398553
+      ]
+    ],
+    "description": "The map opens near Spicewood Farms in Austin, in the area with the highest concentration of mapped locations within 1.5 miles. Fit map shows the full directory or your current matches."
+  }
 };

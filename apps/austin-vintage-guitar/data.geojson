@@ -1,10 +1,15 @@
 {
  "type": "FeatureCollection",
- "name": "austin-area-guitar-stores",
- "description": "Austin-area guitar stores, owner research 2026-10-22 (C:\\Dev\\austin-guitar-stores\\austin-area-guitar-stores-with-contact-info.csv). Pins are approximate navigation locations; see each row's source.",
  "features": [
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.72859,
+     30.27267
+    ]
+   },
    "properties": {
     "name": "Austin Guitar House",
     "shop_type": "Guitar retailer",
@@ -12,19 +17,25 @@
     "city": "Austin",
     "phone": "512-243-6036",
     "website": "https://austinguitarhouse.com/",
-    "notes": "",
-    "source": "https://austinguitarhouse.com/about-austin-guitar-house/"
+    "source": "https://austinguitarhouse.com/about-austin-guitar-house/",
+    "town": "Austin",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 0.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.72859,
-     30.27267
-    ]
-   }
+   "id": "austinguitarhouse-9326702922"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.72126,
+     30.30268
+    ]
+   },
    "properties": {
     "name": "Austin Vintage Guitars",
     "shop_type": "Guitar retailer",
@@ -32,19 +43,25 @@
     "city": "Austin",
     "phone": "512-428-9100",
     "website": "https://www.austinvintageguitars.com/",
-    "notes": "",
-    "source": "https://www.austinvintageguitars.com/contact"
+    "source": "https://www.austinvintageguitars.com/contact",
+    "town": "Austin",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "miles": 2.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.72126,
-     30.30268
-    ]
-   }
+   "id": "austinvintageguitars-4f3aaea62a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7425,
+     30.31433
+    ]
+   },
    "properties": {
     "name": "Erlewine Guitars",
     "shop_type": "Specialist builder and seller",
@@ -53,18 +70,26 @@
     "phone": "512-302-1225",
     "website": "https://www.erlewineguitars.com/",
     "notes": "Custom guitars and repairs; contact before visiting.",
-    "source": "https://www.erlewineguitars.com/pgs/contact.htm"
+    "source": "https://www.erlewineguitars.com/pgs/contact.htm",
+    "town": "Austin",
+    "note": "Custom guitars and repairs; contact before visiting.",
+    "position": "Original guide location",
+    "kind": "Specialist builder and seller",
+    "visit": "By appointment",
+    "inventory": "Ask about used stock",
+    "miles": 3.3
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7425,
-     30.31433
-    ]
-   }
+   "id": "erlewineguitars-939717e932"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.73747,
+     30.35889
+    ]
+   },
    "properties": {
     "name": "Guitar Center — North Austin",
     "shop_type": "Full-service music store",
@@ -73,18 +98,25 @@
     "phone": "512-419-0310",
     "website": "https://stores.guitarcenter.com/tx/austin/446",
     "notes": "Current address; older listings show 2525 W Anderson.",
-    "source": "https://stores.guitarcenter.com/tx/austin/446"
+    "town": "Austin",
+    "note": "Current address; older listings show 2525 W Anderson.",
+    "position": "Original guide location",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "miles": 6.3
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.73747,
-     30.35889
-    ]
-   }
+   "id": "guitarcenternorthaustin-1613d22bc1"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.82872,
+     30.233329
+    ]
+   },
    "properties": {
     "name": "Guitar Center — South Austin",
     "shop_type": "Full-service music store",
@@ -92,19 +124,26 @@
     "city": "Austin",
     "phone": "512-891-0297",
     "website": "https://stores.guitarcenter.com/tx/austin/460",
-    "notes": "",
-    "source": "https://www.guitar-stores.com/shop/guitar-center-austin-tx-2/"
+    "source": "https://www.guitar-stores.com/shop/guitar-center-austin-tx-2/",
+    "town": "Austin",
+    "position": "Mapped venue",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "osm": "node/10703043981",
+    "miles": 5.6
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.82865,
-     30.23332
-    ]
-   }
+   "id": "guitarcentersouthaustin-7cfed88f75"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.78065,
+     30.20894
+    ]
+   },
    "properties": {
     "name": "La Casa de la Música",
     "shop_type": "Guitar retailer",
@@ -113,18 +152,26 @@
     "phone": "512-897-6349",
     "website": "https://lacasadelamusicausa.com/",
     "notes": "Location supported by business directory; official site could not be loaded.",
-    "source": "https://www.guitar-stores.com/shop/la-casa-de-la-musica-austin-tx/"
+    "source": "https://www.guitar-stores.com/shop/la-casa-de-la-musica-austin-tx/",
+    "town": "Austin",
+    "note": "Location supported by business directory; official site could not be loaded.",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 4.6
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.78065,
-     30.20894
-    ]
-   }
+   "id": "lacasadelamusica-2a4d67eb25"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.729725,
+     30.355943
+    ]
+   },
    "properties": {
     "name": "Moon Music Pro",
     "shop_type": "Guitar retailer",
@@ -132,19 +179,25 @@
     "city": "Austin",
     "phone": "512-291-3913",
     "website": "https://moonmusicpro.com/",
-    "notes": "",
-    "source": "https://moonmusicpro.com/pages/were-here-to-help"
+    "source": "https://moonmusicpro.com/pages/were-here-to-help",
+    "town": "Austin",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 6.2
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.729725,
-     30.355943
-    ]
-   }
+   "id": "moonmusicpro-40c3daadfb"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.728784,
+     30.36364
+    ]
+   },
    "properties": {
     "name": "Rock n Roll Rentals — North",
     "shop_type": "Rental and gear sales",
@@ -153,18 +206,25 @@
     "phone": "512-447-5305",
     "website": "https://www.rocknrollrentals.com/",
     "notes": "Rental-focused; new/used gear sales. Coordinate is approximate street address.",
-    "source": "https://www.rocknrollrentals.com/"
+    "town": "Austin",
+    "note": "Rental-focused; new/used gear sales. Coordinate is approximate street address.",
+    "position": "Original guide location",
+    "kind": "Rental and gear sales",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "miles": 6.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.728784,
-     30.36364
-    ]
-   }
+   "id": "rocknrollrentalsnorth-9e8971c4d7"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.769466,
+     30.24798
+    ]
+   },
    "properties": {
     "name": "Rock n Roll Rentals — South",
     "shop_type": "Rental and gear sales",
@@ -173,18 +233,26 @@
     "phone": "512-447-5305",
     "website": "https://www.rocknrollrentals.com/",
     "notes": "Rental-focused; new/used gear sales. Coordinate is approximate street address.",
-    "source": "https://www.rocknrollrentals.com/"
+    "town": "Austin",
+    "note": "Rental-focused; new/used gear sales. Coordinate is approximate street address.",
+    "position": "Mapped venue",
+    "kind": "Rental and gear sales",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "osm": "node/3506562415",
+    "miles": 2.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.769235,
-     30.246797
-    ]
-   }
+   "id": "rocknrollrentalssouth-9ccc2b6636"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.763652,
+     30.253392
+    ]
+   },
    "properties": {
     "name": "South Austin Music",
     "shop_type": "Guitar retailer",
@@ -192,19 +260,25 @@
     "city": "Austin",
     "phone": "512-448-4992",
     "website": "https://www.southaustinmusic.com/",
-    "notes": "",
-    "source": "https://www.southaustinmusic.com/"
+    "town": "Austin",
+    "position": "Mapped venue",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "osm": "node/12708454090",
+    "miles": 1.6
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.76366,
-     30.25338
-    ]
-   }
+   "id": "southaustinmusic-8605eeac73"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.797475,
+     30.47264
+    ]
+   },
    "properties": {
     "name": "Strait Music — North",
     "shop_type": "Full-service music store",
@@ -212,39 +286,53 @@
     "city": "Austin",
     "phone": "512-918-3743",
     "website": "https://www.straitmusic.com/",
-    "notes": "",
-    "source": "https://www.straitmusic.com/pages/north-location"
+    "source": "https://www.straitmusic.com/pages/north-location",
+    "town": "Austin",
+    "position": "Mapped venue",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "osm": "node/1332570413",
+    "miles": 14.6
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.79753,
-     30.47261
-    ]
-   }
+   "id": "straitmusicnorth-8f182eec97"
   },
   {
    "type": "Feature",
-   "properties": {
-    "name": "The Guitar Collection",
-    "shop_type": "Appointment showroom",
-    "address": "3908 Avenue B, Austin, TX",
-    "city": "Austin",
-    "phone": "",
-    "website": "https://www.guitarcollection.com/",
-    "notes": "Classical guitars; appointment only. No public phone found; email evan@guitarcollection.com.",
-    "source": "https://www.guitarcollection.com/contact"
-   },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -97.73577,
      30.30452
     ]
-   }
+   },
+   "properties": {
+    "name": "The Guitar Collection",
+    "shop_type": "Appointment showroom",
+    "address": "3908 Avenue B, Austin, TX",
+    "city": "Austin",
+    "website": "https://www.guitarcollection.com/",
+    "notes": "Classical guitars; appointment only. No public phone found; email evan@guitarcollection.com.",
+    "source": "https://www.guitarcollection.com/contact",
+    "town": "Austin",
+    "note": "Classical guitars; appointment only. No public phone found; email evan@guitarcollection.com.",
+    "position": "Original guide location",
+    "kind": "Appointment showroom",
+    "visit": "By appointment",
+    "inventory": "Ask about used stock",
+    "miles": 2.6
+   },
+   "id": "theguitarcollection-737b572b40"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.74233,
+     30.26855
+    ]
+   },
    "properties": {
     "name": "Wild About Music",
     "shop_type": "Music/gift retailer with guitars",
@@ -253,18 +341,26 @@
     "phone": "512-708-1700",
     "website": "https://wildaboutmusic.com/",
     "notes": "Music gifts and guitar sales; smaller selection.",
-    "source": "https://wildaboutmusic.com/index.php/contact-us/"
+    "source": "https://wildaboutmusic.com/index.php/contact-us/",
+    "town": "Austin",
+    "note": "Music gifts and guitar sales; smaller selection.",
+    "position": "Original guide location",
+    "kind": "Music/gift retailer with guitars",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 0.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.74233,
-     30.26855
-    ]
-   }
+   "id": "wildaboutmusic-024f45a093"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.32754,
+     30.10712
+    ]
+   },
    "properties": {
     "name": "Blake’s Music Shop",
     "shop_type": "Guitar retailer",
@@ -272,19 +368,25 @@
     "city": "Bastrop",
     "phone": "512-985-7849",
     "website": "https://www.blakesmusicshop.com/",
-    "notes": "",
-    "source": "https://reverb.com/shop/garys-gear-outlet-496/about"
+    "source": "https://reverb.com/shop/garys-gear-outlet-496/about",
+    "town": "Bastrop",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "miles": 27.2
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.32754,
-     30.10712
-    ]
-   }
+   "id": "blakesmusicshop-006988f7f4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.799964,
+     30.469211
+    ]
+   },
    "properties": {
     "name": "Music & Arts — Cedar Park",
     "shop_type": "Full-service music store",
@@ -292,19 +394,25 @@
     "city": "Cedar Park",
     "phone": "512-506-8824",
     "website": "https://stores.musicarts.com/tx/cedarpark/music-store-6924.html",
-    "notes": "",
-    "source": "https://stores.musicarts.com/tx/cedarpark/music-store-6924.html"
+    "town": "Cedar Park",
+    "position": "Mapped venue",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "osm": "node/8524823936",
+    "miles": 14.4
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.79993,
-     30.46914
-    ]
-   }
+   "id": "musicartscedarpark-d058c084dc"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.676859,
+     30.637165
+    ]
+   },
    "properties": {
     "name": "Six Strings Guitar & Lounge",
     "shop_type": "Guitar store and lounge",
@@ -313,18 +421,26 @@
     "phone": "512-869-8064",
     "website": "https://sixstringsgtown.com/",
     "notes": "Formerly Kenz Guitars; Old Town Guitars repair shop is inside, not a separate retail location.",
-    "source": "https://www.oldtownguitars.com/contact"
+    "source": "https://www.oldtownguitars.com/contact",
+    "town": "Georgetown",
+    "note": "Formerly Kenz Guitars; Old Town Guitars repair shop is inside, not a separate retail location.",
+    "position": "Original guide location",
+    "kind": "Guitar store and lounge",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 25.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.676859,
-     30.637165
-    ]
-   }
+   "id": "sixstringsguitarlounge-1894fbbf70"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.92381,
+     30.49352
+    ]
+   },
    "properties": {
     "name": "Guitar Maverick",
     "shop_type": "Appointment showroom",
@@ -333,18 +449,26 @@
     "phone": "512-422-2005",
     "website": "https://www.guitarmaverick.com/",
     "notes": "Saturday afternoons and by appointment.",
-    "source": "https://www.guitarmaverick.com/contact-us/"
+    "source": "https://www.guitarmaverick.com/contact-us/",
+    "town": "Jonestown",
+    "note": "Saturday afternoons and by appointment.",
+    "position": "Original guide location",
+    "kind": "Appointment showroom",
+    "visit": "By appointment",
+    "inventory": "Ask about used stock",
+    "miles": 19.0
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.92381,
-     30.49352
-    ]
-   }
+   "id": "guitarmaverick-00be89c8ea"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.67237,
+     29.884842
+    ]
+   },
    "properties": {
     "name": "Fiddler’s Green Music Shop",
     "shop_type": "Appointment showroom",
@@ -353,18 +477,26 @@
     "phone": "512-452-3900",
     "website": "https://fiddlersgreenmusicshop.com/",
     "notes": "Appointment only. Current official address; older listings show 107 N Main. Coordinate is approximate street address.",
-    "source": "https://fiddlersgreenmusicshop.com/pages/contact"
+    "source": "https://fiddlersgreenmusicshop.com/pages/contact",
+    "town": "Lockhart",
+    "note": "Appointment only. Current official address; older listings show 107 N Main. Coordinate is approximate street address.",
+    "position": "Original guide location",
+    "kind": "Appointment showroom",
+    "visit": "By appointment",
+    "inventory": "Ask about used stock",
+    "miles": 26.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.67237,
-     29.884842
-    ]
-   }
+   "id": "fiddlersgreenmusicshop-bc701df941"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.67336,
+     29.88551
+    ]
+   },
    "properties": {
     "name": "Sunflower and Friends",
     "shop_type": "Guitar retailer",
@@ -372,19 +504,25 @@
     "city": "Lockhart",
     "phone": "512-668-3019",
     "website": "https://www.sunflowerandfriends.com/",
-    "notes": "",
-    "source": "https://www.sunflowerandfriends.com/shop"
+    "source": "https://www.sunflowerandfriends.com/shop",
+    "town": "Lockhart",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "miles": 26.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.67336,
-     29.88551
-    ]
-   }
+   "id": "sunflowerandfriends-7accfee69c"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.85556,
+     30.132
+    ]
+   },
    "properties": {
     "name": "Music City Guitars",
     "shop_type": "Guitar retailer",
@@ -392,19 +530,25 @@
     "city": "Manchaca",
     "phone": "512-344-9443",
     "website": "https://musiccityguitarstx.com/",
-    "notes": "",
-    "source": "https://musiccityguitarstx.com/contact-us/"
+    "source": "https://musiccityguitarstx.com/contact-us/",
+    "town": "Manchaca",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 11.5
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.85556,
-     30.132
-    ]
-   }
+   "id": "musiccityguitars-f5cd3e18ef"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.679826,
+     30.488858
+    ]
+   },
    "properties": {
     "name": "Guitar Center — Round Rock",
     "shop_type": "Full-service music store",
@@ -412,19 +556,25 @@
     "city": "Round Rock",
     "phone": "512-244-0101",
     "website": "https://stores.guitarcenter.com/tx/roundrock/492",
-    "notes": "",
-    "source": "https://stores.guitarcenter.com/tx/roundrock/492"
+    "town": "Round Rock",
+    "position": "Mapped venue",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Used or vintage advertised",
+    "osm": "node/9140088445",
+    "miles": 15.8
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.679545,
-     30.488647
-    ]
-   }
+   "id": "guitarcenterroundrock-83680d5f40"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.67435,
+     30.48471
+    ]
+   },
    "properties": {
     "name": "Music & Arts — Round Rock",
     "shop_type": "Full-service music store",
@@ -432,19 +582,25 @@
     "city": "Round Rock",
     "phone": "512-255-0558",
     "website": "https://stores.musicarts.com/tx/roundrock/",
-    "notes": "",
-    "source": "https://www.guitar-stores.com/shop/music-and-arts-round-rock-tx/"
+    "source": "https://www.guitar-stores.com/shop/music-and-arts-round-rock-tx/",
+    "town": "Round Rock",
+    "position": "Original guide location",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 15.6
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.67435,
-     30.48471
-    ]
-   }
+   "id": "musicartsroundrock-f22f4b682a"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.63122,
+     30.489574
+    ]
+   },
    "properties": {
     "name": "Retrostar Music",
     "shop_type": "Appointment-only gear dealer",
@@ -453,18 +609,26 @@
     "phone": "512-545-0828",
     "website": "http://www.retrostarmusic.com/",
     "notes": "Appointment only per business listing; confirm current operation before visiting.",
-    "source": "https://nextdoor.com/pages/retrostar-music-round-rock-tx/"
+    "source": "https://nextdoor.com/pages/retrostar-music-round-rock-tx/",
+    "town": "Round Rock",
+    "note": "Appointment only per business listing; confirm current operation before visiting.",
+    "position": "Original guide location",
+    "kind": "Appointment-only gear dealer",
+    "visit": "By appointment",
+    "inventory": "Used or vintage advertised",
+    "miles": 16.7
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.63122,
-     30.489574
-    ]
-   }
+   "id": "retrostarmusic-1805a1ae55"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.94012,
+     29.88182
+    ]
+   },
    "properties": {
     "name": "JAMS Music",
     "shop_type": "Guitar retailer",
@@ -473,18 +637,25 @@
     "phone": "737-315-6301",
     "website": "https://jamsmusicsmtx.wixsite.com/jams",
     "notes": "Current location; older listings show Aquarena Springs. Phone from official website; tourism listing gives 737-221-7220.",
-    "source": "https://jamsmusicsmtx.wixsite.com/jams"
+    "town": "San Marcos",
+    "note": "Current location; older listings show Aquarena Springs. Phone from official website; tourism listing gives 737-221-7220.",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 29.1
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.94012,
-     29.88182
-    ]
-   }
+   "id": "jamsmusic-5ca00d9cb4"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.81534,
+     30.23023
+    ]
+   },
    "properties": {
     "name": "Music & Arts — Sunset Valley",
     "shop_type": "Full-service music store",
@@ -492,19 +663,25 @@
     "city": "Sunset Valley",
     "phone": "512-892-0044",
     "website": "https://stores.musicarts.com/tx/sunsetvalley/music-store-6926.html",
-    "notes": "",
-    "source": "https://www.guitar-stores.com/shop/music-and-arts-sunset-valley-tx/"
+    "source": "https://www.guitar-stores.com/shop/music-and-arts-sunset-valley-tx/",
+    "town": "Sunset Valley",
+    "position": "Original guide location",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 5.0
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.81534,
-     30.23023
-    ]
-   }
+   "id": "musicartssunsetvalley-a058ae6e6d"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.41004,
+     30.57144
+    ]
+   },
    "properties": {
     "name": "Karch Music & Skate Shop",
     "shop_type": "Guitar retailer",
@@ -512,19 +689,25 @@
     "city": "Taylor",
     "phone": "512-595-5465",
     "website": "https://www.facebook.com/karchmusic/",
-    "notes": "",
-    "source": "https://taylormadetexas.com/shopping/"
+    "source": "https://taylormadetexas.com/shopping/",
+    "town": "Taylor",
+    "position": "Original guide location",
+    "kind": "Guitar retailer",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 28.9
    },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.41004,
-     30.57144
-    ]
-   }
+   "id": "karchmusicskateshop-78a0310fef"
   },
   {
    "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80071,
+     30.27214
+    ]
+   },
    "properties": {
     "name": "Strait Music — Westlake",
     "shop_type": "Full-service music store",
@@ -533,15 +716,273 @@
     "phone": "512-476-6927",
     "website": "https://www.straitmusic.com/",
     "notes": "Austin mailing address; replaces former Ben White location.",
-    "source": "https://www.guitar-stores.com/shop/strait-music-company-austin-tx/"
+    "source": "https://www.guitar-stores.com/shop/strait-music-company-austin-tx/",
+    "town": "Austin",
+    "note": "Austin mailing address; replaces former Ben White location.",
+    "position": "Original guide location",
+    "kind": "Full-service music store",
+    "visit": "Check shop hours",
+    "inventory": "Ask about used stock",
+    "miles": 3.5
    },
+   "id": "straitmusicwestlake-9d1340bf38"
+  },
+  {
+   "type": "Feature",
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80071,
-     30.27214
+     -97.774435,
+     30.20595
     ]
-   }
+   },
+   "properties": {
+    "name": "Mustang Jewelry & Pawn",
+    "town": "Austin",
+    "address": "5510 S Congress Ave",
+    "kind": "Used-gear counter",
+    "website": "https://www.mustangjewelryandpawntx.com/pawn-shop",
+    "note": "The shop handles guitars and musical instruments. Call about the day’s used stock. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 4.6
+   },
+   "id": "mustangjewelrypawn-fbfdc0cabc"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.683093,
+     30.430486
+    ]
+   },
+   "properties": {
+    "name": "Mythic Guitar Company",
+    "town": "Austin",
+    "address": "1914 W Howard Ln Ste B",
+    "kind": "Builder & repair shop",
+    "website": "https://mythicguitars.com/pages/contact",
+    "note": "Custom guitars, pickups, setups and precision repairs. Contact the shop about a build or evaluation.",
+    "position": "Mapped venue",
+    "inventory": "Service or custom build",
+    "visit": "Contact shop",
+    "osm": "node/11327763246",
+    "miles": 11.8
+   },
+   "id": "mythicguitarcompany-cf87552ead"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.003982,
+     30.187434
+    ]
+   },
+   "properties": {
+    "name": "Glinsky Customs Guitar Repair",
+    "town": "Dripping Springs",
+    "address": "143 Thatchers Ct",
+    "kind": "Repair service",
+    "website": "https://www.glinskycustoms.com/",
+    "note": "Appointment-only luthier for an instrument you already own.",
+    "position": "Census street address",
+    "inventory": "Service or custom build",
+    "visit": "By appointment",
+    "miles": 16.5
+   },
+   "id": "glinskycustomsguitarrepair-0ddfa6fc91"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.730772,
+     30.358827
+    ]
+   },
+   "properties": {
+    "name": "South Austin Guitar Repair",
+    "town": "Austin",
+    "address": "2425 Ashdale Dr",
+    "kind": "Repair service",
+    "website": "https://www.southaustinguitarrepair.com/",
+    "note": "On December 6, 2026 the operator was on a break and expected to resume new repairs in early 2027. Call to confirm the date and appointment address.",
+    "position": "Directory location, confirm before visiting",
+    "inventory": "Service or custom build",
+    "visit": "Confirm reopening",
+    "miles": 6.4,
+    "source": "https://austinclassicalguitar.org/local-resources/austin-area-guitar-shop-list/",
+    "bookingArea": true,
+    "limitedAccess": true
+   },
+   "id": "southaustinguitarrepair-1c67d5fac0"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.725414,
+     30.377297
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #1",
+    "town": "Austin",
+    "address": "9323 Burnet Rd",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 7.7
+   },
+   "id": "topcashpawn1-e1c378fe18"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.768897,
+     30.214845
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #2",
+    "town": "Austin",
+    "address": "4715 S Congress Ave",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 3.9
+   },
+   "id": "topcashpawn2-c86f9934bb"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.751093,
+     30.424672
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #4",
+    "town": "Austin",
+    "address": "12006 Research Blvd",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 10.9
+   },
+   "id": "topcashpawn4-2184c58855"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.689729,
+     30.359131
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #5",
+    "town": "Austin",
+    "address": "600 E Rundberg Ln",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 7.1
+   },
+   "id": "topcashpawn5-fcc91aea80"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.664403,
+     30.441018
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #6",
+    "town": "Pflugerville",
+    "address": "1505 E Wells Branch Pkwy",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 12.9
+   },
+   "id": "topcashpawn6-bc756bc061"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.799917,
+     30.172676
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #8",
+    "town": "Austin",
+    "address": "617 W Slaughter Ln Ste 104",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 7.4
+   },
+   "id": "topcashpawn8-69d47bbd40"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.606437,
+     30.448523
+    ]
+   },
+   "properties": {
+    "name": "Top Cash Pawn #9",
+    "town": "Pflugerville",
+    "address": "1300 FM 685 Ste 104",
+    "kind": "Used-gear counter",
+    "website": "https://www.topcashpawnandloan.com/top_cash_locations.html",
+    "note": "This operator handles musical instruments. Call the branch for guitars currently on the floor. Call this branch for guitar availability.",
+    "position": "Census street address",
+    "inventory": "Used-instrument counter",
+    "visit": "Contact shop",
+    "miles": 14.9
+   },
+   "id": "topcashpawn9-4e1186e320"
   }
  ]
 }

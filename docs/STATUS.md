@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Seven Greater Austin Pro shopping and service guides
+
+Paid Features → Shopping & Services links to 37 riding facilities, 69 golf venues, 46 bike shops and services, 38 guitar shops and services, 53 toy and game shops, 91 public swimming facilities and 368 pizza locations. Each guide has an illustrated masthead, its own basemap palette, a searchable filter table, regional Fit map and a member chat room. The complete directory loads at entry. The opening camera frames a concentration of distinct venues. Density is based on pins, with booking-only locations and restricted concessions excluded from the calculation.
+
+The guides draw on operator and branch directories, municipal aquatics departments, Austin Public Health inspections and the December 5 Texas OpenStreetMap extract. Research focused on Travis, Williamson, Hays, Bastrop and Caldwell counties. Golf also includes the existing Horseshoe Bay excursion. Dated rates, seasonal access and booking arrangements are described in place cards. Store inventories and hours can change.
+
+Maintain the curated listings and map settings in each app's `data.geojson` and `config.js`. The original CSV importers in app folders recreate historical snapshots. The shared renderer lives in `shopmap/`. Generate private map pages from `tools/shop-guide-template.html` and the seven `guideArt` entries in `apps/reports/reports.json` with `node tools/make-pages.js`. Package the private release with `tools/billing/package-apps.py`, publish the shared assets to Pages, then activate the matching private bundle with `--upload`.
+
 ## 2026-12-06 – Shopping & Services in Paid Features
 
 On the homepage, **Paid Features → Shopping & Services** opens a drawer alongside **Walk/Bike Tours**. It lists ten maps with their catalog access levels. Austin Record Shops, Austin Vintage & Thrift and Austin Golf Guide are free. The seven Pro guides cover regional golf, horseback riding, bicycles, vintage guitars, toys, swimming pools and pizza.

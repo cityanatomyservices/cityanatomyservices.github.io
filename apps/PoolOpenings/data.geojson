@@ -1,1155 +1,2243 @@
 {
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.74689354299994,
-          30.302605251000045
-        ]
-      },
-      "properties": {
-        "Pool Name": "Baily Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "1201 W 33rd St Austin TX  (30.302605251000045, -97.74689354299994)",
-        "Website": "Bailey Splash Pad (http://www.austintexas.gov/department/bailey-splash-pad)",
-        "address": "1201 W 33rd St Austin TX",
-        "latitude": 30.302605251000045,
-        "longitude": -97.74689354299994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73037097399998,
-          30.340441576000046
-        ]
-      },
-      "properties": {
-        "Pool Name": "Brentwood",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-453-1725",
-        "Location 1": "6710 Arroyo Seco Austin TX  (30.340441576000046, -97.73037097399998)",
-        "Website": "Brentwood Pool (http://www.austintexas.gov/department/brentwood-pool)",
-        "address": "6710 Arroyo Seco Austin TX",
-        "latitude": 30.340441576000046,
-        "longitude": -97.73037097399998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.6417013,
-          30.2977969
-        ]
-      },
-      "properties": {
-        "Pool Name": "Colony Park",
-        "Status": "Open",
-        "Open Date": "2025 May 17 12:00:00 AM",
-        "Weekday": "12:15PM-8:00PM",
-        "Weekend": "12:00PM-7:00PM",
-        "Closure Days": null,
-        "Pool Type": "Community",
-        "Phone": "512-974-1236",
-        "Location 1": "7400 Loyola Ln Austin TX  (30.2977969, -97.6417013)",
-        "Website": "http://www.austintexas.gov/department/colony-park-pool",
-        "address": "7400 Loyola Ln Austin TX",
-        "latitude": 30.2977969,
-        "longitude": -97.6417013
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.74557365799996,
-          30.241312486000027
-        ]
-      },
-      "properties": {
-        "Pool Name": "Stacy Wading",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Wading",
-        "Phone": "512-693-2174",
-        "Location 1": "1401 Sunset Lane Austin TX  (30.241312486000027, -97.74557365799996)",
-        "Website": "Little Stacy Wading Pool (http://www.austintexas.gov/department/little-stacy-wading-pool)",
-        "address": "1401 Sunset Lane Austin TX",
-        "latitude": 30.241312486000027,
-        "longitude": -97.74557365799996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.74271075999997,
-          30.22025858300003
-        ]
-      },
-      "properties": {
-        "Pool Name": "Mabel Davis",
-        "Status": "Closed",
-        "Open Date": "2025 May 17 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-441-5247",
-        "Location 1": "3427 Parker Lane Austin TX  (30.22025858300003, -97.74271075999997)",
-        "Website": "Mabel Davis (http://www.austintexas.gov/department/mabel-davis-pool)",
-        "address": "3427 Parker Lane Austin TX",
-        "latitude": 30.22025858300003,
-        "longitude": -97.74271075999997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.713836,
-          30.271339
-        ]
-      },
-      "properties": {
-        "Pool Name": "Rosewood",
-        "Status": "Closed",
-        "Open Date": "2025 May 30 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-473-8469",
-        "Location 1": "2300 Rosewood Ave Austin TX  (30.271339, -97.713836)",
-        "Website": "Rosewood Pool (http://www.austintexas.gov/department/rosewood-pool)",
-        "address": "2300 Rosewood Ave Austin TX",
-        "latitude": 30.271339,
-        "longitude": -97.713836
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73110151999998,
-          30.250938086000076
-        ]
-      },
-      "properties": {
-        "Pool Name": "Martin",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-469-0948",
-        "Location 1": "1626 Nash Hernandez Sr Dr Austin TX  (30.250938086000076, -97.73110151999998)",
-        "Website": "Martin Pool (http://www.austintexas.gov/department/martin-pool)",
-        "address": "1626 Nash Hernandez Sr Dr Austin TX",
-        "latitude": 30.250938086000076,
-        "longitude": -97.73110151999998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.67341137899996,
-          30.314319348000026
-        ]
-      },
-      "properties": {
-        "Pool Name": "Dottie Jordan",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-928-3721",
-        "Location 1": "2803 Loyola Ln Austin TX  (30.314319348000026, -97.67341137899996)",
-        "Website": "Dottie Jordan Pool (http://www.austintexas.gov/department/dottie-jordan-pool)",
-        "address": "2803 Loyola Ln Austin TX",
-        "latitude": 30.314319348000026,
-        "longitude": -97.67341137899996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69156788399994,
-          30.258835826000052
-        ]
-      },
-      "properties": {
-        "Pool Name": "Govalle",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-974-1255",
-        "Location 1": "5200 Bolm Rd Austin TX  (30.258835826000052, -97.69156788399994)",
-        "Website": "Govalle Pool (http://www.austintexas.gov/department/gillis-pool)",
-        "address": "5200 Bolm Rd Austin TX",
-        "latitude": 30.258835826000052,
-        "longitude": -97.69156788399994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.75870788799995,
-          30.35336556900006
-        ]
-      },
-      "properties": {
-        "Pool Name": "Murchison",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-241-0618",
-        "Location 1": "7022 Hart Ln Austin TX  (30.35336556900006, -97.75870788799995)",
-        "Website": "Murchison Pool (http://www.austintexas.gov/department/murchison-pool)",
-        "address": "7022 Hart Ln Austin TX",
-        "latitude": 30.35336556900006,
-        "longitude": -97.75870788799995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.72085543099996,
-          30.41340406100005
-        ]
-      },
-      "properties": {
-        "Pool Name": "Balcones",
-        "Status": "Closed",
-        "Open Date": "2025 May 30 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-821-2053",
-        "Location 1": "12017 Amherst Dr Austin TX  (30.41340406100005, -97.72085543099996)",
-        "Website": "http://www.austintexas.gov/department/balcones-pool",
-        "address": "12017 Amherst Dr Austin TX",
-        "latitude": 30.41340406100005,
-        "longitude": -97.72085543099996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.78468953899994,
-          30.427132347000054
-        ]
-      },
-      "properties": {
-        "Pool Name": "Canyon Vista",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-996-8038",
-        "Location 1": "8455 Spicewood Springs Austin TX  (30.427132347000054, -97.78468953899994)",
-        "Website": "Canyon Vista Pool website (http://www.austintexas.gov/department/canyon-vista-pool)",
-        "address": "8455 Spicewood Springs Austin TX",
-        "latitude": 30.427132347000054,
-        "longitude": -97.78468953899994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69905656299994,
-          30.231947330000025
-        ]
-      },
-      "properties": {
-        "Pool Name": "Montopolis",
-        "Status": "Closed",
-        "Open Date": null,
-        "Weekday": "Closed for Rebuild",
-        "Weekend": "Closed for Rebuild",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-389-6022",
-        "Location 1": "1200 Montopolis Dr Austin TX  (30.231947330000025, -97.69905656299994)",
-        "Website": "Montopolis Pool (http://www.austintexas.gov/department/montopolis-pool)",
-        "address": "1200 Montopolis Dr Austin TX",
-        "latitude": 30.231947330000025,
-        "longitude": -97.69905656299994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.713836,
-          30.271339
-        ]
-      },
-      "properties": {
-        "Pool Name": "Rosewood Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "2300 Rosewood Ave Austin TX  (30.271339, -97.713836)",
-        "Website": "Rosewood Splash Pad (http://www.austintexas.gov/department/rosewood-splash-pad)",
-        "address": "2300 Rosewood Ave Austin TX",
-        "latitude": 30.271339,
-        "longitude": -97.713836
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.70649799899996,
-          30.36075515300007
-        ]
-      },
-      "properties": {
-        "Pool Name": "Kennemer",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-821-2454",
-        "Location 1": "200 Dawson Rd Austin TX  (30.36075515300007, -97.70649799899996)",
-        "Website": "Kennemer Pool (http://www.austintexas.gov/department/kennemer-pool)",
-        "address": "200 Dawson Rd Austin TX",
-        "latitude": 30.36075515300007,
-        "longitude": -97.70649799899996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.75437819199999,
-          30.28291173100007
-        ]
-      },
-      "properties": {
-        "Pool Name": "Pease Splashpad",
-        "Status": "Operated by Pease Park Conservancy",
-        "Open Date": null,
-        "Weekday": null,
-        "Weekend": null,
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "1100 Kingsbury St Austin TX  (30.28291173100007, -97.75437819199999)",
-        "Website": "Pease Splash Pad (http://www.austintexas.gov/department/pease-splash-pad)",
-        "address": "1100 Kingsbury St Austin TX",
-        "latitude": 30.28291173100007,
-        "longitude": -97.75437819199999
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.76410287199997,
-          30.282105005000062
-        ]
-      },
-      "properties": {
-        "Pool Name": "Clarksville Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "1811 W 11th St Austin TX  (30.282105005000062, -97.76410287199997)",
-        "Website": "Clarksville Splash Pad (http://www.austintexas.gov/department/clarksville-splash-pad)",
-        "address": "1811 W 11th St Austin TX",
-        "latitude": 30.282105005000062,
-        "longitude": -97.76410287199997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.80106115899997,
-          30.185743134000063
-        ]
-      },
-      "properties": {
-        "Pool Name": "Dittmar",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-693-4698",
-        "Location 1": "1009 W Dittmar Dr Austin TX  (30.185743134000063, -97.80106115899997)",
-        "Website": "Dittmar Pool (http://www.austintexas.gov/department/dittmar-pool)",
-        "address": "1009 W Dittmar Dr Austin TX",
-        "latitude": 30.185743134000063,
-        "longitude": -97.80106115899997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.74730836399999,
-          30.239596177000067
-        ]
-      },
-      "properties": {
-        "Pool Name": "Stacy",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "6:00AM-8:00PM",
-        "Weekend": "12:00PM-7:00PM",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-445-0304",
-        "Location 1": "700 E Live Oak St Austin TX  (30.239596177000067, -97.74730836399999)",
-        "Website": "http://austintexas.gov/department/big-stacy-pool",
-        "address": "700 E Live Oak St Austin TX",
-        "latitude": 30.239596177000067,
-        "longitude": -97.74730836399999
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69739842999996,
-          30.302395535000073
-        ]
-      },
-      "properties": {
-        "Pool Name": "Bartholomew",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "12:15PM-8:00PM",
-        "Weekend": "12:00PM-7:00PM",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-974-1650",
-        "Location 1": "1800 E 51st St Austin TX  (30.302395535000073, -97.69739842999996)",
-        "Website": "http://www.austintexas.gov/department/bartholomew-pool",
-        "address": "1800 E 51st St Austin TX",
-        "latitude": 30.302395535000073,
-        "longitude": -97.69739842999996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.71400165799997,
-          30.296592644000043
-        ]
-      },
-      "properties": {
-        "Pool Name": "Patterson",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 02 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-542-9685",
-        "Location 1": "4200 Brookview Dr Austin TX  (30.296592644000043, -97.71400165799997)",
-        "Website": "Patterson Pool (http://www.austintexas.gov/department/patterson-pool)",
-        "address": "4200 Brookview Dr Austin TX",
-        "latitude": 30.296592644000043,
-        "longitude": -97.71400165799997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.74379847899996,
-          30.31187897700005
-        ]
-      },
-      "properties": {
-        "Pool Name": "Ramsey",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-380-9131",
-        "Location 1": "4201 Burnet Rd Austin TX  (30.31187897700005, -97.74379847899996)",
-        "Website": "http://www.austintexas.gov/department/ramsey-pool",
-        "address": "4201 Burnet Rd Austin TX",
-        "latitude": 30.31187897700005,
-        "longitude": -97.74379847899996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.76496863899996,
-          30.286483287000067
-        ]
-      },
-      "properties": {
-        "Pool Name": "Westenfield",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-474-2682",
-        "Location 1": "2000 Enfield Rd Austin TX  (30.286483287000067, -97.76496863899996)",
-        "Website": "Westenfield website (http://www.austintexas.gov/department/westenfield-pool)",
-        "address": "2000 Enfield Rd Austin TX",
-        "latitude": 30.286483287000067,
-        "longitude": -97.76496863899996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.80184931899998,
-          30.212930071000073
-        ]
-      },
-      "properties": {
-        "Pool Name": "Garrison",
-        "Status": "Closed",
-        "Open Date": "2025 Apr 28 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-442-4048",
-        "Location 1": "6001 Menchaca Rd Austin TX  (30.212930071000073, -97.80184931899998)",
-        "Website": "http://www.austintexas.gov/department/garrison-pool",
-        "address": "6001 Menchaca Rd Austin TX",
-        "latitude": 30.212930071000073,
-        "longitude": -97.80184931899998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.75523145399995,
-          30.260196671000074
-        ]
-      },
-      "properties": {
-        "Pool Name": "Liz Carpenter Splashpad",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "10:00AM-10:00PM",
-        "Weekend": "10:00AM-10:00PM",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "200 Dawson Rd Austin TX  (30.260196671000074, -97.75523145399995)",
-        "Website": "http://austintexas.gov/department/liz-carpenter-fountain",
-        "address": "200 Dawson Rd Austin TX",
-        "latitude": 30.260196671000074,
-        "longitude": -97.75523145399995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.75705321199996,
-          30.27739562900007
-        ]
-      },
-      "properties": {
-        "Pool Name": "West Austin",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "5512-236-1303",
-        "Location 1": "1317 W 10th St Austin TX  (30.27739562900007, -97.75705321199996)",
-        "Website": "West Austin Pool (http://www.austintexas.gov/department/west-austin-pool)",
-        "address": "1317 W 10th St Austin TX",
-        "latitude": 30.27739562900007,
-        "longitude": -97.75705321199996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.71813028399998,
-          30.252683793000074
-        ]
-      },
-      "properties": {
-        "Pool Name": "Metz Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "2407 Canterbury St Austin TX  (30.252683793000074, -97.71813028399998)",
-        "Website": "Metz Splash Pad (http://www.austintexas.gov/department/metz-splash-pad)",
-        "address": "2407 Canterbury St Austin TX",
-        "latitude": 30.252683793000074,
-        "longitude": -97.71813028399998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.86331548799996,
-          30.21486475200004
-        ]
-      },
-      "properties": {
-        "Pool Name": "Dick Nichols",
-        "Status": "Closed",
-        "Open Date": "2025 May 30 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Community",
-        "Phone": "512-899-0348",
-        "Location 1": "8011 Beckett Rd Austin TX  (30.21486475200004, -97.86331548799996)",
-        "Website": "Dick Nichols Pool (http://www.austintexas.gov/department/dick-nichols-pool)",
-        "address": "8011 Beckett Rd Austin TX",
-        "latitude": 30.21486475200004,
-        "longitude": -97.86331548799996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73795600299997,
-          30.27750823100007
-        ]
-      },
-      "properties": {
-        "Pool Name": "Chestnut Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "2205 E 16th St Austin TX  (30.27750823100007, -97.73795600299997)",
-        "Website": "Chestnut Splash Pad (http://www.austintexas.gov/department/bailey-splash-pad)",
-        "address": "2205 E 16th St Austin TX",
-        "latitude": 30.27750823100007,
-        "longitude": -97.73795600299997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.72711577799998,
-          30.306847952000055
-        ]
-      },
-      "properties": {
-        "Pool Name": "Shipe",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-974-1245",
-        "Location 1": "4400 Ave G Austin TX  (30.306847952000055, -97.72711577799998)",
-        "Website": "Shipe Pool (http://www.austintexas.gov/department/shipe-pool)",
-        "address": "4400 Ave G Austin TX",
-        "latitude": 30.306847952000055,
-        "longitude": -97.72711577799998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69783935199996,
-          30.305630359000077
-        ]
-      },
-      "properties": {
-        "Pool Name": "Bartholomew Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "5201 Berkman Dr Austin TX  (30.305630359000077, -97.69783935199996)",
-        "Website": "Bartholomew Splash Pad (http://www.austintexas.gov/department/bartholomew-splash-pad)",
-        "address": "5201 Berkman Dr Austin TX",
-        "latitude": 30.305630359000077,
-        "longitude": -97.69783935199996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.77087252699994,
-          30.303090361000045
-        ]
-      },
-      "properties": {
-        "Pool Name": "Reed",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 07 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-542-9782",
-        "Location 1": "2614 Pecos St Austin TX  (30.303090361000045, -97.77087252699994)",
-        "Website": "Reed Pool (http://www.austintexas.gov/department/reed-pool)",
-        "address": "2614 Pecos St Austin TX",
-        "latitude": 30.303090361000045,
-        "longitude": -97.77087252699994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.75878452399996,
-          30.239795595000032
-        ]
-      },
-      "properties": {
-        "Pool Name": "Gillis",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-974-9331",
-        "Location 1": "2410 Durwood Ave Austin TX  (30.239795595000032, -97.75878452399996)",
-        "Website": "Gillis Pool (http://www.austintexas.gov/department/gillis-pool)",
-        "address": "2410 Durwood Ave Austin TX",
-        "latitude": 30.239795595000032,
-        "longitude": -97.75878452399996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73212589899998,
-          30.291143504000047
-        ]
-      },
-      "properties": {
-        "Pool Name": "Eastwoods Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "3001 Harris Park Blvd Austin TX  (30.291143504000047, -97.73212589899998)",
-        "Website": "Eastwoods Splash Pad (http://www.austintexas.gov/department/eastwoods-splash-pad)",
-        "address": "3001 Harris Park Blvd Austin TX",
-        "latitude": 30.291143504000047,
-        "longitude": -97.73212589899998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.71307661199995,
-          30.262200781000047
-        ]
-      },
-      "properties": {
-        "Pool Name": "Parque Zaragoza",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-243-5217",
-        "Location 1": "2611 Webberville Rd Austin TX  (30.262200781000047, -97.71307661199995)",
-        "Website": "Parque Zaragoza Pool (http://www.austintexas.gov/department/parque-zaragoza-pool)",
-        "address": "2611 Webberville Rd Austin TX",
-        "latitude": 30.262200781000047,
-        "longitude": -97.71307661199995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.77288902099997,
-          30.277590365000037
-        ]
-      },
-      "properties": {
-        "Pool Name": "Deep Eddy",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "8:00AM-7:00PM",
-        "Weekend": "8:00AM-7:00PM",
-        "Closure Days": "First Tuesday of the Month",
-        "Pool Type": "Regional",
-        "Phone": "512-472-8546",
-        "Location 1": "401 Deep Eddy Ave Austin TX  (30.277590365000037, -97.77288902099997)",
-        "Website": "http://www.austintexas.gov/department/deep-eddy-pool",
-        "address": "401 Deep Eddy Ave Austin TX",
-        "latitude": 30.277590365000037,
-        "longitude": -97.77288902099997
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.67950234099999,
-          30.398443986000075
-        ]
-      },
-      "properties": {
-        "Pool Name": "Walnut Creek",
-        "Status": "Closed",
-        "Open Date": "2025 Apr 28 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-834-0824",
-        "Location 1": "12138 N Lamar Blvd Austin TX  (30.398443986000075, -97.67950234099999)",
-        "Website": "http://www.austintexas.gov/department/walnut-creek-pool",
-        "address": "12138 N Lamar Blvd Austin TX",
-        "latitude": 30.398443986000075,
-        "longitude": -97.67950234099999
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.78281477599995,
-          30.466694790000076
-        ]
-      },
-      "properties": {
-        "Pool Name": "Springwoods",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "3:00PM-8:00PM",
-        "Weekend": "12:00PM-7:00PM",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-258-8082",
-        "Location 1": "13320 Lyndhurst St Austin TX 78729 (30.466694790000076, -97.78281477599995)",
-        "Website": "http://austintexas.gov/department/springwoods-pool",
-        "address": "13320 Lyndhurst St Austin TX 78729",
-        "latitude": 30.466694790000076,
-        "longitude": -97.78281477599995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.71813028399998,
-          30.252683793000074
-        ]
-      },
-      "properties": {
-        "Pool Name": "Metz",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-391-6212",
-        "Location 1": "2309 Canterbury St Austin TX  (30.252683793000074, -97.71813028399998)",
-        "Website": "Metz Pool (http://www.austintexas.gov/department/metz-pool)",
-        "address": "2309 Canterbury St Austin TX",
-        "latitude": 30.252683793000074,
-        "longitude": -97.71813028399998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73017088999995,
-          30.269695108000064
-        ]
-      },
-      "properties": {
-        "Pool Name": "Lott Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "1180 Curves Austin TX  (30.269695108000064, -97.73017088999995)",
-        "Website": "Lott Splash Pad (http://www.austintexas.gov/department/lott-splash-pad)",
-        "address": "1180 Curves Austin TX",
-        "latitude": 30.269695108000064,
-        "longitude": -97.73017088999995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69142730499999,
-          30.237021979000076
-        ]
-      },
-      "properties": {
-        "Pool Name": "Civitan",
-        "Status": "Closed",
-        "Open Date": "2025 Jun 09 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Neighborhood",
-        "Phone": "512-386-5743",
-        "Location 1": "513 Vargas Rd Austin TX  (30.237021979000076, -97.69142730499999)",
-        "Website": "Civitan Pool (http://www.austintexas.gov/department/civitan-pool)",
-        "address": "513 Vargas Rd Austin TX",
-        "latitude": 30.237021979000076,
-        "longitude": -97.69142730499999
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.76367140099995,
-          30.246923898000034
-        ]
-      },
-      "properties": {
-        "Pool Name": "Ricky Guerrero Splashpad",
-        "Status": "Closed",
-        "Open Date": "2025 May 01 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Splash Pad",
-        "Phone": "512-974-9331",
-        "Location 1": "1100 Brodie Street Austin TX  (30.246923898000034, -97.76367140099995)",
-        "Website": "Ricky Guerrero Splash Pad (http://www.austintexas.gov/department/ricky-guerrero-splash-pad)",
-        "address": "1100 Brodie Street Austin TX",
-        "latitude": 30.246923898000034,
-        "longitude": -97.76367140099995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73985425299998,
-          30.348728787000027
-        ]
-      },
-      "properties": {
-        "Pool Name": "Northwest",
-        "Status": "Closed",
-        "Open Date": null,
-        "Weekday": "Closed for Rebuild",
-        "Weekend": "Closed for Rebuild",
-        "Closure Days": null,
-        "Pool Type": "Regional",
-        "Phone": "512-453-0194",
-        "Location 1": "7000 Ardath St Austin TX  (30.348728787000027, -97.73985425299998)",
-        "Website": "Northwest Pool (http://www.austintexas.gov/department/northwest-pool)",
-        "address": "7000 Ardath St Austin TX",
-        "latitude": 30.348728787000027,
-        "longitude": -97.73985425299998
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.69072592299995,
-          30.27832090800007
-        ]
-      },
-      "properties": {
-        "Pool Name": "Givens",
-        "Status": "Closed",
-        "Open Date": "2025 May 17 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Community",
-        "Phone": "512-593-6537",
-        "Location 1": "3811 E 12th St Austin TX  (30.27832090800007, -97.69072592299995)",
-        "Website": "Givens Pool (http://www.austintexas.gov/department/givens-pool)",
-        "address": "3811 E 12th St Austin TX",
-        "latitude": 30.27832090800007,
-        "longitude": -97.69072592299995
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.76862557799996,
-          30.265983430000063
-        ]
-      },
-      "properties": {
-        "Pool Name": "Barton Springs",
-        "Status": "Open",
-        "Open Date": "2023 Oct 01 12:00:00 AM",
-        "Weekday": "5:00AM-10:00PM",
-        "Weekend": "5:00AM-10:00PM",
-        "Closure Days": "Thursday",
-        "Pool Type": "Regional",
-        "Phone": "512-867-3080",
-        "Location 1": "2131 William Barton Dr Austin TX  (30.265983430000063, -97.76862557799996)",
-        "Website": "http://www.austintexas.gov/department/barton-springs-pool",
-        "address": "2131 William Barton Dr Austin TX",
-        "latitude": 30.265983430000063,
-        "longitude": -97.76862557799996
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.73920481399995,
-          30.18812383100004
-        ]
-      },
-      "properties": {
-        "Pool Name": "Dove Springs",
-        "Status": "Closed",
-        "Open Date": "2025 May 30 12:00:00 AM",
-        "Weekday": "Closed for Season",
-        "Weekend": "Closed for Season",
-        "Closure Days": null,
-        "Pool Type": "Community",
-        "Phone": "512-444-6136",
-        "Location 1": "5801 Ainez Dr Austin TX  (30.18812383100004, -97.73920481399995)",
-        "Website": "Dove Springs Pool (http://www.austintexas.gov/department/dove-springs-pool)",
-        "address": "5801 Ainez Dr Austin TX",
-        "latitude": 30.18812383100004,
-        "longitude": -97.73920481399995
-      }
-    }
-  ]
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.69681,
+     30.302626
+    ]
+   },
+   "properties": {
+    "name": "Bartholomew Pool",
+    "town": "Austin",
+    "address": "1800 E. 51st St.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-974-1650",
+    "website": "https://www.austintexas.gov/parks/locations/bartholomew-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "note": "The city listed a closure on December 6, 2026. Check the facility page for reopening.",
+    "osm": "way/206543457",
+    "miles": 3.7
+   },
+   "id": "bartholomewpool-16aff1bb29"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.770838,
+     30.263827
+    ]
+   },
+   "properties": {
+    "name": "Barton Springs Pool",
+    "town": "Austin",
+    "address": "2131 William Barton Dr.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-974-6300",
+    "website": "https://www.austintexas.gov/services/visit-barton-springs-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "osm": "way/27442711",
+    "miles": 1.7
+   },
+   "id": "bartonspringspool-097a0181de"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.746921,
+     30.240197
+    ]
+   },
+   "properties": {
+    "name": "Big Stacy Pool",
+    "town": "Austin",
+    "address": "700 E. Live Oak St.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-445-0304",
+    "website": "https://www.austintexas.gov/parks/locations/big-stacy-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/384228919",
+    "miles": 1.9
+   },
+   "id": "bigstacypool-aae0f9566c"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.641701,
+     30.297797
+    ]
+   },
+   "properties": {
+    "name": "Colony Park Pool",
+    "town": "Austin",
+    "address": "7400 Loyola Ln.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-974-1236",
+    "website": "https://www.austintexas.gov/parks/locations/colony-park-district-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 6.4
+   },
+   "id": "colonyparkpool-9e687b5537"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.773204,
+     30.276522
+    ]
+   },
+   "properties": {
+    "name": "Deep Eddy Pool",
+    "town": "Austin",
+    "address": "401 Deep Eddy Ave.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-472-8546",
+    "website": "https://www.austintexas.gov/parks/locations/deep-eddy-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "note": "The city listed a closure on December 6, 2026. Check the facility page for reopening.",
+    "osm": "way/206160759",
+    "miles": 1.9
+   },
+   "id": "deepeddypool-2299ba007b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.783414,
+     30.468167
+    ]
+   },
+   "properties": {
+    "name": "Springwoods Pool",
+    "town": "Austin",
+    "address": "13320 Lyndhurst St.",
+    "kind": "Outdoor pool",
+    "season": "Year-round",
+    "operator": "City of Austin",
+    "phone": "512-996-8978",
+    "website": "https://www.austintexas.gov/parks/locations/springwoods-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "osm": "way/31064109",
+    "miles": 14.1
+   },
+   "id": "springwoodspool-d59988dbc2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.720029,
+     30.412452
+    ]
+   },
+   "properties": {
+    "name": "Balcones Pool",
+    "town": "Austin",
+    "address": "12017 Amherst Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-821-2053",
+    "website": "https://www.austintexas.gov/parks/locations/balcones-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/110165334",
+    "miles": 10.1
+   },
+   "id": "balconespool-e4ef6c2c40"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.730371,
+     30.340442
+    ]
+   },
+   "properties": {
+    "name": "Brentwood Pool",
+    "town": "Austin",
+    "address": "6710 Arroyo Seco St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-453-1725",
+    "website": "https://www.austintexas.gov/parks/locations/brentwood-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 5.1
+   },
+   "id": "brentwoodpool-dc1a2f2f92"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.785412,
+     30.427968
+    ]
+   },
+   "properties": {
+    "name": "Canyon Vista Pool",
+    "town": "Austin",
+    "address": "8455 Spicewood Springs Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-996-8038",
+    "website": "https://www.austintexas.gov/parks/locations/canyon-vista-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/585512917",
+    "miles": 11.4
+   },
+   "id": "canyonvistapool-d5f3eb3bbf"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.691427,
+     30.237022
+    ]
+   },
+   "properties": {
+    "name": "Civitan Pool",
+    "town": "Austin",
+    "address": "513 Vargas Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-386-5743",
+    "website": "https://www.austintexas.gov/parks/locations/civitan-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 3.7
+   },
+   "id": "civitanpool-ce1af6109e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.862116,
+     30.213699
+    ]
+   },
+   "properties": {
+    "name": "Dick Nichols Pool",
+    "town": "Austin",
+    "address": "8011 Beckett Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-899-0348",
+    "website": "https://www.austintexas.gov/parks/locations/dick-nichols-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/44622901",
+    "miles": 8.0
+   },
+   "id": "dicknicholspool-fca69d5da0"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80203,
+     30.184747
+    ]
+   },
+   "properties": {
+    "name": "Dittmar Pool",
+    "town": "Austin",
+    "address": "1009 W. Dittmar Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-693-4698",
+    "website": "https://www.austintexas.gov/parks/locations/dittmar-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/431249555",
+    "miles": 6.7
+   },
+   "id": "dittmarpool-5b4678bc45"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.673411,
+     30.314319
+    ]
+   },
+   "properties": {
+    "name": "Dottie Jordan Pool",
+    "town": "Austin",
+    "address": "2803 Loyola Ln.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-928-3721",
+    "website": "https://www.austintexas.gov/parks/locations/dottie-jordan-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 5.3
+   },
+   "id": "dottiejordanpool-16a1201fd2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.738018,
+     30.186541
+    ]
+   },
+   "properties": {
+    "name": "Dove Springs Pool",
+    "town": "Austin",
+    "address": "5801 Ainez Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-444-6136",
+    "website": "https://www.austintexas.gov/parks/locations/dove-springs-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/30812714",
+    "miles": 5.6
+   },
+   "id": "dovespringspool-610ca91d1f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.79977,
+     30.212403
+    ]
+   },
+   "properties": {
+    "name": "Garrison Pool",
+    "town": "Austin",
+    "address": "6001 Menchaca Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-442-4048",
+    "website": "https://www.austintexas.gov/parks/locations/garrison-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "osm": "way/1038928061",
+    "miles": 5.1
+   },
+   "id": "garrisonpool-e3ea4aca36"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.758785,
+     30.239796
+    ]
+   },
+   "properties": {
+    "name": "Gillis Pool",
+    "town": "Austin",
+    "address": "2410 Durwood Ave.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9330",
+    "website": "https://www.austintexas.gov/parks/locations/gillis-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 2.1
+   },
+   "id": "gillispool-c57be7085f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.692146,
+     30.277546
+    ]
+   },
+   "properties": {
+    "name": "Givens Pool",
+    "town": "Austin",
+    "address": "3811 E. 12th St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-593-6537",
+    "website": "https://www.austintexas.gov/parks/locations/givens-district-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/583734038",
+    "miles": 3.1
+   },
+   "id": "givenspool-dd5de8b7ec"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.691205,
+     30.259816
+    ]
+   },
+   "properties": {
+    "name": "Govalle Pool",
+    "town": "Austin",
+    "address": "5200 Bolm Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-1255",
+    "website": "https://www.austintexas.gov/parks/locations/govalle-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/368787452",
+    "miles": 3.1
+   },
+   "id": "govallepool-cb10196815"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.706498,
+     30.360755
+    ]
+   },
+   "properties": {
+    "name": "Kennemer Pool",
+    "town": "Austin",
+    "address": "1031 Peyton Gin Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-821-2454",
+    "website": "https://www.austintexas.gov/parks/locations/kennemer-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 6.8
+   },
+   "id": "kennemerpool-34ca879c86"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.742711,
+     30.220259
+    ]
+   },
+   "properties": {
+    "name": "Mabel Davis Pool",
+    "town": "Austin",
+    "address": "3427 Parker Ln.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-441-5247",
+    "website": "https://www.austintexas.gov/parks/locations/mabel-davis-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 3.2
+   },
+   "id": "mabeldavispool-c1e7fb0556"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.729158,
+     30.250373
+    ]
+   },
+   "properties": {
+    "name": "Martin Pool",
+    "town": "Austin",
+    "address": "1626 Nash Hernandez Sr. Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-469-0948",
+    "website": "https://www.austintexas.gov/parks/locations/martin-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/1232070526",
+    "miles": 1.4
+   },
+   "id": "martinpool-c434166758"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.719335,
+     30.252858
+    ]
+   },
+   "properties": {
+    "name": "Metz Pool",
+    "town": "Austin",
+    "address": "2309 Canterbury St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-391-6212",
+    "website": "https://www.austintexas.gov/parks/locations/metz-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/997235527",
+    "miles": 1.7
+   },
+   "id": "metzpool-b1087aa1b4"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.699057,
+     30.231947
+    ]
+   },
+   "properties": {
+    "name": "Montopolis Pool",
+    "town": "Austin",
+    "address": "1200 Montopolis Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-389-6022",
+    "website": "https://www.austintexas.gov/parks/locations/montopolis-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 3.6
+   },
+   "id": "montopolispool-5107132dad"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.758708,
+     30.353366
+    ]
+   },
+   "properties": {
+    "name": "Murchison Pool",
+    "town": "Austin",
+    "address": "7022 Hart Ln.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-241-0618",
+    "website": "https://www.austintexas.gov/parks/locations/murchison-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 6.0
+   },
+   "id": "murchisonpool-c0f589b33e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.713077,
+     30.262201
+    ]
+   },
+   "properties": {
+    "name": "Parque Zaragoza Pool",
+    "town": "Austin",
+    "address": "2611 Webberville Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-243-5217",
+    "website": "https://www.austintexas.gov/parks/locations/parque-zaragoza-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.8
+   },
+   "id": "parquezaragozapool-4a00e36787"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.714002,
+     30.296593
+    ]
+   },
+   "properties": {
+    "name": "Patterson Pool",
+    "town": "Austin",
+    "address": "4200 Brookview Dr.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-542-9685",
+    "website": "https://www.austintexas.gov/parks/locations/patterson-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 2.7
+   },
+   "id": "pattersonpool-776713e28b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.743798,
+     30.311879
+    ]
+   },
+   "properties": {
+    "name": "Ramsey Pool",
+    "town": "Austin",
+    "address": "4201 Burnet Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-380-9131",
+    "website": "https://www.austintexas.gov/parks/locations/ramsey-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 3.1
+   },
+   "id": "ramseypool-36b0b1534d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.770873,
+     30.30309
+    ]
+   },
+   "properties": {
+    "name": "Reed Pool",
+    "town": "Austin",
+    "address": "2614 Pecos St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-542-9782",
+    "website": "https://www.austintexas.gov/parks/locations/reed-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 3.0
+   },
+   "id": "reedpool-3f2d8b194d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.713776,
+     30.271213
+    ]
+   },
+   "properties": {
+    "name": "Rosewood Pool",
+    "town": "Austin",
+    "address": "2300 Rosewood Ave.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-473-8469",
+    "website": "https://www.austintexas.gov/parks/locations/rosewood-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/210286953",
+    "miles": 1.8
+   },
+   "id": "rosewoodpool-a884af7aed"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727116,
+     30.306848
+    ]
+   },
+   "properties": {
+    "name": "Shipe Pool",
+    "town": "Austin",
+    "address": "4400 Avenue G",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-1245",
+    "website": "https://www.austintexas.gov/parks/locations/shipe-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 2.9
+   },
+   "id": "shipepool-1e0d7d21f2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.740791,
+     30.349213
+    ]
+   },
+   "properties": {
+    "name": "Sheffield Northwest Pool",
+    "town": "Austin",
+    "address": "7000 Ardath St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-453-0194",
+    "website": "https://www.austintexas.gov/parks/locations/beverly-s-sheffield-northwest-municipal-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Check admission",
+    "osm": "way/189871190",
+    "miles": 5.7
+   },
+   "id": "sheffieldnorthwestpool-386b6afb82"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.746921,
+     30.240197
+    ]
+   },
+   "properties": {
+    "name": "Stacy Wading Pool",
+    "town": "Austin",
+    "address": "1401 Sunset Ln.",
+    "kind": "Wading pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-693-2174",
+    "website": "https://www.austintexas.gov/parks/locations/little-stacy-wading-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/384228919",
+    "miles": 1.9
+   },
+   "id": "stacywadingpool-27109c9653"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.679502,
+     30.398444
+    ]
+   },
+   "properties": {
+    "name": "Walnut Creek Pool",
+    "town": "Austin",
+    "address": "12138 N Lamar Blvd",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-834-0824",
+    "website": "https://www.austintexas.gov/parks/locations/walnut-creek-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 9.8
+   },
+   "id": "walnutcreekpool-2dc325ecd5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.757053,
+     30.277396
+    ]
+   },
+   "properties": {
+    "name": "West Austin Pool",
+    "town": "Austin",
+    "address": "1317 W. 10th St.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-236-1303",
+    "website": "https://www.austintexas.gov/parks/locations/west-austin-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.1
+   },
+   "id": "westaustinpool-400d367a85"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.764969,
+     30.286483
+    ]
+   },
+   "properties": {
+    "name": "Westenfield Pool",
+    "town": "Austin",
+    "address": "2000 Enfield Rd.",
+    "kind": "Outdoor pool",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-474-2682",
+    "website": "https://www.austintexas.gov/parks/locations/westenfield-pool",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.9
+   },
+   "id": "westenfieldpool-38d071559e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.746894,
+     30.302605
+    ]
+   },
+   "properties": {
+    "name": "Bailey Splash Pad",
+    "town": "Austin",
+    "address": "1201 W. 33rd St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/bailey-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 2.5
+   },
+   "id": "baileysplashpad-3c38139a73"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.697418,
+     30.305172
+    ]
+   },
+   "properties": {
+    "name": "Bartholomew Splash Pad",
+    "town": "Austin",
+    "address": "5201 Berkman Dr.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/bartholomew-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/900554943",
+    "miles": 3.8
+   },
+   "id": "bartholomewsplashpad-e8c13b442c"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.737956,
+     30.277508
+    ]
+   },
+   "properties": {
+    "name": "Chestnut Splash Pad",
+    "town": "Austin",
+    "address": "2205 E. 16th St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/chestnut-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 0.8
+   },
+   "id": "chestnutsplashpad-31cec6cc66"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.764103,
+     30.282105
+    ]
+   },
+   "properties": {
+    "name": "Clarksville Splash Pad",
+    "town": "Austin",
+    "address": "1811 W. 11th St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/clarksville-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.6
+   },
+   "id": "clarksvillesplashpad-f1421ec0ee"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.732126,
+     30.291144
+    ]
+   },
+   "properties": {
+    "name": "Eastwoods Splash Pad",
+    "town": "Austin",
+    "address": "3001 Harris Park Blvd.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/eastwoods-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.8
+   },
+   "id": "eastwoodssplashpad-21e280f4ad"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.755231,
+     30.260197
+    ]
+   },
+   "properties": {
+    "name": "Liz Carpenter Splash Pad",
+    "town": "Austin",
+    "address": "200 Dawson Rd.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/liz-carpenter-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "note": "The city listed a closure on December 6, 2026. Check the facility page for reopening.",
+    "miles": 0.9
+   },
+   "id": "lizcarpentersplashpad-5acd601481"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.730171,
+     30.269695
+    ]
+   },
+   "properties": {
+    "name": "Lott Splash Pad",
+    "town": "Austin",
+    "address": "1180 Curve St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/lott-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 0.8
+   },
+   "id": "lottsplashpad-634218dc95"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.71813,
+     30.252684
+    ]
+   },
+   "properties": {
+    "name": "Metz Splash Pad",
+    "town": "Austin",
+    "address": "2407 Canterbury St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/metz-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.8
+   },
+   "id": "metzsplashpad-25e2eacece"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.763671,
+     30.246924
+    ]
+   },
+   "properties": {
+    "name": "Ricky Guerrero Splash Pad",
+    "town": "Austin",
+    "address": "1100 Brodie St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/ricky-guerrero-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "City facility location",
+    "admission": "Free",
+    "miles": 1.9
+   },
+   "id": "rickyguerrerosplashpad-4746b770b0"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.713776,
+     30.271213
+    ]
+   },
+   "properties": {
+    "name": "Rosewood Splash Pad",
+    "town": "Austin",
+    "address": "2300 Rosewood Ave.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "City of Austin",
+    "phone": "512-974-9332",
+    "website": "https://www.austintexas.gov/parks/locations/rosewood-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "way/210286953",
+    "miles": 1.8
+   },
+   "id": "rosewoodsplashpad-6f895bbf50"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.752196,
+     30.281711
+    ]
+   },
+   "properties": {
+    "name": "Pease Splashpad",
+    "town": "Austin",
+    "address": "1100 Kingsbury St.",
+    "kind": "Splash pad",
+    "season": "Seasonal",
+    "operator": "Pease Park Conservancy",
+    "phone": "512-842-9018",
+    "website": "https://www.austintexas.gov/parks/locations/pease-splash-pad",
+    "source": "https://www.austintexas.gov/parks/locations/pools-and-splash-pads",
+    "position": "Mapped venue",
+    "admission": "Free",
+    "osm": "node/4677333434",
+    "miles": 1.1
+   },
+   "id": "peasesplashpad-0d4eadb878"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.698219,
+     30.507301
+    ]
+   },
+   "properties": {
+    "name": "Micki Krebsbach Pool",
+    "town": "Round Rock",
+    "address": "301 Deepwood Dr",
+    "kind": "Outdoor pool",
+    "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/",
+    "note": "Play features and a lap lane during recreational swim.",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Round Rock",
+    "admission": "Check admission",
+    "osm": "way/231040473",
+    "miles": 16.8
+   },
+   "id": "mickikrebsbachpool-be2a07d641"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.668266,
+     30.509476
+    ]
+   },
+   "properties": {
+    "name": "Lake Creek Pool",
+    "town": "Round Rock",
+    "address": "800 Deerfoot Dr",
+    "kind": "Outdoor pool",
+    "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Round Rock",
+    "admission": "Check admission",
+    "osm": "way/192323962",
+    "miles": 17.3
+   },
+   "id": "lakecreekpool-03f77bed96"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.633296,
+     30.524765
+    ]
+   },
+   "properties": {
+    "name": "Rock’N River Water Park",
+    "town": "Round Rock",
+    "address": "3300 E Palm Valley Blvd",
+    "kind": "Water park",
+    "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/",
+    "note": "Municipal water park at Old Settlers Park.",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Round Rock",
+    "admission": "Check admission",
+    "miles": 19.0
+   },
+   "id": "rocknriverwaterpark-8a854c4be0"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.66143,
+     30.496341
+    ]
+   },
+   "properties": {
+    "name": "Clay Madsen Recreation Center Pool",
+    "town": "Round Rock",
+    "address": "1600 Gattis School Rd",
+    "kind": "Indoor pool",
+    "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/",
+    "note": "Check the recreation center’s daily pool schedule.",
+    "position": "Census street address",
+    "season": "Year-round",
+    "operator": "City of Round Rock",
+    "admission": "Check admission",
+    "miles": 16.6
+   },
+   "id": "claymadsenrecreationcenterpool-c8fe61fa16"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.677488,
+     30.508886
+    ]
+   },
+   "properties": {
+    "name": "Prete Plaza Splash Fountain",
+    "town": "Round Rock",
+    "address": "221 E Main St",
+    "kind": "Splash pad",
+    "website": "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/",
+    "position": "Census street address",
+    "season": "Check schedule",
+    "operator": "City of Round Rock",
+    "admission": "Check admission",
+    "miles": 17.2
+   },
+   "id": "preteplazasplashfountain-2215278358"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.825906,
+     30.502321
+    ]
+   },
+   "properties": {
+    "name": "Buttercup Creek Pool",
+    "town": "Cedar Park",
+    "address": "411 Twin Oak Trl",
+    "kind": "Outdoor pool",
+    "website": "https://www.cedarparktexas.gov/176/Aquatics",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Cedar Park",
+    "admission": "Check admission",
+    "osm": "way/1423782353",
+    "miles": 17.0
+   },
+   "id": "buttercupcreekpool-f1e4100e91"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.841325,
+     30.478692
+    ]
+   },
+   "properties": {
+    "name": "Elizabeth Milburn Pool",
+    "town": "Cedar Park",
+    "address": "1901 Sun Chase Blvd",
+    "kind": "Outdoor pool",
+    "website": "https://www.cedarparktexas.gov/176/Aquatics",
+    "note": "Heated lap swimming runs outside the summer season.",
+    "position": "Mapped venue",
+    "season": "Year-round",
+    "operator": "City of Cedar Park",
+    "admission": "Check admission",
+    "osm": "way/29410580",
+    "miles": 15.7
+   },
+   "id": "elizabethmilburnpool-e76218ad80"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.86895,
+     30.521335
+    ]
+   },
+   "properties": {
+    "name": "Veterans Memorial Pool",
+    "town": "Cedar Park",
+    "address": "2525 W New Hope Dr",
+    "kind": "Outdoor pool",
+    "website": "https://www.cedarparktexas.gov/176/Aquatics",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Cedar Park",
+    "admission": "Check admission",
+    "osm": "way/164232466",
+    "miles": 19.1
+   },
+   "id": "veteransmemorialpool-c505e124e2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.619526,
+     30.445173
+    ]
+   },
+   "properties": {
+    "name": "Gilleland Creek Pool",
+    "town": "Pflugerville",
+    "address": "700 N Railroad Ave",
+    "kind": "Outdoor pool",
+    "website": "https://www.pflugervilletx.gov/pools-swimming",
+    "position": "Mapped venue",
+    "season": "Check schedule",
+    "operator": "City of Pflugerville",
+    "admission": "Check admission",
+    "osm": "way/351286164",
+    "miles": 14.3
+   },
+   "id": "gillelandcreekpool-11e2e99cba"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.607372,
+     30.442694
+    ]
+   },
+   "properties": {
+    "name": "Scott Mentzer Pool",
+    "town": "Pflugerville",
+    "address": "901 Old Hutto Rd",
+    "kind": "Outdoor pool",
+    "website": "https://www.pflugervilletx.gov/pools-swimming",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Pflugerville",
+    "admission": "Check admission",
+    "miles": 14.6
+   },
+   "id": "scottmentzerpool-d648f268fe"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.641531,
+     30.45795
+    ]
+   },
+   "properties": {
+    "name": "Windermere Pool",
+    "town": "Pflugerville",
+    "address": "16800 Gower St",
+    "kind": "Outdoor pool",
+    "website": "https://www.pflugervilletx.gov/pools-swimming",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Pflugerville",
+    "admission": "Check admission",
+    "osm": "way/275619224",
+    "miles": 14.5
+   },
+   "id": "windermerepool-5bd2ea0c48"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.583603,
+     30.476732
+    ]
+   },
+   "properties": {
+    "name": "Falcon Pointe Splash Pad",
+    "town": "Pflugerville",
+    "address": "1813 Tranquility Ln",
+    "kind": "Splash pad",
+    "website": "https://www.pflugervilletx.gov/pools-swimming",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Pflugerville",
+    "admission": "Check admission",
+    "osm": "way/558677278",
+    "miles": 17.3
+   },
+   "id": "falconpointesplashpad-089bdc50ee"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.69333,
+     30.665404
+    ]
+   },
+   "properties": {
+    "name": "Williams Drive Pool",
+    "town": "Georgetown",
+    "address": "3201 Williams Dr",
+    "kind": "Outdoor pool",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "osm": "way/549069855",
+    "miles": 27.7
+   },
+   "id": "williamsdrivepool-192d247d26"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.713344,
+     30.696446
+    ]
+   },
+   "properties": {
+    "name": "Village Pool",
+    "town": "Georgetown",
+    "address": "370 Village Commons Blvd",
+    "kind": "Outdoor pool",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Street address",
+    "season": "Check schedule",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 29.7
+   },
+   "id": "villagepool-b346c9c065"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.67498,
+     30.651007
+    ]
+   },
+   "properties": {
+    "name": "Georgetown Recreation Center Natatorium",
+    "town": "Georgetown",
+    "address": "1003 N Austin Ave",
+    "kind": "Indoor pool",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Census street address",
+    "season": "Year-round",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 26.8
+   },
+   "id": "georgetownrecreationcenternatatorium-a32d780081"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.67498,
+     30.651007
+    ]
+   },
+   "properties": {
+    "name": "Georgetown Recreation Center Outdoor Play Pool",
+    "town": "Georgetown",
+    "address": "1003 N Austin Ave",
+    "kind": "Outdoor pool",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "note": "Separate seasonal pool on the recreation center campus.",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 26.8
+   },
+   "id": "georgetownrecreationcenteroutdoorplaypool-85075a1e19"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.668797,
+     30.630642
+    ]
+   },
+   "properties": {
+    "name": "San Jose Park Splash Pad",
+    "town": "Georgetown",
+    "address": "1707 San Jose St",
+    "kind": "Splash pad",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 25.5
+   },
+   "id": "sanjoseparksplashpad-0b8d9bedd0"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.675057,
+     30.591983
+    ]
+   },
+   "properties": {
+    "name": "Rabbit Hill Park Splash Pad",
+    "town": "Georgetown",
+    "address": "1109 Blue Ridge Dr",
+    "kind": "Splash pad",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 22.8
+   },
+   "id": "rabbithillparksplashpad-14b45a3044"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.788197,
+     30.595175
+    ]
+   },
+   "properties": {
+    "name": "Garey Park Splash Pad",
+    "town": "Georgetown",
+    "address": "6450 RM 2243",
+    "kind": "Splash pad",
+    "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/348",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Georgetown",
+    "admission": "Check admission",
+    "miles": 22.8
+   },
+   "id": "gareyparksplashpad-5938aa1110"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.866348,
+     30.565884
+    ]
+   },
+   "properties": {
+    "name": "Robin Bledsoe Park Splash Pad",
+    "town": "Leander",
+    "address": "601 S Bagdad Rd",
+    "kind": "Splash pad",
+    "website": "https://www.leandertx.gov/facilities/facility/details/robinbledsoeparksplashpad-17",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Leander",
+    "admission": "Check admission",
+    "osm": "way/1020514098",
+    "miles": 21.9
+   },
+   "id": "robinbledsoeparksplashpad-80fef322c1"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.813025,
+     30.559799
+    ]
+   },
+   "properties": {
+    "name": "Lakewood Park Splash Pad",
+    "town": "Leander",
+    "address": "2040 Artesian Springs Crossing",
+    "kind": "Splash pad",
+    "website": "https://www.leandertx.gov/Facilities/Facility/Details/Lakewood-Park-11",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Leander",
+    "admission": "Check admission",
+    "miles": 20.6
+   },
+   "id": "lakewoodparksplashpad-13e8998ad1"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.534565,
+     30.519463
+    ]
+   },
+   "properties": {
+    "name": "Glenwood Splash Pad",
+    "town": "Hutto",
+    "address": "101 Fishbaugh Dr",
+    "kind": "Splash pad",
+    "website": "https://www.huttotx.gov/facilities/facility/details/glenwood-splash-pad-3",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Hutto",
+    "admission": "Check admission",
+    "miles": 21.4
+   },
+   "id": "glenwoodsplashpad-70bef6f951"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.541668,
+     30.544335
+    ]
+   },
+   "properties": {
+    "name": "Fritz Park Splash Pad",
+    "town": "Hutto",
+    "address": "400 Park St",
+    "kind": "Splash pad",
+    "website": "https://www.huttotx.gov/facilities/facility/details/fritzpark-2",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Hutto",
+    "admission": "Check admission",
+    "miles": 22.6
+   },
+   "id": "fritzparksplashpad-6d6f339421"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.994126,
+     30.3514
+    ]
+   },
+   "properties": {
+    "name": "Lakeway Swim Center",
+    "town": "Lakeway",
+    "address": "3103 Lakeway Blvd",
+    "kind": "Outdoor pool",
+    "website": "https://www.lakeway-tx.gov/84/Swim-Center",
+    "note": "Lap and leisure pools have different operating seasons.",
+    "position": "Census street address",
+    "season": "Year-round",
+    "operator": "City of Lakeway",
+    "admission": "Check admission",
+    "miles": 16.1
+   },
+   "id": "lakewayswimcenter-ffa5189922"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827228,
+     30.084631
+    ]
+   },
+   "properties": {
+    "name": "Buda City Park Splash Pad",
+    "town": "Buda",
+    "address": "204 San Antonio Rd",
+    "kind": "Splash pad",
+    "website": "https://www.budatx.gov/285/City-Park",
+    "note": "Check the park’s construction updates before visiting.",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Buda",
+    "admission": "Check admission",
+    "miles": 13.6
+   },
+   "id": "budacityparksplashpad-785cf0e66d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.884339,
+     29.990289
+    ]
+   },
+   "properties": {
+    "name": "James Adkins Pool",
+    "town": "Kyle",
+    "address": "1100 W Center St",
+    "kind": "Outdoor pool",
+    "website": "https://www.cityofkyle.gov/living-here/parks-and-recreation/pool-and-aquatics/",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Kyle",
+    "admission": "Check admission",
+    "osm": "way/274592394",
+    "miles": 20.9
+   },
+   "id": "jamesadkinspool-27f2f035cc"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.885943,
+     29.989943
+    ]
+   },
+   "properties": {
+    "name": "Gregg-Clarke Park Splash Pad",
+    "town": "Kyle",
+    "address": "1231 W Center St",
+    "kind": "Splash pad",
+    "website": "https://www.cityofkyle.gov/living-here/parks-and-recreation/pool-and-aquatics/",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Kyle",
+    "admission": "Check admission",
+    "miles": 21.0
+   },
+   "id": "greggclarkeparksplashpad-0f172e4661"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.857166,
+     29.99333
+    ]
+   },
+   "properties": {
+    "name": "Steeplechase Park Splash Pad",
+    "town": "Kyle",
+    "address": "295 Hallie Dr",
+    "kind": "Splash pad",
+    "website": "https://www.cityofkyle.gov/living-here/parks-and-recreation/pool-and-aquatics/",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Kyle",
+    "admission": "Check admission",
+    "miles": 20.1
+   },
+   "id": "steeplechaseparksplashpad-7663bc8a94"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.877151,
+     30.031458
+    ]
+   },
+   "properties": {
+    "name": "La Verde Park Splash Pad",
+    "town": "Kyle",
+    "address": "3901 Burnham Rd",
+    "kind": "Splash pad",
+    "website": "https://www.cityofkyle.gov/living-here/parks-and-recreation/pool-and-aquatics/",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Kyle",
+    "admission": "Check admission",
+    "miles": 18.2
+   },
+   "id": "laverdeparksplashpad-8d156fc904"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.082301,
+     30.210956
+    ]
+   },
+   "properties": {
+    "name": "Founders Memorial Pool",
+    "town": "Dripping Springs",
+    "address": "419 Founders Park Rd",
+    "kind": "Outdoor pool",
+    "website": "https://www.drippingspringstx.gov/363/Aquatics",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Dripping Springs",
+    "admission": "Check admission",
+    "miles": 20.6
+   },
+   "id": "foundersmemorialpool-f28164b673"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.931786,
+     29.878478
+    ]
+   },
+   "properties": {
+    "name": "Rio Vista Pool & Splashpad",
+    "town": "San Marcos",
+    "address": "555 Cheatham St",
+    "kind": "Outdoor pool",
+    "website": "https://www.sanmarcostx.gov/1209/Aquatic-Facilities",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of San Marcos",
+    "admission": "Check admission",
+    "miles": 29.1
+   },
+   "id": "riovistapoolsplashpad-4c165ebb47"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.945988,
+     29.882124
+    ]
+   },
+   "properties": {
+    "name": "Activity Center Natatorium",
+    "town": "San Marcos",
+    "address": "501 E Hopkins St",
+    "kind": "Indoor pool",
+    "website": "https://www.sanmarcostx.gov/1209/Aquatic-Facilities",
+    "position": "Census street address",
+    "season": "Year-round",
+    "operator": "City of San Marcos",
+    "admission": "Check admission",
+    "miles": 29.2
+   },
+   "id": "activitycenternatatorium-39420d4eb4"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.666926,
+     29.887023
+    ]
+   },
+   "properties": {
+    "name": "Lockhart City Park Pool",
+    "town": "Lockhart",
+    "address": "504 City Park Rd",
+    "kind": "Outdoor pool",
+    "website": "https://www.cityoflockhart.gov/Facilities/Facility/Details/City-Pool-Splash-Pads-3",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Lockhart",
+    "admission": "Check admission",
+    "miles": 26.7
+   },
+   "id": "lockhartcityparkpool-450a68bc17"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.666926,
+     29.887023
+    ]
+   },
+   "properties": {
+    "name": "Lockhart City Park Splash Pad",
+    "town": "Lockhart",
+    "address": "504 City Park Rd",
+    "kind": "Splash pad",
+    "website": "https://www.cityoflockhart.gov/Facilities/Facility/Details/City-Pool-Splash-Pads-3",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Lockhart",
+    "admission": "Check admission",
+    "miles": 26.7
+   },
+   "id": "lockhartcityparksplashpad-b5ed2d2887"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.696083,
+     29.874515
+    ]
+   },
+   "properties": {
+    "name": "Maple Street Splash Pad",
+    "town": "Lockhart",
+    "address": "1507 Maple St",
+    "kind": "Splash pad",
+    "website": "https://www.cityoflockhart.gov/Facilities/Facility/Details/City-Pool-Splash-Pads-3",
+    "note": "The splash pad is across from the sports complex.",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "City of Lockhart",
+    "admission": "Check admission",
+    "miles": 27.3
+   },
+   "id": "maplestreetsplashpad-c26123eb58"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.697753,
+     29.855386
+    ]
+   },
+   "properties": {
+    "name": "Lockhart State Park Pool",
+    "town": "Lockhart",
+    "address": "2012 State Park Rd",
+    "kind": "Outdoor pool",
+    "website": "https://tpwd.texas.gov/state-parks/lockhart/fees-facilities/swimming-pool",
+    "note": "Check the state park’s pool and admission information before driving.",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "Texas State Parks",
+    "admission": "Check admission",
+    "miles": 28.6
+   },
+   "id": "lockhartstateparkpool-4593cedb79"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.325221,
+     30.115383
+    ]
+   },
+   "properties": {
+    "name": "Fisherman’s Park Splash Pad",
+    "town": "Bastrop",
+    "address": "1200 Willow St",
+    "kind": "Splash pad",
+    "website": "https://www.cityofbastrop.org/page/parks.parks_and_trails",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Bastrop",
+    "admission": "Check admission",
+    "miles": 27.1
+   },
+   "id": "fishermansparksplashpad-57754f549d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.415131,
+     30.580732
+    ]
+   },
+   "properties": {
+    "name": "Murphy Park Pool",
+    "town": "Taylor",
+    "address": "1600 Veterans Dr",
+    "kind": "Outdoor pool",
+    "website": "https://www.taylortx.gov/243/Murphy-Park",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "City of Taylor",
+    "admission": "Check admission",
+    "miles": 29.2
+   },
+   "id": "murphyparkpool-baa4727b4b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.803532,
+     30.457704
+    ]
+   },
+   "properties": {
+    "name": "Anderson Mill Pool",
+    "town": "Austin",
+    "address": "10701 School House Ln",
+    "kind": "Outdoor pool",
+    "website": "https://www.amld.org/aquatics-fitness-center-hours",
+    "note": "District visitor fees and registration apply.",
+    "position": "Mapped venue",
+    "season": "Check schedule",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "osm": "way/92014926",
+    "miles": 13.6
+   },
+   "id": "andersonmillpool-b1e77a16de"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.819211,
+     30.455782
+    ]
+   },
+   "properties": {
+    "name": "El Salido Pool",
+    "town": "Austin",
+    "address": "11500 El Salido Pkwy",
+    "kind": "Outdoor pool",
+    "website": "https://www.amld.org/aquatics-fitness-center-hours",
+    "note": "Check the district schedule for lap swim and open swim.",
+    "position": "Mapped venue",
+    "season": "Check schedule",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "osm": "way/31028860",
+    "miles": 13.8
+   },
+   "id": "elsalidopool-e8f325bb84"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.376094,
+     30.350952
+    ]
+   },
+   "properties": {
+    "name": "Morris Memorial Pool",
+    "town": "Elgin",
+    "address": "802 N Ave C",
+    "kind": "Outdoor pool",
+    "website": "https://www.elgintexas.gov/270/Morris-Memorial-Pool",
+    "position": "Mapped venue",
+    "season": "Seasonal",
+    "operator": "City of Elgin",
+    "admission": "Check admission",
+    "osm": "way/135313283",
+    "miles": 22.6
+   },
+   "id": "morrismemorialpool-5f7b8f4495"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.73604,
+     30.505176
+    ]
+   },
+   "properties": {
+    "name": "Cat Hollow Pool",
+    "town": "Round Rock",
+    "address": "8600 O’Connor Dr",
+    "kind": "Outdoor pool",
+    "website": "https://bcmudtx.gov/filestorage/13130/13284/October_2026_-_March_2027---_MASTER_9.29.26.pdf#page=22",
+    "note": "District pool. Check day-use fees and the lap or open swim schedule.",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "miles": 16.4
+   },
+   "id": "cathollowpool-294eda146f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.73894,
+     30.519634
+    ]
+   },
+   "properties": {
+    "name": "Creekside Pool",
+    "town": "Round Rock",
+    "address": "4300 Brushy Creek Rd",
+    "kind": "Outdoor pool",
+    "website": "https://bcmudtx.gov/filestorage/13130/13284/October_2026_-_March_2027---_MASTER_9.29.26.pdf#page=22",
+    "note": "District pool. Check day-use fees and the lap or open swim schedule.",
+    "position": "Census street address",
+    "season": "Seasonal",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "miles": 17.4
+   },
+   "id": "creeksidepool-c145ac6a7d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.723718,
+     30.488891
+    ]
+   },
+   "properties": {
+    "name": "Highland Horizon Pool",
+    "town": "Round Rock",
+    "address": "416 Highland Horizon",
+    "kind": "Outdoor pool",
+    "website": "https://bcmudtx.gov/filestorage/13130/13284/October_2026_-_March_2027---_MASTER_9.29.26.pdf#page=22",
+    "note": "District pool. Check day-use fees and the lap or open swim schedule.",
+    "position": "Street address",
+    "season": "Seasonal",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "miles": 15.4
+   },
+   "id": "highlandhorizonpool-8af5d5fe13"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.735123,
+     30.54631
+    ]
+   },
+   "properties": {
+    "name": "Sendero Springs Pool",
+    "town": "Round Rock",
+    "address": "4203 Pasada Ln",
+    "kind": "Outdoor pool",
+    "website": "https://bcmudtx.gov/filestorage/13130/13284/October_2026_-_March_2027---_MASTER_9.29.26.pdf#page=22",
+    "note": "District pool. Check day-use fees and the lap or open swim schedule.",
+    "position": "Census street address",
+    "season": "Year-round",
+    "operator": "Public district",
+    "admission": "Check admission",
+    "miles": 19.3
+   },
+   "id": "senderospringspool-2e70fc1b5f"
+  }
+ ]
 }

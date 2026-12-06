@@ -1,34 +1,97 @@
-// config.js — this shopping app's own settings; the engine is /shopmap/app.js.
-// The data (data.geojson, one Point per place) sits beside this file; the
-// title and subtitle are the owner's words (from the earlier report).
 window.SHOP_CONFIG = {
-  title: "Vintage and Used Guitar Shops in Greater Austin",
-  subtitle: "Vintage specialists, boutiques, independents, and chains across the metro",
-  data: './data.geojson?v=20261023g',
-  nameField: "name",            // the property shown as each place's name
-  categoryField: "shop_type",     // the property that colours the pins and groups the list
-  // the dropdowns in the side panel (owner: at least three), each narrowing
-  // the pins and the table; a dropdown whose property has no values in the
-  // data is left out until the data has it
-  filters: [
-    { property: "shop_type", label: "Type" },
-    { property: "sells", label: "New or used" },
-    { property: "city", label: "Area" }
+  "heading": "Vintage & Used Guitars",
+  "subtitle": "Guitar rooms, used gear, builders & repairs",
+  "palette": {
+    "raised": "#452640",
+    "pine": "#603247",
+    "ink": "#30202e",
+    "paper": "#fff7e8",
+    "accent": "#de9b49",
+    "tint": "#f1e3de",
+    "district": "#e2c5c3",
+    "building": "#c9a6ad",
+    "park": "#b3c4b0",
+    "water": "#9cb6c4",
+    "border": "#886f7c"
+  },
+  "markers": [
+    "#73445e",
+    "#8b5821",
+    "#376177",
+    "#42634e",
+    "#92432b",
+    "#56508b",
+    "#635648"
   ],
-  // the table's columns, in this order (the first carries the pin's colour)
-  columns: [
-    { property: "name", header: "Shop" },
-    { property: "shop_type", header: "Type" },
-    { property: "city", header: "Area" }
+  "noun": "Shop",
+  "column": [
+    "inventory",
+    "Inventory or service"
   ],
-  // the rows in a place's popup, in this order (a value that is a web
-  // address becomes a link); empty values are skipped
-  popupFields: [
-    { property: "address", label: "Address" },
-    { property: "phone", label: "Phone" },
-    { property: "website", label: "Website" },
-    { property: "notes", label: "Notes" },
-    { property: "source", label: "Source" }
+  "filters": [
+    [
+      "kind",
+      "Type"
+    ],
+    [
+      "town",
+      "Town or community"
+    ],
+    [
+      "inventory",
+      "Inventory or service"
+    ],
+    [
+      "visit",
+      "Visit arrangements"
+    ]
   ],
-  credit: "Owner research 2026-10-22 \u00b7 \u00a9 OpenStreetMap contributors"
+  "details": [
+    [
+      "inventory",
+      "Inventory"
+    ],
+    [
+      "visit",
+      "Visit arrangements"
+    ],
+    [
+      "phone",
+      "Phone"
+    ],
+    [
+      "position",
+      "Map pin"
+    ]
+  ],
+  "visitor": "Used instruments change hands quickly. Call for a specific model or consignment. Repair specialists and instrument counters have their own categories, and appointment showrooms require advance contact.",
+  "coverage": "The directory compares local guitar specialists, used-instrument counters and luthiers with Austin Classical Guitar’s resource list, shop sites and OpenStreetMap. Guitar Resurrection no longer lists a public storefront.",
+  "sources": [
+    [
+      "Austin Classical Guitar directory",
+      "https://austinclassicalguitar.org/local-resources/austin-area-guitar-shop-list/"
+    ],
+    [
+      "Austin Vintage Guitars",
+      "https://www.austinvintageguitars.com/"
+    ],
+    [
+      "Guitar Resurrection status",
+      "https://www.guitarrez.com/"
+    ]
+  ],
+  "slug": "austin-vintage-guitar",
+  "opening": {
+    "bounds": [
+      [
+        -97.738599,
+        30.354942
+      ],
+      [
+        -97.727655,
+        30.364641
+      ]
+    ],
+    "description": "The map opens near Moon Music Pro in Austin, in the area with the highest concentration of mapped locations within 0.55 miles. Fit map shows the full directory or your current matches."
+  }
 };

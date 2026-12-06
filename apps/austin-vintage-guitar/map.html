@@ -1,58 +1,55 @@
-<!doctype html><html lang="en" data-austin-map><head><meta charset="utf-8">
-  <link rel="icon" href="/favicon.ico?v=20261031f" sizes="16x16 32x32 48x48" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261031f" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20261031f" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261031f" />
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Vintage and Used Guitar Shops in Greater Austin</title>
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css"><link rel="stylesheet" href="/shopmap/style.css?v=20261024a">
-<style>html,body,.shopmap{height:100%;margin:0}body{overflow:hidden}</style>
-<script src="/shared/map-ui.js?v=20261201e"></script></head><body>      <div class="shopmap">
-        <div id="map"></div>
-
-        <!-- left: the side panel — title, the dropdowns, the table; the arrow on
-             its edge slides it away and back (app.js setPanel) -->
-        <aside class="data-panel" id="dataPanel">
-          <div class="panel-head">
-            <h2 id="panelTitle"></h2>
-            <p class="panel-sub" id="panelSub"></p>
-            <div class="result-count" id="resultCount"></div>
-          </div>
-          <div class="filters" id="filters"></div>
-          <!-- Export downloads the rows now in the table as a CSV; Reset puts every dropdown back to All -->
-          <div class="panel-actions">
-            <button class="panel-btn" id="exportBtn" type="button"></button>
-            <button class="panel-btn" id="resetBtn" type="button"></button>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead id="tableHead"></thead>
-              <tbody id="tableBody"></tbody>
-            </table>
-          </div>
-          <!-- the arrow on the panel's edge: part of the panel, so it moves with it and the two always meet -->
-          <button class="panel-toggle" id="panelToggle" type="button" aria-expanded="true" aria-controls="dataPanel">
-            <span class="panel-toggle-arrow" aria-hidden="true"></span>
-          </button>
-        </aside>
-
-        <!-- right: the round control stack, the same as the home map -->
-        <div class="stack">
-          <button class="round" id="ctrlLocate" type="button">&#9678;</button>
-          <button class="round" id="ctrlTilt" type="button" aria-pressed="false">3D</button>
-          <button class="round round-text" id="ctrlSatellite" type="button" aria-pressed="false">Sat</button>
-          <button class="round" id="ctrlExtent" type="button">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3zm11-5h5v5h-2V6h-3zM4 15h2v3h3v2H4zm14 0h2v5h-5v-2h3z"/></svg>
-          </button>
-          <button class="round" id="ctrlZoomIn" type="button">+</button>
-          <button class="round" id="ctrlZoomOut" type="button">&minus;</button>
-        </div>
-
-        <!-- bottom right: the three views -->
-        <div class="views">
-          <button class="view-btn" id="viewStreet" type="button"></button>
-          <button class="view-btn" id="viewNeighborhood" type="button"></button>
-          <button class="view-btn" id="viewCity" type="button"></button>
-        </div>
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Vintage and Used Guitar Shops in Greater Austin</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/heritage-atlas.css?v=20261204g">
+  <link rel="stylesheet" href="/maps/austin-golf/golf.css?v=20261206a">
+  <link rel="stylesheet" href="/shopmap/guide.css?v=20261206pro2">
+  <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script defer src="/shared/map-ui.js?v=20261204s"></script>
+  <script src="./config.js?v=20261206pro"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
+  <script defer src="/shared/visit.js?v=20261109g"></script>
+  <script defer src="/shared/session.js?v=20261122v"></script>
+  <script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="austin-vintage-guitar"></script>
+</head>
+<body>
+  <div id="map" aria-label="Vintage and Used Guitar Shops in Greater Austin map"></div>
+  <header id="mast">
+    <img class="art" src="/shopmap/art/guitars.webp" alt="">
+    <div class="mast-copy"><h1>Vintage &amp; Used Guitars</h1><p class="mast-detail" id="subtitle"></p></div>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Place details" hidden></section></div>
+  <p id="notice" role="status" hidden></p>
+  <nav id="tour-bar" data-map-chat-bar aria-label="Guide controls">
+    <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
+    <button id="extent" type="button">Fit map</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
+  </nav>
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="dialog-head"><h2 id="compare-title">Vintage &amp; Used Guitars</h2><form method="dialog"><button class="close" aria-label="Close filters">×</button></form></div>
+    <div class="compare-scroll">
+      <form id="filters">
+        <label class="search-label">Search places<input type="search" name="query" placeholder="Name, town or street" autocomplete="off"></label>
+      </form>
+      <div class="table-heading"><p id="result-count" aria-live="polite"></p><button id="reset" type="button">Clear filters</button></div>
+      <div class="table-wrap" tabindex="0" aria-label="Matching locations">
+        <table><caption class="sr-only">Matches in order of distance from downtown Austin</caption><thead><tr id="table-head"></tr></thead><tbody id="rows"></tbody></table>
       </div>
-
-<script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script><script src="/shopmap/words.js?v=20261023i"></script><script src="./config.js?v=20261023i"></script><script src="/shopmap/app.js?v=20261030e"></script></body></html>
+      <p id="empty" hidden>No places match these filters.</p>
+    </div>
+    <footer class="sheet-foot"><button id="export" type="button">Download CSV</button><button id="show-map" type="button">Show on map</button></footer>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title">Vintage &amp; Used Guitars</h2><form method="dialog"><button class="close" aria-label="Close guide">×</button></form></div>
+    <img class="guide-art" src="/shopmap/art/guitars.webp" alt="">
+    <div class="guide-copy"><p id="opening"></p><p id="visitor"></p><h3>Map key</h3><ul id="map-key"></ul><h3>Coverage and sources</h3><p id="coverage"></p><p class="sources" id="sources"></p></div>
+  </dialog>
+  <script type="module" src="/shopmap/guide.js?v=20261206pro2"></script>
+</body>
+</html>

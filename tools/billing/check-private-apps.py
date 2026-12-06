@@ -39,7 +39,7 @@ def main():
             status,body,headers=asset(path,token)
             assert status==200 and hashlib.sha256(body).hexdigest()==meta['sha256'],'Private resource mismatch: '+path
             assert headers.get('X-App-Content-Type')==meta['mime'] and 'no-store' in headers.get('Cache-Control','')
-        print('Pro authorization delivered all 45 private resources with matching hashes, MIME types and no-store headers.',flush=True)
+        print(f"Pro authorization delivered all {len(manifest['files'])} private resources with matching hashes, MIME types and no-store headers.",flush=True)
         if args.browser:
             result=subprocess.run(['node',str(Path(__file__).with_name('check-private-browser.cjs'))],input=json.dumps({'session':auth,'apps':manifest['apps']}),capture_output=True,text=True,encoding='utf-8',timeout=300,cwd=check.ROOT)
             print(result.stdout[:5000],flush=True)

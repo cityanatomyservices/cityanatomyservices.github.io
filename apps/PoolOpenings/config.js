@@ -1,37 +1,107 @@
-// config.js — this shopping app's own settings; the engine is /shopmap/app.js.
-// The data (data.geojson, one Point per place) sits beside this file; the
-// title and subtitle are the owner's words (from the earlier report).
 window.SHOP_CONFIG = {
-  title: "Austin Pool Openings",
-  subtitle: "City pools, splash pads & wading pools",
-  data: './data.geojson?v=20261023g',
-  nameField: "Pool Name",            // the property shown as each place's name
-  categoryField: "Pool Type",     // the property that colours the pins and groups the list
-  // the dropdowns in the side panel (owner: at least three), each narrowing
-  // the pins and the table; a dropdown whose property has no values in the
-  // data is left out until the data has it
-  filters: [
-    { property: "Pool Type", label: "Type" },
-    { property: "Status", label: "Status" },
-    { property: "Closure Days", label: "Closed on" }
+  "heading": "Pools & Splash Pads",
+  "subtitle": "Public swim, lap lanes & water play",
+  "palette": {
+    "raised": "#153f64",
+    "pine": "#145770",
+    "ink": "#153541",
+    "paper": "#f5fcfa",
+    "accent": "#dfc947",
+    "tint": "#e1f2ef",
+    "district": "#c8dfdc",
+    "building": "#a8c9cb",
+    "park": "#a2d1b1",
+    "water": "#70bad5",
+    "border": "#608596"
+  },
+  "markers": [
+    "#156686",
+    "#166b62",
+    "#574c98",
+    "#93601c",
+    "#2e518f"
   ],
-  // the table's columns, in this order (the first carries the pin's colour)
-  columns: [
-    { property: "Pool Name", header: "Pool" },
-    { property: "Pool Type", header: "Type" },
-    { property: "Status", header: "Status" }
+  "noun": "Facility",
+  "column": [
+    "season",
+    "Season"
   ],
-  // the rows in a place's popup, in this order (a value that is a web
-  // address becomes a link); empty values are skipped
-  popupFields: [
-    { property: "Status", label: "Status" },
-    { property: "Open Date", label: "Opens" },
-    { property: "Weekday", label: "Weekdays" },
-    { property: "Weekend", label: "Weekends" },
-    { property: "Closure Days", label: "Closed" },
-    { property: "Phone", label: "Phone" },
-    { property: "Website", label: "Website" },
-    { property: "address", label: "Address" }
+  "filters": [
+    [
+      "kind",
+      "Type"
+    ],
+    [
+      "town",
+      "Town or community"
+    ],
+    [
+      "season",
+      "Operating season"
+    ],
+    [
+      "admission",
+      "Admission"
+    ],
+    [
+      "operator",
+      "Operator"
+    ]
   ],
-  credit: "City of Austin \u00b7 \u00a9 OpenStreetMap contributors"
+  "details": [
+    [
+      "season",
+      "Operating season"
+    ],
+    [
+      "admission",
+      "Admission"
+    ],
+    [
+      "operator",
+      "Operator"
+    ],
+    [
+      "phone",
+      "Phone"
+    ],
+    [
+      "position",
+      "Map pin"
+    ]
+  ],
+  "visitor": "Year-round pools can close for weather, maintenance or swim meets. Seasonal pools and splash pads have different opening dates. Follow the facility link for today’s hours, daily fees and lap-swim times.",
+  "coverage": "The Austin inventory comes from the city’s pools and splash pads directory. Regional municipal, district and state park sites supplied additional facilities. Community and hotel pools with resident-only or guest-only access are outside this public-swim guide.",
+  "sources": [
+    [
+      "Austin pool status",
+      "https://www.austintexas.gov/parks/locations/pools-and-splash-pads"
+    ],
+    [
+      "Round Rock aquatics",
+      "https://www.roundrocktexas.gov/city-departments/parks-and-recreation/facilities/pools/"
+    ],
+    [
+      "Cedar Park aquatics",
+      "https://www.cedarparktexas.gov/176/Aquatics"
+    ],
+    [
+      "San Marcos aquatics",
+      "https://www.sanmarcostx.gov/1209/Aquatic-Facilities"
+    ]
+  ],
+  "slug": "PoolOpenings",
+  "opening": {
+    "bounds": [
+      [
+        -97.775304,
+        30.275227
+      ],
+      [
+        -97.754953,
+        30.287778
+      ]
+    ],
+    "description": "The map opens near Clarksville Splash Pad in Austin, in the area with the highest concentration of mapped locations within 1 miles. Fit map shows the full directory or your current matches."
+  }
 };

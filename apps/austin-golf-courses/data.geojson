@@ -1,405 +1,2056 @@
 {
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7645,
-          30.2903
-        ]
-      },
-      "properties": {
-        "Course": "Lions Municipal Golf Course",
-        "Area": "Central / West Austin (Enfield Rd.)",
-        "Type": "Municipal public",
-        "Holes": 18,
-        "Approx. price tier": "Value–standard city muni (18‑hole rounds roughly mid‑30s to mid‑40s USD under GolfATX schedule)",
-        "Designer / notes": "B.F. Rowe; expanded to 18 holes; city‑operated since 1930s",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7247,
-          30.2995
-        ]
-      },
-      "properties": {
-        "Course": "Hancock Golf Course",
-        "Area": "Central Austin (near 41st & Red River)",
-        "Type": "Municipal public",
-        "Holes": 9,
-        "Approx. price tier": "Budget 9‑hole (flat fee around 20 USD for 9; discounted sunset rates)",
-        "Designer / notes": "Original Austin Country Club site; early sand greens; expanded then reduced to 9 holes; city‑owned since mid‑20th century",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7272,
-          30.1635
-        ]
-      },
-      "properties": {
-        "Course": "Jimmy Clay Golf Course",
-        "Area": "Southeast Austin (McKinney Falls area)",
-        "Type": "Municipal public",
-        "Holes": 18,
-        "Approx. price tier": "Standard muni (rack 35–44 USD for 18 per city schedule)",
-        "Designer / notes": "Joe Finger design; significant renovations improving water features and bunkers",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7215,
-          30.162
-        ]
-      },
-      "properties": {
-        "Course": "Roy Kizer Golf Course",
-        "Area": "Southeast Austin (adjacent to Jimmy Clay)",
-        "Type": "Municipal public",
-        "Holes": 18,
-        "Approx. price tier": "Standard muni (rack 35–44 USD)",
-        "Designer / notes": "Randy Russell; built as companion to Jimmy Clay with 80+ acres of lakes and marsh",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.6994,
-          30.2876
-        ]
-      },
-      "properties": {
-        "Course": "Morris Williams Golf Course",
-        "Area": "East‑central Austin (Manor Rd.)",
-        "Type": "Municipal public",
-        "Holes": 18,
-        "Approx. price tier": "Standard muni (rack 35–44 USD)",
-        "Designer / notes": "Named for Austin golfer Morris Williams Jr.; renovated greens and infrastructure",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.8786,
-          30.1593
-        ]
-      },
-      "properties": {
-        "Course": "Grey Rock Golf Club",
-        "Area": "Southwest Austin / Circle C",
-        "Type": "City owned, managed daily fee",
-        "Holes": 18,
-        "Approx. price tier": "Upper‑mid to premium public (posted 18‑hole green fees roughly 90–105 USD, with resident discounts)",
-        "Designer / notes": "Jay Morrish design; formerly Circle C Golf Club; now part of GolfATX portfolio",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7505,
-          30.2622
-        ]
-      },
-      "properties": {
-        "Course": "Butler Pitch & Putt",
-        "Area": "Downtown south shore (near Lady Bird Lake)",
-        "Type": "Municipal ",
-        "Holes": 9,
-        "Approx. price tier": "Very budget‑friendly short‑course (single‑digit dollar green fees historically, with simple pay station)",
-        "Designer / notes": "Built in late 1940s on former Butler Brick clay mine; simple walk‑up facility",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.6558,
-          30.2805
-        ]
-      },
-      "properties": {
-        "Course": "Harvey Penick Golf Campus",
-        "Area": "East Austin (Ed Bluestein)",
-        "Type": "Nonprofit public short course (First Tee)",
-        "Holes": 9,
-        "Approx. price tier": "Budget 9‑hole facility; 9‑hole walking rounds for roughly mid‑20s USD in 2026",
-        "Designer / notes": "PGA Tour Design Services; owned/operated by The First Tee of Greater Austin; opened to teach life skills via golf",
-        "SourceSheet": "Sheet1",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7212,
-          30.2336
-        ]
-      },
-      "properties": {
-        "Course": "Riverside Golf Course",
-        "Area": "East Austin (Grove Blvd. near ACC Riverside)",
-        "Type": "Public daily",
-        "Holes": 18,
-        "Approx. price tier": "Mid‑tier daily‑fee (typical rack about 45–52 USD riding, less walking in 2026 season)",
-        "Designer / notes": "Originally Austin Country Club’s Riverside course (mid‑20th century); now independent public course",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7846,
-          30.4992
-        ]
-      },
-      "properties": {
-        "Course": "Avery Ranch Golf Club",
-        "Area": "Far northwest Austin",
-        "Type": "Public daily fee (residential community)",
-        "Holes": 18,
-        "Approx. price tier": "Mid‑to‑upper‑mid daily‑fee (average peak weekend rates historically 50–100 USD)",
-        "Designer / notes": "Designed by Andy Raugust (former Nicklaus designer); required extensive rock blasting for several holes",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.5653,
-          30.4542
-        ]
-      },
-      "properties": {
-        "Course": "Blackhawk Golf Club",
-        "Area": "Pflugerville",
-        "Type": "Public daily fee",
-        "Holes": 18,
-        "Approx. price tier": "Value‑to‑mid tier (prices reported roughly high‑20s to around 50 USD)",
-        "Designer / notes": "Daily‑fee course serving Austin’s northeast suburbs",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.886,
-          30.568
-        ]
-      },
-      "properties": {
-        "Course": "Crystal Falls Golf Club",
-        "Area": "Leander",
-        "Type": "Public",
-        "Holes": 18,
-        "Approx. price tier": "Value–mid",
-        "Designer / notes": "Community‑oriented club in northwestern suburbs",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.641,
-          30.5213
-        ]
-      },
-      "properties": {
-        "Course": "Forest Creek Golf Club",
-        "Area": "Round Rock",
-        "Type": "Public",
-        "Holes": 18,
-        "Approx. price tier": "Mid",
-        "Designer / notes": "Serves as key daily‑fee option for Round Rock area",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.5222,
-          30.5515
-        ]
-      },
-      "properties": {
-        "Course": "Golf Club at Star Ranch",
-        "Area": "Hutto (northeast of Austin)",
-        "Type": "Public daily fee",
-        "Holes": 18,
-        "Approx. price tier": "Mid",
-        "Designer / notes": "Popular tournament site northeast of town",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.5632,
-          30.3385
-        ]
-      },
-      "properties": {
-        "Course": "ShadowGlen Golf Club",
-        "Area": "Manor",
-        "Type": "Public (with memberships)",
-        "Holes": 18,
-        "Approx. price tier": "Value mid",
-        "Designer / notes": "Serves rapidly growing Manor/SH‑130 corridor",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.9893,
-          30.4627
-        ]
-      },
-      "properties": {
-        "Course": "Lago Vista Golf Course",
-        "Area": "Lago Vista",
-        "Type": "Public",
-        "Holes": 18,
-        "Approx. price tier": "Value mid",
-        "Designer / notes": "Community course on north shore of Lake Travis",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.8635,
-          30.0164
-        ]
-      },
-      "properties": {
-        "Course": "Plum Creek Golf Course",
-        "Area": "Kyle",
-        "Type": "Public",
-        "Holes": 18,
-        "Approx. price tier": "Value mid",
-        "Designer / notes": "Serves I‑35 corridor south of Austin",
-        "SourceSheet": "Sheet2",
-        "coord_status": "matched"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7531,
-          30.2772
-        ]
-      },
-      "properties": {
-        "Course": "Omni Barton Creek Resort & Spa",
-        "Area": "West Austin Hills",
-        "Type": "Resort/private hybrid (guest or member play)",
-        "Holes": 18,
-        "Approx. price tier": "Resort ",
-        "Designer / notes": "Barton Creek’s four courses form one of Texas’s premier resort complexes, with Foothills and Canyons in particular earning high national and state rankings; Fazio Foothills has been named the number‑3 “course you can play” in Texas by Golf Magazine and is widely lauded for its cliff‑lined fairways, caves, waterfalls, and dramatic elevation changes.golfpass+4",
-        "SourceSheet": "Sheet3",
-        "coord_status": "fake_placeholder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7631,
-          30.2872
-        ]
-      },
-      "properties": {
-        "Course": "Hyatt Regency Lost Pines Wolfdancer Golf Club",
-        "Area": "East of Austin near Bastrop",
-        "Type": "Resort public",
-        "Holes": 18,
-        "Approx. price tier": "Resort ",
-        "Designer / notes": "Wolfdancer traverses three distinct ecosystems—high prairie, forested ridgeline, and lowlands along the Lower Colorado River—on 300+ acres of countryside with no houses in view, and has been ranked the top Austin‑area course on Golf Advisor/GolfPass user ratings.golfpass+1",
-        "SourceSheet": "Sheet3",
-        "coord_status": "fake_placeholder"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.7731,
-          30.2972
-        ]
-      },
-      "properties": {
-        "Course": "Horseshoe Bay Resort",
-        "Area": "Lake LBJ (west/northwest of Austin)",
-        "Type": "Resort",
-        "Holes": 18,
-        "Approx. price tier": "Resort ",
-        "Designer / notes": "Multi‑course resort about an hour west of Austin offering lake views, significant elevation changes, and three highly regarded Robert Trent Jones Sr. designs; frequently appears in lists of top resort destinations in Texas.golfaustin+1",
-        "SourceSheet": "Sheet3",
-        "coord_status": "fake_placeholder"
-      }
-    }
-  ]
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.75649,
+     30.262614
+    ]
+   },
+   "properties": {
+    "name": "Butler Pitch & Putt",
+    "town": "Austin",
+    "address": "201 Lee Barton Dr",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "facilities": [
+     "Short course",
+     "Club rentals",
+     "Walking"
+    ],
+    "note": "Walk up and join the first-tee queue. The short par-3 holes suit a first outing, and you can rent a club and ball at the counter.",
+    "website": "https://butlerpitchandputt.com/play",
+    "fee": "$14 · Mon–Thu, 9 holes",
+    "feeSource": "https://butlerpitchandputt.com/play",
+    "osm": "way/255962136",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 0.9,
+    "history": "Built in late 1940s on former Butler Brick clay mine; simple walk‑up facility",
+    "courseId": "butler-pitch-putt"
+   },
+   "id": "butlerpitchputt-47064a26c6"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.725583,
+     30.298902
+    ]
+   },
+   "properties": {
+    "name": "Hancock Golf Course",
+    "town": "Austin",
+    "address": "811 E 41st St",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "9",
+    "facilities": [
+     "Walking"
+    ],
+    "note": "A walking-only nine that crosses Waller Creek. Use the on-site pay station and bring your clubs.",
+    "website": "https://www.austintexas.gov/golfatx/hancock-course",
+    "fee": "$20 · Daily, walking",
+    "feeSource": "https://www.austintexas.gov/golfatx/fees-memberships",
+    "osm": "way/30764860",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 2.4,
+    "history": "Original Austin Country Club site; early sand greens; expanded then reduced to 9 holes; city‑owned since mid‑20th century",
+    "courseId": "hancock-golf-course"
+   },
+   "id": "hancockgolfcourse-0134e7f544"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.778499,
+     30.288596
+    ]
+   },
+   "properties": {
+    "name": "Lions Municipal Golf Course",
+    "town": "Austin",
+    "address": "2901 Enfield Rd",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Known locally as Muny. Mature trees frame the west Austin fairways. Check the city booking page for weekend tee times and current range restrictions.",
+    "website": "https://www.austintexas.gov/golfatx/lions-municipal-course",
+    "fee": "$35 · Mon–Thu regular round; cart extra",
+    "feeSource": "https://www.austintexas.gov/golfatx/fees-memberships",
+    "osm": "way/30764972",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 2.6,
+    "history": "B.F. Rowe; expanded to 18 holes; city‑operated since 1930s",
+    "courseId": "lions-municipal-golf-course"
+   },
+   "id": "lionsmunicipalgolfcourse-9c63b3a65e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.706517,
+     30.236707
+    ]
+   },
+   "properties": {
+    "name": "Riverside Golf Course",
+    "town": "Austin",
+    "address": "1020 Grove Blvd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Club rentals",
+     "Walking"
+    ],
+    "note": "Reserve rental sets ahead. Warm up at the hitting nets or the putting and chipping green. Harvey Penick taught here when the site was Austin Country Club.",
+    "website": "https://riverside-gc.com/",
+    "source": "https://riverside-gc.com/facilities/",
+    "fee": "$33 · Mon–Thu morning walking, $45 riding, through Dec 31, 2026",
+    "feeSource": "https://riverside-gc.com/rates/",
+    "osm": "way/30769048",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 3.0,
+    "history": "Originally Austin Country Club’s Riverside course (mid‑20th century); now independent public course",
+    "courseId": "riverside-golf-course",
+    "feeThrough": "2026-12-31"
+   },
+   "id": "riversidegolfcourse-110b07a002"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.689346,
+     30.287825
+    ]
+   },
+   "properties": {
+    "name": "Morris Williams Golf Course",
+    "town": "Austin",
+    "address": "3851 Manor Rd",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "An east Austin municipal round on rolling terrain, with a driving range for warming up before your tee time.",
+    "website": "https://www.austintexas.gov/golfatx/morris-williams-course",
+    "fee": "$35 · Mon–Thu regular round; cart extra",
+    "feeSource": "https://www.austintexas.gov/golfatx/fees-memberships",
+    "osm": "way/30764681",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 3.5,
+    "history": "Named for Austin golfer Morris Williams Jr.; renovated greens and infrastructure",
+    "courseId": "morris-williams-golf-course"
+   },
+   "id": "morriswilliamsgolfcourse-d2e79e98da"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.661661,
+     30.29268
+    ]
+   },
+   "properties": {
+    "name": "Harvey Penick Three-Hole Short Course",
+    "town": "Austin",
+    "address": "5501 Ed Bluestein Blvd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "3",
+    "facilities": [
+     "Short course"
+    ],
+    "note": "A separate three-hole practice loop at the Penick campus. Check in at the same shop as the nine-hole course.",
+    "website": "https://www.harveypenickgc.com/",
+    "source": "https://firstteeaustin.org/about/chapter-history/",
+    "fee": "$7 · Adult, 3 holes",
+    "feeSource": "https://www.harveypenickgc.com/course/rates/",
+    "position": "Street address",
+    "priceBand": "Under $35",
+    "miles": 5.2,
+    "courseId": "harvey-penick-three-hole-short-course"
+   },
+   "id": "harveypenickthreeholeshortcourse-3f80ece905"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727464,
+     30.189721
+    ]
+   },
+   "properties": {
+    "name": "Jimmy Clay Golf Course",
+    "town": "Austin",
+    "address": "5400 Jimmy Clay Dr",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Lighted practice"
+    ],
+    "note": "Traditional tree-lined fairways and elevated greens. Clay and Kizer share a practice range and check-in complex.",
+    "website": "https://www.austintexas.gov/golfatx/jimmy-clay-course",
+    "fee": "$35 · Mon–Thu regular round; cart extra",
+    "feeSource": "https://www.austintexas.gov/golfatx/fees-memberships",
+    "osm": "relation/19150951",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 5.4,
+    "history": "Joe Finger design; significant renovations improving water features and bunkers",
+    "courseId": "jimmy-clay-golf-course"
+   },
+   "id": "jimmyclaygolfcourse-cda7f61ec6"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.73274,
+     30.189311
+    ]
+   },
+   "properties": {
+    "name": "Joe Balander Short Course",
+    "town": "Austin",
+    "address": "5400 Jimmy Clay Dr",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "4",
+    "facilities": [
+     "Short course",
+     "Walking"
+    ],
+    "note": "Four par-3 practice holes at Clay/Kizer. Check in at the complex and ask about short-course maintenance before making a special trip.",
+    "website": "https://www.austintexas.gov/golfatx/joe-balander-short-course",
+    "fee": "$5 · Adult, 4 holes",
+    "feeSource": "https://www.austintexas.gov/golfatx/joe-balander-short-course",
+    "position": "Street address",
+    "priceBand": "Under $35",
+    "miles": 5.4,
+    "courseId": "joe-balander-short-course"
+   },
+   "id": "joebalandershortcourse-abf71dd322"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.658995,
+     30.294092
+    ]
+   },
+   "properties": {
+    "name": "Harvey Penick Golf Campus",
+    "town": "Austin",
+    "address": "5501 Ed Bluestein Blvd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A nine-hole course at the home of First Tee Greater Austin. The grass and mat range posts club restrictions by day. Check before bringing a driver.",
+    "website": "https://www.harveypenickgc.com/",
+    "fee": "$18 · Mon–Thu, walking 9",
+    "feeSource": "https://www.harveypenickgc.com/course/rates/",
+    "osm": "way/285116822",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 5.4,
+    "history": "PGA Tour Design Services; owned/operated by The First Tee of Greater Austin; opened to teach life skills via golf",
+    "courseId": "harvey-penick-golf-campus"
+   },
+   "id": "harveypenickgolfcampus-25b65c7abe"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.735381,
+     30.179803
+    ]
+   },
+   "properties": {
+    "name": "Roy Kizer Golf Course",
+    "town": "Austin",
+    "address": "5400 Jimmy Clay Dr",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Lighted practice"
+    ],
+    "note": "Links-style golf through lakes and wetlands. It starts at the same complex as Jimmy Clay but has a more open layout.",
+    "website": "https://www.austintexas.gov/golfatx/roy-kizer-course",
+    "fee": "$35 · Mon–Thu regular round; cart extra",
+    "feeSource": "https://www.austintexas.gov/golfatx/fees-memberships",
+    "osm": "relation/73352",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 6.1,
+    "history": "Randy Russell; built as companion to Jimmy Clay with 80+ acres of lakes and marsh",
+    "courseId": "roy-kizer-golf-course"
+   },
+   "id": "roykizergolfcourse-de07c7d0d5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.79751,
+     30.342897
+    ]
+   },
+   "properties": {
+    "name": "Austin Country Club",
+    "town": "Austin",
+    "address": "4408 Long Champ Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "The private club beside the Pennybacker Bridge. Arrange play with a member or the golf staff before visiting.",
+    "website": "https://www.austincountryclub.com/",
+    "osm": "node/2881922828",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 6.2,
+    "courseId": "austin-country-club"
+   },
+   "id": "austincountryclub-a5d35e39e9"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.850534,
+     30.279254
+    ]
+   },
+   "properties": {
+    "name": "Westlake Country Club",
+    "town": "Austin",
+    "address": "2612 Lost Creek Blvd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Formerly Lost Creek Country Club. Look for the current Westlake name when coordinating a guest round.",
+    "website": "https://www.invitedclubs.com/clubs/westlake-country-club",
+    "osm": "way/709072895",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 6.5,
+    "courseId": "westlake-country-club"
+   },
+   "id": "westlakecountryclub-6554b21af1"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.854709,
+     30.283599
+    ]
+   },
+   "properties": {
+    "name": "Coore Crenshaw at Barton Creek",
+    "town": "Austin",
+    "address": "8212 Barton Club Dr",
+    "kind": "Golf course",
+    "access": "Resort guest",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Broad landing areas and rolling greens at the main Barton Creek resort. Request the Coore Crenshaw course when booking.",
+    "website": "https://www.omnihotels.com/hotels/austin-barton-creek/golf",
+    "osm": "way/709072894",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 6.8,
+    "courseId": "coore-crenshaw-at-barton-creek"
+   },
+   "id": "coorecrenshawatbartoncreek-a37c91bef2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.860034,
+     30.293024
+    ]
+   },
+   "properties": {
+    "name": "Fazio Foothills at Barton Creek",
+    "town": "Austin",
+    "address": "8212 Barton Club Dr",
+    "kind": "Golf course",
+    "access": "Resort guest",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "One of four Omni Barton Creek courses. Reserve through the resort or member golf shop and name the Foothills layout.",
+    "website": "https://www.omnihotels.com/hotels/austin-barton-creek/golf",
+    "osm": "way/31820623",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 7.2,
+    "courseId": "fazio-foothills-at-barton-creek"
+   },
+   "id": "faziofoothillsatbartoncreek-cf23fd2600"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.877796,
+     30.270443
+    ]
+   },
+   "properties": {
+    "name": "Fazio Canyons at Barton Creek",
+    "town": "Austin",
+    "address": "8511 Carranzo Dr",
+    "kind": "Golf course",
+    "access": "Resort guest",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "The Canyons course has its own pro shop on Carranzo Drive. Confirm your starting location with the resort.",
+    "website": "https://www.omnihotels.com/hotels/austin-barton-creek/golf",
+    "osm": "relation/3778021",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 8.0,
+    "courseId": "fazio-canyons-at-barton-creek"
+   },
+   "id": "faziocanyonsatbartoncreek-12b489cb17"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.876281,
+     30.270892
+    ]
+   },
+   "properties": {
+    "name": "Barton Creek Golf Academy",
+    "town": "Austin",
+    "address": "8511 Carranzo Dr",
+    "kind": "Practice range",
+    "access": "By appointment",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Book an instructor or clinic at the Fazio Canyons practice facility. Confirm the meeting location with your instructor.",
+    "website": "https://bartoncreekgolfacademy.com/",
+    "source": "https://clients.uschedule.com/bartoncreekgolfacademy/booking",
+    "osm": "node/2885388523",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 8.0,
+    "courseId": "barton-creek-golf-academy"
+   },
+   "id": "bartoncreekgolfacademy-2b1b2d495d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.716735,
+     30.398599
+    ]
+   },
+   "properties": {
+    "name": "Topgolf Austin",
+    "town": "Austin",
+    "address": "2700 Esperanza Crossing",
+    "kind": "Practice range",
+    "access": "Public",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range",
+     "Club rentals",
+     "Lighted practice"
+    ],
+    "note": "Share a hitting bay with up to six players at the Domain. Clubs are included. Rates vary by day and time, and new players pay a one-time activation fee.",
+    "website": "https://topgolf.com/us/austin/",
+    "fee": "Hourly bay",
+    "feeSource": "https://topgolf.com/us/austin/experience/",
+    "osm": "way/1023360804",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 9.2,
+    "courseId": "topgolf-austin"
+   },
+   "id": "topgolfaustin-376e036ca1"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.785094,
+     30.136585
+    ]
+   },
+   "properties": {
+    "name": "Onion Creek Club",
+    "town": "Austin",
+    "address": "2510 Onion Creek Pkwy",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "27",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Three nines give the club several possible 18-hole combinations. Confirm the day's rotation and guest access with the golf shop.",
+    "website": "https://arcisgolf.com/clubs/onion-creek-club/home",
+    "osm": "relation/12256109",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 9.4,
+    "courseId": "onion-creek-club"
+   },
+   "id": "onioncreekclub-b2031359b5"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.76691,
+     30.402892
+    ]
+   },
+   "properties": {
+    "name": "Great Hills Country Club",
+    "town": "Austin",
+    "address": "5914 Lost Horizon Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A member club in the hills of northwest Austin. Ask your host to arrange golf and confirm guest practice privileges.",
+    "website": "https://www.greathillscc.org/",
+    "osm": "node/2883373578",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 9.5,
+    "courseId": "great-hills-country-club"
+   },
+   "id": "greathillscountryclub-e21517c177"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.857655,
+     30.370037
+    ]
+   },
+   "properties": {
+    "name": "River Place Country Club",
+    "town": "Austin",
+    "address": "4207 River Place Blvd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A hilly west Austin course with canyon views. Guest golf and practice should be arranged through the club.",
+    "website": "https://arcisgolf.com/clubs/river-place-country-club/home",
+    "osm": "way/31113781",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 9.9,
+    "courseId": "river-place-country-club"
+   },
+   "id": "riverplacecountryclub-26ae026c6b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.89145,
+     30.357383
+    ]
+   },
+   "properties": {
+    "name": "University of Texas Golf Club",
+    "town": "Austin",
+    "address": "2200 University Club Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "The private Steiner Ranch club is home to the Longhorn golf teams. Confirm your invitation and arrival instructions.",
+    "website": "https://www.utgolfclub.com/about-utgc",
+    "osm": "relation/3475699",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 10.8,
+    "courseId": "university-of-texas-golf-club"
+   },
+   "id": "universityoftexasgolfclub-d7b3143d5f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.893868,
+     30.357324
+    ]
+   },
+   "properties": {
+    "name": "Spieth Lower 40",
+    "town": "Austin",
+    "address": "2200 University Club Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "6",
+    "facilities": [
+     "Short course"
+    ],
+    "note": "Six par-3 holes between the members’ range and the first hole at the UT Golf Club. Ask your host specifically about short-course access.",
+    "website": "https://texaslonghorns.com/sports/2018/1/26/spieth-lower-40",
+    "source": "https://www.utgolfclub.com/about-utgc",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 10.9,
+    "courseId": "spieth-lower-40"
+   },
+   "id": "spiethlower40-cf3d8b735e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.913308,
+     30.186382
+    ]
+   },
+   "properties": {
+    "name": "Grey Rock Golf Club",
+    "town": "Austin",
+    "address": "7401 State Highway 45",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Club rentals"
+    ],
+    "note": "An oak-lined municipal course in southwest Austin. The club publishes separate walking and riding rates and asks visitors to reserve rental sets with their tee time.",
+    "website": "https://www.greyrockgolfandtennis.com/",
+    "fee": "$70 · Mon–Thu walking; $90 riding",
+    "feeSource": "https://www.greyrockgolfandtennis.com/golf/rates",
+    "osm": "way/188600547",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 11.6,
+    "history": "Jay Morrish design; formerly Circle C Golf Club; now part of GolfATX portfolio",
+    "courseId": "grey-rock-golf-club"
+   },
+   "id": "greyrockgolfclub-9ccb0c9ac6"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.94389,
+     30.295571
+    ]
+   },
+   "properties": {
+    "name": "Spanish Oaks Golf Club",
+    "town": "Bee Cave",
+    "address": "13001 Spanish Oaks Club Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private Hill Country club with its own practice facilities. Have your host arrange access through the gate.",
+    "website": "https://www.spanishoaksgc.com/",
+    "osm": "way/206847834",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 12.1,
+    "courseId": "spanish-oaks-golf-club"
+   },
+   "id": "spanishoaksgolfclub-176157011d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.788814,
+     30.440227
+    ]
+   },
+   "properties": {
+    "name": "Balcones Country Club",
+    "town": "Austin",
+    "address": "8600 Balcones Club Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private northwest Austin club. Use the Balcones Club Drive clubhouse for guest arrangements.",
+    "website": "https://www.balconescountryclub.com/",
+    "osm": "way/30903717",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 12.3,
+    "courseId": "balcones-country-club"
+   },
+   "id": "balconescountryclub-7369803001"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.553032,
+     30.357083
+    ]
+   },
+   "properties": {
+    "name": "ShadowGlen Golf Club",
+    "town": "Manor",
+    "address": "12801 Lexington St",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Club rentals"
+    ],
+    "note": "A full round east of Austin with a practice range. Rental sets are available through the pro shop.",
+    "website": "https://www.shadowglengolf.com/",
+    "feeSource": "https://www.shadowglengolf.com/course/rates/",
+    "osm": "relation/12842447",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 12.9,
+    "history": "Serves rapidly growing Manor/SH‑130 corridor",
+    "courseId": "shadowglen-golf-club"
+   },
+   "id": "shadowglengolfclub-5dd33cb909"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.969094,
+     30.31841
+    ]
+   },
+   "properties": {
+    "name": "Falconhead Golf Club",
+    "town": "Bee Cave",
+    "address": "15201 Falconhead Blvd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A public Hill Country course with a full driving range. Its range has weekly maintenance hours separate from tee times.",
+    "website": "https://falconheadaustin.com/",
+    "osm": "relation/20258868",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 13.9,
+    "courseId": "falconhead-golf-club"
+   },
+   "id": "falconheadgolfclub-db842c7606"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.667526,
+     30.473184
+    ]
+   },
+   "properties": {
+    "name": "The Driving Range Round Rock",
+    "town": "Round Rock",
+    "address": "3533 Greenlawn Blvd",
+    "kind": "Practice range",
+    "access": "Public",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range",
+     "Lighted practice",
+     "Club rentals"
+    ],
+    "note": "Hit from grass, try the wedge range or practice after dark. A basket includes the chipping and putting greens. The small bucket costs $2 more after 5 p.m. on weekdays and all day Friday, weekends and holidays.",
+    "website": "https://drivingrangerr.com/",
+    "source": "https://drivingrangerr.com/about/",
+    "fee": "$10 / 45 balls",
+    "feeSource": "https://drivingrangerr.com/driving-range-rates/",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 14.9,
+    "courseId": "the-driving-range-round-rock"
+   },
+   "id": "thedrivingrangeroundrock-86d01978e9"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.968052,
+     30.359599
+    ]
+   },
+   "properties": {
+    "name": "Yaupon Golf Course",
+    "town": "Lakeway",
+    "address": "100 Clubhouse Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "note": "A Lakeway course in The Hills Country Club network. Meet at the Yaupon clubhouse on Clubhouse Drive.",
+    "website": "https://www.invitedclubs.com/clubs/the-hills-country-club/membership",
+    "osm": "relation/17646835",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 14.9,
+    "courseId": "yaupon-golf-course"
+   },
+   "id": "yaupongolfcourse-0a8e5fcc80"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.856537,
+     30.460711
+    ]
+   },
+   "properties": {
+    "name": "Twin Creeks Country Club",
+    "town": "Cedar Park",
+    "address": "3201 Twin Creeks Club Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private Cedar Park course set along the creek. Guests should arrange a starting time through a member.",
+    "website": "https://arcisgolf.com/clubs/twin-creeks-country-club/home",
+    "osm": "relation/3203627",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 15.0,
+    "courseId": "twin-creeks-country-club"
+   },
+   "id": "twincreekscountryclub-eb542cefa2"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.985311,
+     30.335241
+    ]
+   },
+   "properties": {
+    "name": "Flintrock Falls",
+    "town": "The Hills",
+    "address": "401 Jack Nicklaus Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "note": "One of The Hills Country Club’s four courses. Confirm the Flintrock Falls starting location and membership privileges with the club.",
+    "website": "https://www.invitedclubs.com/clubs/the-hills-country-club/membership",
+    "osm": "relation/17646117",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 15.2,
+    "courseId": "flintrock-falls"
+   },
+   "id": "flintrockfalls-8d242cee80"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.986812,
+     30.347727
+    ]
+   },
+   "properties": {
+    "name": "The Hills Signature Course",
+    "town": "The Hills",
+    "address": "26 Club Estates Pkwy",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Ask your host which courses and practice areas their membership covers. The club offers driving ranges and three practice holes, a par 3, a par 4 and a par 5.",
+    "website": "https://www.invitedclubs.com/clubs/the-hills-country-club/membership",
+    "source": "https://nicklausdesign.com/course/thehills/",
+    "osm": "relation/17642867",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 15.6,
+    "courseId": "the-hills-signature-course"
+   },
+   "id": "thehillssignaturecourse-6e30017f79"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.988146,
+     30.363249
+    ]
+   },
+   "properties": {
+    "name": "Live Oak Golf Course",
+    "town": "Lakeway",
+    "address": "510 Lakeway Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "note": "One of the Lakeway layouts in The Hills Country Club. Arrange member or guest access for Live Oak specifically.",
+    "website": "https://www.invitedclubs.com/clubs/the-hills-country-club/membership",
+    "osm": "relation/17639954",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 16.1,
+    "courseId": "live-oak-golf-course"
+   },
+   "id": "liveoakgolfcourse-070a2a9b6b"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.770236,
+     30.503561
+    ]
+   },
+   "properties": {
+    "name": "Avery Ranch Golf Club",
+    "town": "Austin",
+    "address": "10500 Avery Club Dr",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A north Austin daily-fee course with range practice and a finish beside the lake. Check the booking calendar for your date.",
+    "website": "https://averyranch.com/",
+    "osm": "way/1482734144",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 16.4,
+    "history": "Designed by Andy Raugust (former Nicklaus designer); required extensive rock blasting for several holes",
+    "courseId": "avery-ranch-golf-club"
+   },
+   "id": "averyranchgolfclub-bfc4d09df9"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.577853,
+     30.469238
+    ]
+   },
+   "properties": {
+    "name": "Blackhawk Golf Club",
+    "town": "Pflugerville",
+    "address": "2714 Kelly Lane",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "An open, links-style option northeast of Austin. Its published rates change with season and time of day.",
+    "website": "https://www.blackhawkgolf.com/",
+    "fee": "$40 · Mon–Thu before 1:30 p.m., winter rate",
+    "feeSource": "https://www.blackhawkgolf.com/rates/",
+    "osm": "way/30799831",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 17.1,
+    "history": "Daily‑fee course serving Austin’s northeast suburbs",
+    "courseId": "blackhawk-golf-club"
+   },
+   "id": "blackhawkgolfclub-8396482b62"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.997267,
+     30.384198
+    ]
+   },
+   "properties": {
+    "name": "Point Venture Golf Club",
+    "town": "Point Venture",
+    "address": "422 Venture Blvd S",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Play nine or repeat the layout for eighteen. Choose the north-shore road route when planning a trip around Lake Travis.",
+    "website": "https://www.pointventuregolf.com/rates/",
+    "fee": "$24.99 · Tue–Thu, walking 9, plus tax",
+    "feeSource": "https://www.pointventuregolf.com/rates/",
+    "osm": "relation/17639979",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 17.2,
+    "courseId": "point-venture-golf-club"
+   },
+   "id": "pointventuregolfclub-bac94974f3"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.99585,
+     30.127468
+    ]
+   },
+   "properties": {
+    "name": "Driftwood Golf & Ranch Club",
+    "town": "Driftwood",
+    "address": "582 Thurman Roberts Way",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private Tom Fazio course on a residential ranch. Arrange an invitation before driving out.",
+    "website": "https://www.driftwoodgolfclub.com/",
+    "source": "https://directory.pga.org/facility/detail/325814299",
+    "osm": "way/1385835998",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 17.9,
+    "courseId": "driftwood-golf-ranch-club"
+   },
+   "id": "driftwoodgolfranchclub-ceb5b44e50"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.453763,
+     30.162089
+    ]
+   },
+   "properties": {
+    "name": "Lost Pines Golf Club",
+    "town": "Lost Pines",
+    "address": "575 Hyatt Lost Pines Rd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "The former Wolfdancer course at Hyatt Lost Pines sells public tee times. Its practice grounds include a 13-acre driving range.",
+    "website": "https://www.lostpinesresortandspa.com/golf/",
+    "source": "https://hyatt-regency-lost-pines-resort.webflow.io/golf/book-tee-time",
+    "osm": "relation/11175258",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 18.7,
+    "courseId": "lost-pines-golf-club"
+   },
+   "id": "lostpinesgolfclub-06070c6b1e"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.602283,
+     30.512305
+    ]
+   },
+   "properties": {
+    "name": "Forest Creek Golf Club",
+    "town": "Round Rock",
+    "address": "99 Twin Ridge Pkwy",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A city-owned course in east Round Rock with a practice range. Book through Forest Creek for current public tee times.",
+    "website": "https://forestcreek.com/",
+    "source": "https://www.roundrocktexas.gov/news/forest-creek-golf-club-earns-three-national-awards/",
+    "osm": "relation/16666504",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 18.9,
+    "history": "Serves as key daily‑fee option for Round Rock area",
+    "courseId": "forest-creek-golf-club"
+   },
+   "id": "forestcreekgolfclub-03240d7a08"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.887163,
+     30.02194
+    ]
+   },
+   "properties": {
+    "name": "Plum Creek Golf Course",
+    "town": "Kyle",
+    "address": "4301 Benner Rd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A public course south of Austin with a practice facility. Green fees vary with demand and nine-hole times have their own restrictions.",
+    "website": "https://www.plumcreekgolf.com/",
+    "fee": "$70 · Mon–Thu starting rate",
+    "feeSource": "https://www.plumcreekgolf.com/golf/rates",
+    "osm": "way/650962093",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 19.0,
+    "history": "Serves I‑35 corridor south of Austin",
+    "courseId": "plum-creek-golf-course"
+   },
+   "id": "plumcreekgolfcourse-4488634ebf"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.58337,
+     30.5093
+    ]
+   },
+   "properties": {
+    "name": "The Golf Club at Star Ranch",
+    "town": "Hutto",
+    "address": "2500 FM 685",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Book a round northeast of town. The club posts its morning rate separately from afternoon play and closes the range for weekly maintenance.",
+    "website": "https://www.starranchgolf.com/",
+    "fee": "$85 · Mon–Thu morning, $85–99",
+    "feeSource": "https://www.starranchgolf.com/rates/",
+    "osm": "way/30828196",
+    "position": "Mapped venue",
+    "priceBand": "$75 and up",
+    "miles": 19.2,
+    "history": "Popular tournament site northeast of town",
+    "courseId": "the-golf-club-at-star-ranch"
+   },
+   "id": "thegolfclubatstarranch-e901f06585"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.036034,
+     30.385212
+    ]
+   },
+   "properties": {
+    "name": "Travis Club",
+    "town": "Spicewood",
+    "address": "21500 Thurman Bend Rd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A Beau Welling course on the south shore of Lake Travis. The listed address is the sales office. Confirm the golf entrance and check-in with your member host.",
+    "website": "https://travisclubaustin.com/golf/",
+    "source": "https://travisclubaustin.com/contact-us/",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 19.3,
+    "courseId": "travis-club"
+   },
+   "id": "travisclub-6b0745b971"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.003245,
+     30.444347
+    ]
+   },
+   "properties": {
+    "name": "Lago Vista Golf Course",
+    "town": "Lago Vista",
+    "address": "4616 Rimrock Dr",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Club rentals"
+    ],
+    "note": "A public course on the north shore of Lake Travis. Four sets of tees and rental sets give visiting groups options.",
+    "website": "https://www.lagovistagc.com/",
+    "fee": "$48 · Mon–Thu regular rate",
+    "feeSource": "https://www.lagovistagc.com/golf/fees",
+    "osm": "relation/17639856",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 19.8,
+    "history": "Community course on north shore of Lake Travis",
+    "courseId": "lago-vista-golf-course"
+   },
+   "id": "lagovistagolfcourse-5f71a92163"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.884397,
+     30.535957
+    ]
+   },
+   "properties": {
+    "name": "Crystal Falls Golf Club",
+    "town": "Leander",
+    "address": "3400 Crystal Falls Pkwy",
+    "kind": "Golf course",
+    "access": "Municipal",
+    "holes": "18",
+    "facilities": [
+     "Driving range",
+     "Club rentals"
+    ],
+    "note": "A hilly municipal course west of Leander. Use the nonresident column when comparing rates and ask ahead for rental clubs.",
+    "website": "https://www.crystalfallsgolf.com/",
+    "fee": "$55 · Nonresident Mon–Thu morning",
+    "feeSource": "https://www.crystalfallsgolf.com/rates/",
+    "osm": "relation/7363676",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 20.4,
+    "history": "Community‑oriented club in northwestern suburbs",
+    "courseId": "crystal-falls-golf-club"
+   },
+   "id": "crystalfallsgolfclub-8be8285c15"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.053324,
+     30.400131
+    ]
+   },
+   "properties": {
+    "name": "Willie Nelson’s Cut-N-Putt",
+    "town": "Spicewood",
+    "address": "807 Paisley Dr",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "note": "Also called Pedernales Golf Club. Membership is optional. Contact the club about visitor green fees before heading west.",
+    "website": "https://cutnputt.com/membership/",
+    "osm": "relation/17650834",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 20.7,
+    "courseId": "willie-nelsons-cut-n-putt"
+   },
+   "id": "willienelsonscutnputt-b59385b3cb"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.667567,
+     30.571508
+    ]
+   },
+   "properties": {
+    "name": "Teravista Golf Club",
+    "town": "Round Rock",
+    "address": "4333 Teravista Club Dr",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Rolling terrain north of Round Rock. The on-site practice area is useful for warming up before a full round.",
+    "website": "https://teravistagolf.com/",
+    "osm": "relation/8082143",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 21.5,
+    "courseId": "teravista-golf-club"
+   },
+   "id": "teravistagolfclub-6cca5ebf50"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.097624,
+     30.409574
+    ]
+   },
+   "properties": {
+    "name": "Austin Golf Club",
+    "town": "Spicewood",
+    "address": "24900 Highway 71 W",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "note": "A private Coore and Crenshaw course on Highway 71. It is a separate destination from Austin Country Club on Lake Austin.",
+    "website": "https://www.pga.com/play/tx/spicewood/austin-golf-club/27054384",
+    "source": "https://golf.club/private-golf-clubs/texas/austin-golf-club/",
+    "osm": "way/253740948",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 23.3,
+    "courseId": "austin-golf-club"
+   },
+   "id": "austingolfclub-efb88d8089"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.073224,
+     30.455191
+    ]
+   },
+   "properties": {
+    "name": "Lakecliff Golf Club",
+    "town": "Spicewood",
+    "address": "1700 Kahala Sunset Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Arrange a private round with your host. Visitors can separately book instruction with the Academy of Golf at Lakecliff.",
+    "website": "https://www.lakecliff.com/",
+    "source": "https://www.theacademyofgolftx.com/",
+    "osm": "relation/18286837",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 23.6,
+    "courseId": "lakecliff-golf-club"
+   },
+   "id": "lakecliffgolfclub-387b7a8d71"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.134471,
+     30.206962
+    ]
+   },
+   "properties": {
+    "name": "Dripping Springs Country Club",
+    "town": "Dripping Springs",
+    "address": "3000 W US Highway 290",
+    "kind": "Practice range",
+    "access": "Public",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range",
+     "Lighted practice"
+    ],
+    "note": "Visitors can hit a weekday bucket of about 50 balls or rent a Toptracer bay by the hour. Membership is optional. Friday pricing changes midafternoon.",
+    "website": "https://drippingspringscountryclub.com/",
+    "fee": "$12 / small bucket",
+    "feeSource": "https://drippingspringscountryclub.com/play/",
+    "osm": "way/1462458431",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 23.7,
+    "courseId": "dripping-springs-country-club"
+   },
+   "id": "drippingspringscountryclub-b58eca4202"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.104844,
+     30.435928
+    ]
+   },
+   "properties": {
+    "name": "Loraloma",
+    "town": "Spicewood",
+    "address": "500 S Paleface Ranch Rd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "David McLay Kidd’s private course includes a 400-yard driving range. Arrange access through the club before traveling to Paleface Ranch Road.",
+    "website": "https://loralomaclub.com/golf/",
+    "source": "https://loralomaclub.com/golf/faq/",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 24.5,
+    "courseId": "loraloma"
+   },
+   "id": "loraloma-a3c17352ff"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.094568,
+     30.462189
+    ]
+   },
+   "properties": {
+    "name": "Palmer Lakeside at Barton Creek",
+    "town": "Spicewood",
+    "address": "1900 Clubhouse Hill Dr",
+    "kind": "Golf course",
+    "access": "Resort guest",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "The lakeside course for Barton Creek members and registered resort guests is in Spicewood. Allow for the transfer from the main resort.",
+    "website": "https://www.omnihotels.com/hotels/austin-barton-creek/golf",
+    "osm": "relation/18286836",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 24.9,
+    "courseId": "palmer-lakeside-at-barton-creek"
+   },
+   "id": "palmerlakesideatbartoncreek-318345797d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.793473,
+     30.638759
+    ]
+   },
+   "properties": {
+    "name": "Cimarron Hills Golf & Country Club",
+    "town": "Georgetown",
+    "address": "200 Cimarron Hills Trl W",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private Jack Nicklaus Signature course west of Georgetown. Arrange guest play with the club and use its Cimarron Hills Trail entrance.",
+    "website": "https://www.cimarronhills.com/",
+    "osm": "way/104049185",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 25.8,
+    "courseId": "cimarron-hills-golf-country-club"
+   },
+   "id": "cimarronhillsgolfcountryclub-4359ede781"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.69725,
+     30.65297
+    ]
+   },
+   "properties": {
+    "name": "Georgetown Country Club",
+    "town": "Georgetown",
+    "address": "1500 Country Club Rd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A private course by the San Gabriel River. The Country Club Road clubhouse handles member and guest arrangements.",
+    "website": "https://georgetowncountryclub.net/golf",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 26.8,
+    "courseId": "georgetown-country-club"
+   },
+   "id": "georgetowncountryclub-782e6eec59"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.111255,
+     30.027574
+    ]
+   },
+   "properties": {
+    "name": "Double J Ranch Golf Club",
+    "town": "Wimberley",
+    "address": "1 Pro Ln",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "note": "A Hill Country round at the former Quicksand course. Check the club’s tee sheet for dates and greens fees.",
+    "website": "https://doublejranchgolfclub.com/",
+    "feeSource": "https://doublejranchgolfclub.com/green-fees",
+    "osm": "relation/18147424",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 27.5,
+    "courseId": "double-j-ranch-golf-club"
+   },
+   "id": "doublejranchgolfclub-d1c48dcd55"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.415379,
+     30.555478
+    ]
+   },
+   "properties": {
+    "name": "Mustang Creek Golf Course",
+    "town": "Taylor",
+    "address": "1100 Beech St",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A nine-hole layout in Taylor. Ask about the replay rate if you want to make a full day of it.",
+    "website": "https://mustangcreekgolf.com/",
+    "osm": "way/660808741",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 27.9,
+    "courseId": "mustang-creek-golf-course"
+   },
+   "id": "mustangcreekgolfcourse-bec6fe5904"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.909318,
+     29.878573
+    ]
+   },
+   "properties": {
+    "name": "Bobcat Golf Range",
+    "town": "San Marcos",
+    "address": "1301 Texas Highway 80",
+    "kind": "Practice range",
+    "access": "Public",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range",
+     "Lighted practice"
+    ],
+    "note": "Buy a bucket for the outdoor natural-turf range east of I-35. There is also a chipping area and a putting green.",
+    "website": "https://www.bobcatgolf.com/play",
+    "fee": "By the bucket",
+    "feeSource": "https://www.bobcatgolf.com/play",
+    "position": "Street address",
+    "priceBand": "Check with operator",
+    "miles": 28.6,
+    "courseId": "bobcat-golf-range"
+   },
+   "id": "bobcatgolfrange-bbe27cea4a"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.698281,
+     29.851543
+    ]
+   },
+   "properties": {
+    "name": "Lockhart State Park Golf Course",
+    "town": "Lockhart",
+    "address": "2012 State Park Rd",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "9",
+    "facilities": [
+     "Club rentals"
+    ],
+    "note": "A nine-hole state park course. Reserve through the park, pay the park entrance fee separately, and ask ahead about its limited rental sets.",
+    "website": "https://tpwd.texas.gov/state-parks/lockhart/fees-facilities/golf-course/",
+    "fee": "$10 · Park green fee for up to 18; park entry extra",
+    "feeSource": "https://tpwd.texas.gov/state-parks/lockhart/fees-facilities/golf-course/",
+    "osm": "way/1272924400",
+    "position": "Mapped venue",
+    "priceBand": "Under $35",
+    "miles": 28.8,
+    "courseId": "lockhart-state-park-golf-course"
+   },
+   "id": "lockhartstateparkgolfcourse-93be167567"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.295265,
+     30.072074
+    ]
+   },
+   "properties": {
+    "name": "Bastrop River Club practice range",
+    "town": "Bastrop",
+    "address": "636 Riverside Dr",
+    "kind": "Practice range",
+    "access": "Public",
+    "holes": "Range only",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Formerly Pine Forest. The county lists the range as open during course renovations. Call before planning a full round.",
+    "website": "https://explorebastropcounty.com/listings/bastrop-river-club/",
+    "source": "https://bastropriverclub.com/",
+    "osm": "relation/12322609",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 30.0,
+    "courseId": "bastrop-river-club-practice-range"
+   },
+   "id": "bastropriverclubpracticerange-1c5dc2aa7f"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.717736,
+     30.709432
+    ]
+   },
+   "properties": {
+    "name": "Legacy Hills Golf Club",
+    "town": "Georgetown",
+    "address": "301 Del Webb Blvd",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Sun City Texas limits regular play to residents and their accompanied guests. Ask your resident host to arrange the round at Legacy Hills.",
+    "website": "https://www.sctexas.org/club/scripts/view/view_insert.asp?GRP=25637&IID=215718&NS=PUBLIC",
+    "source": "https://www.sctexas.org/Files/Library/RULESANDREGULATIONS-2023_1127-SEARCHABLE.PDF#page=32",
+    "osm": "relation/17654902",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 30.6,
+    "courseId": "legacy-hills-golf-club"
+   },
+   "id": "legacyhillsgolfclub-18a52e0ef6"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.672713,
+     30.707345
+    ]
+   },
+   "properties": {
+    "name": "The Club at Berry Creek",
+    "town": "Georgetown",
+    "address": "30500 Berry Creek Dr",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "An 18-hole member course north of Georgetown. The club also has a practice range.",
+    "website": "https://www.theclubatberrycreek.com/",
+    "osm": "relation/17228760",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 30.7,
+    "courseId": "the-club-at-berry-creek"
+   },
+   "id": "theclubatberrycreek-25fe3f4147"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.728175,
+     30.725104
+    ]
+   },
+   "properties": {
+    "name": "White Wing Golf Club",
+    "town": "Georgetown",
+    "address": "150 Dove Hollow",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Arrange guest play with a Sun City resident who will accompany you. White Wing has its own check-in on Dove Hollow.",
+    "website": "https://www.sctexas.org/club/scripts/library/view_document.asp?DN=WHITEWING&GRP=26544&MFCODE=GOLF&MFID=27933&NS=MEMFAC",
+    "source": "https://www.sctexas.org/Files/Library/RULESANDREGULATIONS-2023_1127-SEARCHABLE.PDF#page=32",
+    "osm": "relation/17649933",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 31.7,
+    "courseId": "white-wing-golf-club"
+   },
+   "id": "whitewinggolfclub-5e40014684"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.741786,
+     30.72602
+    ]
+   },
+   "properties": {
+    "name": "Cowan Creek Golf Club",
+    "town": "Georgetown",
+    "address": "1433 Cool Spring Way",
+    "kind": "Golf course",
+    "access": "Private",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "Resident hosts can bring accompanied guests to this Sun City course and driving range. Use the Cool Spring Way entrance.",
+    "website": "https://www.sctexas.org/club/scripts/library/view_document.asp?DN=COWANCREEK&GRP=26544&MFCODE=GOLF&MFID=27933&NS=MEMFAC",
+    "source": "https://www.sctexas.org/Files/Library/RULESANDREGULATIONS-2023_1127-SEARCHABLE.PDF#page=32",
+    "osm": "relation/17650606",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 31.7,
+    "courseId": "cowan-creek-golf-club"
+   },
+   "id": "cowancreekgolfclub-46865bb0d9"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.264424,
+     30.055678
+    ]
+   },
+   "properties": {
+    "name": "ColoVista Golf Club",
+    "town": "Bastrop",
+    "address": "100 Country Club Drive",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "A public course southeast of Bastrop overlooking the Colorado River. Check the club’s calendar before the longer drive.",
+    "website": "https://colovistagolf.com/",
+    "fee": "$57 · Mon–Thu regular rate, confirm on booking",
+    "feeSource": "https://colovistagolf.com/rates/",
+    "osm": "relation/17699558",
+    "position": "Mapped venue",
+    "priceBand": "$35–$74",
+    "miles": 32.1,
+    "courseId": "colovista-golf-club"
+   },
+   "id": "colovistagolfclub-a902559cb7"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.000259,
+     29.845102
+    ]
+   },
+   "properties": {
+    "name": "Kissing Tree Golf Club",
+    "town": "San Marcos",
+    "address": "201 Kissing Tree Lane",
+    "kind": "Golf course",
+    "access": "Public",
+    "holes": "18",
+    "facilities": [
+     "Driving range"
+    ],
+    "note": "An 18-hole course in a residential community with a public tee sheet. Choose public tee times on the club website.",
+    "website": "https://www.kissingtreegolfclub.com/",
+    "source": "https://kissingtree.com/kissing-tree-amenities/golf-course/",
+    "osm": "relation/19131633",
+    "position": "Mapped venue",
+    "priceBand": "Check with operator",
+    "miles": 33.0,
+    "courseId": "kissing-tree-golf-club"
+   },
+   "id": "kissingtreegolfclub-6b915c7e04"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.645894,
+     29.694724
+    ]
+   },
+   "properties": {
+    "name": "Luling Municipal Golf Course",
+    "town": "Luling",
+    "address": "1005 S Magnolia Ave",
+    "kind": "Golf course",
+    "website": "https://www.cityofluling.net/153/Golf-Course",
+    "note": "Nine-hole municipal course beside the San Marcos River. Check the city’s daily fees and tee times.",
+    "position": "Census street address",
+    "access": "Municipal",
+    "holes": "9",
+    "priceBand": "Check with operator",
+    "miles": 40.0
+   },
+   "id": "lulingmunicipalgolfcourse-b0d18c3627"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.369124,
+     30.540036
+    ]
+   },
+   "properties": {
+    "name": "Slick Rock at Horseshoe Bay",
+    "town": "Horseshoe Bay",
+    "address": "1306 Hi Stirrup",
+    "kind": "Golf course",
+    "website": "https://www.hsbresort.com/golf/slick-rock/",
+    "note": "Arrange resort golf access and a tee time with Horseshoe Bay before traveling.",
+    "position": "Mapped venue",
+    "access": "Resort guest",
+    "holes": "18",
+    "priceBand": "Check with operator",
+    "osm": "way/563513967",
+    "miles": 41.8
+   },
+   "id": "slickrockathorseshoebay-29fce2f3af"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.40112,
+     30.54586
+    ]
+   },
+   "properties": {
+    "name": "Apple Rock at Horseshoe Bay",
+    "town": "Horseshoe Bay",
+    "address": "1 Bay West Blvd",
+    "kind": "Golf course",
+    "website": "https://www.hsbresort.com/golf/apple-rock/",
+    "note": "Arrange resort golf access and a tee time with Horseshoe Bay before traveling.",
+    "position": "Shared Cap Rock clubhouse",
+    "access": "Resort guest",
+    "holes": "18",
+    "priceBand": "Check with operator",
+    "miles": 43.7
+   },
+   "id": "applerockathorseshoebay-2361869a3d"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.40112,
+     30.54586
+    ]
+   },
+   "properties": {
+    "name": "Ram Rock at Horseshoe Bay",
+    "town": "Horseshoe Bay",
+    "address": "1 Bay West Blvd",
+    "kind": "Golf course",
+    "website": "https://www.hsbresort.com/golf/ram-rock/",
+    "note": "Arrange resort golf access and a tee time with Horseshoe Bay before traveling.",
+    "position": "Shared Cap Rock clubhouse",
+    "access": "Resort guest",
+    "holes": "18",
+    "priceBand": "Check with operator",
+    "miles": 43.7
+   },
+   "id": "ramrockathorseshoebay-e27ef01305"
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.380568,
+     30.526449
+    ]
+   },
+   "properties": {
+    "name": "Summit Rock at Horseshoe Bay",
+    "town": "Horseshoe Bay",
+    "address": "711 Summit Rock Blvd",
+    "kind": "Golf course",
+    "website": "https://www.hsbresort.com/golf/summit-rock/",
+    "note": "Member course. Confirm guest privileges through the club.",
+    "position": "Street address",
+    "access": "Private",
+    "holes": "18",
+    "priceBand": "Check with operator",
+    "miles": 42.0
+   },
+   "id": "summitrockathorseshoebay-c225a8693d"
+  }
+ ]
 }

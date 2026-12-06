@@ -13,6 +13,7 @@ const link = (url,label) => safeURL(url) ? '<a href="'+esc(url)+'" target="_blan
 const duration = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 420;
 const searchIndex = new Map(), colors = new Map();
 let all = [], matches = [], map, popup, overview = false;
+let courseOutlines = [];
 
 for (const [key,value] of Object.entries(cfg.palette)) document.documentElement.style.setProperty('--'+key,value);
 $('subtitle').textContent = cfg.subtitle;
@@ -45,6 +46,12 @@ function drawTable() {
   }).join('');
 }
 function hidePlace() { popup?.hide(); card.hidden = true; }
+function drawOutlines() {
+  const layer = map?.getSource('guideOutlines');
+  if (!layer) return;
+  const ids = new Set(matches.map(f=>f.properties.courseId));
+  layer.setData({type:'FeatureCollection',features:courseOutlines.filter(f=>ids.has(f.properties.venue))});
+}
 function fitOptions() {
   const desktop = innerWidth > 800;
   return {padding:{left:desktop ? 276 : 33,right:28,top:desktop ? 50 : Math.min(125,innerHeight*.24),bottom:Math.min(90,innerHeight*.22)},maxZoom:16.4,retainPadding:false};
@@ -65,6 +72,7 @@ function refresh() {
     words.every(word=>searchIndex.get(f.id).includes(word)));
   drawTable();
   map?.getSource('placesGuide')?.setData(points());
+  drawOutlines();
   hidePlace();
   fit(false);
 }
@@ -73,11 +81,13 @@ function details(f) {
   const facts = [['Location',p.address || p.town],...cfg.details.map(([k,label])=>[label,display(p[k])]),['From downtown',p.miles.toFixed(1)+' mi straight-line']];
   const urls = new Map();
   const add = (u,title) => { if (safeURL(u) && !urls.has(u)) urls.set(u,title); };
-  add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(lat+','+lon),'Directions');
+  if (!p.bookingArea) add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(lat+','+lon),'Directions');
   add(p.website,'Venue information');
   add(p.source,'Listing source');
   add(p.health_url,'Inspection record');
   add(p.feeSource,'Rate source');
+  add(p.magazine_url,'Local reporting');
+  add(p.reddit_url,'Community discussion');
   add('https://www.openstreetmap.org/'+(p.osm || '?mlat='+lat+'&mlon='+lon+'#map=18/'+lat+'/'+lon),'OpenStreetMap');
   return '<header class="card-head"><div><small>'+esc(p.town+' · '+p.kind)+'</small><h2>'+esc(p.name)+'</h2></div><button type="button" class="card-close" aria-label="Close place details">×</button></header><div class="venue-copy">'+(p.note?'<p>'+esc(p.note)+'</p>':'')+'<dl>'+facts.filter(([,v])=>v).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl></div><nav class="card-links" aria-label="Directions and sources">'+[...urls].map(([u,title])=>link(u,title)).join('')+'</nav>';
 }
@@ -97,12 +107,27 @@ function openPlace(id,focus=false) {
   }
   if (focus) card.querySelector('.card-close').focus({preventScroll:true});
 }
+function openPin(id) {
+  const selected = matches.find(f=>f.id===id);
+  if (!selected) return;
+  const [lon,lat] = selected.geometry.coordinates;
+  const shared = matches.filter(f=>Math.abs(f.geometry.coordinates[0]-lon)<0.000025 && Math.abs(f.geometry.coordinates[1]-lat)<0.000025);
+  if (shared.length<2) { openPlace(id); return; }
+  const choices = shared.map(f=>'<button type="button" data-shared-place="'+esc(f.id)+'">'+esc(f.properties.name)+'</button>').join('');
+  popup.hide();
+  popup.show(selected,'<header class="card-head"><h2>At this location</h2><button class="card-close" type="button" aria-label="Close place details">×</button></header><div class="shared-places">'+choices+'</div>');
+}
 function startMap() {
   map = new maplibregl.Map({container:'map',style:guideStyle(cfg.palette,points()),bounds:cfg.opening.bounds,fitBoundsOptions:fitOptions(),maxPitch:65,attributionControl:{compact:true}});
   window.shopMap = map;
   popup = createStopPopup(card,map);
   map.on('style.load',()=>{
     map.getSource('placesGuide')?.setData(points());
+    if (cfg.outlines) {
+      map.addSource('guideOutlines',{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+      map.addLayer({id:'guide-course-areas',type:'fill',source:'guideOutlines',paint:{'fill-color':cfg.palette.pine,'fill-opacity':0.22,'fill-outline-color':cfg.palette.raised}},'venue-groups');
+      drawOutlines();
+    }
     window.AustinMapUI?.mount(map,{tour:true,extent:()=>fit(),setTilt:tilt,beforeLayer:'venue-groups'});
     const requested = new URLSearchParams(location.search).get('place');
     if (requested) openPlace(requested);
@@ -111,7 +136,7 @@ function startMap() {
   map.on('click',async event=>{
     const f = hit(event.point);
     if (!f) { hidePlace(); return; }
-    if (!f.properties.cluster) { openPlace(f.properties.id); return; }
+    if (!f.properties.cluster) { openPin(f.properties.id); return; }
     try {
       const zoom = await map.getSource('placesGuide').getClusterExpansionZoom(f.properties.cluster_id);
       hidePlace(); overview=false;map.easeTo({center:f.geometry.coordinates,zoom,duration:duration()});
@@ -147,7 +172,11 @@ form.onsubmit=e=>e.preventDefault();
 form.addEventListener('change',e=>{if(e.target.tagName==='SELECT') refresh();});
 form.elements.query.addEventListener('input',refresh);
 $('rows').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openPlace(b.dataset.id,true);});
-card.addEventListener('click',e=>{if(e.target.closest('.card-close')) $('filter-button').focus({preventScroll:true});});
+card.addEventListener('click',e=>{
+  const shared=e.target.closest('[data-shared-place]');
+  if(shared) { popup.hide(); openPlace(shared.dataset.sharedPlace,true); }
+  if(e.target.closest('.card-close')) $('filter-button').focus({preventScroll:true});
+});
 
 async function init() {
   try {
@@ -159,7 +188,12 @@ async function init() {
     notice('The directory could not load. Reload the guide to try again.');return;
   }
   const kinds=[...new Set(all.map(f=>f.properties.kind))].sort();
+  const today = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  for (const {properties:p} of all) {
+    if (p.feeThrough && p.feeThrough < today) { p.priceBand='Check with operator'; p.fee='Check current rates'; }
+  }
   kinds.forEach((k,i)=>colors.set(k,cfg.markers[i%cfg.markers.length]));
+  $('map-key').innerHTML=kinds.map(kind=>'<li><i class="swatch" aria-hidden="true" style="background:'+colors.get(kind)+'"></i>'+esc(kind)+'</li>').join('');
   for(const f of all) searchIndex.set(f.id,fold([f.properties.name,f.properties.address,f.properties.note,...cfg.filters.map(([key])=>display(f.properties[key]))].join(' ')));
   for(const [key,label] of cfg.filters) {
     const choices=[...new Set(all.flatMap(f=>values(f.properties[key])))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
@@ -168,7 +202,12 @@ async function init() {
   selectField('distance','Miles from downtown Austin',[3,5,10,20,35,50].map(n=>[n,'Within '+n+' miles']));
   $('table-head').innerHTML=[cfg.noun,'Town','Type',cfg.column[1],'Miles'].map(t=>'<th scope="col">'+esc(t)+'</th>').join('');
   matches=all; drawTable();
-  try { startMap(); }
+  try {
+    startMap();
+    if (cfg.outlines) fetch(cfg.outlines).then(r=>r.ok ? r.json() : null).then(data=>{
+      courseOutlines=data?.features || []; drawOutlines();
+    }).catch(()=>{});
+  }
   catch { $('extent').disabled=$('btn-tilt').disabled=true;notice('The map could not open. The filter table has locations, sources and directions.'); }
 }
 init();
