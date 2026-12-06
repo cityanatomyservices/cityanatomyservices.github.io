@@ -1,0 +1,9 @@
+:root {
+  --flag-green: #006847;
+  --flag-red: #ce1126;
+  --trail-ink: #172f26;
+  --trail-muted: #4d6156;
+  --trail-paper: #fffefa;
+  --trail-line: #c8d5cc;
+  --tricolor: linear-gradient(to right, var(--flag-green) 0 33.333%, #fff 33.333% 66.667%, var(--flag-red) 66.667% 100%);
+}

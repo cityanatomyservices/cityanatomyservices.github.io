@@ -2,7 +2,7 @@ import {createStopPopup} from '/webtour/stop-popup.js';
 import {createWatch, geolocationAvailable, getFix} from '/webtour/geo.js';
 import {evaluatePosition} from '/webtour/engine.js';
 import {advanceDistance, clearLastReading, createDistanceSession, formatMiles} from '/webtour/distance.js';
-import {heritageStyle, addTourLayers} from '/webtour/heritage-style.js?v=20261205a';
+import {trailStyle, addTrailLayers, green, red} from './style.js?v=20261206a';
 
 const $ = id => document.getElementById(id);
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,13 +11,13 @@ const duration = ms => reduced.matches ? 0 : ms;
 const storyUrl = id => 'stop/?site=' + encodeURIComponent(id);
 const storageKey = 'austin-tejano-trails-visits-v1';
 const themeColors = {
-  'Music Legends':'#97412c', 'Music':'#97412c', 'Music venue':'#97412c',
-  'Public art':'#88571a', 'Culture':'#88571a', 'Church':'#754d74',
-  'Park':'#356346', 'Recreation':'#356346', 'Garden':'#356346',
-  'Education':'#355a78', 'Library':'#355a78', 'Housing':'#855537',
-  'Historic home':'#855537', 'Historic district':'#855537'
+  'Music Legends':red, 'Music':red, 'Music venue':red,
+  'Public art':'#a02b38', 'Culture':'#a02b38', 'Church':'#7e2a3a',
+  'Park':'#348057', 'Recreation':'#348057', 'Garden':'#348057',
+  'Education':'#086255', 'Library':'#086255', 'Housing':'#81463e',
+  'Historic home':'#81463e', 'Historic district':'#81463e'
 };
-const stopColor = stop => themeColors[stop.category] || '#176551';
+const stopColor = stop => themeColors[stop.category] || green;
 const outings = {
   walk: {name:'Walking loops 1A & 1B', detail:'East Austin · Tejano Healthy Walking Trail',
     description:'Explore the two walking loops from East Second and Comal.', cover:'east-austin-neighborhood-center'},
@@ -148,7 +148,7 @@ async function initialize() {
     const music = route === 'music';
     $('route-name').textContent = outings[route].name;
     $('route-detail').textContent = outings[route].detail;
-    $('mast').style.setProperty('--route-color', music ? '#ab442c' : '#13725e');
+    $('mast').style.setProperty('--route-color', music ? red : green);
     $('line-label').textContent = music ? 'Music route' : 'Loop 1A';
     $('loop-b-key').hidden = music;
     $('btn-travel').textContent = music ? 'Music' : 'Walk';
@@ -170,7 +170,7 @@ async function initialize() {
       maxZoom:16, pitch, bearing:0, duration:duration(480), retainPadding:false});
   }
   $('overview').onclick = () => { $('browse').close(); if (ready) fit(wholeTrail); };
-  map = new maplibregl.Map({container:'map', style:heritageStyle(), center:stops[0].coordinates,
+  map = new maplibregl.Map({container:'map', style:trailStyle(), center:stops[0].coordinates,
     zoom:innerWidth <= 650 ? 15 : 15.7, pitch:57, bearing:-13, maxPitch:70, attributionControl:{compact:true},
     canvasContextAttributes:{antialias:true}});
   popup = createStopPopup($('card'),map);
@@ -245,8 +245,7 @@ async function initialize() {
 
 
   map.once('load', () => {
-    addTourLayers(map, null, points, routes, 15);
-    map.setPaintProperty('route-path','line-color',['match',['get','name'],'Walking loop 1A','#13725e','#ab442c']);
+    addTrailLayers(map, points, routes);
     ready = true;
     syncRoute(); syncTilt(); syncVisits();
     const hits = position => map.queryRenderedFeatures(position, {layers:['pins','numbers','stop-names','groups','group-count']});

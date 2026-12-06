@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Mexican flag colors for Austin Tejano Trails
+
+The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses a green, white and red cover illustration, basemap accents, stop markers and story pages. Walking loop 1A is solid green, loop 1B is dashed red, and the Music Legends route is solid red. A white outline separates each route from the streets. The map legend and trail guide explain the markings.
+
+Map layer colors are in `apps/tejano-trail/style.js`, stop categories in `map.js`, and shared page colors in `colors.css` in the same folder. Browser checks covered walking and music routes, desktop and phone layouts, and all 40 story and map-return links.
+
 ## 2026-12-05 – Austin Tejano Trails heritage map and stop histories
 
 The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses the Austin Black History tour’s illustrated masthead, 3D basemap, stop markers, directory and reader styling. Use that format for future maps in this series. Tejano keeps the City’s two walking loops and Music Legends outline, all 40 map and story IDs, original source links, chat room and browser visit history.

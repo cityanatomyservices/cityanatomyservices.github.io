@@ -25,7 +25,7 @@ function renderDirectory(stops, stories, unknown) {
     'Explore East Austin through the people who built its schools, made its music and organized for a place to call home. The 40 stories follow the numbers on the map.');
   const cover = element('img');
   cover.className = 'cover';
-  cover.src = '../media/trail-print.webp';
+  cover.src = '../media/trail-print.webp?v=20261206a';
   cover.alt = 'An accordionist and a cyclist beneath a live oak.';
   const credit = element('p', 'Original AI-assisted trail illustration.');
   credit.className = 'fine';
@@ -37,6 +37,7 @@ function renderDirectory(stops, stories, unknown) {
     const a = link('', addressOf(stop.id));
     const img = preview(stop);
     if (story?.photo) img.src = '../media/' + story.photo.file;
+    else img.className = 'locator';
     img.alt = '';
     img.loading = 'lazy';
     const label = element('span', stop.name);

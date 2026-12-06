@@ -1,8 +1,39 @@
-.map-key .loop-b { border-top: 3px solid #ab442c; }
-#notice a { color: #ffcf70; }
-#results button[aria-current="true"] strong { color: #075b4b; }
+@import url('./colors.css?v=20261206a');
+
+:root {
+  --pine: var(--flag-green); --ochre: var(--flag-red); --paper: var(--trail-paper); --ink: var(--trail-ink);
+  --raised: #004d36; --border: #729487; --dim: #e6f2ea; --tour-accent: #fff; --tour-text: #fff;
+}
+html, body { background: #f7f7f1; }
+#mast { border-color: #729487; }
+.mast-copy { border-image: var(--tricolor) 1; }
+#mast h1 { color: var(--flag-green); }
+#mast h1 em { color: #ae1426; }
+#route-detail, #results small, .about-copy small, #card .pop-credit { color: var(--trail-muted); }
+.route-choice span:last-child { color: #fff; }
+#mast button:hover, .story-link:hover { background: #004d36; }
+.map-key { background: #f2f6f1; border-color: var(--trail-line); color: var(--trail-ink); }
+.map-key .loop-b { border-top: 3px dashed var(--flag-red); }
+.map-key .selected-key { background: var(--flag-green); border-color: var(--flag-red); box-shadow: 0 0 0 1px #76212f; }
+#tour-bar { background: var(--raised); border-image: var(--tricolor) 1; }
+#tour-bar > button, #notice a { color: #fff; }
+#notice { background: #004d36; }
+#card, dialog, .close, .card-close { border-color: #9aaa9f; }
+.close, .card-close, #search { background: #fff; color: var(--trail-ink); }
+.dialog-head { border-image: var(--tricolor) 1; }
+.card-head small { color: #8f2132; }
+#tabs, #results button, #browse footer, #search { border-color: var(--trail-line); }
+#tabs [aria-pressed=true] { color: #a21b2d; box-shadow: inset 0 -3px var(--flag-red); }
+#browse a, #about a, #results button[aria-current="true"] strong { color: var(--flag-green); }
+#results button:hover { background: #edf5ee; }
+button:focus-visible, a:focus-visible { outline-color: var(--flag-red); }
+
+@media (max-width: 650px) {
+  .mast-copy { border-left-color: var(--flag-red); border-image: none; }
+}
 .dotnum { flex: none; }
-.stop-preview { position: relative; overflow: hidden; background: #eadfc5; }
+.stop-preview { position: relative; overflow: hidden; background: #edf1eb; }
+.stop-preview img, #results .thumb { filter: saturate(.4); }
 .stop-preview .pin {
   position: absolute;
   left: 50%; top: 50%; transform: translate(-50%, -50%);
@@ -10,7 +41,7 @@
 }
 .replay {
   position: absolute; bottom: 6px; right: 7px;
-  padding: 4px 8px; border: 1px solid #8e957a; border-radius: 4px;
+  padding: 4px 8px; border: 1px solid #95a49a; border-radius: 4px;
   background: var(--paper); color: var(--pine); font-size: 12px;
 }
 #card .pop-credit { font-size: 11px; text-underline-offset: .15em; }
