@@ -39,6 +39,11 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
   await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===9);
   await page.screenshot({path:path.join(os.tmpdir(),'austin-pro-apps-live.png')});
   assert.deepEqual(await page.evaluate(()=>caches.keys()),[]);
+  assert.deepEqual(errors,[]);
+  if(fixture.visitorPreview){
+   console.log('Live Pro catalog and maps verified during the public visitor preview.');
+   return;
+  }
   await page.evaluate(()=>AustinSession.client().auth.signOut());
   await page.waitForFunction(()=>document.querySelectorAll('[data-required-plan="pro"][href]').length===0);
   await page.goto('https://austin.chat/apps/1885/',{waitUntil:'domcontentloaded'});

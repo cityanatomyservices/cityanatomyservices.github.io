@@ -8,6 +8,8 @@ The guides draw on operator and branch directories, municipal aquatics departmen
 
 Maintain the curated listings and map settings in each app's `data.geojson` and `config.js`. The original CSV importers in app folders recreate historical snapshots. The shared renderer lives in `shopmap/`. Generate private map pages from `tools/shop-guide-template.html` and the seven `guideArt` entries in `apps/reports/reports.json` with `node tools/make-pages.js`. Package the private release with `tools/billing/package-apps.py`, publish the shared assets to Pages, then activate the matching private bundle with `--upload`.
 
+Verified on the published site with `tools/billing/check-private-apps.py --browser`. All seven protected maps opened with a Pro account, joined their registered chat rooms and filtered their map pins. All 46 protected files matched the release hashes. The room isolation test passed in a rolled-back transaction. Desktop and 320-pixel phone checks also covered the opening view, place cards, empty searches, reset, Fit map and 3D.
+
 ## 2026-12-06 – Shopping & Services in Paid Features
 
 On the homepage, **Paid Features → Shopping & Services** opens a drawer alongside **Walk/Bike Tours**. It lists ten maps with their catalog access levels. Austin Record Shops, Austin Vintage & Thrift and Austin Golf Guide are free. The seven Pro guides cover regional golf, horseback riding, bicycles, vintage guitars, toys, swimming pools and pizza.

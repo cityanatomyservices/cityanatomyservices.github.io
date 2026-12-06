@@ -27,11 +27,20 @@ def main():
         assert status==200,'Disposable account failed';owner=user['id']
         status,auth=check.http('/auth/v1/token?grant_type=password',{'email':email,'password':password});assert status==200
         token=auth['access_token'];entry=next(iter(manifest['files']))
-        assert asset(entry)[0]==401 and asset(entry,token)[0]==403,'Guest or Free accessed private app'
+        status,visitors=check.http('/rest/v1/rpc/visitor_testing_enabled',{});assert status==200
+        status,flags=check.http('/rest/v1/rpc/access_testing_status',{});assert status==200
+        preview=visitors is True and flags['proEnabled'] is True
+        def check_without_paid_membership():
+            status,member=check.http('/rest/v1/rpc/membership_read',{},token)
+            assert status==200 and member.get('temporaryAccess') is preview
+            assert member['plan']==('pro' if preview else 'free') and not member.get('paidThrough')
+            assert asset(entry,token)[0]==(200 if preview else 403)
+        assert asset(entry)[0]==401,'A protected resource was served without a session'
+        check_without_paid_membership()
         for kind in ['public','authenticated']:
             status,_=check.http('/storage/v1/object/'+kind+'/pro-apps/'+manifest['release']+entry,token=token)
             assert status>=400,'Direct storage access must be denied'
-        print('Hosted API rejects guests and Free members; both direct Storage routes deny access.',flush=True)
+        print('Checked unauthenticated access, current visitor testing policy and both private storage routes.',flush=True)
         status,row=check.http('/rest/v1/rpc/billing_claim',{'p_mode':'live','p_owner':owner},admin=admin);assert status==200
         status,_=check.http('/rest/v1/rpc/billing_save',{'p_mode':'live','p_owner':owner,'p_lease':row['lease_id'],'p_fields':{'status':'active','pro_until':(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=1)).isoformat()}},admin=admin);assert status==200
         check.http('/rest/v1/rpc/billing_release',{'p_mode':'live','p_owner':owner,'p_lease':row['lease_id']},admin=admin)
@@ -41,12 +50,12 @@ def main():
             assert headers.get('X-App-Content-Type')==meta['mime'] and 'no-store' in headers.get('Cache-Control','')
         print(f"Pro authorization delivered all {len(manifest['files'])} private resources with matching hashes, MIME types and no-store headers.",flush=True)
         if args.browser:
-            result=subprocess.run(['node',str(Path(__file__).with_name('check-private-browser.cjs'))],input=json.dumps({'session':auth,'apps':manifest['apps']}),capture_output=True,text=True,encoding='utf-8',timeout=300,cwd=check.ROOT)
+            result=subprocess.run(['node',str(Path(__file__).with_name('check-private-browser.cjs'))],input=json.dumps({'session':auth,'apps':manifest['apps'],'visitorPreview':preview}),capture_output=True,text=True,encoding='utf-8',timeout=300,cwd=check.ROOT)
             print(result.stdout[:5000],flush=True)
             if result.returncode:raise RuntimeError('Hosted browser check failed; account details suppressed. '+result.stderr[-1500:])
         check.configure.query("delete from billing_private.members where owner_id='"+owner+"'::uuid")
-        assert asset(entry,token)[0]==403,'Revoked member retained private delivery'
-        print('Revoking membership denies the same still-valid login token.',flush=True)
+        check_without_paid_membership()
+        print('Revocation restores the current visitor access level.',flush=True)
     finally:
         if owner:
             check.configure.query("delete from billing_private.members where owner_id='"+owner+"'::uuid")
