@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#492b32">
+  <title>Austin Vintage &amp; Thrift</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/heritage-atlas.css?v=20261204g">
+  <link rel="stylesheet" href="/maps/austin-golf/golf.css?v=20261206a">
+  <link rel="stylesheet" href="vintage.css?v=20261206a">
+  <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script defer src="/shared/map-ui.js?v=20261204s"></script>
+</head>
+<body>
+  <div id="map" aria-label="Map of Austin-area vintage clothing, thrift and resale shops"></div>
+  <header id="mast">
+    <img class="art" src="fitting-room.webp" alt="">
+    <div class="mast-copy"><h1>Austin <em>Vintage &amp; Thrift</em></h1><p class="mast-detail">Clothing shops in Austin &amp; nearby towns</p></div>
+    <div class="map-key" aria-label="Shop categories"><span><i class="vintage"></i>Vintage</span><span><i class="thrift"></i>Thrift</span><span><i class="resale"></i>Resale</span></div>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Shop details" hidden></section></div>
+  <p id="notice" role="status" hidden></p>
+  <nav id="tour-bar" aria-label="Shopping map controls">
+    <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
+    <button id="extent" type="button">Fit map</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
+  </nav>
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="dialog-head"><h2 id="compare-title">Find your next shop</h2><form method="dialog"><button class="close" aria-label="Close filters">×</button></form></div>
+    <div class="compare-scroll">
+      <form id="filters">
+        <label class="search-label">Search shops<input type="search" name="query" placeholder="Name, street or specialty" autocomplete="off"></label>
+        <label>Shop category<select name="kind"><option value="">All shops</option><option>Vintage</option><option>Thrift</option><option>Resale</option></select></label>
+        <label>Neighborhood or town<select name="area"><option value="">All areas</option></select></label>
+        <label>What you're shopping for<select name="style"><option value="">All clothing &amp; styles</option></select></label>
+        <label>Vintage era<select name="era"><option value="">Any era</option></select></label>
+        <label>How to shop<select name="format"><option value="">Any shopping format</option></select></label>
+        <label>From downtown Austin<select name="distance"><option value="">Any distance</option><option value="3">Within 3 miles</option><option value="5">Within 5 miles</option><option value="10">Within 10 miles</option><option value="15">Within 15 miles</option></select></label>
+      </form>
+      <div class="table-heading"><p id="result-count" aria-live="polite"></p><button type="button" id="reset">Clear filters</button></div>
+      <div class="table-wrap" tabindex="0" aria-label="Matching clothing shops">
+        <table><caption class="sr-only">Matching shops, nearest downtown Austin first</caption>
+          <thead><tr><th scope="col">Shop</th><th scope="col">Area</th><th scope="col">Category</th><th scope="col">Look for</th><th scope="col">Miles</th></tr></thead><tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" hidden>No shops match these choices. Try another area or clear a filter.</p>
+    </div>
+    <footer class="sheet-foot"><small>Select a shop for visitor notes and directions.</small><button id="show-map" type="button">Show on map</button></footer>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title">Shopping the map</h2><form method="dialog"><button class="close" aria-label="Close guide">×</button></form></div>
+    <img class="guide-art" src="fitting-room.webp" alt="Two shoppers try on a fringed jacket and browse a rack of 1970s prints.">
+    <div class="guide-copy">
+      <p>For a walkable afternoon, choose <strong>North Loop</strong> for vintage boutiques or <strong>Guadalupe &amp; UT</strong> for graphic tees, buy/sell counters and by-the-pound shopping. Pick a shop for its address, directions and sources.</p>
+      <h3>Reading the pins</h3>
+      <p><strong>V · Vintage</strong> marks shops that curate older pieces. <strong>T · Thrift</strong> marks thrift stores, including charity shops and outlets. <strong>R · Resale</strong> marks shops focused on contemporary secondhand clothing, buy/sell/trade or consignment. Tap a numbered circle to see the shops grouped there.</p>
+      <h3>Planning your visit</h3>
+      <p>Era and style filters reflect documented specialties. Inventory, sizes and labels change as items sell. The selling filter includes stores that buy clothing or accept consignments. Check each shop’s terms before bringing items.</p>
+      <p>Miles are straight-line from downtown Austin. A pin can mark a store, its building or a geocoded street address. Use the suite number in the shop card for the last few steps.</p>
+      <h3>Coverage and sources</h3>
+      <p>Researched December 6, 2026. This guide covers physical shopping locations in Austin and nearby communities. Store pages, local reporting and Austin’s vintage-shopping guide informed the listings. We checked them against OpenStreetMap and used Census street geocoding for additional addresses.</p>
+      <p class="sources"><a href="https://www.vintagearoundtownguide.com/map" target="_blank" rel="noopener">Vintage Around Town</a> · <a href="https://www.goodwillcentraltexas.org/locations/" target="_blank" rel="noopener">Goodwill Central Texas</a> · <a href="https://southernusa.salvationarmy.org/arc-south/austin" target="_blank" rel="noopener">Salvation Army</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors, ODbL</a></p>
+    </div>
+  </dialog>
+  <script type="module" src="shops.js?v=20261206a"></script>
+</body>
+</html>

@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin Vintage & Thrift
+
+[Austin Vintage & Thrift](https://austin.chat/maps/austin-vintage/) opens with 98 clothing shops. The 27 vintage shops, 51 thrift stores and 20 resale shops cover Austin, Buda, Cedar Park, Lakeway, Pflugerville, Round Rock and Sunset Valley. The most distant shop is 20.9 straight-line miles from downtown. The bottom-bar **Filters & table** control opens a searchable comparison by category, neighborhood or town, style, vintage era, shopping format and distance. The masthead is an original 1970s fashion illustration.
+
+Shop records in `maps/austin-vintage/shops.json` include sources, visitor notes and directions. The December 6 review checked local vintage guides and reporting, operator sites and branch directories, including 27 Goodwill retail locations and outlets, three Salvation Army stores and five Austin Pets Alive! Thrift stores. OpenStreetMap supplied 53 mapped storefronts and 35 street addresses. Ten additional pins use Census street geocoding. Era tags describe documented specialties and inventory changes as pieces sell. [Vintage Around Town](https://www.vintagearoundtownguide.com/map) · [Goodwill Central Texas](https://www.goodwillcentraltexas.org/locations/) · [Salvation Army](https://southernusa.salvationarmy.org/arc-south/austin) · [Austin Pets Alive!](https://www.austinpetsalive.org/shop/thrift)
+
 ## 2026-12-06 – Austin Golf Guide
 
 The [Austin Golf Guide](https://austin.chat/maps/austin-golf/) in Metro Apps opens with 58 outdoor course layouts and six practice-only listings within 35 straight-line miles of downtown Austin. The illustrated map uses fairway greens, white, flag red and lake blue. **Filters & table** opens a comparison sheet over the map. Access, layout, town, distance, weekday green fee and amenities update the table, pins, clusters and course outlines together.
