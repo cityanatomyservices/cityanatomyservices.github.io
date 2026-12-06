@@ -2,7 +2,7 @@ import {createStopPopup} from '/webtour/stop-popup.js';
 import {createWatch, geolocationAvailable, getFix} from '/webtour/geo.js';
 import {evaluatePosition} from '/webtour/engine.js';
 import {advanceDistance, clearLastReading, createDistanceSession, formatMiles} from '/webtour/distance.js';
-import {trailStyle, addTrailLayers, green, red} from './style.js?v=20261206a';
+import {trailStyle, addTrailLayers, talavera, papel, marigold} from './style.js?v=20261206b';
 
 const $ = id => document.getElementById(id);
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,13 +11,13 @@ const duration = ms => reduced.matches ? 0 : ms;
 const storyUrl = id => 'stop/?site=' + encodeURIComponent(id);
 const storageKey = 'austin-tejano-trails-visits-v1';
 const themeColors = {
-  'Music Legends':red, 'Music':red, 'Music venue':red,
-  'Public art':'#a02b38', 'Culture':'#a02b38', 'Church':'#7e2a3a',
-  'Park':'#348057', 'Recreation':'#348057', 'Garden':'#348057',
-  'Education':'#086255', 'Library':'#086255', 'Housing':'#81463e',
-  'Historic home':'#81463e', 'Historic district':'#81463e'
+  'Music Legends':'#b70b68', 'Music':'#b70b68', 'Music venue':'#b70b68',
+  'Public art':'#a43866', 'Culture':'#a43866', 'Church':'#654580',
+  'Park':'#486348', 'Recreation':'#486348', 'Garden':'#486348',
+  'Education':'#2e5a89', 'Library':'#2e5a89', 'Housing':'#90482c',
+  'Historic home':'#90482c', 'Historic district':'#90482c'
 };
-const stopColor = stop => themeColors[stop.category] || green;
+const stopColor = stop => themeColors[stop.category] || talavera;
 const outings = {
   walk: {name:'Walking loops 1A & 1B', detail:'East Austin · Tejano Healthy Walking Trail',
     description:'Explore the two walking loops from East Second and Comal.', cover:'east-austin-neighborhood-center'},
@@ -80,7 +80,7 @@ async function initialize() {
     const point = pointById.get(id);
     const content = '<div class="card-head" style="--accent:' + stopColor(stop) + '"><div><small>Stop ' + stop.number + ' · ' + escape(stop.category) +
       '</small><h2>' + title + '</h2></div><button class="card-close" aria-label="Close stop">×</button></div>' +
-      '<div class="stop-preview"><img class="card-image" alt="Street map around ' + title + '" src="media/' + id + '.webp">' +
+      '<div class="stop-preview"><img class="card-image" alt="Street map around ' + title + '" src="media/' + id + '.webp?v=20261206b">' +
       '<span class="dotnum pin" style="--accent:' + stopColor(stop) + '">' + stop.number + '</span>' +
       '<button class="replay" type="button">↻ Replay map</button></div>' +
       '<div class="card-summary"><strong>' + escape(stop.address) + '</strong><p>' + escape(stop.description) + '</p></div>' +
@@ -111,7 +111,7 @@ async function initialize() {
     if (tab === 'outings') {
       $('results').innerHTML = Object.entries(outings).map(([id, outing]) =>
         '<button data-route="' + id + '" aria-current="' + (route === id) + '"><img class="thumb" alt="" src="media/' + outing.cover +
-        '.webp"><span><strong>' + escape(outing.name) + '</strong><small>' + escape(outing.description) + '</small></span></button>').join('');
+        '.webp?v=20261206b"><span><strong>' + escape(outing.name) + '</strong><small>' + escape(outing.description) + '</small></span></button>').join('');
     } else {
       const term = $('search').value.trim().toLocaleLowerCase();
       const matches = stops.filter(stop => [stop.number, stop.name, stop.address, stop.category].join(' ').toLocaleLowerCase().includes(term));
@@ -148,7 +148,7 @@ async function initialize() {
     const music = route === 'music';
     $('route-name').textContent = outings[route].name;
     $('route-detail').textContent = outings[route].detail;
-    $('mast').style.setProperty('--route-color', music ? red : green);
+    $('mast').style.setProperty('--route-color', music ? marigold : papel);
     $('line-label').textContent = music ? 'Music route' : 'Loop 1A';
     $('loop-b-key').hidden = music;
     $('btn-travel').textContent = music ? 'Music' : 'Walk';

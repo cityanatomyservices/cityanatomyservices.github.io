@@ -13,7 +13,7 @@ function link(text, url) {
 }
 function preview(stop) {
   const img = element('img');
-  img.src = '../media/' + stop.id + '.webp';
+  img.src = '../media/' + stop.id + '.webp?v=20261206b';
   img.width = 640;
   img.height = 344;
   return img;
@@ -25,8 +25,8 @@ function renderDirectory(stops, stories, unknown) {
     'Explore East Austin through the people who built its schools, made its music and organized for a place to call home. The 40 stories follow the numbers on the map.');
   const cover = element('img');
   cover.className = 'cover';
-  cover.src = '../media/trail-print.webp?v=20261206a';
-  cover.alt = 'An accordionist and a cyclist beneath a live oak.';
+  cover.src = '../media/trail-print.webp?v=20261206b';
+  cover.alt = 'A Talavera-style tile illustration of an accordionist and a cyclist beneath a live oak.';
   const credit = element('p', 'Original AI-assisted trail illustration.');
   credit.className = 'fine';
   const list = element('ol');
@@ -37,7 +37,6 @@ function renderDirectory(stops, stories, unknown) {
     const a = link('', addressOf(stop.id));
     const img = preview(stop);
     if (story?.photo) img.src = '../media/' + story.photo.file;
-    else img.className = 'locator';
     img.alt = '';
     img.loading = 'lazy';
     const label = element('span', stop.name);

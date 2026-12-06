@@ -1,9 +1,14 @@
 :root {
-  --flag-green: #006847;
-  --flag-red: #ce1126;
-  --trail-ink: #172f26;
-  --trail-muted: #4d6156;
-  --trail-paper: #fffefa;
-  --trail-line: #c8d5cc;
-  --tricolor: linear-gradient(to right, var(--flag-green) 0 33.333%, #fff 33.333% 66.667%, var(--flag-red) 66.667% 100%);
+  --talavera: #1c4587;
+  --papel: #e4007c;
+  --papel-ink: #a50b5d;
+  --marigold: #ff8200;
+  --agave: #708a60;
+  --saltillo: #e8ac81;
+  --glaze: #fff1d7;
+  --trail-paper: #fffaf0;
+  --trail-ink: #192e4d;
+  --trail-muted: #515665;
+  --trail-line: #cfb296;
+  --tile-band: repeating-linear-gradient(115deg, var(--talavera) 0 12px, var(--glaze) 12px 16px, var(--papel) 16px 24px, var(--marigold) 24px 32px, var(--agave) 32px 40px, var(--glaze) 40px 44px);
 }

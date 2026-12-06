@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Saltillo and Talavera on the Tejano Trails map
+
+The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses Saltillo clay for the ground, agave greens for parks, and cobalt, terracotta and marigold glazes for buildings. Each building uses its vector tile ID to keep its color in 2D and 3D. Walking loop 1A is solid papel pink, loop 1B is dashed Talavera blue, and the Music Legends route is marigold with a dark outline. Orange rings mark visits.
+
+The map and story directory share a tile-mural illustration of the East Austin accordionist and cyclist. All 40 locator images are 640 × 344 flat views centered on the stop coordinates at zoom 16, rendered from the same `trailStyle()` in `apps/tejano-trail/style.js`. The stop photos retain their original colors and credits.
+
 ## 2026-12-06 – Mexican flag colors for Austin Tejano Trails
 
 The [Tejano Trails map](https://austin.chat/apps/tejano-trail/) uses a green, white and red cover illustration, basemap accents, stop markers and story pages. Walking loop 1A is solid green, loop 1B is dashed red, and the Music Legends route is solid red. A white outline separates each route from the streets. The map legend and trail guide explain the markings.
