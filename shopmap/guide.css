@@ -1,0 +1,27 @@
+#mast, dialog, #card { border-color:var(--border); }
+#mast { background:var(--paper); }
+.mast-copy,.dialog-head { border-image:linear-gradient(90deg,var(--raised) 0 44%,var(--accent) 44% 70%,var(--water) 70% 86%,var(--pine) 86%) 1; }
+#mast h1,.dialog-head h2,.card-head small,.guide-copy h3,.table-heading p,#filters label { color:var(--pine); }
+.mast-detail,.venue-copy dt,.sheet-foot { color:var(--ink); }
+#tour-bar { background:var(--raised); border-color:var(--accent); }
+#bar-count { color:var(--raised); background:var(--paper); }
+#filters,thead,.card-links { background:var(--tint); }
+thead,table,.card-head h2 { color:var(--ink); }
+#filters .search-label { grid-column:span 2; }
+#filters input,#filters select { width:100%; min-width:0; box-sizing:border-box; border:1px solid var(--border); border-radius:4px; padding:7px; font:inherit; font-size:.85rem; color:var(--ink); background:white; }
+tbody tr:hover { background:var(--tint); }
+.sheet-foot { background:var(--paper); }
+#export { background:transparent; border:0; color:var(--pine); text-decoration:underline; }
+.card-head { border-top-color:var(--marker,var(--pine)); }
+.card-links a,.guide-copy a { color:var(--pine); text-underline-offset:2px; }
+.venue-copy,td,th { overflow-wrap:anywhere; }
+#show-map,#notice { background:var(--raised); }
+#tour-bar button { min-width:0; }
+#mast .art { object-fit:cover; }
+@media(max-width:650px) {
+  .mast-copy {border-image:none;border-left-color:var(--accent);}
+  .mast-copy h1 {line-height:1.05;}
+  #filters .search-label {grid-column:1 / -1;}
+  .mobile-details {display:block;}
+  #tour-bar {gap:0;}
+}

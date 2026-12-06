@@ -1,0 +1,174 @@
+import {createStopPopup} from '/webtour/stop-popup.js';
+import {guideStyle} from './guide-style.js?v=20261206pro';
+
+const cfg = window.SHOP_CONFIG;
+const $ = id => document.getElementById(id);
+const sheet = $('compare'), form = $('filters'), card = $('card');
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char]);
+const fold = value => String(value).normalize('NFKD').replace(/[\u0300-\u036f’']/g,'').toLowerCase();
+const values = value => Array.isArray(value) ? value : value == null || value === '' ? [] : [String(value)];
+const display = value => values(value).join(' · ');
+const safeURL = url => /^https?:\/\//i.test(url || '');
+const link = (url,label) => safeURL(url) ? '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+'</a>' : '';
+const duration = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 420;
+const searchIndex = new Map(), colors = new Map();
+let all = [], matches = [], map, popup, overview = false;
+
+for (const [key,value] of Object.entries(cfg.palette)) document.documentElement.style.setProperty('--'+key,value);
+$('subtitle').textContent = cfg.subtitle;
+$('opening').textContent = cfg.opening.description;
+$('visitor').textContent = cfg.visitor;
+$('coverage').textContent = cfg.coverage;
+$('sources').innerHTML = [...cfg.sources,['OpenStreetMap contributors','https://www.openstreetmap.org/copyright']].map(([name,url])=>link(url,name)).join(' · ');
+
+function points() {
+  return {type:'FeatureCollection',features:matches.map(f=>({
+    type:'Feature',geometry:f.geometry,properties:{id:f.id,name:f.properties.name,color:colors.get(f.properties.kind)}
+  }))};
+}
+function selectField(key,label,options) {
+  const wrapper = document.createElement('label'), select = document.createElement('select');
+  wrapper.append(label,select);
+  select.name = key;
+  select.add(new Option('Any',''));
+  for (const [value,text] of options) select.add(new Option(text,value));
+  form.append(wrapper);
+}
+function drawTable() {
+  $('bar-count').textContent = matches.length;
+  $('result-count').textContent = matches.length+' of '+all.length+' locations';
+  $('empty').hidden = matches.length > 0;
+  $('export').disabled = $('show-map').disabled = !matches.length;
+  $('rows').innerHTML = matches.map(f=>{
+    const p = f.properties;
+    return '<tr><th scope="row"><button type="button" data-id="'+esc(f.id)+'"><i class="swatch" aria-hidden="true" style="background:'+colors.get(p.kind)+'"></i>'+esc(p.name)+'</button><small class="mobile-details">'+esc(p.town+' · '+p.kind)+'</small></th><td>'+esc(p.town)+'</td><td>'+esc(p.kind)+'</td><td>'+esc(display(p[cfg.column[0]]) || '—')+'</td><td>'+p.miles.toFixed(1)+'</td></tr>';
+  }).join('');
+}
+function hidePlace() { popup?.hide(); card.hidden = true; }
+function fitOptions() {
+  const desktop = innerWidth > 800;
+  return {padding:{left:desktop ? 276 : 33,right:28,top:desktop ? 50 : Math.min(125,innerHeight*.24),bottom:Math.min(90,innerHeight*.22)},maxZoom:16.4,retainPadding:false};
+}
+function fit(animate=true) {
+  hidePlace();
+  if (!map || !matches.length) return;
+  overview = true;
+  const bounds = new maplibregl.LngLatBounds();
+  for (const f of matches) bounds.extend(f.geometry.coordinates);
+  map.fitBounds(bounds,{...fitOptions(),duration:animate ? duration() : 0,pitch:0,bearing:0});
+}
+function refresh() {
+  const data = Object.fromEntries(new FormData(form));
+  const words = fold(data.query.trim()).split(/\s+/).filter(Boolean);
+  matches = all.filter(f=> (!data.distance || f.properties.miles <= Number(data.distance)) &&
+    cfg.filters.every(([key])=>!data[key] || values(f.properties[key]).includes(data[key])) &&
+    words.every(word=>searchIndex.get(f.id).includes(word)));
+  drawTable();
+  map?.getSource('placesGuide')?.setData(points());
+  hidePlace();
+  fit(false);
+}
+function details(f) {
+  const p = f.properties, [lon,lat] = f.geometry.coordinates;
+  const facts = [['Location',p.address || p.town],...cfg.details.map(([k,label])=>[label,display(p[k])]),['From downtown',p.miles.toFixed(1)+' mi straight-line']];
+  const urls = new Map();
+  const add = (u,title) => { if (safeURL(u) && !urls.has(u)) urls.set(u,title); };
+  add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(lat+','+lon),'Directions');
+  add(p.website,'Venue information');
+  add(p.source,'Listing source');
+  add(p.health_url,'Inspection record');
+  add(p.feeSource,'Rate source');
+  add('https://www.openstreetmap.org/'+(p.osm || '?mlat='+lat+'&mlon='+lon+'#map=18/'+lat+'/'+lon),'OpenStreetMap');
+  return '<header class="card-head"><div><small>'+esc(p.town+' · '+p.kind)+'</small><h2>'+esc(p.name)+'</h2></div><button type="button" class="card-close" aria-label="Close place details">×</button></header><div class="venue-copy">'+(p.note?'<p>'+esc(p.note)+'</p>':'')+'<dl>'+facts.filter(([,v])=>v).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl></div><nav class="card-links" aria-label="Directions and sources">'+[...urls].map(([u,title])=>link(u,title)).join('')+'</nav>';
+}
+function openPlace(id,focus=false) {
+  const f = matches.find(f=>f.id===id);
+  if (!f) return;
+  if (sheet.open) sheet.close();
+  overview = false;
+  card.style.setProperty('--marker',colors.get(f.properties.kind));
+  if (popup) {
+    map.easeTo({center:f.geometry.coordinates,zoom:Math.max(16.4,map.getZoom()),duration:duration()});
+    popup.show(f,details(f));
+  } else {
+    card.innerHTML = details(f);
+    card.hidden = false;
+    card.querySelector('.card-close').onclick = hidePlace;
+  }
+  if (focus) card.querySelector('.card-close').focus({preventScroll:true});
+}
+function startMap() {
+  map = new maplibregl.Map({container:'map',style:guideStyle(cfg.palette,points()),bounds:cfg.opening.bounds,fitBoundsOptions:fitOptions(),maxPitch:65,attributionControl:{compact:true}});
+  window.shopMap = map;
+  popup = createStopPopup(card,map);
+  map.on('style.load',()=>{
+    map.getSource('placesGuide')?.setData(points());
+    window.AustinMapUI?.mount(map,{tour:true,extent:()=>fit(),setTilt:tilt,beforeLayer:'venue-groups'});
+    const requested = new URLSearchParams(location.search).get('place');
+    if (requested) openPlace(requested);
+  });
+  const hit = point => map.getLayer('venue-pins') && map.queryRenderedFeatures(point,{layers:['venue-groups','venue-pins','venue-names']})[0];
+  map.on('click',async event=>{
+    const f = hit(event.point);
+    if (!f) { hidePlace(); return; }
+    if (!f.properties.cluster) { openPlace(f.properties.id); return; }
+    try {
+      const zoom = await map.getSource('placesGuide').getClusterExpansionZoom(f.properties.cluster_id);
+      hidePlace(); overview=false;map.easeTo({center:f.geometry.coordinates,zoom,duration:duration()});
+    } catch { /* Filter changes can replace a cluster during the lookup. */ }
+  });
+  map.on('mousemove',e=>{map.getCanvas().style.cursor=hit(e.point)?'pointer':'';});
+  map.on('dragstart',()=>{overview=false;});
+  map.on('zoomstart',e=>{if(e.originalEvent) overview=false;});
+  map.on('resize',()=>{if(overview) fit(false);});
+  map.on('pitchend',()=>{
+    const next = map.getPitch()>1 ? '2D':'3D';
+    $('btn-tilt').textContent=next; $('btn-tilt').setAttribute('aria-label','Switch to '+next+' view');
+  });
+}
+function tilt(on) { map?.easeTo({pitch:on?50:0,duration:duration()}); }
+function notice(message) { $('notice').textContent=message;$('notice').hidden=false; }
+function exportRows() {
+  const fields = [...new Set(matches.flatMap(f=>Object.keys(f.properties)))];
+  const csv = value => '"'+String(value??'').replace(/^[=+@\t\r-]/,"'$&").replaceAll('"','""')+'"';
+  const lines = [fields,...matches.map(f=>fields.map(k=>display(f.properties[k])))];
+  const url = URL.createObjectURL(new Blob([lines.map(line=>line.map(csv).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a'); a.href=url; a.download=cfg.slug+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+$('filter-button').onclick=()=>sheet.showModal();
+$('guide-button').onclick=()=>$('guide').showModal();
+$('extent').onclick=()=>fit();
+$('show-map').onclick=()=>{sheet.close();fit();};
+$('btn-tilt').onclick=()=>tilt(map.getPitch()<=1);
+$('reset').onclick=()=>{form.reset();refresh();};
+$('export').onclick=exportRows;
+form.onsubmit=e=>e.preventDefault();
+form.addEventListener('change',e=>{if(e.target.tagName==='SELECT') refresh();});
+form.elements.query.addEventListener('input',refresh);
+$('rows').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openPlace(b.dataset.id,true);});
+card.addEventListener('click',e=>{if(e.target.closest('.card-close')) $('filter-button').focus({preventScroll:true});});
+
+async function init() {
+  try {
+    const response=await fetch('./data.geojson?v=20261206pro');
+    if(!response.ok) throw Error();
+    all=(await response.json()).features.sort((a,b)=>a.properties.miles-b.properties.miles || a.properties.name.localeCompare(b.properties.name));
+  } catch {
+    $('filter-button').disabled=$('extent').disabled=$('btn-tilt').disabled=true;
+    notice('The directory could not load. Reload the guide to try again.');return;
+  }
+  const kinds=[...new Set(all.map(f=>f.properties.kind))].sort();
+  kinds.forEach((k,i)=>colors.set(k,cfg.markers[i%cfg.markers.length]));
+  for(const f of all) searchIndex.set(f.id,fold([f.properties.name,f.properties.address,f.properties.note,...cfg.filters.map(([key])=>display(f.properties[key]))].join(' ')));
+  for(const [key,label] of cfg.filters) {
+    const choices=[...new Set(all.flatMap(f=>values(f.properties[key])))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+    selectField(key,label,choices.map(value=>[value,value]));
+  }
+  selectField('distance','Miles from downtown Austin',[3,5,10,20,35,50].map(n=>[n,'Within '+n+' miles']));
+  $('table-head').innerHTML=[cfg.noun,'Town','Type',cfg.column[1],'Miles'].map(t=>'<th scope="col">'+esc(t)+'</th>').join('');
+  matches=all; drawTable();
+  try { startMap(); }
+  catch { $('extent').disabled=$('btn-tilt').disabled=true;notice('The map could not open. The filter table has locations, sources and directions.'); }
+}
+init();
