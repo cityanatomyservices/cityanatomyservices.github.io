@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#183945">
+  <title>Austin Record Shops</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/heritage-atlas.css?v=20261204g">
+  <link rel="stylesheet" href="/maps/austin-golf/golf.css?v=20261206a">
+  <link rel="stylesheet" href="records.css?v=20261206r">
+  <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script defer src="/shared/map-ui.js?v=20261204s"></script>
+</head>
+<body>
+  <div id="map" aria-label="Austin-area record shops and physical music retailers"></div>
+  <header id="mast">
+    <img class="art" src="crate-digging.webp" alt="">
+    <div class="mast-copy"><h1>Austin <em>Record Shops</em></h1><p class="mast-detail">Vinyl, CDs &amp; tapes in and around Austin</p></div>
+    <div class="map-key" aria-label="Shop categories"><span><i class="record"></i>Record shops</span><span><i class="section"></i>Music sections</span><span><i class="album"></i>Album shops</span></div>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Shop details" hidden></section></div>
+  <p id="notice" role="status" hidden></p>
+  <nav id="tour-bar" aria-label="Shopping map controls">
+    <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
+    <button id="extent" type="button">Fit map</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
+  </nav>
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="dialog-head"><h2 id="compare-title">Find a record shop</h2><form method="dialog"><button class="close" aria-label="Close filters">×</button></form></div>
+    <div class="compare-scroll">
+      <form id="filters">
+        <label class="search-label">Search shops<input type="search" name="query" placeholder="Name, street, format or genre" autocomplete="off"></label>
+        <label>Shop category<select name="kind"><option value="">All shops</option><option>Record shop</option><option>Music section</option><option>Album shop</option></select></label>
+        <label>Neighborhood or town<select name="area"><option value="">All areas</option></select></label>
+        <label>Music format<select name="format"><option value="">All formats</option></select></label>
+        <label>Genre or specialty<select name="genre"><option value="">All genres</option></select></label>
+        <label>Condition<select name="stock"><option value="">New or used</option></select></label>
+        <label>Shopping features<select name="feature"><option value="">Any feature</option></select></label>
+        <label>From downtown Austin<select name="distance"><option value="">Any distance</option><option value="3">Within 3 miles</option><option value="5">Within 5 miles</option><option value="10">Within 10 miles</option><option value="15">Within 15 miles</option></select></label>
+      </form>
+      <div class="table-heading"><p id="result-count" aria-live="polite"></p><button type="button" id="reset">Clear filters</button></div>
+      <div class="table-wrap" tabindex="0" aria-label="Matching music shops">
+        <table><caption class="sr-only">Matching shops, nearest downtown Austin first</caption>
+          <thead><tr><th scope="col">Shop</th><th scope="col">Area</th><th scope="col">Category</th><th scope="col">Formats</th><th scope="col">Miles</th></tr></thead><tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" hidden>No shops match these choices. Try another area or clear a filter.</p>
+    </div>
+    <footer class="sheet-foot"><small>Select a shop for visitor notes and directions.</small><button id="show-map" type="button">Show on map</button></footer>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title">Shopping the map</h2><form method="dialog"><button class="close" aria-label="Close guide">×</button></form></div>
+    <img class="guide-art" src="crate-digging.webp" alt="A shopper in headphones flips through LPs as a clerk cues a turntable.">
+    <div class="guide-copy">
+      <p>Start on West 12th, where Waterloo’s new-release bins and Magic Isle’s original pressings are a short walk apart. For another two-stop outing, try Antone’s Record Shop and Exploded Records on Guadalupe.</p>
+      <p><strong>Fit map</strong> shows all matching shops. <strong>Filters &amp; table</strong> compares the whole guide, including shops outside the opening view.</p>
+      <h3>Reading the map</h3>
+      <p><strong>R · Record shop</strong> marks a vinyl-focused destination. <strong>M · Music section</strong> marks a record department or dealer inside a broader shop. <strong>A · Album shop</strong> marks a specialist in other physical music formats. Tap a number to open a cluster.</p>
+      <h3>Before you go</h3>
+      <p>Use the format filter for LPs, 45s, 78s, CDs or cassettes. Genre, condition and shopping features describe documented offerings. Used stock changes daily. For a particular pressing or a collection you want to sell, check the shop’s site first.</p>
+      <p>Distances are straight-line miles from downtown Austin. Some pins mark a building, shopping center or street address. Use the suite and visitor notes for the entrance.</p>
+      <h3>Coverage and sources</h3>
+      <p>Researched December 6, 2026. The guide covers Austin and nearby suburbs, including independent stores, permanent record counters and documented music departments. We checked the partner directory against operators, local reporting, Record Store Day and OpenStreetMap, with Census geocoding for additional addresses. Each listing links to its sources.</p>
+      <p>Sunshine Vinyl is listed as permanently closed. The operator of Immortal Performances described plans to end retail sales and shift toward a museum. Call ahead about any remaining retail visits. <a href="https://vinylaroundaustin.com/" target="_blank" rel="noopener">Shop directory</a> · <a href="https://the-austin-tadarida.ghost.io/in-and-out-of-the-topsy-turvy-world-of-jim-cartwheel/" target="_blank" rel="noopener">Interview with the operator</a></p>
+      <p class="sources"><a href="https://vinylaroundaustin.com/map" target="_blank" rel="noopener">Vinyl Around Austin map</a> · <a href="https://www.austintexas.org/austin-insider-blog/blog/post/where-to-buy-vinyl/" target="_blank" rel="noopener">Visit Austin</a> · <a href="https://austin.culturemap.com/news/entertainment/record-store-day-2026/" target="_blank" rel="noopener">Record Store Day reporting</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors, ODbL</a></p>
+    </div>
+  </dialog>
+  <script type="module" src="shops.js?v=20261206r"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+:root {
+  --pine:#204f57; --raised:#193945; --ink:#172d33; --paper:#fff8e7; --border:#a37c5a;
+  --ochre:#cd782c; --blue:#245e68; --red:#a63f27; --line:#dcc9a8;
+  --record:#ac402a; --section:#176b6f; --album:#634688;
+}
+body,html { background:#efe3c9; }
+#mast { border-color:#586664; box-shadow:0 3px 14px #44233342; }
+#mast .art { object-position:50% 45%; }
+.mast-copy,.dialog-head { border-image:linear-gradient(90deg,#1a3848 0 18%,#b95139 18% 45%,#e9b85a 45% 70%,#629698 70% 84%,#204c54 84%) 1; }
+#mast h1,#mast h1 em,.dialog-head h2 { color:#193a44; }
+#mast h1 em { font-style:italic; }
+.mast-detail,.table-heading p { color:#63483a; }
+.map-key { background:#faecd3; color:#213238; }
+.record { background:var(--record); } .section { background:var(--section); } .album { background:var(--album); }
+#tour-bar { background:var(--raised); border-top-color:#d89b41; }
+#bar-count { background:#ffe6a6; color:#243b40; }
+dialog,#card { border-color:#8c735e; }
+.close,.card-close { border-color:#ba9b7d; background:#fff8ec; color:#56323b; }
+#compare::backdrop { background:#40252e33; }
+#filters { background:#f1ebdb; }
+#filters label,thead { color:#293f42; }
+#filters .search-label { grid-column:1 / -1; }
+input[type=search],select { font:inherit; font-size:.85rem; color:var(--ink); background:#fffdfa; border:1px solid #b29a80; border-radius:4px; }
+input[type=search] { width:100%; padding:7px 8px; }
+input:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
+thead,.card-links { background:#f1ebdb; }
+tbody th small,.sheet-foot small,.venue-copy dt { color:#655248; }
+@media(min-width:651px) { tbody th small.mobile-details { display:none; } }
+tbody tr:hover { background:#f9efd9; }
+.sheet-foot { background:#fffaef; }
+#show-map { background:#1c555a; }
+.card-head { border-top-color:var(--marker,var(--record)); }
+.card-head small,.guide-copy h3 { color:#245457; }
+.venue-copy { overflow-wrap:anywhere; }
+#notice { background:#213b45; }
+@media(max-width:650px) {
+  .mast-copy { border-left:4px solid #ba4e35; border-image:none; }
+  #mast .art { object-position:44% center; }
+  #filters { gap:6px 8px; }
+  tbody th { width:47%; }
+}
+
+@media(min-width:651px) { #filters .search-label { grid-column:span 2; } }

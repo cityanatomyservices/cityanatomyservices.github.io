@@ -13,5 +13,8 @@ Update the current checkpoint when handing work back for a later session.
 For each new map, research the places in depth, cross-check locations and
 coverage against OpenStreetMap, and cite operator or public-agency sources
 for visitor details, access and current operating status.
+For new business maps, open at street level in a representative shopping
+district with multiple mapped businesses. Load the entire directory on entry
+and keep the full region reachable through Fit map and the filter table.
 Keep credentials, sign-in codes, private account details, and raw database
 exports out of this public repository.

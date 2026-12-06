@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin Record Shops
+
+[Austin Record Shops](https://austin.chat/maps/austin-records/) opens on the West 12th and North Lamar business district. Waterloo Records and Magic Isle are individually visible on both phone and desktop. All 43 listings load at startup. **Fit map** frames the full directory or the filtered results. The bottom-bar comparison table supports category, neighborhood or town, physical format, genre, condition, shopping features, distance and text search. Future business maps should follow this opening-camera pattern.
+
+There are 16 record shops, 25 other retailers with music sections and two K-pop album shops. The most distant listing is 18.6 straight-line miles from downtown Austin. Records in `maps/austin-records/shops.json` include sources, formats, visitor notes and directions. December 6 research compared Vinyl Around Austin’s partner map and individual listings with public store information, local reporting, Record Store Day listings, book and music retailers’ branch directories, and an Austin OpenStreetMap extract. Of the 43 pins, 42 use mapped shops, hosts, buildings or addresses, and one uses Census street geocoding.
+
+Waterloo’s current address is 1105 N Lamar. Sunshine Vinyl’s directory profile reports permanent closure. The operator of Immortal Performances described winding down retail in October 2026. Whetstone Audio takes appointments, and Drinks Records operates inside a 21-and-up bar. [Vinyl Around Austin](https://vinylaroundaustin.com/map) · [Waterloo Records](https://waterloorecords.com/pages/about) · [Immortal Performances interview](https://the-austin-tadarida.ghost.io/in-and-out-of-the-topsy-turvy-world-of-jim-cartwheel/) · [Visit Austin](https://www.austintexas.org/austin-insider-blog/blog/post/where-to-buy-vinyl/)
+
 ## 2026-12-06 – Austin Vintage & Thrift
 
 [Austin Vintage & Thrift](https://austin.chat/maps/austin-vintage/) opens with 98 clothing shops. The 27 vintage shops, 51 thrift stores and 20 resale shops cover Austin, Buda, Cedar Park, Lakeway, Pflugerville, Round Rock and Sunset Valley. The most distant shop is 20.9 straight-line miles from downtown. The bottom-bar **Filters & table** control opens a searchable comparison by category, neighborhood or town, style, vintage era, shopping format and distance. The masthead is an original 1970s fashion illustration.
