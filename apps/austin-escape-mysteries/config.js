@@ -120,7 +120,7 @@ window.SHOP_CONFIG = {
     ],
     [
       "VirtropolisVR",
-      "https://virtropolisvr.com/escape-room-round-rock/"
+      "https://www.virtropolisvr.com/"
     ],
     [
       "Zero Latency VR South Austin",

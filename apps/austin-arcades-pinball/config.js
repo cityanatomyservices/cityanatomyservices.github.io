@@ -124,7 +124,7 @@ window.SHOP_CONFIG = {
     ],
     [
       "High 5 Lakeway",
-      "https://high5exchange.com/locations/lakeway"
+      "https://high5exchange.com/locations/lake-travis"
     ],
     [
       "Monster Mini Golf Round Rock",
