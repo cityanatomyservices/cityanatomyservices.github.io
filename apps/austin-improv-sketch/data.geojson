@@ -1,0 +1,188 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fall",
+      "properties": {
+        "name": "Fallout Theater",
+        "address": "616 Lavaca St, Austin, TX",
+        "town": "Austin",
+        "kind": "Ensemble performance",
+        "off": [
+          "Improv",
+          "Sketch"
+        ],
+        "mode": [
+          "Ensemble performance"
+        ],
+        "access": [
+          "Choose a production"
+        ],
+        "note": "This downtown basement theater schedules improv, sketch and stand-up. The show calendar identifies the night's style. Ask the theater about step-free entry.",
+        "website": "https://falloutcomedy.com/comedy-shows/",
+        "source": "https://falloutcomedy.com/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Check the production"
+        ],
+        "miles": 0.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.745156,
+          30.269449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "est",
+      "properties": {
+        "name": "Esther’s Follies",
+        "address": "525 E 6th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Watch a resident cast",
+        "off": [
+          "Scripted sketch",
+          "Musical comedy",
+          "Magic and comedy"
+        ],
+        "mode": [
+          "Watch a resident cast"
+        ],
+        "access": [
+          "Reserved seats"
+        ],
+        "note": "The resident cast mixes written sketches, music, topical satire and stage illusion. The storefront windows bring real Sixth Street passersby into the backdrop.",
+        "website": "https://www.esthersfollies.com/tickets",
+        "source": "https://www.esthersfollies.com/tickets",
+        "age": "Parental discretion",
+        "position": "Published venue address.",
+        "plan": [
+          "Reserved seating",
+          "Topical satire"
+        ],
+        "miles": 0.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.737506,
+          30.266287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cold",
+      "properties": {
+        "name": "ColdTowne Theater",
+        "address": "1700 E 2nd St, Austin, TX",
+        "town": "Austin",
+        "kind": "Ensemble performance",
+        "off": [
+          "Improv",
+          "Sketch"
+        ],
+        "mode": [
+          "Ensemble performance"
+        ],
+        "access": [
+          "Choose a production"
+        ],
+        "note": "A small East Austin theater programs improv, sketch and stand-up. Look up your production by title. Class registration and tickets to watch are separate.",
+        "website": "https://coldtownetheater.com/live-shows/",
+        "source": "https://coldtownetheater.com/about-us/contact/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Check the production"
+        ],
+        "miles": 1.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725787,
+          30.258919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hide",
+      "properties": {
+        "name": "The Hideout Theatre",
+        "address": "5555 N Lamar Blvd Ste B103, Austin, TX",
+        "town": "Austin",
+        "kind": "Ensemble performance",
+        "off": [
+          "Improv"
+        ],
+        "mode": [
+          "Ensemble performance",
+          "Suggestions welcome"
+        ],
+        "access": [
+          "Choose a production"
+        ],
+        "note": "The theater moved from Congress Avenue in 2026. Use the North Lamar address for performances and check the program's content description.",
+        "website": "https://hideouttheatre.com/calendar/",
+        "source": "https://hideouttheatre.com/about/faq/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Check the production"
+        ],
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725726,
+          30.323702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sport",
+      "properties": {
+        "name": "ComedySportz Austin at Premier Music Academy",
+        "address": "1400 E Old Settlers Blvd Ste 116, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Suggestions welcome",
+        "off": [
+          "Competitive improv"
+        ],
+        "mode": [
+          "Suggestions welcome",
+          "All-ages show"
+        ],
+        "access": [
+          "Book the match"
+        ],
+        "note": "Two improv teams compete in a clean, all-ages show. A referee takes audience suggestions. The Round Rock performance has a halftime break.",
+        "website": "https://www.comedysportzaustin.com/upcoming-shows",
+        "source": "https://www.comedysportzaustin.com/upcoming-shows",
+        "age": "Clean and all ages",
+        "position": "Published venue address.",
+        "plan": [
+          "Intermission",
+          "Clean performance"
+        ],
+        "miles": 19.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.670993,
+          30.539242
+        ]
+      }
+    }
+  ]
+}

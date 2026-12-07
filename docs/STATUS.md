@@ -1,5 +1,19 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Austin Comedy Guides
+
+Paid Features → Austin Comedy Guides opens with [Austin Gets the Mic](/field-guides/austin-comedy-nights/), a 40-page illustrated guide. The group has 35 program listings at 23 venues in Austin, Round Rock, Cedar Park and Bastrop.
+
+- [Stand-Up Comedy Clubs](/apps/austin-stand-up-clubs/), 9 listings
+- [Improv, Sketch & Variety](/apps/austin-improv-sketch/), 5 listings
+- [Open Mics & Local Showcases](/apps/austin-open-mics-showcases/), 9 listings
+- [Touring Comics & Festival Stages](/apps/austin-comedy-touring-stages/), 6 listings
+- [Comedy Classes, Workshops & Jams](/apps/austin-comedy-classes-jams/), 6 listings
+
+The maps open over Austin business districts with the full regional directory loaded. The bottom controls open each map’s filter table and separate chat. Venue and promoter pages supply age policies, purchase minimums, show formats, seating, signup and ticket details. The book includes a six-stop downtown street map from OpenStreetMap, five chapter atlases, an overview and a sourced account of the scene from Esther’s Follies to Moontower’s 2025 attendance and the Hideout’s 2026 move.
+
+Migration 0047 registers the five comedy rooms. The database test covers isolated read/write behavior with separate guests and the member states. The testing configuration provides visitor access to both collections. The preceding Game Night release was verified live through the menu, identical PDF download, filters and all five chats before comedy work began.
+
 ## 2026-12-07 – Adult Game Night Guides
 
 Paid Features → Adult Game Night Guides opens with [Game Night, Austin](/field-guides/austin-game-nights/), an illustrated 40-page manual, followed by five directories.

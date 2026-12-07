@@ -1,0 +1,223 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fall",
+      "properties": {
+        "name": "Fallout Theater",
+        "address": "616 Lavaca St, Austin, TX",
+        "town": "Austin",
+        "kind": "Multiweek course",
+        "off": [
+          "Improv",
+          "Sketch"
+        ],
+        "mode": [
+          "Multiweek course"
+        ],
+        "access": [
+          "Register ahead"
+        ],
+        "note": "This downtown basement theater schedules improv, sketch and stand-up. The show calendar identifies the night's style. Ask the theater about step-free entry. Compare subjects and prerequisites in the training calendar before signing up.",
+        "website": "https://falloutcomedy.com/our-classes/",
+        "source": "https://falloutcomedy.com/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Check class level"
+        ],
+        "miles": 0.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.745156,
+          30.269449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creek",
+      "properties": {
+        "name": "The Creek and The Cave",
+        "address": "611 E 7th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Single workshop",
+        "off": [
+          "Comedy writing",
+          "Stand-up"
+        ],
+        "mode": [
+          "Single workshop"
+        ],
+        "access": [
+          "Free workshop"
+        ],
+        "note": "Seating is first come at small tables. Check the listing for the room, doors and entry terms, especially for the club's free and RSVP shows. The Comedy Accelerator workshop rotates topics including joke structure and writing for other comics.",
+        "website": "https://creekandcave.com/shows/writers-room?from=calendar",
+        "source": "https://creekandcave.com/faqs",
+        "age": "Check class eligibility",
+        "position": "Published venue address.",
+        "plan": [
+          "Develop new material"
+        ],
+        "miles": 0.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736262,
+          30.267057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cold",
+      "properties": {
+        "name": "ColdTowne Theater",
+        "address": "1700 E 2nd St, Austin, TX",
+        "town": "Austin",
+        "kind": "Multiweek course",
+        "off": [
+          "Improv",
+          "Sketch"
+        ],
+        "mode": [
+          "Multiweek course",
+          "Drop-in jam"
+        ],
+        "access": [
+          "Register ahead",
+          "Check jam calendar"
+        ],
+        "note": "A small East Austin theater programs improv, sketch and stand-up. Look up your production by title. Class registration and tickets to watch are separate. Look for the open improv jam if you want to test the format before choosing a class series.",
+        "website": "https://coldtownetheater.com/classes/",
+        "source": "https://coldtownetheater.com/about-us/contact/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Drop-in option"
+        ],
+        "miles": 1.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725787,
+          30.258919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hide",
+      "properties": {
+        "name": "The Hideout Theatre",
+        "address": "5555 N Lamar Blvd Ste B103, Austin, TX",
+        "town": "Austin",
+        "kind": "Multiweek course",
+        "off": [
+          "Improv"
+        ],
+        "mode": [
+          "Multiweek course",
+          "Drop-in jam"
+        ],
+        "access": [
+          "Register ahead",
+          "Free jam"
+        ],
+        "note": "The theater moved from Congress Avenue in 2026. Use the North Lamar address for performances and check the program's content description. Sunday jam blocks have different formats. The short-form all-play session welcomes drop-ins.",
+        "website": "https://hideouttheatre.com/austin-improv-classes/sunday-jams/",
+        "source": "https://hideouttheatre.com/about/faq/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Drop-in option"
+        ],
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725726,
+          30.323702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cap",
+      "properties": {
+        "name": "Cap City Comedy Club",
+        "address": "11506 Century Oaks Ter Bldg B Unit 100, Austin, TX",
+        "town": "Austin",
+        "kind": "Multiweek course",
+        "off": [
+          "Stand-up"
+        ],
+        "mode": [
+          "Multiweek course"
+        ],
+        "access": [
+          "Register ahead"
+        ],
+        "note": "The Domain club has a Main Showroom and a smaller Red Room. Admission is 18+. Its two-item showroom minimum can include food or nonalcoholic drinks. Stand-Up Comedy 101 builds an original set through repeated writing and stage practice.",
+        "website": "https://www.capcitycomedy.com/pages/stand-up-comedy-101",
+        "source": "https://www.capcitycomedy.com/pages/faq-2021/",
+        "age": "Check class eligibility",
+        "position": "Published venue address.",
+        "plan": [
+          "Practice an original set"
+        ],
+        "miles": 9.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725894,
+          30.402574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pen",
+      "properties": {
+        "name": "Penfold Academy at Penfold Theatre",
+        "address": "2120 N Mays St Ste 290, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Multiweek course",
+        "off": [
+          "Improv",
+          "Youth improv"
+        ],
+        "mode": [
+          "Multiweek course"
+        ],
+        "access": [
+          "Register ahead"
+        ],
+        "note": "Penfold Academy lists a middle-school improv course in Round Rock. Check the eligible grades and session dates when registering a student.",
+        "website": "https://www.penfoldtheatre.org/classes-camps/penfold-academy/",
+        "source": "https://www.penfoldtheatre.org/contact/",
+        "age": "School-age program",
+        "position": "Published venue address.",
+        "plan": [
+          "School-age learners"
+        ],
+        "miles": 18.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689495,
+          30.529801
+        ]
+      }
+    }
+  ]
+}

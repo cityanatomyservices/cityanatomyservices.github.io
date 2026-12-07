@@ -98,7 +98,12 @@ declare
     'austin-team-challenges',
     'austin-arcades-pinball',
     'austin-social-mini-golf',
-    'austin-trivia-bingo'];
+    'austin-trivia-bingo',
+    'austin-stand-up-clubs',
+    'austin-improv-sketch',
+    'austin-open-mics-showcases',
+    'austin-comedy-touring-stages',
+    'austin-comedy-classes-jams'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

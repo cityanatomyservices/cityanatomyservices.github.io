@@ -28,7 +28,7 @@
     const status = document.getElementById('status');
     const viewer = document.getElementById('pdf');
     async function displayBook() {
-      const catalog = await fetch('/home.json?v=20261207play1');
+      const catalog = await fetch('/home.json?v=20261207laugh1');
       if (!catalog.ok) throw new Error('The field guide directory could not load.');
       const book = (await catalog.json()).fieldGuides?.find(item => item.slug === slug);
       if (!book) throw new Error('Choose a field guide from the Paid Features menu.');

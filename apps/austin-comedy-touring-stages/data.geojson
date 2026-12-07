@@ -1,0 +1,218 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "para",
+      "properties": {
+        "name": "Paramount Theatre",
+        "address": "713 Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Historic theater",
+        "off": [
+          "Festival headliners",
+          "Touring comedy"
+        ],
+        "mode": [
+          "Historic theater"
+        ],
+        "access": [
+          "Downtown garage option"
+        ],
+        "note": "This historic Congress Avenue theater is a Moontower headliner stage. Check the show-specific ticket and seat map as well as any festival badge benefits.",
+        "website": "https://www.austintheatre.org/moontower-comedy/theatreschedule/",
+        "source": "https://www.austintheatre.org/plan-your-visit/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Festival pass terms vary"
+        ],
+        "miles": 0.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741902,
+          30.269323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "state",
+      "properties": {
+        "name": "State Theatre",
+        "address": "719 Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Historic theater",
+        "off": [
+          "Festival headliners",
+          "Touring comedy"
+        ],
+        "mode": [
+          "Historic theater"
+        ],
+        "access": [
+          "Downtown garage option"
+        ],
+        "note": "Next door to the Paramount, the State has its own entrance, room and seating plan. Look for the theater name on the ticket before joining the line.",
+        "website": "https://www.austintheatre.org/moontower-comedy/theatreschedule/",
+        "source": "https://www.austintheatre.org/plan-your-visit/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Festival pass terms vary"
+        ],
+        "miles": 0.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741829,
+          30.269569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acl",
+      "properties": {
+        "name": "ACL Live at the Moody Theater",
+        "address": "310 W Willie Nelson Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Concert theater",
+        "off": [
+          "Touring comedy"
+        ],
+        "mode": [
+          "Concert theater"
+        ],
+        "access": [
+          "Downtown garage option"
+        ],
+        "note": "This downtown room books touring comedians alongside music. The venue calendar names the artist and curtain time. Use the Willie Nelson Boulevard entrance information.",
+        "website": "https://www.acllive.com/events/venue/acl-live-at-the-moody-theater",
+        "source": "https://www.acllive.com/plan-your-visit/know-before-you-go/directions-parking-transportation",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Individual tour date"
+        ],
+        "miles": 0.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74709,
+          30.265443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moody",
+      "properties": {
+        "name": "Moody Center",
+        "address": "2001 Robert Dedman Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Arena",
+        "off": [
+          "Touring comedy"
+        ],
+        "mode": [
+          "Arena"
+        ],
+        "access": [
+          "Campus event parking"
+        ],
+        "note": "The UT-area arena has a dedicated comedy calendar. Check the tour's seating map, entry door, bag rules and travel options for your performance.",
+        "website": "https://moodycenteratx.com/subgenre/comedy/",
+        "source": "https://moodycenteratx.com/subgenre/comedy/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Individual tour date"
+        ],
+        "miles": 1.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.730688,
+          30.281157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bass",
+      "properties": {
+        "name": "Bass Concert Hall",
+        "address": "2350 Robert Dedman Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Campus concert hall",
+        "off": [
+          "Touring comedy",
+          "Live comedy podcast"
+        ],
+        "mode": [
+          "Campus concert hall"
+        ],
+        "access": [
+          "Campus event parking"
+        ],
+        "note": "Texas Performing Arts also presents live comedy and comic podcasts. Check the format on the show page and plan for campus parking and walking time.",
+        "website": "https://texasperformingarts.org/events/",
+        "source": "https://texasperformingarts.org/plan-your-visit/parking-directions/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Individual tour date"
+        ],
+        "miles": 1.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.730444,
+          30.285951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heb",
+      "properties": {
+        "name": "H-E-B Center at Cedar Park",
+        "address": "2100 Avenue of the Stars, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Arena",
+        "off": [
+          "Touring comedy"
+        ],
+        "mode": [
+          "Arena"
+        ],
+        "access": [
+          "On-site arena parking"
+        ],
+        "note": "An arena north of Austin for large touring packages, including We Them Ones Comedy Tour. Check the date, door time and event parking separately.",
+        "website": "https://www.hebcenter.com/events/category/comedy",
+        "source": "https://www.hebcenter.com/events/category/comedy",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "plan": [
+          "Individual tour date"
+        ],
+        "miles": 19.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.819969,
+          30.541324
+        ]
+      }
+    }
+  ]
+}
