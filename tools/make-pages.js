@@ -69,6 +69,11 @@ for (const [id, category] of [
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');
   const links = catalog.filter(app => app.category === category).map(drawerLink);
+  const book = (home.fieldGuides || []).find(guide => guide.menuGroup === category);
+  if (book) {
+    const href = '/field-guides/' + encodeURIComponent(book.slug) + '/';
+    links.unshift(`        <li><a href="${href}" target="_top"><span>${escapeText(book.title)}</span><small>PDF · ${book.pages} pages</small></a></li>`);
+  }
   updatedMap = updatedMap.replace(list, (_, start, end) => [start, ...links].join('\n') + end);
 }
 if (updatedMap !== mapHtml) fs.writeFileSync(mapPage, updatedMap);

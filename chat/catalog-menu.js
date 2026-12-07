@@ -7,7 +7,7 @@
     return response.json();
   }
   function catalog() {
-    if (!home) home = read('/home.json?v=20261204s').catch(error => { home = null; throw error; });
+    if (!home) home = read('/home.json?v=20261207books1').catch(error => { home = null; throw error; });
     return home;
   }
   const registered=()=>(window.AustinSession?.registered || window.AustinSession?.testingGuest)===true;
@@ -26,9 +26,9 @@
   window.addEventListener('austin-membership-ready',bindMembership);
   window.AustinSession?.subscribe(access);if(window.AustinMembership)bindMembership();
   window.AustinSession?.peek().then(access).catch(access);
-  function add(list, title, href, external = false, requiredPlan) {
+  function add(list, title, href, external = false, requiredPlan, proLabel = 'Pro App') {
     const item = document.createElement('li'), link = document.createElement(href ? 'a' : 'span');
-    link.textContent = title+(requiredPlan==='pro'?' — Pro App':'');
+    link.textContent = title+(requiredPlan==='pro'?' — '+proLabel:'');
     if(requiredPlan==='pro'){
       link.dataset.proApp=href;link.addEventListener('click',event=>{if(!pro())event.preventDefault();});
     }
@@ -104,6 +104,9 @@
       // Uncategorised maps stay with the former Content links, now in Media.
       if (kind === 'maps' && !lists.has(app.category)) return;
       add(listFor(app.category || 'Apps'), app.title, `/${kind}/${app.slug}/`,false,app.requiredPlan);
+    });
+    (data.fieldGuides || []).forEach(book => {
+      add(listFor(book.menuGroup), book.title + ' (PDF)', '/field-guides/' + encodeURIComponent(book.slug) + '/', false, 'pro', 'Pro');
     });
     reports.forEach(report => add(listFor(report.menuGroup || data.reportsCategory || 'Shopping Apps'), report.title, `/${data.reportsKind || 'maps'}/${report.id}/`,false,report.requiredPlan));
   }

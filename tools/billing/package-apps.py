@@ -17,7 +17,7 @@ HERE=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location('billing_configure',HERE/'configure.py')
 configure=importlib.util.module_from_spec(spec);spec.loader.exec_module(configure)
 ROOT=configure.ROOT
-MIMES={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8',
+MIMES={'.pdf':'application/pdf','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8',
        '.css':'text/css; charset=utf-8','.json':'application/json','.geojson':'application/geo+json',
        '.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg',
        '.mp3':'audio/mpeg','.woff2':'font/woff2'}
@@ -37,12 +37,14 @@ def manifest():
         directory=(ROOT/entry.lstrip('/')).parent
         apps['/apps/'+app['slug']+'/']={'title':app['title'],'entry':entry}
         for file in directory.rglob('*'):
-            if file.is_file() and file.name!='index.html' and file.suffix in MIMES:paths.add(file)
+            if file.is_file() and file.name!='index.html' and file.suffix in MIMES and file.suffix!='.pdf':paths.add(file)
     for app in reports:
         if app.get('requiredPlan')!='pro':continue
         directory=ROOT/'apps'/app['id'];entry='/apps/'+app['id']+'/map.html'
         apps['/apps/'+app['id']+'/']={'title':app['title'],'entry':entry}
         for name in ['map.html','config.js','data.geojson']:paths.add(directory/name)
+    for guide in home.get('fieldGuides', []):
+        paths.add(ROOT/'field-guides'/guide['slug']/(guide['slug']+'.pdf'))
     files={}
     for file in sorted(paths):
         raw=source_bytes(file);name='/'+file.relative_to(ROOT).as_posix()

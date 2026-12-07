@@ -1,5 +1,15 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Three illustrated Austin field books
+
+The Home Construction, Austin Maker & Workshop and Highland Lakes & River Life Paid Features drawers each open with a downloadable 40-page book. The three volumes cover the 22 interactive guides, with 31 printed maps, location shortlists, shopping briefs and image credits. Each book links back to its subject maps.
+
+- [The Austin Materials Book](/field-guides/austin-home-construction/) covers nine supply categories.
+- [Made in Austin](/field-guides/austin-maker-workshops/) covers seven workshop disciplines.
+- [Ashore in the Highland Lakes](/field-guides/highland-lakes-river-life/) covers six ways to use the lakes and rivers.
+
+The grouped links come from `home.json`. The PDF reader uses existing Pro access, with separate controls to open a book in a full tab or save it for offline use. The three PDF files are included in the private asset manifest and excluded from the public Pages artifact.
+
 ## 2026-12-07 – Austin Maker & Workshop and Highland Lakes & River Life
 
 The Paid Features menu has two new independent directories. Each guide loads its region, opens on a local cluster, offers a filter table and CSV export, and registers a separate Pro chat room through migration 0043.

@@ -2,7 +2,8 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {chromium}=require('../video/node_modules/playwright-core'),{executablePath}=require('../browser.cjs');
 const root=path.resolve(__dirname,'../..');
-const proCount=Object.keys(require('../../billing/pro-assets.json').apps).length;
+const books=require('../../home.json').fieldGuides || [];
+const proCount=Object.keys(require('../../billing/pro-assets.json').apps).length+books.length;
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:executablePath()});
  try{
@@ -25,12 +26,17 @@ const proCount=Object.keys(require('../../billing/pro-assets.json').apps).length
   await page.waitForFunction(n=>document.querySelectorAll('[data-pro-app]').length===n,proCount);
   assert.equal(await page.locator('[data-pro-app][aria-disabled=true]').count(),proCount);
   assert.equal(await page.locator('[data-pro-app][href]').count(),0);
-  assert.ok((await page.locator('[data-pro-app]').allTextContents()).every(s=>s.endsWith('Pro App')));
+  assert.ok((await page.locator('[data-pro-app]:not([data-pro-app^="/field-guides/"])').allTextContents()).every(s=>s.endsWith('Pro App')));
+  for(const book of books) {
+   const link=page.locator('[data-pro-app="/field-guides/'+book.slug+'/"]');
+   assert.equal(await link.textContent(),book.title+' (PDF) — Pro');
+   assert.equal(await link.locator('xpath=ancestor::details/summary').textContent(),book.menuGroup);
+  }
   await page.evaluate(()=>setMember(true,'pro'));
   assert.equal(await page.locator('[data-pro-app][href]').count(),proCount);
   await page.evaluate(()=>setMember(true,'pro',true));assert.equal(await page.locator('[data-pro-app][href]').count(),0);
   await page.evaluate(()=>setMember(false,'free'));
   assert.equal(await page.locator('#ctrlApps').isDisabled(),true);assert.equal(await page.locator('#apps-panel').isHidden(),true);
-  console.log('Verified catalog access for every Pro app across guest, Free, Pro, expired and signed-out states.');
+  console.log('Verified catalog access for Pro apps and field guides across guest, Free, Pro, expired and signed-out states.');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

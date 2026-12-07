@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Austin.chat field guide</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; font: 16px/1.45 system-ui, sans-serif; background: #f7f5ed; color: #24352f }
+    nav { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 10px 16px; border-bottom: 1px solid #c4c8ba }
+    nav b { margin-right: auto }
+    a { color: #165448; font-weight: 650; text-underline-offset: .16em }
+    iframe { flex: 1; width: 100%; min-height: 0; border: 0 }
+    #status { margin: 24px 16px }
+    @media (max-width: 540px) { nav { gap: 8px 18px } nav b { width: 100% } }
+  </style>
+</head>
+<body>
+  <nav aria-label="PDF controls">
+    <b id="title">Austin.chat field guide</b>
+    <a id="open" target="_blank" rel="noopener" hidden>Open PDF</a>
+    <a id="save" hidden>Download PDF</a>
+  </nav>
+  <p id="status" role="status">Loading the field guide…</p>
+  <iframe id="pdf" title="Field guide PDF" hidden></iframe>
+  <script type="module">
+    const slug = location.hash.slice(1);
+    const status = document.getElementById('status');
+    const viewer = document.getElementById('pdf');
+    async function displayBook() {
+      const catalog = await fetch('/home.json?v=20261207books1');
+      if (!catalog.ok) throw new Error('The field guide directory could not load.');
+      const book = (await catalog.json()).fieldGuides?.find(item => item.slug === slug);
+      if (!book) throw new Error('Choose a field guide from the Paid Features menu.');
+      const name = book.slug + '.pdf';
+      document.title = book.title;
+      document.getElementById('title').textContent = book.title;
+      const response = await fetch('./' + encodeURIComponent(book.slug) + '/' + encodeURIComponent(name), {cache:'no-store'});
+      if (!response.ok || !response.headers.get('Content-Type')?.startsWith('application/pdf')) {
+        throw new Error('The PDF could not open. Reopen the guide from its Paid Features menu.');
+      }
+      const url = URL.createObjectURL(await response.blob());
+      const open = document.getElementById('open'), save = document.getElementById('save');
+      open.href = save.href = url; save.download = name;
+      open.hidden = save.hidden = false;
+      viewer.title = book.title; viewer.src = url; viewer.hidden = false;
+      status.hidden = true;
+      window.addEventListener('pagehide', event => { if (!event.persisted) URL.revokeObjectURL(url); }, {once:true});
+    }
+    displayBook().catch(error => { status.textContent = error.message; });
+  </script>
+</body>
+</html>
