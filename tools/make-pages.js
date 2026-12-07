@@ -64,7 +64,9 @@ for (const [id, category] of [
   ['shopping-services-list', shoppingCategory],
   ['home-construction-list', 'Home Construction Guide Maps'],
   ['maker-workshops-list', 'Austin Maker & Workshop Guides'],
-  ['highland-lakes-list', 'Highland Lakes & River Life Guides']
+  ['highland-lakes-list', 'Highland Lakes & River Life Guides'],
+  ['party-events-list', 'Parties, Weddings & Event Services Guides'],
+  ['life-with-pets-list', 'Life With Pets Guides']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');

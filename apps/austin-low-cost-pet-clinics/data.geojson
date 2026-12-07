@@ -1,0 +1,475 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "emancipet-levander-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.690436,
+          30.2514
+        ]
+      },
+      "properties": {
+        "name": "Emancipet – Levander Loop",
+        "address": "7201 Levander Loop, Austin, TX",
+        "town": "Austin",
+        "kind": "Low-cost clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Vaccines",
+          "Spay/neuter",
+          "Microchip"
+        ],
+        "access": [
+          "Service-specific booking"
+        ],
+        "note": "Building I is the fixed clinic for preventive services and surgery. Check current appointment or walk-in availability for the service you need.",
+        "website": "https://emancipet.org/clinics/levander-loop/",
+        "position": "Published service address.",
+        "miles": 3.3,
+        "eligibility": "Check service eligibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-mobile-garrison-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.79925,
+          30.21163
+        ]
+      },
+      "properties": {
+        "name": "Emancipet mobile – Garrison Park",
+        "address": "6001 Menchaca Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Scheduled mobile stop",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Mobile free-day services"
+        ],
+        "access": [
+          "Calendar dates only"
+        ],
+        "note": "Check the provider's calendar for Garrison Park and the intake window for the service you need. The park itself does not run a daily clinic.",
+        "website": "https://emancipet.org/austin-mobile-clinic/",
+        "position": "Host location. Operates only on the provider’s published dates.",
+        "miles": 5.1,
+        "eligibility": "Austin or Travis County residents • program qualifications",
+        "conditionUrl": "https://emancipet.org/austin-mobile-clinic/",
+        "source": "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-mobile-st-johns-community-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.693233,
+          30.33206
+        ]
+      },
+      "properties": {
+        "name": "Emancipet mobile – St. John's Community Center",
+        "address": "7500 Blessing Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Scheduled mobile stop",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Mobile free-day services"
+        ],
+        "access": [
+          "Calendar dates only"
+        ],
+        "note": "Use the live schedule for this community-center stop. Mobile capacity varies by service and the provider can close intake before the listed end time.",
+        "website": "https://emancipet.org/austin-mobile-clinic/",
+        "position": "Host location. Operates only on the provider’s published dates.",
+        "miles": 5.4,
+        "eligibility": "Austin or Travis County residents • program qualifications",
+        "conditionUrl": "https://emancipet.org/austin-mobile-clinic/",
+        "source": "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-mobile-dove-springs-recreation-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.738225,
+          30.18684
+        ]
+      },
+      "properties": {
+        "name": "Emancipet mobile – Dove Springs Recreation Center",
+        "address": "5801 Ainez Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Scheduled mobile stop",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Mobile free-day services"
+        ],
+        "access": [
+          "Calendar dates only"
+        ],
+        "note": "The bus operates at this recreation center on posted dates. The Austin/Travis County program has residency and affordability requirements and limited daily capacity.",
+        "website": "https://emancipet.org/austin-mobile-clinic/",
+        "position": "Host location. Operates only on the provider’s published dates.",
+        "miles": 5.6,
+        "eligibility": "Austin or Travis County residents • program qualifications",
+        "conditionUrl": "https://emancipet.org/austin-mobile-clinic/",
+        "source": "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-humane-society-community-cat-program",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.705244,
+          30.344704
+        ]
+      },
+      "properties": {
+        "name": "Austin Humane Society – Community Cat Program",
+        "address": "124 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Community-cat program",
+        "off": [
+          "Community cat"
+        ],
+        "mode": [
+          "Spay/neuter"
+        ],
+        "access": [
+          "Program intake"
+        ],
+        "note": "A dedicated program for free-roaming cats. Read intake and trap requirements before capture and confirm that a slot is available.",
+        "website": "https://austinhumanesociety.org/programs/community-cat-program/",
+        "position": "Mapped venue or service address.",
+        "miles": 5.8,
+        "eligibility": "Community-cat program",
+        "osm": "way/379203995"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-norwood-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689783,
+          30.339259
+        ]
+      },
+      "properties": {
+        "name": "Emancipet – Norwood Park",
+        "address": "1030 Norwood Park Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Low-cost clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Vaccines",
+          "Spay/neuter",
+          "Microchip"
+        ],
+        "access": [
+          "Service-specific booking"
+        ],
+        "note": "Suite 316 is the Norwood clinic. The dental and surgical center next door has a separate intake process. Check suite and service before arrival.",
+        "website": "https://emancipet.org/clinics/norwood-park/",
+        "position": "Published service address.",
+        "miles": 5.9,
+        "eligibility": "Check service eligibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-dental-and-surgical-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689783,
+          30.339259
+        ]
+      },
+      "properties": {
+        "name": "Emancipet – Dental and Surgical Center",
+        "address": "1030 Norwood Park Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Procedure center",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Dental care",
+          "Selected surgery"
+        ],
+        "access": [
+          "Appointment required"
+        ],
+        "note": "Suite 312 handles scheduled dental and surgical services. Contact the center to confirm the procedure and intake process before traveling.",
+        "website": "https://emancipet.org/clinics/austin-dental-and-surgical-center/",
+        "position": "Published service address.",
+        "miles": 5.9,
+        "eligibility": "Check service eligibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-mobile-gus-l-garcia-recreation-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.681974,
+          30.352595
+        ]
+      },
+      "properties": {
+        "name": "Emancipet mobile – Gus L. Garcia Recreation Center",
+        "address": "1201 E Rundberg Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Scheduled mobile stop",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Mobile free-day services"
+        ],
+        "access": [
+          "Calendar dates only"
+        ],
+        "note": "Select the Garcia stop on the mobile schedule. Read the Free Day residency conditions and separate surgery and Healthy Pet arrival information.",
+        "website": "https://emancipet.org/austin-mobile-clinic/",
+        "position": "Host location. Operates only on the provider’s published dates.",
+        "miles": 6.9,
+        "eligibility": "Austin or Travis County residents • program qualifications",
+        "conditionUrl": "https://emancipet.org/austin-mobile-clinic/",
+        "source": "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-mobile-walnut-creek-metropolitan-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.683617,
+          30.3999
+        ]
+      },
+      "properties": {
+        "name": "Emancipet mobile – Walnut Creek Metropolitan Park",
+        "address": "12138 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Scheduled mobile stop",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Mobile free-day services"
+        ],
+        "access": [
+          "Calendar dates only"
+        ],
+        "note": "Check the calendar and the named park meeting point before leaving. A map pin locates the host park and does not guarantee the bus or an intake slot.",
+        "website": "https://emancipet.org/austin-mobile-clinic/",
+        "position": "Host location. Operates only on the provider’s published dates.",
+        "miles": 9.8,
+        "eligibility": "Austin or Travis County residents • program qualifications",
+        "conditionUrl": "https://emancipet.org/austin-mobile-clinic/",
+        "source": "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emancipet-windermere-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.647477,
+          30.446691
+        ]
+      },
+      "properties": {
+        "name": "Emancipet – Windermere Drive",
+        "address": "15803 Windermere Dr, Pflugerville, TX",
+        "town": "Pflugerville",
+        "kind": "Low-cost clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Vaccines",
+          "Spay/neuter",
+          "Microchip"
+        ],
+        "access": [
+          "Service-specific booking"
+        ],
+        "note": "Suite 420 offers preventive services and scheduled spay/neuter. Healthy Pet appointments and walk-ins depend on availability.",
+        "website": "https://emancipet.org/clinics/windermere-drive/",
+        "position": "Published service address.",
+        "miles": 13.7,
+        "eligibility": "Check service eligibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texas-humane-heroes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.808346,
+          30.566417
+        ]
+      },
+      "properties": {
+        "name": "Texas Humane Heroes",
+        "address": "10930 E Crystal Falls Pkwy, Leander, TX",
+        "town": "Leander",
+        "kind": "Nonprofit clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Vaccines",
+          "Spay/neuter"
+        ],
+        "access": [
+          "Clinic calendar"
+        ],
+        "note": "Check the Leander clinic calendar for vaccine events and surgical appointments. A vaccine-clinic date and a surgery reservation are separate.",
+        "website": "https://humaneheroes.org/low-cost-clinics/",
+        "position": "Mapped venue or service address.",
+        "miles": 21.0,
+        "eligibility": "Check service eligibility",
+        "osm": "way/1304161146"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "williamson-county-regional-animal-shelter-microchips",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.655399,
+          30.617299
+        ]
+      },
+      "properties": {
+        "name": "Williamson County Regional Animal Shelter – Microchips",
+        "address": "1855 SE Inner Loop, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Shelter service",
+        "off": [
+          "Cat",
+          "Dog"
+        ],
+        "mode": [
+          "Microchip"
+        ],
+        "access": [
+          "Appointment required"
+        ],
+        "note": "The county schedules microchip implantation and registration through its Services Center. Confirm the building and appointment instructions with shelter staff.",
+        "website": "https://www.wilcotx.gov/357/Microchips",
+        "position": "Mapped venue or service address.",
+        "miles": 24.8,
+        "eligibility": "Check service eligibility",
+        "osm": "node/3660970520"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "save-an-angel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.301271,
+          30.204771
+        ]
+      },
+      "properties": {
+        "name": "Save An Angel",
+        "address": "589 Cool Water Dr, Bastrop, TX",
+        "town": "Bastrop",
+        "kind": "Nonprofit clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Spay/neuter",
+          "Preventive care"
+        ],
+        "access": [
+          "Service-specific booking"
+        ],
+        "note": "The Bastrop County campus hosts this low-cost clinic in the Barina Building. Consult the operator for eligibility and appointment availability.",
+        "website": "https://www.saveanangel.org/clinic",
+        "position": "Published service address.",
+        "miles": 26.7,
+        "eligibility": "Check service eligibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pals-spayneuter-vaccine-clinics",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.080429,
+          29.935841
+        ]
+      },
+      "properties": {
+        "name": "PALS Spay/Neuter & Vaccine Clinics",
+        "address": "8401 Ranch Road 12, San Marcos, TX",
+        "town": "San Marcos",
+        "kind": "Nonprofit clinic",
+        "off": [
+          "Dog",
+          "Cat"
+        ],
+        "mode": [
+          "Vaccines",
+          "Spay/neuter"
+        ],
+        "access": [
+          "Clinic calendar"
+        ],
+        "note": "PALS publishes spay/neuter dates and a separate walk-up vaccination clinic. Confirm which program is accepting your pet and whether you must register.",
+        "website": "https://preventalitter.com/low-cost-spay-and-neuter/",
+        "position": "Published service address.",
+        "miles": 30.5,
+        "eligibility": "Check service eligibility"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-austin-map>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Tents, Tables &amp; Event Rentals</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/webtour/tour-bar.css?v=20261201f">
+  <link rel="stylesheet" href="/webtour/heritage-atlas.css?v=20261204g">
+  <link rel="stylesheet" href="/maps/austin-golf/golf.css?v=20261206a">
+  <link rel="stylesheet" href="/shopmap/guide.css?v=20261206pro2">
+  <script defer src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script defer src="/shared/map-ui.js?v=20261207gather1"></script>
+  <script src="./config.js?v=20261206pro"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
+  <script defer src="/shared/visit.js?v=20261109g"></script>
+  <script defer src="/shared/session.js?v=20261122v"></script>
+  <script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="austin-party-event-rentals"></script>
+</head>
+<body>
+  <div id="map" aria-label="Tents, Tables &amp; Event Rentals map"></div>
+  <header id="mast">
+    <img class="art" src="/shopmap/art/austin-guide-rentals.webp" alt="">
+    <div class="mast-copy"><h1>Set the table</h1><p class="mast-detail" id="subtitle"></p></div>
+  </header>
+  <div id="card-bounds"><section id="card" aria-label="Place details" hidden></section></div>
+  <p id="notice" role="status" hidden></p>
+  <nav id="tour-bar" data-map-chat-bar aria-label="Guide controls">
+    <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
+    <button id="extent" type="button">Fit map</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
+  </nav>
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="dialog-head"><h2 id="compare-title">Set the table</h2><form method="dialog"><button class="close" aria-label="Close filters">×</button></form></div>
+    <div class="compare-scroll">
+      <form id="filters">
+        <label class="search-label">Search places<input type="search" name="query" placeholder="Name, town or street" autocomplete="off"></label>
+      </form>
+      <div class="table-heading"><p id="result-count" aria-live="polite"></p><button id="reset" type="button">Clear filters</button></div>
+      <div class="table-wrap" tabindex="0" aria-label="Matching locations">
+        <table><caption class="sr-only">Matches in order of distance from downtown Austin</caption><thead><tr id="table-head"></tr></thead><tbody id="rows"></tbody></table>
+      </div>
+      <p id="empty" hidden>No places match these filters.</p>
+    </div>
+    <footer class="sheet-foot"><button id="export" type="button">Download CSV</button><button id="show-map" type="button">Show on map</button></footer>
+  </dialog>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h2 id="guide-title">Set the table</h2><form method="dialog"><button class="close" aria-label="Close guide">×</button></form></div>
+    <img class="guide-art" src="/shopmap/art/austin-guide-rentals.webp" alt="">
+    <div class="guide-copy"><p id="opening"></p><p id="visitor"></p><h3>Map key</h3><ul id="map-key"></ul><h3>Coverage and sources</h3><p id="coverage"></p><p class="sources" id="sources"></p></div>
+  </dialog>
+  <script type="module" src="/shopmap/guide.js?v=20261207field1"></script>
+</body>
+</html>

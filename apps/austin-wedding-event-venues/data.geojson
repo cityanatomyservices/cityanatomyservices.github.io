@@ -1,0 +1,587 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "the-allan-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.745765,
+          30.274429
+        ]
+      },
+      "properties": {
+        "name": "The Allan House",
+        "address": "1104 San Antonio St, Austin, TX",
+        "town": "Austin",
+        "kind": "Historic house",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Courtyard"
+        ],
+        "access": [
+          "200 seated outdoors"
+        ],
+        "note": "The courtyard seats 200 for a reception. The house seats 60 indoors for a reception. Ask which weather arrangement covers your head count.",
+        "website": "https://allanhouse.com/events/weddings/",
+        "position": "Published service address.",
+        "miles": 0.5,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats",
+          "At least 150 seats",
+          "At least 200 seats"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "french-legation-state-historic-site",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732032,
+          30.267012
+        ]
+      },
+      "properties": {
+        "name": "French Legation State Historic Site",
+        "address": "802 San Marcos St, Austin, TX",
+        "town": "Austin",
+        "kind": "Garden or museum",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Historic grounds"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "The state historic site handles special-event rental inquiries directly. Describe tenting, power and furniture needs when asking about the grounds.",
+        "website": "https://thc.texas.gov/state-historic-sites/french-legation/rent-french-legation",
+        "position": "Mapped venue or service address.",
+        "miles": 0.7,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue",
+        "osm": "way/906712901"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-caswell-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74771,
+          30.278955
+        ]
+      },
+      "properties": {
+        "name": "The Caswell House",
+        "address": "1404 West Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Historic house",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Courtyard"
+        ],
+        "access": [
+          "80–85 seated indoors"
+        ],
+        "note": "Clients may select their caterer. The house lists 100 for a ceremony and 80–85 for an indoor seated reception. Furniture and sound equipment have separate rental terms.",
+        "website": "https://www.caswellhouse.org/venue-amenities/",
+        "position": "Published service address.",
+        "miles": 0.9,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats"
+        ],
+        "foodrule": "Choice of caterer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "umlauf-sculpture-garden-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.766141,
+          30.263293
+        ]
+      },
+      "properties": {
+        "name": "UMLAUF Sculpture Garden + Museum",
+        "address": "605 Azie Morton Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Garden or museum",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Covered terrace",
+          "Garden"
+        ],
+        "access": [
+          "250 seated on terrace and lawns"
+        ],
+        "note": "The arbor can host a ceremony for up to 200. The seated dinner limit uses both the terrace and the lawns. Ask about tent coverage before counting outdoor seats.",
+        "website": "https://www.umlaufsculpture.org/private-weddings",
+        "position": "Published service address.",
+        "miles": 1.4,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats",
+          "At least 150 seats",
+          "At least 200 seats",
+          "At least 250 seats"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "neillcochran-house-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.748227,
+          30.287456
+        ]
+      },
+      "properties": {
+        "name": "Neill-Cochran House Museum",
+        "address": "2310 San Gabriel St, Austin, TX",
+        "town": "Austin",
+        "kind": "Garden or museum",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Historic grounds",
+          "Indoor room"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "Ask the museum which historic rooms, grounds and arrival routes are available for your event size and date.",
+        "website": "https://www.nchmuseum.org/venue-rental",
+        "position": "Published service address.",
+        "miles": 1.4,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "commodore-perry-estate",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.722017,
+          30.300669
+        ]
+      },
+      "properties": {
+        "name": "Commodore Perry Estate",
+        "address": "4100 Red River St, Austin, TX",
+        "town": "Austin",
+        "kind": "Hotel or estate",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Garden",
+          "Indoor room"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "The estate lists the grounds for up to 175 and has a small-wedding offering. Ask which rooms, guest accommodation and meal service are in the proposal.",
+        "website": "https://auberge.com/commodore-perry/events/weddings/",
+        "position": "Published service address.",
+        "miles": 2.6,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "springdale-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.696245,
+          30.263699
+        ]
+      },
+      "properties": {
+        "name": "Springdale Station",
+        "address": "979 Springdale Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Historic station",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Garden"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "Two historic station buildings and outdoor grounds give ceremony and dinner separate settings. Request a floor plan showing the transition and any room reset.",
+        "website": "https://springdalestation.com/",
+        "position": "Published service address.",
+        "miles": 2.8,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barr-mansion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.647329,
+          30.351838
+        ]
+      },
+      "properties": {
+        "name": "Barr Mansion",
+        "address": "10463 Sprinkle Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Hotel or estate",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Pavilion",
+          "Garden"
+        ],
+        "access": [
+          "224 seated indoors without dance floor"
+        ],
+        "note": "The artisan ballroom dinner layout without a dance floor seats 224. The open-air pavilion offers another layout, with winter walls for colder dates.",
+        "website": "https://www.barrmansion.com/weddings",
+        "position": "Published service address.",
+        "miles": 8.2,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats",
+          "At least 150 seats",
+          "At least 200 seats",
+          "At least 250 seats"
+        ],
+        "foodrule": "In-house catering"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lady-bird-johnson-wildflower-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.873157,
+          30.185832
+        ]
+      },
+      "properties": {
+        "name": "Lady Bird Johnson Wildflower Center",
+        "address": "4801 La Crosse Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Garden or museum",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Garden"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "Compare the courtyards and indoor spaces. The Center provides a separate vendor parking area and loading dock. Arrange event coordination and setup with your team.",
+        "website": "https://www.wildflower.org/private-events/weddings",
+        "position": "Published service address.",
+        "miles": 9.6,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Approved caterer list"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kinningham-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.654719,
+          30.499991
+        ]
+      },
+      "properties": {
+        "name": "Kinningham House",
+        "address": "1000 Southcreek Dr, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "City rental",
+        "off": [
+          "Reception",
+          "Party"
+        ],
+        "mode": [
+          "Indoor room",
+          "Garden"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "A city rental house in a neighborhood park. Compare room access, setup time and garden use with the larger Rabb House before reserving.",
+        "website": "https://goroundrock.com/facilities/kinningham-house/",
+        "position": "Published service address.",
+        "miles": 16.9,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prospect-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.051008,
+          30.240374
+        ]
+      },
+      "properties": {
+        "name": "Prospect House",
+        "address": "12745 Silver Creek Rd, Dripping Springs, TX",
+        "town": "Dripping Springs",
+        "kind": "Hill Country venue",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Garden"
+        ],
+        "access": [
+          "220 seated indoors with dance floor"
+        ],
+        "note": "The reception hall's published 220-person dinner layout includes a dance floor. Check ceremony orientation, transport and the indoor rain arrangement.",
+        "website": "https://www.prospecthousetx.com/faqs",
+        "position": "Published service address.",
+        "miles": 18.5,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats",
+          "At least 150 seats",
+          "At least 200 seats"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kalahari-resorts-conventions-round-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.631721,
+          30.519181
+        ]
+      },
+      "properties": {
+        "name": "Kalahari Resorts & Conventions – Round Rock",
+        "address": "3001 Kalahari Blvd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Hotel or estate",
+        "off": [
+          "Reception",
+          "Party"
+        ],
+        "mode": [
+          "Indoor room",
+          "Ballroom"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "The resort has multiple convention and banquet rooms. Ask for a named ballroom, its seated diagram, hotel-block terms and the guest parking route.",
+        "website": "https://www.kalahariresorts.com/texas-round-rock/things-to-do/weddings-and-meetings/meetings-and-conventions/",
+        "position": "Published service address.",
+        "miles": 18.6,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-rabb-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.653497,
+          30.530082
+        ]
+      },
+      "properties": {
+        "name": "The Rabb House",
+        "address": "151 N A W Grimes Blvd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "City rental",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Pavilion"
+        ],
+        "access": [
+          "100 seated indoors"
+        ],
+        "note": "The enclosed main space and lower pavilion have different capacities. The visitor bureau lists 100 seated indoors and 150 seated in the lower pavilion.",
+        "website": "https://goroundrock.com/facilities/the-rabb-house/",
+        "position": "Published service address.",
+        "miles": 18.9,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats",
+          "At least 150 seats"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garey-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.787492,
+          30.595249
+        ]
+      },
+      "properties": {
+        "name": "Garey House",
+        "address": "6450 Ranch Road 2243, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "City rental",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Garden"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "An event house inside Garey Park. Ask which entrance vendors use and whether the pond terrace is included in your layout.",
+        "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/1375",
+        "position": "Published service address.",
+        "miles": 22.8,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camp-lucy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.144794,
+          30.184584
+        ]
+      },
+      "properties": {
+        "name": "Camp Lucy",
+        "address": "3509 Creek Rd, Dripping Springs, TX",
+        "town": "Dripping Springs",
+        "kind": "Hotel or estate",
+        "off": [
+          "Ceremony",
+          "Reception"
+        ],
+        "mode": [
+          "Indoor room",
+          "Pavilion",
+          "Garden"
+        ],
+        "access": [
+          "Ask for layout"
+        ],
+        "note": "Several venues share the property, including Sacred Oaks and Ian's Chapel. Choose a named venue before comparing capacity, lodging and the shuttle drop.",
+        "website": "https://www.camplucy.com/weddings/venues/",
+        "position": "Published service address.",
+        "miles": 24.6,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "foodrule": "Confirm with venue"
+      }
+    }
+  ]
+}

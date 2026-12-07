@@ -7,7 +7,7 @@
     return response.json();
   }
   function catalog() {
-    if (!home) home = read('/home.json?v=20261207books1').catch(error => { home = null; throw error; });
+    if (!home) home = read('/home.json?v=20261207gather1').catch(error => { home = null; throw error; });
     return home;
   }
   const registered=()=>(window.AustinSession?.registered || window.AustinSession?.testingGuest)===true;
@@ -92,7 +92,7 @@
     access();
   }
   async function renderApps(data, holder) {
-    const reports = await read('/apps/reports/reports.json?v=20261207field1'), lists = new Map();
+    const reports = await read('/apps/reports/reports.json?v=20261207gather1'), lists = new Map();
     const listFor = name => {
       if (!lists.has(name)) lists.set(name, group(holder, name));
       return lists.get(name);

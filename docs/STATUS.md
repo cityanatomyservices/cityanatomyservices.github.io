@@ -1,5 +1,16 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Parties, Weddings & Event Services and Life With Pets
+
+Two Paid Features directories cover 178 Greater Austin listings across eleven Pro maps. Each directory opens with a 40-page illustrated field book. Each map loads its full directory, starts in a local cluster, and has a filter table, CSV export, directions and its own chat room. Migration 0044 registers the eleven room slugs.
+
+| Directory and book | Individual maps and listings |
+| --- | --- |
+| [Gather in Austin](/field-guides/austin-parties-weddings-events/) | [Venues](/apps/austin-wedding-event-venues/) (15), [private dining](/apps/austin-private-dining/) (12), [rentals](/apps/austin-party-event-rentals/) (13), [catering](/apps/austin-event-catering/) (14), [flowers](/apps/austin-event-flowers/) (11), [sound and lighting](/apps/austin-event-sound-lighting/) (10) |
+| [Austin With Pets](/field-guides/austin-life-with-pets/) | [Off-leash parks](/apps/austin-off-leash-dog-parks/) (35), [boarding and daycare](/apps/austin-pet-boarding-daycare/) (16), [groomers and self-washes](/apps/austin-groomers-dog-washes/) (22), [training and agility](/apps/austin-dog-training-agility/) (16), [affordable clinics and mobile stops](/apps/austin-low-cost-pet-clinics/) (14) |
+
+The books include two regional atlases, eleven chapter maps with QR links, the full directories, source links and photograph credits. Map pins were checked using OpenStreetMap and published provider or public-agency locations. The venue and dining filters distinguish published seated layouts. Park listings identify the designated off-leash setting, and the clinic guide distinguishes fixed offices from mobile hosts on the provider's schedule.
+
 ## 2026-12-07 – Three illustrated Austin field books
 
 The Home Construction, Austin Maker & Workshop and Highland Lakes & River Life Paid Features drawers each open with a downloadable 40-page book. The three volumes cover the 22 interactive guides, with 31 printed maps, location shortlists, shopping briefs and image credits. Each book links back to its subject maps.

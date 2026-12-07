@@ -1,0 +1,446 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tacodeli-congress-avenue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.743545,
+          30.265331
+        ]
+      },
+      "properties": {
+        "name": "Tacodeli – Congress Avenue",
+        "address": "301 Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Taco kitchen",
+        "off": [
+          "Taco catering"
+        ],
+        "mode": [
+          "Pickup",
+          "Catering order"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "The downtown location lists catering. Compare individually packed orders and shared service options when asking for a quote, then confirm the pickup branch.",
+        "website": "https://locations.tacodeli.com/locations/austin/301-congress-ave",
+        "position": "Mapped venue or service address.",
+        "miles": 0.1,
+        "osm": "node/10869767154"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coopers-old-time-pit-barbque",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.743629,
+          30.264936
+        ]
+      },
+      "properties": {
+        "name": "Cooper's Old Time Pit Bar-B-Que",
+        "address": "217 Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue"
+        ],
+        "mode": [
+          "Catering order"
+        ],
+        "access": [
+          "Event inquiry"
+        ],
+        "note": "The downtown location takes catering inquiries. Tell the team whether the order is for an office pickup, delivery or a staffed celebration.",
+        "website": "https://coopersbbqaustin.com/catering/",
+        "position": "Mapped venue or service address.",
+        "miles": 0.2,
+        "osm": "way/1239928162"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2-dine-4-fine-catering",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.706972,
+          30.259736
+        ]
+      },
+      "properties": {
+        "name": "2 Dine 4 Fine Catering",
+        "address": "3008 Gonzales St, Austin, TX",
+        "town": "Austin",
+        "kind": "Event caterer",
+        "off": [
+          "Custom menu"
+        ],
+        "mode": [
+          "Off-site catering"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The East Austin office takes event inquiries. Give the planner your venue, staffing needs and meal format before requesting a tasting.",
+        "website": "https://www.2dine4.com/contact",
+        "position": "Published service address.",
+        "miles": 2.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "foodheads",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740298,
+          30.300909
+        ]
+      },
+      "properties": {
+        "name": "FoodHeads",
+        "address": "616 W 34th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Lunch caterer",
+        "off": [
+          "Boxed lunches"
+        ],
+        "mode": [
+          "Pickup",
+          "Catering order"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "Individual boxed lunches can simplify counting and distribution. Ask how to label dietary requests and when the final selection is due.",
+        "website": "https://www.foodheads.com/menu/box-lunch-catering/",
+        "position": "Published service address.",
+        "miles": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "micklethwait-craft-meats",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.690135,
+          30.273189
+        ]
+      },
+      "properties": {
+        "name": "Micklethwait Craft Meats",
+        "address": "4602 Tanney St, Austin, TX",
+        "town": "Austin",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue",
+          "Party packages"
+        ],
+        "mode": [
+          "Pickup"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "The restaurant publishes a party package for up to 50 with a choice of meats and sides. Confirm the collection time and how you will hold food until service.",
+        "website": "https://www.craftmeatsaustin.com/",
+        "position": "Mapped site.",
+        "miles": 3.2,
+        "osm": "way/382606760"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pokejos-brodie-oaks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.797271,
+          30.237031
+        ]
+      },
+      "properties": {
+        "name": "Pok-e-Jo's – Brodie Oaks",
+        "address": "4109 S Capital of Texas Hwy, Austin, TX",
+        "town": "Austin",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue",
+          "Party packages"
+        ],
+        "mode": [
+          "Pickup",
+          "Off-site catering"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "This south branch is one of the caterer's listed restaurants. Choose the actual handoff location when placing a barbecue order.",
+        "website": "https://www.pokejos.com/catering",
+        "position": "Published service address.",
+        "miles": 3.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peached-social-house-the-peached-tortilla",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.722571,
+          30.332593
+        ]
+      },
+      "properties": {
+        "name": "Peached Social House / The Peached Tortilla",
+        "address": "6500 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Caterer and venue",
+        "off": [
+          "Asian-Southern menu"
+        ],
+        "mode": [
+          "Venue event",
+          "Wedding service"
+        ],
+        "access": [
+          "Event inquiry"
+        ],
+        "note": "Peached's event venue and catering team can coordinate a meal and space together. Use the venue inquiry if you want to host on site.",
+        "website": "https://www.peachedsocialhouse.com/",
+        "position": "Mapped venue or service address.",
+        "miles": 4.7,
+        "osm": "node/11670044781"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leroy-and-lewis-barbecue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.787332,
+          30.209821
+        ]
+      },
+      "properties": {
+        "name": "LeRoy and Lewis Barbecue",
+        "address": "5621 Emerald Forest Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue"
+        ],
+        "mode": [
+          "Catering order"
+        ],
+        "access": [
+          "Event inquiry"
+        ],
+        "note": "The South Austin smokehouse has a dedicated catering inquiry. Confirm minimums, lead time and the handoff for a large order.",
+        "website": "https://leroyandlewisbbq.com/steakandcatering/",
+        "position": "Mapped venue or service address.",
+        "miles": 4.8,
+        "osm": "way/1179881960"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apple-spice-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.733571,
+          30.375761
+        ]
+      },
+      "properties": {
+        "name": "Apple Spice – Austin",
+        "address": "8900 Shoal Creek Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Lunch caterer",
+        "off": [
+          "Boxed lunches",
+          "Party packages"
+        ],
+        "mode": [
+          "Catering order"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "The Austin catering menu includes boxed meals and group orders. Give the exact office entrance or venue loading point when requesting delivery.",
+        "website": "https://www.applespice.com/locations/texas/austin-tx/",
+        "position": "Published service address.",
+        "miles": 7.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-catering",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689503,
+          30.380724
+        ]
+      },
+      "properties": {
+        "name": "Austin Catering",
+        "address": "834 Kramer Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Event caterer",
+        "off": [
+          "Custom menu"
+        ],
+        "mode": [
+          "Off-site catering",
+          "Wedding service"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The wedding team builds menus around the event. Request a guest-count deadline and a sample staffing schedule for the selected service.",
+        "website": "https://austincatering.com/work-with-us/weddings/",
+        "position": "Published service address.",
+        "miles": 8.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pokejos-parmer-lane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.697569,
+          30.415649
+        ]
+      },
+      "properties": {
+        "name": "Pok-e-Jo's – Parmer Lane",
+        "address": "2121 W Parmer Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue",
+          "Party packages"
+        ],
+        "mode": [
+          "Pickup",
+          "Off-site catering"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "A north Austin pickup option for catering orders. Confirm who supplies serving utensils and whether equipment comes back after the event.",
+        "website": "https://www.pokejos.com/catering",
+        "position": "Published service address.",
+        "miles": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crave-catering",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.69474,
+          30.450218
+        ]
+      },
+      "properties": {
+        "name": "Crave Catering",
+        "address": "14611 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Event caterer",
+        "off": [
+          "Custom menu"
+        ],
+        "mode": [
+          "Off-site catering"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The catering office is in Suite 105. Share your timeline and ask for separate figures for food, staff, bar service and equipment.",
+        "website": "https://crave-catering.com/contact/",
+        "position": "Mapped venue or service address.",
+        "miles": 13.0,
+        "osm": "node/8603301755"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pokejos-round-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.690575,
+          30.519047
+        ]
+      },
+      "properties": {
+        "name": "Pok-e-Jo's – Round Rock",
+        "address": "1150 N Interstate 35, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue",
+          "Party packages"
+        ],
+        "mode": [
+          "Pickup",
+          "Off-site catering"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "Use the Round Rock branch for a north-corridor collection. Ask the catering team whether the selected package travels ready to serve.",
+        "website": "https://www.pokejos.com/catering",
+        "position": "Mapped venue or service address.",
+        "miles": 17.7,
+        "osm": "node/4023925959"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-salt-lick-driftwood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.013274,
+          30.131639
+        ]
+      },
+      "properties": {
+        "name": "The Salt Lick – Driftwood",
+        "address": "18300 FM 1826, Driftwood, TX",
+        "town": "Driftwood",
+        "kind": "Barbecue kitchen",
+        "off": [
+          "Barbecue"
+        ],
+        "mode": [
+          "Venue event",
+          "Wedding service"
+        ],
+        "access": [
+          "Event inquiry"
+        ],
+        "note": "The Driftwood property hosts private events and has several named spaces. Ask which room, meal service and beverage terms go with your chosen package.",
+        "website": "https://www.saltlickbbq.com/private-events",
+        "position": "Mapped venue or service address.",
+        "miles": 18.6,
+        "osm": "way/97167198"
+      }
+    }
+  ]
+}

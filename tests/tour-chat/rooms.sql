@@ -47,7 +47,18 @@ declare
     'highland-lakes-marinas',
     'highland-lakes-shore-fishing',
     'highland-lakes-swimming',
-    'highland-lakes-boat-repair'];
+    'highland-lakes-boat-repair',
+    'austin-wedding-event-venues',
+    'austin-private-dining',
+    'austin-party-event-rentals',
+    'austin-event-catering',
+    'austin-event-flowers',
+    'austin-event-sound-lighting',
+    'austin-off-leash-dog-parks',
+    'austin-pet-boarding-daycare',
+    'austin-groomers-dog-washes',
+    'austin-dog-training-agility',
+    'austin-low-cost-pet-clinics'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

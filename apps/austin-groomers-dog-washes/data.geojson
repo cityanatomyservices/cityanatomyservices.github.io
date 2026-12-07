@@ -1,0 +1,691 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dirty-dog-guadalupe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74155,
+          30.297675
+        ]
+      },
+      "properties": {
+        "name": "Dirty Dog – Guadalupe",
+        "address": "3016 Guadalupe St, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming shop",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath",
+          "Staff grooming"
+        ],
+        "access": [
+          "Check walk-in availability",
+          "Grooming appointment"
+        ],
+        "note": "The Guadalupe shop offers a DIY wash route and appointment grooming. Ask about last bath start time and which coat services require booking.",
+        "website": "https://www.dirtydogaustin.com/selfservedogwash",
+        "position": "Mapped venue or service address.",
+        "miles": 2.1,
+        "osm": "node/12433956490"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dirty-dog-south-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.781135,
+          30.244951
+        ]
+      },
+      "properties": {
+        "name": "Dirty Dog – South Lamar",
+        "address": "2710 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming shop",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath",
+          "Staff grooming"
+        ],
+        "access": [
+          "Check walk-in availability",
+          "Grooming appointment"
+        ],
+        "note": "A South Lamar stop for a self-wash or professional visit. Reserve with the branch if you want a haircut rather than just the tub.",
+        "website": "https://www.dirtydogaustin.com/contact",
+        "position": "Published service address.",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woof-gang-bakery-grooming-mueller",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.704319,
+          30.298964
+        ]
+      },
+      "properties": {
+        "name": "Woof Gang Bakery & Grooming – Mueller",
+        "address": "1911 Aldrich St, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming salon",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "The Aldrich Street location combines pet retail and grooming. Contact the Mueller team to discuss coat condition, timing and pickup.",
+        "website": "https://woofgangmueller.com/",
+        "position": "Mapped venue or service address.",
+        "miles": 3.2,
+        "osm": "node/8861433733"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-westlake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.799172,
+          30.27575
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Westlake",
+        "address": "3300 Bee Caves Rd, West Lake Hills, TX",
+        "town": "West Lake Hills",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Westlake on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-westlake",
+        "position": "Mapped venue or service address.",
+        "miles": 3.4,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash",
+        "osm": "node/11447436301"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petco-grooming-westlake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.800276,
+          30.27349
+        ]
+      },
+      "properties": {
+        "name": "Petco Grooming – Westlake",
+        "address": "3201 Bee Caves Rd, West Lake Hills, TX",
+        "town": "West Lake Hills",
+        "kind": "Grooming salon",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "This store has professional grooming. Select the Westlake salon for bath or haircut availability before heading to Bee Caves Road.",
+        "website": "https://stores.petco.com/grooming/tx/austin",
+        "position": "Published service address.",
+        "miles": 3.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "as-the-fur-flies-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.78209,
+          30.209859
+        ]
+      },
+      "properties": {
+        "name": "As the Fur Flies – South",
+        "address": "730 W Stassney Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming salon",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "The operator identifies Suite 149 as its dedicated dog salon. The North Austin branch handles feline grooming in separate appointment blocks.",
+        "website": "https://asthefurfliesaustin.com/contact",
+        "position": "Published service address.",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-allandale",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740547,
+          30.33318
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Allandale",
+        "address": "5716 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Allandale on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-allandale",
+        "position": "Mapped venue or service address.",
+        "miles": 4.6,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash",
+        "osm": "node/8287966192"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-far-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.75395,
+          30.352934
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Far West",
+        "address": "3563 Far West Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "Book the enclosed wash room at the Far West store. Select a time slot that allows for drying as well as washing.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-far-west",
+        "position": "Published service address.",
+        "miles": 6.0,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-south-congress",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.78498,
+          30.172048
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – South Congress",
+        "address": "8601 S Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "This is the South Congress bath location on the operator's booking list. Check the slot length for a large or long-coated dog.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-south-congress",
+        "position": "Published service address.",
+        "miles": 7.0,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dirty-dog-mesa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.756917,
+          30.372979
+        ]
+      },
+      "properties": {
+        "name": "Dirty Dog – Mesa",
+        "address": "8108 Mesa Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming shop",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "The Mesa shop has a dedicated grooming booking page. Confirm the groomer's schedule and timing for your dog's coat.",
+        "website": "https://www.dirtydogaustin.com/mesagrooming",
+        "position": "Published service address.",
+        "miles": 7.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-braker-us-183",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.748055,
+          30.400105
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Braker & US 183",
+        "address": "4815 W Braker Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Braker & US 183 on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-braker-183",
+        "position": "Published service address.",
+        "miles": 9.2,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mud-puppies-north-mopac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.708709,
+          30.41448
+        ]
+      },
+      "properties": {
+        "name": "Mud Puppies – North MoPac",
+        "address": "12196 N Mopac Expy, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming shop",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath",
+          "Staff grooming"
+        ],
+        "access": [
+          "Walk-in bath",
+          "Grooming appointment"
+        ],
+        "note": "Mud Puppies specifically lists the DIY wash at MoPac. The station supplies shampoo, towels and a dryer. Professional grooming is a separate booking.",
+        "website": "https://mud-puppies.com/dog-wash/",
+        "position": "Published service address.",
+        "miles": 10.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-manor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.543007,
+          30.351622
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Manor",
+        "address": "11910 E US Highway 290, Manor, TX",
+        "town": "Manor",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Manor on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-manor",
+        "position": "Published service address.",
+        "miles": 13.3,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mud-puppies-lake-creek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.814611,
+          30.461727
+        ]
+      },
+      "properties": {
+        "name": "Mud Puppies – Lake Creek",
+        "address": "12233 Ranch Road 620 N, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming shop",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "The RR 620 branch offers professional grooming. For this company's self-service bath, use the North MoPac location.",
+        "website": "https://mud-puppies.com/lake-creek-location/",
+        "position": "Published service address.",
+        "miles": 14.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-lakeway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.96646,
+          30.346085
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Lakeway",
+        "address": "2009 Main St, Lakeway, TX",
+        "town": "Lakeway",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Lakeway on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-lakeway",
+        "position": "Published service address.",
+        "miles": 14.4,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "as-the-fur-flies-north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736143,
+          30.482991
+        ]
+      },
+      "properties": {
+        "name": "As the Fur Flies – North",
+        "address": "15501 Ranch Road 620 N, Austin, TX",
+        "town": "Austin",
+        "kind": "Grooming salon",
+        "off": [
+          "Cat",
+          "Dog"
+        ],
+        "mode": [
+          "Staff grooming"
+        ],
+        "access": [
+          "Grooming appointment"
+        ],
+        "note": "A professional grooming salon on the 620 corridor. Specify the animal, coat and handling needs so the team assigns the right groomer.",
+        "website": "https://asthefurfliesaustin.com/",
+        "position": "Published service address.",
+        "miles": 14.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-belterra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.982535,
+          30.203239
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Belterra",
+        "address": "164 Belterra Village Way, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "An enclosed wash room in Belterra Village on the US 290 corridor. Use the operator's bath reservation link for the Belterra branch.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-belterra",
+        "position": "Mapped venue or service address.",
+        "miles": 15.0,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash",
+        "osm": "node/10724731149"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-kyle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.86422,
+          30.016571
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Kyle",
+        "address": "5401 FM 1626 Suite 310, Kyle, TX",
+        "town": "Kyle",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The Kyle branch has an owner-operated wash room. Choose this location on the reservation calendar and allow time for drying before the next booking.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-kyle",
+        "position": "Published service address.",
+        "miles": 18.8,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-leander",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.864211,
+          30.542867
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Leander",
+        "address": "3421 N Lakeline Blvd, Leander, TX",
+        "town": "Leander",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "A reservable self-wash room in the Lakeline area. Check duration and availability before a long drive with a muddy dog.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-leander",
+        "position": "Mapped venue or service address.",
+        "miles": 20.4,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash",
+        "osm": "node/9587284704"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-wolf-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.703816,
+          30.634092
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Wolf Ranch",
+        "address": "1316 W University Ave, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The Wolf Ranch store west of I-35 has a reservable wash. Check the store name when booking because Georgetown also has a Parmer Ranch wash.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-wolf-ranch",
+        "position": "Published service address.",
+        "miles": 25.5,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-bar-w",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.824803,
+          30.635509
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Bar W",
+        "address": "19380 Ronald W Reagan Blvd, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "Choose Bar W when reserving the enclosed station. The operator lists an equipped tub and dryer for the booked room.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-bar-w",
+        "position": "Published service address.",
+        "miles": 25.9,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomlinsons-feed-parmer-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.802325,
+          30.741924
+        ]
+      },
+      "properties": {
+        "name": "Tomlinson's Feed – Parmer Ranch",
+        "address": "10104 Ranch Road 2338, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Self-wash room",
+        "off": [
+          "Dog"
+        ],
+        "mode": [
+          "Self-service bath"
+        ],
+        "access": [
+          "Reservable bath"
+        ],
+        "note": "The operator lists Parmer Ranch on its reservable wash calendar. Select a room and duration at this branch. The supplied tub and dryer are for owner use.",
+        "website": "https://tomlinsons.com/pages/tomlinsons-parmer-ranch",
+        "position": "Published service address.",
+        "miles": 33.0,
+        "conditionUrl": "https://tomlinsons.com/pages/dog-wash"
+      }
+    }
+  ]
+}

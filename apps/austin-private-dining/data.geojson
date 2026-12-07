@@ -1,0 +1,448 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "parkside",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740299,
+          30.267202
+        ]
+      },
+      "properties": {
+        "name": "Parkside",
+        "address": "301 E 6th St, Austin, TX",
+        "town": "Austin",
+        "kind": "American restaurant",
+        "off": [
+          "Private room",
+          "Event space",
+          "Buyout"
+        ],
+        "mode": [
+          "Seated dinner",
+          "Cocktail reception"
+        ],
+        "access": [
+          "Up to 40 in dining room"
+        ],
+        "note": "The upstairs event venue has its own covered patio and a larger floor plan. Ask for the 40-seat private space when comparing a dinner with a full event.",
+        "website": "https://www.parkside-austin.com/",
+        "position": "Mapped venue or service address.",
+        "miles": 0.2,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats",
+          "At least 100 seats"
+        ],
+        "osm": "node/2332626583"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-condesa-flour-house-malverde",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.747764,
+          30.265572
+        ]
+      },
+      "properties": {
+        "name": "La Condesa – Flour House & Malverde",
+        "address": "400 W 2nd St, Austin, TX",
+        "town": "Austin",
+        "kind": "Mexican restaurant",
+        "off": [
+          "Private room",
+          "Event space"
+        ],
+        "mode": [
+          "Family-style dinner",
+          "Cocktail reception"
+        ],
+        "access": [
+          "Up to 18 in Flour House"
+        ],
+        "note": "The underground Flour House has separate cocktail and dining areas for up to 18 diners. Malverde upstairs is another space with its own event terms.",
+        "website": "https://lacondesa.com/group-dining-private-events/",
+        "position": "Mapped venue or service address.",
+        "miles": 0.3,
+        "seats": [
+          "At least 12 seats"
+        ],
+        "osm": "node/3248316807"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atx-cocina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.749261,
+          30.264904
+        ]
+      },
+      "properties": {
+        "name": "ATX Cocina",
+        "address": "110 San Antonio St, Austin, TX",
+        "town": "Austin",
+        "kind": "Mexican restaurant",
+        "off": [
+          "Semi-private",
+          "Patio"
+        ],
+        "mode": [
+          "Seated dinner",
+          "Chef's table"
+        ],
+        "access": [
+          "Up to 34 in adjoining rooms"
+        ],
+        "note": "The restaurant describes its 14-seat private dining room as semi-private. Combine it with the Sun Room for up to 34 seated. The chef's table is in the main room.",
+        "website": "https://www.atxcocina.com/private-dining",
+        "position": "Mapped venue or service address.",
+        "miles": 0.4,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats"
+        ],
+        "osm": "node/8178233810"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uchiba-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750053,
+          30.265832
+        ]
+      },
+      "properties": {
+        "name": "Uchibā Austin",
+        "address": "601 W 2nd St, Austin, TX",
+        "town": "Austin",
+        "kind": "Japanese restaurant",
+        "off": [
+          "Group booking"
+        ],
+        "mode": [
+          "Cocktail reception",
+          "Seated dinner"
+        ],
+        "access": [
+          "Request Austin layout"
+        ],
+        "note": "A downtown izakaya with a separate events inquiry. Ask for the Austin floor plan and whether your party shares the bar area.",
+        "website": "https://uchiba.uchirestaurants.com/location/sushi-austin/",
+        "position": "Mapped venue or service address.",
+        "miles": 0.4,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "osm": "node/9655018609"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uchi-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.75982,
+          30.257552
+        ]
+      },
+      "properties": {
+        "name": "Uchi Austin",
+        "address": "801 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Japanese restaurant",
+        "off": [
+          "Group booking"
+        ],
+        "mode": [
+          "Tasting menu",
+          "Seated dinner"
+        ],
+        "access": [
+          "Request Austin layout"
+        ],
+        "note": "The original South Lamar restaurant offers curated private dining. Ask the event team to put the room arrangement and courses in the proposal.",
+        "website": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+        "position": "Published service address.",
+        "miles": 1.2,
+        "seats": [
+          "Ask venue for seated layout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "juniper",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717631,
+          30.254866
+        ]
+      },
+      "properties": {
+        "name": "Juniper",
+        "address": "2400 E Cesar Chavez St, Austin, TX",
+        "town": "Austin",
+        "kind": "Italian restaurant",
+        "off": [
+          "Private room",
+          "Buyout"
+        ],
+        "mode": [
+          "Seated dinner",
+          "Cocktail reception"
+        ],
+        "access": [
+          "Up to 50 in dining room"
+        ],
+        "note": "The second-floor room seats 50 or holds 75 standing and has its own bar. Confirm the accessible arrival route and any minimum for your evening.",
+        "website": "https://juniperaustin.com/private-events",
+        "position": "Published service address.",
+        "miles": 1.7,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uchiko-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739886,
+          30.31077
+        ]
+      },
+      "properties": {
+        "name": "Uchiko Austin",
+        "address": "4200 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Japanese restaurant",
+        "off": [
+          "Private room"
+        ],
+        "mode": [
+          "Tasting menu",
+          "Seated dinner"
+        ],
+        "access": [
+          "Request Austin layout"
+        ],
+        "note": "This North Lamar branch shows a private dining room. Confirm its table arrangement directly with Uchiko when comparing it with the South Lamar Uchi.",
+        "website": "https://uchiko.uchirestaurants.com/location/sushi-austin/",
+        "position": "Mapped venue or service address.",
+        "miles": 3.0,
+        "seats": [
+          "Ask venue for seated layout"
+        ],
+        "osm": "node/3181780247"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fonda-san-miguel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.743374,
+          30.325506
+        ]
+      },
+      "properties": {
+        "name": "Fonda San Miguel",
+        "address": "2330 W North Loop Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Mexican restaurant",
+        "off": [
+          "Private room"
+        ],
+        "mode": [
+          "Seated dinner"
+        ],
+        "access": [
+          "40–80 in private room"
+        ],
+        "note": "The restaurant distinguishes a table booking for 2–35 from its private room for 40–80. Choose the private-room inquiry if exclusive use matters.",
+        "website": "https://www.fondasanmiguel.com/reservations/",
+        "position": "Mapped venue or service address.",
+        "miles": 4.0,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats",
+          "At least 75 seats"
+        ],
+        "osm": "node/530781810"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jack-allens-kitchen-anderson-lane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739526,
+          30.36136
+        ]
+      },
+      "properties": {
+        "name": "Jack Allen's Kitchen – Anderson Lane",
+        "address": "3010 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Texas restaurant",
+        "off": [
+          "Private patio"
+        ],
+        "mode": [
+          "Seated dinner"
+        ],
+        "access": [
+          "Up to 45 on patio"
+        ],
+        "note": "The private back patio has garage doors that can open or close. Ask about noise, heat and the seating arrangement for your date.",
+        "website": "https://jackallenskitchen.com/private-parties/",
+        "position": "Mapped venue or service address.",
+        "miles": 6.5,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats"
+        ],
+        "osm": "node/8282244980"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jack-allens-kitchen-oak-hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.88265,
+          30.243616
+        ]
+      },
+      "properties": {
+        "name": "Jack Allen's Kitchen – Oak Hill",
+        "address": "7720 W Highway 71, Austin, TX",
+        "town": "Austin",
+        "kind": "Texas restaurant",
+        "off": [
+          "Private room"
+        ],
+        "mode": [
+          "Seated dinner"
+        ],
+        "access": [
+          "Up to 48 in combined rooms"
+        ],
+        "note": "The Creek and Oak rooms seat 18 and 28 respectively. Ask for the combined layout if you need more than one room.",
+        "website": "https://jackallenskitchen.com/private-parties/",
+        "position": "Mapped venue or service address.",
+        "miles": 8.5,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats"
+        ],
+        "osm": "node/3063116421"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-traders-coastal-cooking-round-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.693167,
+          30.539816
+        ]
+      },
+      "properties": {
+        "name": "Salt Traders Coastal Cooking – Round Rock",
+        "address": "2850 N Interstate 35, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Seafood restaurant",
+        "off": [
+          "Private room"
+        ],
+        "mode": [
+          "Seated dinner",
+          "Presentation"
+        ],
+        "access": [
+          "48–50 in dining room"
+        ],
+        "note": "Sliding doors, sound-dampened walls and a projection system suit a dinner with a presentation. Capacity varies with the room setup.",
+        "website": "https://salttraderscc.com/round-rock-private-events/",
+        "position": "Mapped venue or service address.",
+        "miles": 19.1,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats"
+        ],
+        "osm": "way/382100913"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jack-allens-kitchen-hutto",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.552764,
+          30.544206
+        ]
+      },
+      "properties": {
+        "name": "Jack Allen's Kitchen – Hutto",
+        "address": "211 Co-Op Blvd, Hutto, TX",
+        "town": "Hutto",
+        "kind": "Texas restaurant",
+        "off": [
+          "Private room"
+        ],
+        "mode": [
+          "Seated dinner",
+          "Presentation"
+        ],
+        "access": [
+          "Up to 50 in dining room"
+        ],
+        "note": "A waterside banquet room has a TV for presentations and dedicated servers. Confirm display connections before bringing a laptop.",
+        "website": "https://jackallenskitchen.com/private-parties/",
+        "position": "Mapped venue or service address.",
+        "miles": 22.3,
+        "seats": [
+          "At least 12 seats",
+          "At least 25 seats",
+          "At least 40 seats",
+          "At least 50 seats"
+        ],
+        "osm": "node/13288318003"
+      }
+    }
+  ]
+}

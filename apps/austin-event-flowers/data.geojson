@@ -1,0 +1,352 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ben-white-florist",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.759742,
+          30.231051
+        ]
+      },
+      "properties": {
+        "name": "Ben White Florist",
+        "address": "3200 S Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Retail florist",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order",
+          "Wedding collection"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "The South Congress shop offers an event inquiry and a wedding collection. Compare a collection order with a custom installation quote.",
+        "website": "https://benwhiteflorist.com/events/",
+        "position": "Published service address.",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-flower-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.75115,
+          30.307889
+        ]
+      },
+      "properties": {
+        "name": "Austin Flower Company",
+        "address": "1612 W 35th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Cut-flower market",
+        "off": [
+          "Cut stems",
+          "DIY flowers"
+        ],
+        "mode": [
+          "Buy stems"
+        ],
+        "access": [
+          "Shop visit"
+        ],
+        "note": "A cut-flower stop for a DIY table or bouquet. Ask what is sold by the bunch, when to collect and which stems will tolerate the room temperature.",
+        "website": "https://austinflowers.com/",
+        "position": "Published service address.",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "verbena-floral-design",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750217,
+          30.30866
+        ]
+      },
+      "properties": {
+        "name": "Verbena Floral Design",
+        "address": "1601 W 38th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Design studio",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "A central Austin floral studio for weddings and events. Bring a photo of the venue and ask which arrangements can be moved between ceremony and reception.",
+        "website": "https://www.verbenafloral.com/",
+        "position": "Published service address.",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texas-blooms-gifts",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.733767,
+          30.314907
+        ]
+      },
+      "properties": {
+        "name": "Texas Blooms & Gifts",
+        "address": "4616 Triangle Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Event florist",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The Triangle-area shop takes wedding inquiries. Share the ceremony and reception floor plans before pricing floral pieces that may move between them.",
+        "website": "https://texas-blooms.com/austin-wedding-florist",
+        "position": "Mapped venue or service address.",
+        "miles": 3.3,
+        "osm": "node/1236792965"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-florist",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736444,
+          30.333595
+        ]
+      },
+      "properties": {
+        "name": "King Florist",
+        "address": "1806 W Koenig Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Event florist",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The wedding team can discuss a floral plan. Bring the palette and a stem preference, then ask how substitutions are approved.",
+        "website": "https://www.kingflorist.com/wedding",
+        "position": "Shared street address. Choose the design studio or the bulk-flower market.",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-flower-market",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736444,
+          30.333595
+        ]
+      },
+      "properties": {
+        "name": "Austin Flower Market",
+        "address": "1806 W Koenig Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Cut-flower market",
+        "off": [
+          "Cut stems",
+          "DIY flowers"
+        ],
+        "mode": [
+          "Buy stems",
+          "Bulk order"
+        ],
+        "access": [
+          "Order ahead"
+        ],
+        "note": "The market publishes an order guide for bulk flowers. It shares a street address with King Florist. Choose the market for stems and the design studio for a designed wedding order.",
+        "website": "https://www.austinflowermarket.com/order-guide",
+        "position": "Shared street address. Choose the design studio or the bulk-flower market.",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "westbank-flower-market",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821462,
+          30.292303
+        ]
+      },
+      "properties": {
+        "name": "Westbank Flower Market",
+        "address": "5320 Bee Caves Rd, West Lake Hills, TX",
+        "town": "West Lake Hills",
+        "kind": "Retail florist",
+        "off": [
+          "Event flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "The flower market serves the west side. Ask which pieces the team can deliver already arranged and which require setup at the venue.",
+        "website": "https://westbankflowers.com/about-us/",
+        "position": "Mapped venue or service address.",
+        "miles": 5.0,
+        "osm": "way/382148368"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "freytags-florist",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.729668,
+          30.355289
+        ]
+      },
+      "properties": {
+        "name": "Freytag's Florist",
+        "address": "2211 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Retail florist",
+        "off": [
+          "Event flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "An established north Austin design shop. Ask the events team about centerpieces, delivery windows and which vessels are rented.",
+        "website": "https://www.freytagsflorist.com/services/",
+        "position": "Mapped venue or service address.",
+        "miles": 6.1,
+        "osm": "way/257040866"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "620-florist",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.679015,
+          30.511396
+        ]
+      },
+      "properties": {
+        "name": "620 Florist",
+        "address": "110 E Anderson Ave, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Retail florist",
+        "off": [
+          "Arrangements",
+          "Event flowers"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "This Round Rock shop serves several north Austin suburbs. Give the exact delivery venue and ask whether installation is part of the design order.",
+        "website": "https://620florist.com/about-us",
+        "position": "Published service address.",
+        "miles": 17.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zuzus-petals-floral-studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.764626,
+          30.596993
+        ]
+      },
+      "properties": {
+        "name": "ZuZu's Petals Floral Studio",
+        "address": "102 County Road 176, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Design studio",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "This Georgetown studio publishes a County Road 176 address. Arrange a consultation before visiting and check the installation travel area.",
+        "website": "https://zuzuspetalsaustin.com/",
+        "position": "Published service address.",
+        "miles": 22.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-flower-box",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.681157,
+          30.635223
+        ]
+      },
+      "properties": {
+        "name": "The Flower Box",
+        "address": "910 Martin Luther King Jr St, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Retail florist",
+        "off": [
+          "Wedding flowers",
+          "Arrangements"
+        ],
+        "mode": [
+          "Designer order"
+        ],
+        "access": [
+          "Consultation"
+        ],
+        "note": "The Georgetown wedding page covers flowers for the wedding party and celebration. Arrange a consultation with colors, date and approximate quantities.",
+        "website": "https://www.flowerboxgeorgetown.com/page/weddings",
+        "position": "Mapped venue or service address.",
+        "miles": 25.7,
+        "osm": "way/923205347"
+      }
+    }
+  ]
+}
