@@ -1,0 +1,653 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "festival-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7278,
+          30.2483
+        ]
+      },
+      "properties": {
+        "name": "Festival Beach",
+        "town": "Austin",
+        "address": "2101 Jesse E Segovia St, Austin, TX",
+        "kind": "City shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Public park"
+        ],
+        "access": [
+          "Trail access"
+        ],
+        "detail": [
+          "Urban waterfront"
+        ],
+        "note": "Reach the eastern section of Lady Bird Lake from the park. Fish from permitted shore and keep clear of active boat landings.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/lady-bird-lake/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-bud-isle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7879,
+          30.2911
+        ]
+      },
+      "properties": {
+        "name": "Red Bud Isle",
+        "town": "Austin",
+        "address": "3401 Redbud Trl, Austin, TX",
+        "kind": "City shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Public park"
+        ],
+        "access": [
+          "Trail access"
+        ],
+        "detail": [
+          "Urban waterfront"
+        ],
+        "note": "Reach the upper lake at Red Bud Isle. Check city water-quality notices and respect posted restricted areas near the dam.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/lady-bird-lake/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 3.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mary-quinlan-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.926704,
+          30.328401
+        ]
+      },
+      "properties": {
+        "name": "Mary Quinlan Park",
+        "town": "Austin",
+        "address": "1601 Quinlan Park Rd S, Austin, TX",
+        "kind": "County shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "Walk-in shoreline"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "The county describes this Lake Austin park as a place to fish. Stay clear of loading trailers.",
+        "website": "https://parks.traviscountytx.gov/parks/mary-quinlan",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 11.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jessica-hollis-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.91164,
+          30.387325
+        ]
+      },
+      "properties": {
+        "name": "Jessica Hollis Park",
+        "town": "Austin",
+        "address": "14100 Low Water Crossing Rd, Austin, TX",
+        "kind": "LCRA shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Park entry"
+        ],
+        "access": [
+          "Dam tailwater"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "Fish the Lake Austin side of Mansfield Dam from park land. Dam releases can change the water quickly.",
+        "website": "https://lcraparks.com/parks/jessica-hollis-park",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "14100 Low Water Crossing Rd, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mansfield-dam-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.908991,
+          30.397921
+        ]
+      },
+      "properties": {
+        "name": "Mansfield Dam Park",
+        "town": "Austin",
+        "address": "4370 Mansfield Dam Park Rd, Austin, TX",
+        "kind": "County shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Open lake shoreline"
+        ],
+        "detail": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "note": "Use permitted shoreline outside the marked swim cove and launching lanes. The park lists fishing among its activities.",
+        "website": "https://parks.traviscountytx.gov/parks/mansfield-dam",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "4370 Mansfield Dam Park Rd, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cypress-creek-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.87251,
+          30.426549
+        ]
+      },
+      "properties": {
+        "name": "Cypress Creek Park",
+        "town": "Austin",
+        "address": "13601 Bullick Hollow Rd, Austin, TX",
+        "kind": "County shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Cove shoreline"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "Fish the park's Cypress Creek arm from shore. Lower water can change the walk to the edge.",
+        "website": "https://parks.traviscountytx.gov/parks/cypress-creek",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.519033,
+          30.229533
+        ]
+      },
+      "properties": {
+        "name": "Little Webberville Park",
+        "town": "Webberville",
+        "address": "100 Water St, Webberville, TX",
+        "kind": "County riverbank",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "Riverbank"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "Travis County lists fishing at this upstream river park. Leave the launch clear for boats and check the river flow before choosing a spot.",
+        "website": "https://parks.traviscountytx.gov/parks/little-webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "100 Water St, Webberville, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.494917,
+          30.208983
+        ]
+      },
+      "properties": {
+        "name": "Webberville Park",
+        "town": "Webberville",
+        "address": "2305 Park Ln, Webberville, TX",
+        "kind": "County riverbank and pier",
+        "tech": [
+          "Pier fishing",
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "Riverbank"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "The county lists a fishing pier at the downstream park. Use the marked pier or bank and leave the boat ramp clear.",
+        "website": "https://parks.traviscountytx.gov/parks/webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "2305 Park Ln, Webberville, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 15.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arkansas-bend-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.948281,
+          30.402704
+        ]
+      },
+      "properties": {
+        "name": "Arkansas Bend Park",
+        "town": "Lago Vista",
+        "address": "16900 Cherry Ln, Lago Vista, TX",
+        "kind": "County shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Open lake shoreline"
+        ],
+        "detail": [
+          "Restrooms",
+          "Camping"
+        ],
+        "note": "Shore anglers share the park with two boat ramps. Ask staff where bank access is practical at the current lake level.",
+        "website": "https://parks.traviscountytx.gov/parks/arkansas-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "16900 Cherry Ln, Lago Vista, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 15.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeway-city-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.968075,
+          30.379432
+        ]
+      },
+      "properties": {
+        "name": "Lakeway City Park",
+        "town": "Lakeway",
+        "address": "502 Hurst Creek Rd, Lakeway, TX",
+        "kind": "City fishing area",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "City park rules"
+        ],
+        "access": [
+          "Fishing access"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "Fish in the designated park areas along Hurst Creek Cove. Check signs for shore access and park hours.",
+        "website": "https://www.lakeway-tx.gov/126/City-Park",
+        "waterbody": "Lake Travis",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 15.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandy-creek-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.907217,
+          30.467337
+        ]
+      },
+      "properties": {
+        "name": "Sandy Creek Park",
+        "town": "Leander",
+        "address": "9500 Lime Creek Rd, Leander, TX",
+        "kind": "County shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Cove shoreline"
+        ],
+        "detail": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "note": "A north-shore option with tables and restrooms. Use the bank away from the active boat ramp.",
+        "website": "https://parks.traviscountytx.gov/parks/sandy-creek",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 16.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "muleshoe-bend-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.098673,
+          30.48729
+        ]
+      },
+      "properties": {
+        "name": "Muleshoe Bend Recreation Area",
+        "town": "Spicewood",
+        "address": "2820 County Road 414, Spicewood, TX",
+        "kind": "LCRA shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Park entry"
+        ],
+        "access": [
+          "Open lake shoreline"
+        ],
+        "detail": [
+          "Camping",
+          "Picnic area"
+        ],
+        "note": "LCRA lists bank recreation and fishing here. Ask which shore access is closest to parking at the present lake level.",
+        "website": "https://lcraparks.com/parks/muleshoe-bend-recreation-area",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "2820 County Road 414, Spicewood, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 26.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeside-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.278761,
+          30.567403
+        ]
+      },
+      "properties": {
+        "name": "Lakeside Park",
+        "town": "Marble Falls",
+        "address": "305 Buena Vista Dr, Marble Falls, TX",
+        "kind": "City shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Public park"
+        ],
+        "access": [
+          "Downtown shoreline"
+        ],
+        "detail": [
+          "Urban waterfront"
+        ],
+        "note": "TPWD identifies the downtown parks as public lake access. Check local signs and event closures before setting up on the shore.",
+        "website": "https://www.marblefallstx.gov/399/Lakeside-Park",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "source": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/marble_falls/access.phtml",
+        "position": "Waterfront park access. Follow the signs to the beach or shoreline.",
+        "miles": 38.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "noah-thompson-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.32778,
+          30.56105
+        ]
+      },
+      "properties": {
+        "name": "Noah Thompson Park",
+        "town": "Cottonwood Shores",
+        "address": "4131 Lakeview Dr, Cottonwood Shores, TX",
+        "kind": "City shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Public park"
+        ],
+        "access": [
+          "Walk-in shoreline"
+        ],
+        "detail": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "note": "The city lists walking access, fishing and restrooms. Its accessibility designation covers the park. Check the actual shore approach for your needs.",
+        "website": "https://www.cottonwoodshores.org/living/parks/",
+        "waterbody": "Lake Marble Falls",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 40.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crockett-memorial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.370508,
+          30.584761
+        ]
+      },
+      "properties": {
+        "name": "Crockett Memorial Park",
+        "town": "Granite Shoals",
+        "address": "702 Sherwood Forest Dr, Granite Shoals, TX",
+        "kind": "City shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Public park"
+        ],
+        "access": [
+          "Walk-in shoreline"
+        ],
+        "detail": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "note": "Use the public bank at Crockett Memorial Park and leave the boat ramp clear. The pavilion can be reserved for events.",
+        "website": "https://www.visitgraniteshoals.com/cityparks-1/henry-j.-crockett-memorial-park",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.graniteshoals.org/209/Boat-Launch-Permit",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 43.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingsland-community-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.436011,
+          30.653214
+        ]
+      },
+      "properties": {
+        "name": "Kingsland Community Park",
+        "town": "Kingsland",
+        "address": "Lions Park Rd at the lake, Kingsland, TX",
+        "kind": "Fishing pier",
+        "tech": [
+          "Pier fishing"
+        ],
+        "mode": [
+          "Public shore access"
+        ],
+        "access": [
+          "Cleaning station",
+          "Rod holders"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "The pier has rod holders and a fish-cleaning station. The park separates shore visits from its trailer launch fee.",
+        "website": "https://kingslandchamber.org/community-park/",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Community park waterfront. The pier and boat launch share this site.",
+        "miles": 49.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-state-park-main-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.367449,
+          30.743037
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake State Park – main boat ramp",
+        "town": "Burnet",
+        "address": "3630 Park Road 4 W, follow boat ramp signs, Burnet, TX",
+        "kind": "State park fishing area",
+        "tech": [
+          "Pier fishing",
+          "Bank fishing"
+        ],
+        "mode": [
+          "State park entry"
+        ],
+        "access": [
+          "Fishing piers"
+        ],
+        "detail": [
+          "Park facilities"
+        ],
+        "note": "The state park has fishing piers and publishes shore-fishing guidance. Pin marks the main waterfront access. Use the park map to find the piers.",
+        "website": "https://tpwd.texas.gov/state-parks/inks-lake",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "osm": "node/9275531472",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Main park waterfront. Check the park map for the nearest fishing pier.",
+        "miles": 49.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-rock-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.456002,
+          30.76402
+        ]
+      },
+      "properties": {
+        "name": "Black Rock Park",
+        "town": "Buchanan Dam",
+        "address": "3400 SH 261, Buchanan Dam, TX",
+        "kind": "LCRA shoreline",
+        "tech": [
+          "Bank fishing"
+        ],
+        "mode": [
+          "Park entry"
+        ],
+        "access": [
+          "Open lake shoreline"
+        ],
+        "detail": [
+          "Picnic area",
+          "Camping"
+        ],
+        "note": "A western-shore Lake Buchanan option. Ask the park which section offers a reasonable walk to the water at the current level.",
+        "website": "https://lcraparks.com/parks/black-rock-park",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "3400 SH 261, Buchanan Dam, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 54.6
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "release": "cb45d0d5e97ae45b2bee4b5b94d0656b0359ff1f82c87c90563e64ceda9abd96",
+  "release": "3f460bf9ba8450b5ff2187ed978c4b01a60f3cc8d1f08c81d06b5c782cf8afc8",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -92,11 +92,63 @@
     "/apps/austin-rainwater-irrigation/": {
       "title": "Rainwater Tanks, Irrigation & Drainage",
       "entry": "/apps/austin-rainwater-irrigation/map.html"
+    },
+    "/apps/austin-pottery-kilns/": {
+      "title": "Pottery Studios, Kilns & Clay",
+      "entry": "/apps/austin-pottery-kilns/map.html"
+    },
+    "/apps/austin-woodworking/": {
+      "title": "Woodworking Shops, Classes & Lumber",
+      "entry": "/apps/austin-woodworking/map.html"
+    },
+    "/apps/austin-sewing-fiber/": {
+      "title": "Sewing, Quilting & Fiber Arts",
+      "entry": "/apps/austin-sewing-fiber/map.html"
+    },
+    "/apps/austin-jewelry-metalsmithing/": {
+      "title": "Jewelry, Metalsmithing & Lapidary",
+      "entry": "/apps/austin-jewelry-metalsmithing/map.html"
+    },
+    "/apps/austin-printmaking-bookarts/": {
+      "title": "Printmaking, Letterpress & Book Arts",
+      "entry": "/apps/austin-printmaking-bookarts/map.html"
+    },
+    "/apps/austin-film-darkrooms/": {
+      "title": "Film Labs, Camera Counters & Darkrooms",
+      "entry": "/apps/austin-film-darkrooms/map.html"
+    },
+    "/apps/austin-digital-fabrication/": {
+      "title": "3D Printing, Laser Cutting & CNC",
+      "entry": "/apps/austin-digital-fabrication/map.html"
+    },
+    "/apps/highland-lakes-boat-ramps/": {
+      "title": "Boat Ramps & Trailer Launches",
+      "entry": "/apps/highland-lakes-boat-ramps/map.html"
+    },
+    "/apps/highland-lakes-paddling/": {
+      "title": "Kayak, Canoe & Paddleboard Access",
+      "entry": "/apps/highland-lakes-paddling/map.html"
+    },
+    "/apps/highland-lakes-marinas/": {
+      "title": "Marinas, Fuel Docks & Slips",
+      "entry": "/apps/highland-lakes-marinas/map.html"
+    },
+    "/apps/highland-lakes-shore-fishing/": {
+      "title": "Shore Fishing & Public Piers",
+      "entry": "/apps/highland-lakes-shore-fishing/map.html"
+    },
+    "/apps/highland-lakes-swimming/": {
+      "title": "Swim Coves, Beaches & River Access",
+      "entry": "/apps/highland-lakes-swimming/map.html"
+    },
+    "/apps/highland-lakes-boat-repair/": {
+      "title": "Boat Repair, Propellers & Marine Service",
+      "entry": "/apps/highland-lakes-boat-repair/map.html"
     }
   },
   "files": {
     "/1885murdertour/app.html": {
-      "sha256": "336b5abe69a7639df8bb7cea23aa77ef8b42978ccd9ef0f44bfdcdec96fb3c4b",
+      "sha256": "a256fb2dfd417fda4f4d4bb80dabe75a36e844e4a1c34365b3feca36a6dfddfb",
       "size": 12868,
       "mime": "text/html; charset=utf-8"
     },
@@ -171,7 +223,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-appliance-outlets/map.html": {
-      "sha256": "6fc8f85e7754ff436f398489e43cfe9fadc74688540b45e3278be9a66293915f",
+      "sha256": "2e1cd69ae12c6b96d70c6c463dcfeb2bc27f45a8a3454e4c7e1c3e0e47b4ddba",
       "size": 3760,
       "mime": "text/html; charset=utf-8"
     },
@@ -186,7 +238,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-architectural-salvage/map.html": {
-      "sha256": "90bc68d87c4c336ce1bcd3a04709a1e4f2de9062a77818f58c63de74c9fceb4e",
+      "sha256": "47fe880ffef0ad49971554681646917b79981de0400ec72a506d4cbca8ec540f",
       "size": 3741,
       "mime": "text/html; charset=utf-8"
     },
@@ -201,7 +253,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-bike-shops/map.html": {
-      "sha256": "90b0203859feaeb4fc8f47aadd41fd7264f0f9c5c39e84586e4ffa03fec8fc65",
+      "sha256": "d0564a5468888c9c700fdc76ee4731c53514f58161bb56c5821ba45261bb1383",
       "size": 3731,
       "mime": "text/html; charset=utf-8"
     },
@@ -216,7 +268,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-boot-trail/map.html": {
-      "sha256": "78544c4e97f4d2ccd2ef21003d0e3067c9370bd28e4d1cb661010564459148f0",
+      "sha256": "00eeba35c3c6af58c9ccd947c713535313c32cf2672c67399326062edc775ff4",
       "size": 3733,
       "mime": "text/html; charset=utf-8"
     },
@@ -231,7 +283,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-cabinets-vanities/map.html": {
-      "sha256": "ef93b61fe5a469ce0a5a7899f5aae7b7dafcb6ac8040657a2a898edb9cd03ef5",
+      "sha256": "ab2a868f757c7f243e9e342230e9f30fae2e3b155625e29213c1a467f2aeb862",
       "size": 3717,
       "mime": "text/html; charset=utf-8"
     },
@@ -246,8 +298,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-countertop-slabs/map.html": {
-      "sha256": "586fab00940d46e04633104b84b13bc8ba9840d4ebc939d5b4b1a0fb44a7951e",
+      "sha256": "fb2acf49f02a04c788e4356209990ed0c57e967a30381f36cff062deaff81193",
       "size": 3730,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-digital-fabrication/config.js": {
+      "sha256": "f94dd0ee86dfbcff6c9c07d436b8b282de1ba4fa49319978c0947821ac31e0db",
+      "size": 2399,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-digital-fabrication/data.geojson": {
+      "sha256": "6d465b23cf62c95d28bf4701919370b9d4b1e23bf41fa9126fa0fa663e94f240",
+      "size": 9880,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-digital-fabrication/map.html": {
+      "sha256": "a337c1206656dd223ea47ca4c9b2c35c1dece50382be13b4bf717b656d23d8dd",
+      "size": 3715,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-exercise/config.js": {
@@ -261,8 +328,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-exercise/map.html": {
-      "sha256": "3a710dea9d1e78a51cfd7727029b2e164cd477d4ee3e92e02d90628f2dc47b1f",
+      "sha256": "702e12fc577908bdf43a1bb3240a28cf57d05cca9efe09d5e92c732eb1303f7b",
       "size": 3727,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-film-darkrooms/config.js": {
+      "sha256": "b3c30ea59f589b68ca19cbf31c729d1f022220a00a8b783b2fed6066cdc0ce2d",
+      "size": 2461,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-film-darkrooms/data.geojson": {
+      "sha256": "916a6b174a424fec73cc128a011abb63b696349dbae9c82f7181133e26710527",
+      "size": 10027,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-film-darkrooms/map.html": {
+      "sha256": "2c8c31f8065496bb99a19195e937915deb83e58e10627d766eb95332369092a6",
+      "size": 3738,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-golf-courses/config.js": {
@@ -276,7 +358,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-golf-courses/map.html": {
-      "sha256": "657111faa55a93b828f6010ed74bde41c94a00100974631c7b9aea29e04ae047",
+      "sha256": "bec5c28d12bbaf1596ac4dbf8c0ca6095c90d5ef0281bd301d61cda1361723f5",
       "size": 3676,
       "mime": "text/html; charset=utf-8"
     },
@@ -291,7 +373,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-hifi/map.html": {
-      "sha256": "d814f4a9e1f0ac8a45065c91c0d2f76ccd3dabaede3e7ab05baa742f6ced7b59",
+      "sha256": "339fd9ab94c459463d35749e6b4586f83a3ce5942bdf7a05c2bb7e4730a16478",
       "size": 3691,
       "mime": "text/html; charset=utf-8"
     },
@@ -306,7 +388,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-high-fashion/map.html": {
-      "sha256": "4541ef432accd76c6d130540335f222e7d89377d8981ee706fbd364fc38ed9d5",
+      "sha256": "184ffdeabf189e1c2ebf34f340bafc60f9d684b79dba2496c1b38b95642814c2",
       "size": 3744,
       "mime": "text/html; charset=utf-8"
     },
@@ -321,8 +403,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-horseback-riding/map.html": {
-      "sha256": "e7298b6152a238cee317f5fcc27d9697646f077b6bfd4632706dbcf025c2ece6",
+      "sha256": "604ebd29c5f41cc27d9e143c43f98fd6870387c34a4c456831a12f683666ec8b",
       "size": 3717,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-jewelry-metalsmithing/config.js": {
+      "sha256": "72d409b95f10f822165c18e41aba5ac8824e3749bdac9a21c53a6695a7401aeb",
+      "size": 2481,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-jewelry-metalsmithing/data.geojson": {
+      "sha256": "c05467d9abdb81a7f1cd6f6c42dda2cff518d88da21b33e0a682fe2353bf83ba",
+      "size": 8780,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-jewelry-metalsmithing/map.html": {
+      "sha256": "0a90e97a90aef20b3b2eb4783a9beb0830e009046bf1d26636008c32341821b9",
+      "size": 3747,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-landscape-supply/config.js": {
@@ -336,7 +433,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-landscape-supply/map.html": {
-      "sha256": "3ed726fedc29248f27146ad0bae2fe0a33569ab37181bfe03f93b4039ebd4755",
+      "sha256": "7feaa40a88151e248448f2830285d27e63241fa71675e188c02096457fdc9744",
       "size": 3737,
       "mime": "text/html; charset=utf-8"
     },
@@ -351,7 +448,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-masonry-yards/map.html": {
-      "sha256": "1d26412567665bb8ef9f78e89d43bb91447d6b0b690474172a577875a05eb84f",
+      "sha256": "febee6b9af4fb93a100b60e53e9495a12ed3a95e699bec6ef6f8e9ce4de65bdb",
       "size": 3731,
       "mime": "text/html; charset=utf-8"
     },
@@ -366,7 +463,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-native-nurseries/map.html": {
-      "sha256": "78e8bf50a73fbdb6e8f767a9bbc220fcd08270af2fdcb5af8086b5fa80d4d937",
+      "sha256": "1589635f5b0ad3ba0927c43a20224fdeafefa57e1b5e57274aa9607bafcc39a8",
       "size": 3732,
       "mime": "text/html; charset=utf-8"
     },
@@ -381,8 +478,38 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-pizza/map.html": {
-      "sha256": "ca483c4712ce70138d2f2e5f6485316b83db13ff45d7460cae52ea6d5942a13c",
+      "sha256": "ac4f183d8573a8b84a3dc7ea5befe8b696e59a082acdab5757646d376d66d007",
       "size": 3654,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-pottery-kilns/config.js": {
+      "sha256": "1662064cd61a79fd978f3b3b485252207d79e24c0f574651a38d4f86eea5ce64",
+      "size": 2342,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-pottery-kilns/data.geojson": {
+      "sha256": "6bf93b34beed5e0cf1282ba8c825b294a663152257b7f5f8f77d3d248ba2fe91",
+      "size": 13366,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-pottery-kilns/map.html": {
+      "sha256": "c3217cf5956333274e425c3f8ba913d9313832619058459050607db468982fcb",
+      "size": 3701,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-printmaking-bookarts/config.js": {
+      "sha256": "2b88db2fd22d042ae720560794cfe6a07a4b21562069995403c5c2d1b8150e67",
+      "size": 2332,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-printmaking-bookarts/data.geojson": {
+      "sha256": "ea1be533b34a0a233b41adb08646809b663b7f59d081e0c7e48951bc4af15b02",
+      "size": 9783,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-printmaking-bookarts/map.html": {
+      "sha256": "c86f50bfc74014e0639f3fe77c62670d67b80ad02e2982e9c8ba931256a0f45c",
+      "size": 3746,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-rainwater-irrigation/config.js": {
@@ -396,8 +523,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-rainwater-irrigation/map.html": {
-      "sha256": "d5a1be04d76d3a6b479b43b99b076c2b9920844f2eeba73fa67f1c8c7135e7ee",
+      "sha256": "9ffb0fc54bd86b078d7381b2a0de7a145ade07eae8fc0846aa3bff774ba2ec72",
       "size": 3779,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-sewing-fiber/config.js": {
+      "sha256": "cc0dd0e938924bfdc42407d0c74c3cd9cae9a211ad388a6ddc27d1509017333e",
+      "size": 2294,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-sewing-fiber/data.geojson": {
+      "sha256": "33541de0b8229e4e8fa55d615dcf9880bfac7a8ef51d06e55cdd6dadb8b4e92c",
+      "size": 12608,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-sewing-fiber/map.html": {
+      "sha256": "bf75352ac898f7c868a213a52a578e05400a74d937890ddd3cf8e673172c8810",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-spas-and-hot-tubs/config.js": {
@@ -411,7 +553,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-spas-and-hot-tubs/map.html": {
-      "sha256": "5c2af823de9ce673626b883439dd5f96c58304122fbcc445ad3fd33e140adba7",
+      "sha256": "89093372c29af57ea606a8a48f487809b181894d8eadccec60ec1a64a9ec5ada",
       "size": 3755,
       "mime": "text/html; charset=utf-8"
     },
@@ -426,7 +568,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-specialty-lumber/map.html": {
-      "sha256": "1421162687f79e6821404d9181b61d67c95bc6e695cdb4c9d52fa40835b1bb3f",
+      "sha256": "b3246375079901b2c52486b4fa0b6c5ab15b909c36956e57f3e6ab8a980deba3",
       "size": 3743,
       "mime": "text/html; charset=utf-8"
     },
@@ -441,7 +583,7 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-toy-stores/map.html": {
-      "sha256": "025ac54f0730141236d1eec1860cffdaf809acf83da907f43b09b0d9d8281e0d",
+      "sha256": "8168615b80d4f2fd5e5b945b83a5e91e4e12a96aabae4e42bc45340efd3a77d4",
       "size": 3760,
       "mime": "text/html; charset=utf-8"
     },
@@ -456,8 +598,113 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-vintage-guitar/map.html": {
-      "sha256": "04082ff601358ebe0d2d40771c1389b5b744e0bab04a1039f91f02e3b8d0436f",
+      "sha256": "144799b7ff2c248c6b0c45ec25ee1d055092901b7c03e4fce6c2634c1013ea52",
       "size": 3749,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-woodworking/config.js": {
+      "sha256": "884a7abe0084c914616f0297facc4a59bb44177ddc1d4440e57afe9d6fbfac02",
+      "size": 2308,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-woodworking/data.geojson": {
+      "sha256": "6ba1652fe2ed59278419f58aef6474a99b4b37cb296fcb790c1dec567f46f7de",
+      "size": 10739,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-woodworking/map.html": {
+      "sha256": "e4ce65828f81a19e85a2350fe3ad9085fb9911b5a286978436b40d0ecf36cc60",
+      "size": 3710,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-boat-ramps/config.js": {
+      "sha256": "f36ba8466bce0fef2d005751bed3a6c41c01b9c99fa3839bdfcc1d48633baf61",
+      "size": 2623,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-boat-ramps/data.geojson": {
+      "sha256": "215c2c00e6e92da544007f8c35c176d7961c744c61697620d73e894f7c3116b5",
+      "size": 34329,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-boat-ramps/map.html": {
+      "sha256": "4af36778a7dbdd696c9ea90ac7df13d2c3231b2d759e22606bdf2266fb7567df",
+      "size": 3730,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-boat-repair/config.js": {
+      "sha256": "1844bb17e2fe1eef62171024c616e28d54414cc58cbcf52f48343854e3096f37",
+      "size": 2485,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-boat-repair/data.geojson": {
+      "sha256": "1ed039d7615176fdb393e69547ac63fd95874786694a081d67c84bea06c55a91",
+      "size": 11779,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-boat-repair/map.html": {
+      "sha256": "1ea15e1916bdb2893434876bfff6ea3e18a8b536bd69733b10970045493a1d2f",
+      "size": 3751,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-marinas/config.js": {
+      "sha256": "3202c9dcafe1a584b443a7f67afd936067b7056cc9a0e073ee7aa429c2a49a13",
+      "size": 2533,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-marinas/data.geojson": {
+      "sha256": "f4fcc12ad9e2fc781366b85bffbf9ae168177a74c291abdab9a419be1c608aae",
+      "size": 12796,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-marinas/map.html": {
+      "sha256": "7d3ec7e611e5ff4dc99ca9dffc60eb188a2c5b398b543fa0ba5f3aa6a82bc100",
+      "size": 3714,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-paddling/config.js": {
+      "sha256": "e2a0056b359d9b5472647747b2e3c5a57f3080a6d3fdb12078b99201f6d0ec94",
+      "size": 2770,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-paddling/data.geojson": {
+      "sha256": "e22c9d19849675482b808ebb44a3f3504acf2511b793ab95d8db1e2b1f932455",
+      "size": 20563,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-paddling/map.html": {
+      "sha256": "a90c6d8bbf70b9d045846f91b745760b0aef6a5236a5635c96885732eb432555",
+      "size": 3746,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-shore-fishing/config.js": {
+      "sha256": "e4034d6d8336a70b9d3a6a55a19fbb261b116168f8755293e7d3d5e3bdb64288",
+      "size": 2659,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-shore-fishing/data.geojson": {
+      "sha256": "36756776162d48802aad37419d4640698821e9860334b1479e6446e3dda04ff6",
+      "size": 19695,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-shore-fishing/map.html": {
+      "sha256": "9b82f3eae4e98aaff74fe401b067ae8577563cefac621b2618a13d6506c6bd19",
+      "size": 3731,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/highland-lakes-swimming/config.js": {
+      "sha256": "2d33042f17c59d76c3ff6ff5011c18f98638a7abc97dac31666d39c37290be76",
+      "size": 2647,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/highland-lakes-swimming/data.geojson": {
+      "sha256": "6886b0ba1be25ba787c885b66f57a5e878f23cec336d61c3379997670ede96d2",
+      "size": 17276,
+      "mime": "application/geo+json"
+    },
+    "/apps/highland-lakes-swimming/map.html": {
+      "sha256": "b0c9d185b92dd5b6aa2a756159205107b6759eaf6b6e1f509ecb801282110a33",
+      "size": 3729,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/PoolOpenings/config.js": {
@@ -471,12 +718,12 @@
       "mime": "application/geo+json"
     },
     "/apps/PoolOpenings/map.html": {
-      "sha256": "e1ac10b6b410c4b1cb8358e183c8ea57f9b76e45745f6d46036e50c067fe83bd",
+      "sha256": "9a133aa0587395b8abd28d6186dd71f8200afb825d5c37dfa32375fabb12cd3d",
       "size": 3671,
       "mime": "text/html; charset=utf-8"
     },
     "/moontowertour/app.html": {
-      "sha256": "20ca53066ce7cecd610ab7412c7c8f581471e2a78b11264426fdd9013312b06f",
+      "sha256": "324372841ba4702d411264f6a3d0685b42a759990225310596e9d792ee994187",
       "size": 12532,
       "mime": "text/html; charset=utf-8"
     },

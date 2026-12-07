@@ -42,7 +42,7 @@
       root.querySelectorAll('a.home,.map-brand').forEach(el => el.hidden = true);
       await mountUtilities(map);
       await script('/planner/select.js?v=20261102g');
-      await script('/chat/catalog-menu.js?v=20261207build1');
+      await script('/chat/catalog-menu.js?v=20261207field1');
       await script('/chat/explore/config.js?v=20261028e');await script('/chat/explore/model.js?v=20261104a');await script('/chat/explore/explore.js?v=20261109g');
       await window.AustinExplore.init(map);
       const host=document.createElement('div');host.id='planner-chat-host';host.hidden=true;root.append(host);await script('/chat/widget.js?v=20261109a');

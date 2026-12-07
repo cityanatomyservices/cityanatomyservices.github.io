@@ -1,0 +1,431 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "boat-town-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.807178,
+          30.233087
+        ]
+      },
+      "properties": {
+        "name": "Boat Town – Austin",
+        "town": "Austin",
+        "address": "4630 S Lamar Blvd, Austin, TX",
+        "kind": "Boat dealership",
+        "tech": [
+          "Engine service",
+          "Maintenance"
+        ],
+        "mode": [
+          "Shop service"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Dealer service"
+        ],
+        "note": "The South Lamar location is a dealership and service contact. Confirm brand support and whether the repair belongs at this shop or the lakeside branch.",
+        "website": "https://www.boattown.com/boat-sales-and-service-central-texas",
+        "osm": "node/5771733966",
+        "position": "Visitor or service address.",
+        "miles": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-austin-marine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.836856,
+          30.237564
+        ]
+      },
+      "properties": {
+        "name": "South Austin Marine",
+        "town": "Austin",
+        "address": "5340 W US Highway 290, Austin, TX",
+        "kind": "Boat dealership",
+        "tech": [
+          "Maintenance",
+          "Hull and gelcoat",
+          "Propeller repair"
+        ],
+        "mode": [
+          "Trailer drop-off"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Dealer service",
+          "Fiberglass"
+        ],
+        "note": "Ask the dealership to assign the work to the right service location. Its service list includes fiberglass, gelcoat and propeller repairs.",
+        "website": "https://www.southaustinmarine.com/service",
+        "position": "Visitor or service address.",
+        "miles": 5.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nettle-props",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.690948,
+          30.37799
+        ]
+      },
+      "properties": {
+        "name": "Nettle Props",
+        "town": "Austin",
+        "address": "825 Wagon Trl, Austin, TX",
+        "kind": "Propeller specialist",
+        "tech": [
+          "Propeller repair"
+        ],
+        "mode": [
+          "Part drop-off",
+          "Mail-in"
+        ],
+        "access": [
+          "Estimate first"
+        ],
+        "detail": [
+          "Propeller"
+        ],
+        "note": "Bring or ship a damaged propeller rather than hauling the entire boat. The shop posts shipping and intake instructions.",
+        "website": "https://www.nettleprops.com/propeller-repair",
+        "position": "Visitor or service address.",
+        "miles": 8.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shoreline-boat-rv-repair",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.659681,
+          30.457641
+        ]
+      },
+      "properties": {
+        "name": "Shoreline Boat & RV Repair",
+        "town": "Pflugerville",
+        "address": "16117 Central Commerce Dr, Pflugerville, TX",
+        "kind": "Collision repair shop",
+        "tech": [
+          "Hull and gelcoat",
+          "Aluminum repair",
+          "Collision repair"
+        ],
+        "mode": [
+          "Trailer drop-off"
+        ],
+        "access": [
+          "Estimate first"
+        ],
+        "detail": [
+          "Fiberglass",
+          "Aluminum",
+          "Pontoon"
+        ],
+        "note": "The Pflugerville branch handles boat collision and finish damage. Ask what photos and insurance information it needs for an estimate.",
+        "website": "https://shorelineboatandrv.com/austin/",
+        "position": "Visitor or service address.",
+        "miles": 14.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riviera-marina-service-department",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.885082,
+          30.432193
+        ]
+      },
+      "properties": {
+        "name": "Riviera Marina Service Department",
+        "town": "Leander",
+        "address": "14297 FM 2769, Leander, TX",
+        "kind": "Marina service department",
+        "tech": [
+          "Engine service",
+          "Hull and gelcoat",
+          "Maintenance"
+        ],
+        "mode": [
+          "Marina service"
+        ],
+        "access": [
+          "Service appointment"
+        ],
+        "detail": [
+          "Fiberglass",
+          "Mechanical work"
+        ],
+        "note": "The marina lists overhauls, hull and floor repairs, detail work and maintenance. Contact the department about haul-out and intake.",
+        "website": "https://www.rivieramarina.com/service-department/",
+        "position": "Visitor or service address.",
+        "miles": 14.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "southwest-rv-and-marine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.942714,
+          30.382339
+        ]
+      },
+      "properties": {
+        "name": "Southwest RV and Marine",
+        "town": "Austin",
+        "address": "1909 Ranch Rd 620 N, Austin, TX",
+        "kind": "Boat and RV shop",
+        "tech": [
+          "Engine service",
+          "Propeller repair",
+          "Canvas repair"
+        ],
+        "mode": [
+          "Trailer drop-off"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Inboard",
+          "Outboard",
+          "Diesel"
+        ],
+        "note": "The department lists gas and diesel engine work, inboards, outboards and V-drives. Describe the vessel and drive before scheduling.",
+        "website": "https://www.swrvandmarine.com/servicedept.html",
+        "position": "Visitor or service address.",
+        "miles": 14.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "noack-marine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.933666,
+          30.423307
+        ]
+      },
+      "properties": {
+        "name": "Noack Marine",
+        "town": "Austin",
+        "address": "5521 Hiline Rd, Austin, TX",
+        "kind": "Service shop",
+        "tech": [
+          "Engine service",
+          "Maintenance"
+        ],
+        "mode": [
+          "Trailer drop-off"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Mechanical work"
+        ],
+        "note": "A full-service boat repair shop on Hiline Road. Send the engine details and ask for the current intake window.",
+        "website": "https://www.noackmarine.com/",
+        "position": "Visitor or service address.",
+        "miles": 15.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capital-marine-services",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.937335,
+          30.434544
+        ]
+      },
+      "properties": {
+        "name": "Capital Marine Services",
+        "town": "Austin",
+        "address": "5975 Hiline Rd, Austin, TX",
+        "kind": "Service shop",
+        "tech": [
+          "Engine service",
+          "Maintenance"
+        ],
+        "mode": [
+          "Trailer drop-off"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Mechanical work"
+        ],
+        "note": "A Hudson Bend service shop close to Emerald Point. Give the shop your engine model, symptoms and trailer arrangements before bringing a boat.",
+        "website": "https://capitalmarineservices.com/",
+        "position": "Visitor or service address.",
+        "miles": 16.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h-m-marine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.971713,
+          30.457975
+        ]
+      },
+      "properties": {
+        "name": "H&M Marine",
+        "town": "Lago Vista",
+        "address": "19902 Alfalfa Dr Unit B, Lago Vista, TX",
+        "kind": "Service shop",
+        "tech": [
+          "Engine service",
+          "Hull and gelcoat",
+          "Maintenance"
+        ],
+        "mode": [
+          "Shop service",
+          "Mobile inquiry"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Inboard",
+          "Outboard",
+          "Jet drive"
+        ],
+        "note": "The Lago Vista shop lists several drive types and hull repairs. Contact it about mobile availability and where the boat can be worked on.",
+        "website": "https://handmmarinetx.com/services/",
+        "position": "Visitor or service address.",
+        "miles": 18.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lighthouse-marine-services",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.102728,
+          30.486392
+        ]
+      },
+      "properties": {
+        "name": "Lighthouse Marine Services",
+        "town": "Spicewood",
+        "address": "2650 County Road 414, Spicewood, TX",
+        "kind": "Mobile service",
+        "tech": [
+          "Engine service",
+          "Maintenance"
+        ],
+        "mode": [
+          "Mobile inquiry"
+        ],
+        "access": [
+          "Appointment only"
+        ],
+        "detail": [
+          "Mechanical work"
+        ],
+        "note": "The operator publishes a Spicewood address and works by appointment. Arrange a service location before towing a boat here.",
+        "website": "https://lighthousemarineatx.com/",
+        "position": "Visitor or service address.",
+        "miles": 26.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boat-town-lake-lbj",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.446409,
+          30.646523
+        ]
+      },
+      "properties": {
+        "name": "Boat Town – Lake LBJ",
+        "town": "Kingsland",
+        "address": "151 Melodie Ln, Kingsland, TX",
+        "kind": "Waterfront dealership",
+        "tech": [
+          "Engine service",
+          "Maintenance"
+        ],
+        "mode": [
+          "Shop service"
+        ],
+        "access": [
+          "Appointment inquiry"
+        ],
+        "detail": [
+          "Dealer service"
+        ],
+        "note": "Contact the Kingsland office for Lake LBJ service. Confirm whether to deliver by road or make a waterfront appointment.",
+        "website": "https://www.boattown.com/boat-sales-and-service-central-texas",
+        "position": "Visitor or service address.",
+        "miles": 49.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "splash-boat-sales",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.436969,
+          30.67899
+        ]
+      },
+      "properties": {
+        "name": "Splash Boat Sales",
+        "town": "Kingsland",
+        "address": "1932 Ranch Road 1431, Kingsland, TX",
+        "kind": "Boat dealership",
+        "tech": [
+          "Engine service",
+          "Hull and gelcoat",
+          "Electronics",
+          "Upholstery"
+        ],
+        "mode": [
+          "Shop service"
+        ],
+        "access": [
+          "Service appointment"
+        ],
+        "detail": [
+          "Fiberglass",
+          "Dealer service"
+        ],
+        "note": "The Kingsland service team lists mechanical, electronics, upholstery and finish work. Send photos or engine information when requesting an appointment.",
+        "website": "https://splashboatsales.com/",
+        "position": "Visitor or service address.",
+        "miles": 50.1
+      }
+    }
+  ]
+}

@@ -62,7 +62,9 @@ let updatedMap = mapHtml;
 for (const [id, category] of [
   ['walk-bike-tour-list', 'Walking and Biking Apps'],
   ['shopping-services-list', shoppingCategory],
-  ['home-construction-list', 'Home Construction Guide Maps']
+  ['home-construction-list', 'Home Construction Guide Maps'],
+  ['maker-workshops-list', 'Austin Maker & Workshop Guides'],
+  ['highland-lakes-list', 'Highland Lakes & River Life Guides']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');

@@ -1,5 +1,46 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Austin Maker & Workshop and Highland Lakes & River Life
+
+The Paid Features menu has two new independent directories. Each guide loads its region, opens on a local cluster, offers a filter table and CSV export, and registers a separate Pro chat room through migration 0043.
+
+### Austin Maker & Workshop Guides
+
+- [Pottery Studios, Kilns & Clay](/apps/austin-pottery-kilns/) — 14 listings.
+- [Woodworking Shops, Classes & Lumber](/apps/austin-woodworking/) — 11 listings.
+- [Sewing, Quilting & Fiber Arts](/apps/austin-sewing-fiber/) — 13 listings.
+- [Jewelry, Metalsmithing & Lapidary](/apps/austin-jewelry-metalsmithing/) — 9 listings.
+- [Printmaking, Letterpress & Book Arts](/apps/austin-printmaking-bookarts/) — 10 listings.
+- [Film Labs, Camera Counters & Darkrooms](/apps/austin-film-darkrooms/) — 10 listings.
+- [3D Printing, Laser Cutting & CNC](/apps/austin-digital-fabrication/) — 10 listings.
+
+### Highland Lakes & River Life Guides
+
+- [Boat Ramps & Trailer Launches](/apps/highland-lakes-boat-ramps/) — 33 listings.
+- [Kayak, Canoe & Paddleboard Access](/apps/highland-lakes-paddling/) — 19 listings.
+- [Marinas, Fuel Docks & Slips](/apps/highland-lakes-marinas/) — 13 listings.
+- [Shore Fishing & Public Piers](/apps/highland-lakes-shore-fishing/) — 18 listings.
+- [Swim Coves, Beaches & River Access](/apps/highland-lakes-swimming/) — 15 listings.
+- [Boat Repair, Propellers & Marine Service](/apps/highland-lakes-boat-repair/) — 12 listings.
+
+Research combines studio, operator and library program information with Texas Parks and Wildlife lake access surveys and trail coordinates, Travis County ramp notices, Lower Colorado River Authority park pages and municipal park inventories. Coordinates were checked against the December 5 Texas OpenStreetMap extract and matched street addresses. Some map points mark an operator entrance. The card describes the approach and links to current conditions when available. The ATX Kiln Club pin is an approximate booking area.
+
+Each original masthead uses this shared image direction: “Wide landscape editorial photograph, tactile detail, natural lighting, composed for a horizontal guide masthead. No readable lettering, logos or watermarks.”
+
+- [kilnroom.webp](/shopmap/art/kilnroom.webp) — Wheel-thrown unglazed pottery drying on a ware board and an open empty top-loading ceramic kiln in an airy Texas pottery studio. Clay peach and iron oxide.
+- [woodbench.webp](/shopmap/art/woodbench.webp) — Bench plane with long curly shavings running along a maple board on a cabinetmaker’s workbench, forest-blue pegboard behind. Honey maple and indigo.
+- [fiberarts.webp](/shopmap/art/fiberarts.webp) — Vivid pieced quilt passing under a longarm quilting machine, spools of red cotton and folded fabric in a Texas sewing studio. Mulberry and sunflower.
+- [metalsbench.webp](/shopmap/art/metalsbench.webp) — A jeweler's wooden bench pin with a shaped unpolished silver ring, tiny files and a brass-handled saw in close focus. Midnight and burnished brass.
+- [inkpress.webp](/shopmap/art/inkpress.webp) — An inked letterpress with wood type turned away from camera, a brayer and a small stack of marbled bookbinding paper. Warm black and poppy red.
+- [darkroom.webp](/shopmap/art/darkroom.webp) — Photographic negatives hung up to dry above a stainless developing sink, enlarger softly visible, amber safelight. Graphite black and amber.
+- [fabstudio.webp](/shopmap/art/fabstudio.webp) — Desktop filament printer finishing a teal geometric prototype beside stacked laser-cut birch plywood contours in a light-filled fabrication lab. Teal and plum.
+- [trailerramp.webp](/shopmap/art/trailerramp.webp) — A deeply grooved concrete public boat ramp descending into a Texas Hill Country reservoir at dawn, trailer backed carefully toward water, limestone shore. Lake blue and limestone cream.
+- [lakepaddle.webp](/shopmap/art/lakepaddle.webp) — A low view from shore of two colorful kayaks resting beside a calm Hill Country lake, cypress and limestone ledge. Deep jade and coral.
+- [dockside.webp](/shopmap/art/dockside.webp) — A floating marina dock in a Texas Hill Country cove with covered slips, coiled line and a small dockside fuel pump in view, no text. Deep navy and signal red.
+- [bankfishing.webp](/shopmap/art/bankfishing.webp) — Sunrise on a low accessible-looking lakeside fishing pier, rod resting on rail above green water and distant Hill Country granite shore. Moss and bronze.
+- [swimcove.webp](/shopmap/art/swimcove.webp) — A sheltered Texas reservoir swimming cove viewed from limestone shoreline, swim-zone buoys, bright blue water and warm sunlit grass. Turquoise and saffron.
+- [marinework.webp](/shopmap/art/marinework.webp) — A clean inland marine service workshop with an outboard motor on a stand, hand tools, weathered skiff transom and daylight at the open door. Steel blue and copper.
+
 ## 2026-12-07 – Home Construction Guide Maps
 
 Paid Features → Home Construction Guide Maps opens nine individual Pro maps. The same group appears in the Apps catalog. There are 128 topic listings at 109 distinct addresses across 17 Greater Austin communities. Suppliers appear in multiple guides when their inventory serves multiple projects. Each map opens on a supplier district, loads its full directory, and has a filter table, CSV export, region fit and its own Pro chat room.

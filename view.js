@@ -19,7 +19,7 @@
 
   Promise.all([
     fetch('/home.json?v=20261204s').then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch('/apps/reports/reports.json?v=20261207build1').then((r) => (r.ok ? r.json() : [])).catch(() => [])
+    fetch('/apps/reports/reports.json?v=20261207field1').then((r) => (r.ok ? r.json() : [])).catch(() => [])
   ]).then(([data, reports]) => {
     const chip = ((data && data.chips) || []).find((c) => c.label === 'Apps');
     const app = ((chip && chip.cards) || []).find((a) => a.slug === name && (a.kind || 'apps') === kind);

@@ -92,7 +92,7 @@
     access();
   }
   async function renderApps(data, holder) {
-    const reports = await read('/apps/reports/reports.json?v=20261207build1'), lists = new Map();
+    const reports = await read('/apps/reports/reports.json?v=20261207field1'), lists = new Map();
     const listFor = name => {
       if (!lists.has(name)) lists.set(name, group(holder, name));
       return lists.get(name);

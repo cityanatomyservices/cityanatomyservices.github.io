@@ -1,0 +1,691 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "austin-high-boat-launch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.766,
+          30.2702
+        ]
+      },
+      "properties": {
+        "name": "Austin High boat launch",
+        "town": "Austin",
+        "address": "Stephen F Austin Dr at the hike-and-bike trail, Austin, TX",
+        "kind": "Public shore launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Public access"
+        ],
+        "detail": [
+          "Trail access"
+        ],
+        "note": "The TPWD trail identifies the Austin High access on the north shore. Carry a boat from legal parking and keep the path clear.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/lady-bird-lake/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Water access or outfitter dock.",
+        "miles": 1.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zilker-park-boat-rentals",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.767469,
+          30.264337
+        ]
+      },
+      "properties": {
+        "name": "Zilker Park Boat Rentals",
+        "town": "Austin",
+        "address": "Barton Springs Rd, below Barton Springs Pool, Austin, TX",
+        "kind": "Rental dock",
+        "tech": [
+          "Rent equipment"
+        ],
+        "mode": [
+          "Creek to lake"
+        ],
+        "access": [
+          "Commercial rental"
+        ],
+        "detail": [
+          "Kayak",
+          "Canoe",
+          "Paddleboard"
+        ],
+        "note": "Start below Barton Springs Pool and paddle out toward Lady Bird Lake. Check creek conditions and rental return times.",
+        "website": "https://zilkerboats.com/",
+        "waterbody": "Barton Creek",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "osm": "node/3194262978",
+        "position": "Water access or outfitter dock.",
+        "miles": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texas-rowing-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.769,
+          30.2719
+        ]
+      },
+      "properties": {
+        "name": "Texas Rowing Center",
+        "town": "Austin",
+        "address": "1541 W Cesar Chavez St, Austin, TX",
+        "kind": "Rental dock",
+        "tech": [
+          "Rent equipment",
+          "Take instruction"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Commercial rental"
+        ],
+        "detail": [
+          "Kayak",
+          "Paddleboard",
+          "Rowing"
+        ],
+        "note": "The rowing center on the north shore also rents recreational boats. Check which craft and lessons are available that day.",
+        "website": "https://www.texasrowingcenter.com/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Water access or outfitter dock.",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "festival-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7278,
+          30.2483
+        ]
+      },
+      "properties": {
+        "name": "Festival Beach",
+        "town": "Austin",
+        "address": "2101 Jesse E Segovia St, Austin, TX",
+        "kind": "Public shore launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Public park"
+        ],
+        "detail": [
+          "Trail access"
+        ],
+        "note": "An east-side point on the state paddling trail. Plan your return before launching on a one-way itinerary.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/lady-bird-lake/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Water access or outfitter dock.",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rowing-dock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7745,
+          30.2748
+        ]
+      },
+      "properties": {
+        "name": "Rowing Dock",
+        "town": "Austin",
+        "address": "2418 Stratford Dr, Austin, TX",
+        "kind": "Rental dock",
+        "tech": [
+          "Rent equipment"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Commercial rental"
+        ],
+        "detail": [
+          "Kayak",
+          "Paddleboard"
+        ],
+        "note": "Pick a rental at the Stratford Drive dock. Take the operator's access route and confirm the return time for your boat.",
+        "website": "https://www.rowingdock.com/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Water access or outfitter dock.",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-bud-isle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7879,
+          30.2911
+        ]
+      },
+      "properties": {
+        "name": "Red Bud Isle",
+        "town": "Austin",
+        "address": "3401 Redbud Trl, Austin, TX",
+        "kind": "Public shore launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Public park"
+        ],
+        "detail": [
+          "Trail access"
+        ],
+        "note": "A published access point at the upper end of Lady Bird Lake. Check city water-quality notices and parking availability.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/lady-bird-lake/",
+        "waterbody": "Lady Bird Lake",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/lady-bird-lake",
+        "position": "Water access or outfitter dock.",
+        "miles": 3.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jessica-hollis-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.91164,
+          30.387325
+        ]
+      },
+      "properties": {
+        "name": "Jessica Hollis Park",
+        "town": "Austin",
+        "address": "14100 Low Water Crossing Rd, Austin, TX",
+        "kind": "Public shore access",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "LCRA park entry"
+        ],
+        "detail": [
+          "Kayak",
+          "Paddleboard"
+        ],
+        "note": "A short launch approach on the Lake Austin side of Mansfield Dam. Read the park's water-release notice before getting in.",
+        "website": "https://lcraparks.com/parks/jessica-hollis-park",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "14100 Low Water Crossing Rd, Austin, TX",
+        "position": "Water access or outfitter dock.",
+        "miles": 13.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bob-wentz-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.896541,
+          30.412179
+        ]
+      },
+      "properties": {
+        "name": "Bob Wentz Park",
+        "town": "Austin",
+        "address": "7144 Comanche Trl, Austin, TX",
+        "kind": "Non-motorized ramp",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Carry-in",
+          "Wind sports"
+        ],
+        "note": "The Point is exposed to wind. The county permits non-motorized craft at the ramp and posts current access notices.",
+        "website": "https://parks.traviscountytx.gov/parks/bob-wentz",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "7144 Comanche Trl, Austin, TX",
+        "position": "Park arrival point. Follow signs to the shore.",
+        "miles": 13.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.519033,
+          30.229533
+        ]
+      },
+      "properties": {
+        "name": "Little Webberville Park",
+        "town": "Webberville",
+        "address": "100 Water St, Webberville, TX",
+        "kind": "Public river launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "One-way river trip"
+        ],
+        "access": [
+          "County park access"
+        ],
+        "detail": [
+          "Shuttle planning"
+        ],
+        "note": "The upstream access on the Little Webberville to Webberville river trip. Arrange the shuttle and check river conditions and park hours before launching.",
+        "website": "https://parks.traviscountytx.gov/parks/little-webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "100 Water St, Webberville, TX",
+        "position": "Water access or outfitter dock.",
+        "miles": 13.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.494917,
+          30.208983
+        ]
+      },
+      "properties": {
+        "name": "Webberville Park",
+        "town": "Webberville",
+        "address": "2305 Park Ln, Webberville, TX",
+        "kind": "Public river launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "One-way river trip"
+        ],
+        "access": [
+          "County park access"
+        ],
+        "detail": [
+          "Shuttle planning"
+        ],
+        "note": "The downstream access on the Little Webberville to Webberville river trip. Arrange the shuttle and check river conditions and park hours before launching.",
+        "website": "https://parks.traviscountytx.gov/parks/webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "2305 Park Ln, Webberville, TX",
+        "position": "Water access or outfitter dock.",
+        "miles": 15.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeway-city-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.968075,
+          30.379432
+        ]
+      },
+      "properties": {
+        "name": "Lakeway City Park",
+        "town": "Lakeway",
+        "address": "502 Hurst Creek Rd, Lakeway, TX",
+        "kind": "Park shore access",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Cove paddle"
+        ],
+        "access": [
+          "City park rules"
+        ],
+        "detail": [
+          "Carry-in"
+        ],
+        "note": "The city lists kayaking in Hurst Creek Cove. Carry your craft to the shore and keep clear of the designated swim area.",
+        "website": "https://www.lakeway-tx.gov/126/City-Park",
+        "waterbody": "Lake Travis",
+        "position": "Park arrival point. Follow signs to the shore.",
+        "miles": 15.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fisherman-s-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.325,
+          30.1119
+        ]
+      },
+      "properties": {
+        "name": "Fisherman's Park",
+        "town": "Bastrop",
+        "address": "Farm St at Willow St, Bastrop, TX",
+        "kind": "State river trail put-in",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "One-way river trip"
+        ],
+        "access": [
+          "Public park"
+        ],
+        "detail": [
+          "Shuttle planning"
+        ],
+        "note": "Start the El Camino Real trail here or finish the Wilbarger trail. Arrange transport between the two access points.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/prairies-and-lakes/bastrop-el-camino-real/",
+        "waterbody": "Lower Colorado River",
+        "position": "Water access or outfitter dock.",
+        "miles": 27.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lost-pines-recreational-trails-take-out",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.3106,
+          30.0735
+        ]
+      },
+      "properties": {
+        "name": "Lost Pines Recreational Trails – take-out",
+        "town": "Bastrop",
+        "address": "Colorado River Refuge, Lost Pines Recreational Trails, Bastrop, TX",
+        "kind": "State river trail take-out",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "One-way river trip"
+        ],
+        "access": [
+          "Public trail access"
+        ],
+        "detail": [
+          "Shuttle planning"
+        ],
+        "note": "This is TPWD's take-out for the six-mile El Camino Real reach. Floods can change landing access, so check before leaving a shuttle vehicle.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/prairies-and-lakes/bastrop-el-camino-real/",
+        "waterbody": "Lower Colorado River",
+        "position": "Water access or outfitter dock.",
+        "miles": 29.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "noah-thompson-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.32778,
+          30.56105
+        ]
+      },
+      "properties": {
+        "name": "Noah Thompson Park",
+        "town": "Cottonwood Shores",
+        "address": "4131 Lakeview Dr, Cottonwood Shores, TX",
+        "kind": "Public shore access",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "City park access"
+        ],
+        "detail": [
+          "Carry-in",
+          "Restrooms"
+        ],
+        "note": "Walk the boat from the park to the lake. Cottonwood Shores identifies this as a launch for canoes and kayaks.",
+        "website": "https://www.cottonwoodshores.org/living/parks/",
+        "waterbody": "Lake Marble Falls",
+        "position": "Park arrival point. Follow signs to the shore.",
+        "miles": 40.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingsland-community-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.436011,
+          30.653214
+        ]
+      },
+      "properties": {
+        "name": "Kingsland Community Park",
+        "town": "Kingsland",
+        "address": "Lions Park Rd at the lake, Kingsland, TX",
+        "kind": "Community park launch",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "Community launch rules"
+        ],
+        "detail": [
+          "Canoe",
+          "Kayak"
+        ],
+        "note": "Use the public access at the Llano River arm of Lake LBJ. Ask about launch fees for your craft and keep the fishing pier clear.",
+        "website": "https://kingslandchamber.org/community-park/",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Water access or outfitter dock.",
+        "miles": 49.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-paddling-trail-access-3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3648,
+          30.7439
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake paddling trail – access 3",
+        "town": "Burnet",
+        "address": "Inks Lake State Park, northeast paddling access, Burnet, TX",
+        "kind": "State trail access",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "State park entry"
+        ],
+        "detail": [
+          "Trail access"
+        ],
+        "note": "This is access point 3 on TPWD's map. Review the north-end itinerary and make a state park entry reservation if needed.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/inks-lake/",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Water access or outfitter dock.",
+        "miles": 49.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-paddling-trail-access-1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3755,
+          30.7342
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake paddling trail – access 1",
+        "town": "Burnet",
+        "address": "Park Road 4, use the TPWD trail map, Burnet, TX",
+        "kind": "State trail access",
+        "tech": [
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "State trail access"
+        ],
+        "detail": [
+          "Trail access"
+        ],
+        "note": "Use access point 1 on the TPWD Inks Lake trail map. Verify the approach, access rules and parking before selecting this start.",
+        "website": "https://tpwd.texas.gov/boating/paddling-trails/hill-country/inks-lake/",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "position": "Water access or outfitter dock.",
+        "miles": 49.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-state-park-main-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.367449,
+          30.743037
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake State Park – main boat ramp",
+        "town": "Burnet",
+        "address": "3630 Park Road 4 W, follow boat ramp signs, Burnet, TX",
+        "kind": "State park outfitter and access",
+        "tech": [
+          "Rent equipment",
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "State park entry"
+        ],
+        "detail": [
+          "Kayak",
+          "Canoe",
+          "Paddleboard"
+        ],
+        "note": "The state park lists paddling rentals. The pin is at the main ramp, close to trail access 2. Ask at the park store where to collect rentals.",
+        "website": "https://tpwd.texas.gov/state-parks/inks-lake",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "osm": "node/9275531472",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Water access or outfitter dock.",
+        "miles": 49.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-rock-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.456002,
+          30.76402
+        ]
+      },
+      "properties": {
+        "name": "Black Rock Park",
+        "town": "Buchanan Dam",
+        "address": "3400 SH 261, Buchanan Dam, TX",
+        "kind": "Park outfitter",
+        "tech": [
+          "Rent equipment",
+          "Bring your own"
+        ],
+        "mode": [
+          "Lake paddle"
+        ],
+        "access": [
+          "LCRA park entry"
+        ],
+        "detail": [
+          "Kayak",
+          "Canoe",
+          "Paddleboard"
+        ],
+        "note": "The park lists single and tandem kayaks, canoes and boards. Check rental pickup and shoreline access for the day's lake level.",
+        "website": "https://lcraparks.com/parks/black-rock-park",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "3400 SH 261, Buchanan Dam, TX",
+        "position": "Park arrival point. Follow signs to the shore.",
+        "miles": 54.6
+      }
+    }
+  ]
+}

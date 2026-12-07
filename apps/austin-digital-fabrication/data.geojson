@@ -1,0 +1,349 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "austin-public-library-innovation-lab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751721,
+          30.265968
+        ]
+      },
+      "properties": {
+        "name": "Austin Public Library Innovation Lab",
+        "town": "Austin",
+        "address": "710 W Cesar Chavez St, Austin, TX",
+        "kind": "Public library",
+        "tech": [
+          "3D printing"
+        ],
+        "mode": [
+          "Submit a print"
+        ],
+        "access": [
+          "Qualifying library card"
+        ],
+        "detail": [
+          "Staff-run print"
+        ],
+        "note": "Eligible Austin residents with a full-access card in good standing can request one free print per month. Use the submission rules before visiting the fifth-floor lab.",
+        "website": "https://library.austintexas.gov/makerspace",
+        "osm": "way/516271467",
+        "position": "Visitor or service address.",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-foundry-at-ut-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732054,
+          30.286657
+        ]
+      },
+      "properties": {
+        "name": "The Foundry at UT Austin",
+        "town": "Austin",
+        "address": "2306 Trinity St, Austin, TX",
+        "kind": "University makerspace",
+        "tech": [
+          "3D printing",
+          "Laser cutting",
+          "CNC milling"
+        ],
+        "mode": [
+          "Use equipment",
+          "Training"
+        ],
+        "access": [
+          "University affiliation and training"
+        ],
+        "detail": [
+          "Independent use after training"
+        ],
+        "note": "The Foundry is on the third floor of the Fine Arts Library. Students, faculty and staff may train on the tools. Check machine-specific training and bookings.",
+        "website": "https://www.lib.utexas.edu/visit-us/library-spaces/foundry",
+        "position": "Visitor or service address.",
+        "miles": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-laser-fab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.670246,
+          30.277112
+        ]
+      },
+      "properties": {
+        "name": "Austin Laser Fab",
+        "town": "Austin",
+        "address": "6004 Techni Center Dr Ste 3-102, Austin, TX",
+        "kind": "Fabrication shop",
+        "tech": [
+          "Laser cutting"
+        ],
+        "mode": [
+          "Commission fabrication"
+        ],
+        "access": [
+          "Quote first"
+        ],
+        "detail": [
+          "Metal fabrication"
+        ],
+        "note": "This production shop laser cuts parts from customer drawings. Ask about sheet material, thickness, file format and local pickup.",
+        "website": "https://www.austinlaserfab.com/",
+        "position": "Visitor or service address.",
+        "miles": 4.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acc-impact-lab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.71392,
+          30.325755
+        ]
+      },
+      "properties": {
+        "name": "ACC IMPACT Lab",
+        "town": "Austin",
+        "address": "6101 Highland Campus Dr Bldg 2000, Austin, TX",
+        "kind": "Manufacturing lab",
+        "tech": [
+          "Digital manufacturing"
+        ],
+        "mode": [
+          "Business prototyping",
+          "Training"
+        ],
+        "access": [
+          "Program inquiry"
+        ],
+        "detail": [
+          "Industry partnership"
+        ],
+        "note": "ACC's Innovative Manufacturing Partnership Accelerator helps businesses with manufacturing and training projects. Arrange an intake with the lab before visiting Highland.",
+        "website": "https://dmcat.austincc.edu/advanced-manufacturing/acc-impact-lab/",
+        "position": "Visitor or service address.",
+        "miles": 4.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-custom-cnc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.715414,
+          30.328095
+        ]
+      },
+      "properties": {
+        "name": "Austin Custom CNC",
+        "town": "Austin",
+        "address": "6401 Airport Blvd, Austin, TX",
+        "kind": "Fabrication shop",
+        "tech": [
+          "CNC routing"
+        ],
+        "mode": [
+          "Commission fabrication"
+        ],
+        "access": [
+          "Quote first"
+        ],
+        "detail": [
+          "Wood & sheet materials"
+        ],
+        "note": "The shop lists DXF-based cutting on large CNC routers for wood, plastics and aluminum composite. Send dimensions and quantities for a quote.",
+        "website": "https://austincustomcnc.com/services/",
+        "position": "Visitor or service address.",
+        "miles": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atx-3d-publishing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717812,
+          30.330758
+        ]
+      },
+      "properties": {
+        "name": "ATX 3D Publishing",
+        "town": "Austin",
+        "address": "400 Irma Dr, Austin, TX",
+        "kind": "Service bureau",
+        "tech": [
+          "3D printing"
+        ],
+        "mode": [
+          "Commission fabrication",
+          "Business prototyping"
+        ],
+        "access": [
+          "Quote first"
+        ],
+        "detail": [
+          "Part prototypes"
+        ],
+        "note": "The operator lists rapid prototyping at the Irma Drive location. Send the model and desired material before arranging a visit or collection.",
+        "website": "https://www.atx3dpublishing.com/service-page/rapid-prototyping",
+        "position": "Visitor or service address.",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asmbly-makerspace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.672599,
+          30.354771
+        ]
+      },
+      "properties": {
+        "name": "Asmbly Makerspace",
+        "town": "Austin",
+        "address": "9701 Dessau Rd Ste 304, Austin, TX",
+        "kind": "Member makerspace",
+        "tech": [
+          "3D printing",
+          "Laser cutting",
+          "CNC routing"
+        ],
+        "mode": [
+          "Use equipment",
+          "Training"
+        ],
+        "access": [
+          "Membership and training"
+        ],
+        "detail": [
+          "Independent use after training"
+        ],
+        "note": "Compare the laser, CNC and 3D printing shops. Membership orientation and machine-specific clearances apply.",
+        "website": "https://asmbly.org/space/",
+        "position": "Visitor or service address.",
+        "miles": 7.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pflugerville-public-library-pfab-lab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.628819,
+          30.442432
+        ]
+      },
+      "properties": {
+        "name": "Pflugerville Public Library Pfab Lab",
+        "town": "Pflugerville",
+        "address": "1008 W Pfluger St, Pflugerville, TX",
+        "kind": "Public library",
+        "tech": [
+          "3D printing",
+          "Laser cutting"
+        ],
+        "mode": [
+          "Use equipment",
+          "Training"
+        ],
+        "access": [
+          "Library program requirements"
+        ],
+        "detail": [
+          "Maker sessions"
+        ],
+        "note": "The library lists printers, a laser cutter and maker kits. Check the card, age and training requirements for the specific tool and session.",
+        "website": "https://library.pflugervilletx.gov/pfab-lab",
+        "osm": "way/384444832",
+        "position": "Visitor or service address.",
+        "miles": 13.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-park-public-library-makerspace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.822967,
+          30.505082
+        ]
+      },
+      "properties": {
+        "name": "Cedar Park Public Library Makerspace",
+        "town": "Cedar Park",
+        "address": "425 S Parkwest Dr, Cedar Park, TX",
+        "kind": "Public library",
+        "tech": [
+          "3D printing"
+        ],
+        "mode": [
+          "Use equipment",
+          "Training"
+        ],
+        "access": [
+          "Full-access library card"
+        ],
+        "detail": [
+          "Maker sessions"
+        ],
+        "note": "Printers are available at Makerspace Studio and selected classes. Reserve the appropriate session and check the full-access card requirement.",
+        "website": "https://www.cedarparktexas.gov/1241/3D-Printers",
+        "osm": "way/1349714578",
+        "position": "Visitor or service address.",
+        "miles": 17.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fathom-austin-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.700011,
+          30.517166
+        ]
+      },
+      "properties": {
+        "name": "Fathom – Austin area",
+        "town": "Round Rock",
+        "address": "1513 Sam Bass Rd, Round Rock, TX",
+        "kind": "Industrial machine shop",
+        "tech": [
+          "CNC machining"
+        ],
+        "mode": [
+          "Commission fabrication"
+        ],
+        "access": [
+          "Quote first"
+        ],
+        "detail": [
+          "Industrial parts"
+        ],
+        "note": "The Round Rock operation quotes multi-axis CNC machining. Supply part drawings, material and tolerance requirements to the estimating team.",
+        "website": "https://fathommfg.com/locations/austin-tx/",
+        "position": "Visitor or service address.",
+        "miles": 17.4
+      }
+    }
+  ]
+}

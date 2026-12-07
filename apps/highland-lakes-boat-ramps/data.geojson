@@ -1,0 +1,1173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "walsh-boat-landing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.78422,
+          30.2975
+        ]
+      },
+      "properties": {
+        "name": "Walsh Boat Landing",
+        "town": "Austin",
+        "address": "1600 Scenic Dr, Austin, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City launch rules"
+        ],
+        "access": [
+          "City landing"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "This public landing is beside the Scenic Drive waterfront. Follow the posted trailer parking and launch signs.",
+        "website": "https://www.austintexas.gov/parks/locations/walsh-boat-landing",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures",
+        "position": "Boat launch.",
+        "miles": 3.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loop-360-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.797823,
+          30.349356
+        ]
+      },
+      "properties": {
+        "name": "Loop 360 Boat Ramp",
+        "town": "Austin",
+        "address": "5019 N Capital of Texas Hwy, Austin, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Three lanes"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "Launch beneath the south end of the Pennybacker Bridge. The county lists this separately from its Lake Travis ramps.",
+        "website": "https://parks.traviscountytx.gov/parks/loop-360",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "osm": "node/2453695251",
+        "position": "Boat launch.",
+        "miles": 6.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emma-long-metropolitan-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.841,
+          30.3257
+        ]
+      },
+      "properties": {
+        "name": "Emma Long Metropolitan Park",
+        "town": "Austin",
+        "address": "1600 City Park Rd, Austin, TX",
+        "kind": "City park ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City park entry"
+        ],
+        "access": [
+          "Park facilities"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "The ramp is inside Emma Long. Check the city's vehicle-entry and reservation requirements before bringing a trailer.",
+        "website": "https://www.austintexas.gov/parks/emma-long-metropolitan-park",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures",
+        "position": "Boat launch.",
+        "miles": 7.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mary-quinlan-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.926704,
+          30.328401
+        ]
+      },
+      "properties": {
+        "name": "Mary Quinlan Park",
+        "town": "Austin",
+        "address": "1601 Quinlan Park Rd S, Austin, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Picnic area"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "Use the south end of Quinlan Park Road for Lake Austin access. Verify the Mary Quinlan listing on the county ramp report.",
+        "website": "https://parks.traviscountytx.gov/parks/mary-quinlan",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Park entrance. Follow boat ramp signs.",
+        "miles": 11.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cypress-creek-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.87251,
+          30.426549
+        ]
+      },
+      "properties": {
+        "name": "Cypress Creek Park",
+        "town": "Austin",
+        "address": "13601 Bullick Hollow Rd, Austin, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Picnic area"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "A small ramp on the Cypress Creek arm. It needs a higher lake level than Mansfield Dam, so check the individual ramp entry.",
+        "website": "https://parks.traviscountytx.gov/parks/cypress-creek",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 13.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mansfield-dam-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.908991,
+          30.397921
+        ]
+      },
+      "properties": {
+        "name": "Mansfield Dam Park",
+        "town": "Austin",
+        "address": "4370 Mansfield Dam Park Rd, Austin, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Courtesy dock",
+          "Restrooms"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "A deep-water launch near the dam with a courtesy dock. The county posts a separate operating threshold for this ramp.",
+        "website": "https://parks.traviscountytx.gov/parks/mansfield-dam",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 13.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bob-wentz-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.896541,
+          30.412179
+        ]
+      },
+      "properties": {
+        "name": "Bob Wentz Park",
+        "town": "Austin",
+        "address": "7144 Comanche Trl, Austin, TX",
+        "kind": "Non-motorized ramp",
+        "tech": [
+          "Sailboat or paddle craft"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Wind sports"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "The county restricts this ramp to non-motorized watercraft. Check the dock and launch notice before bringing a sailboat.",
+        "website": "https://parks.traviscountytx.gov/parks/bob-wentz",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 13.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.519033,
+          30.229533
+        ]
+      },
+      "properties": {
+        "name": "Little Webberville Park",
+        "town": "Webberville",
+        "address": "100 Water St, Webberville, TX",
+        "kind": "County river ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "River access"
+        ],
+        "detail": [
+          "Check river conditions"
+        ],
+        "note": "The paved ramp at Water Street serves motorboats and paddlers. Check the river flow, the park opening and posted trailer rules before towing.",
+        "website": "https://parks.traviscountytx.gov/parks/little-webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://hydromet.lcra.org/",
+        "position": "Boat launch.",
+        "miles": 13.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "webberville-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.494917,
+          30.208983
+        ]
+      },
+      "properties": {
+        "name": "Webberville Park",
+        "town": "Webberville",
+        "address": "2305 Park Ln, Webberville, TX",
+        "kind": "County river ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "River access"
+        ],
+        "detail": [
+          "Check river conditions"
+        ],
+        "note": "A county river launch by the fishing pier. Enter the park from Park Lane. Check the river flow, the park opening and posted trailer rules before towing.",
+        "website": "https://parks.traviscountytx.gov/parks/webberville",
+        "waterbody": "Lower Colorado River",
+        "conditionUrl": "https://hydromet.lcra.org/",
+        "position": "Boat launch.",
+        "miles": 15.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arkansas-bend-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.948281,
+          30.402704
+        ]
+      },
+      "properties": {
+        "name": "Arkansas Bend Park",
+        "town": "Lago Vista",
+        "address": "16900 Cherry Ln, Lago Vista, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Two ramps"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "The county operates two ramps here. Ask which ramp is in service before towing down to the water.",
+        "website": "https://parks.traviscountytx.gov/parks/arkansas-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 15.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandy-creek-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.907217,
+          30.467337
+        ]
+      },
+      "properties": {
+        "name": "Sandy Creek Park",
+        "town": "Leander",
+        "address": "9500 Lime Creek Rd, Leander, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "The ramp serves the Sandy Creek arm. Check both park access and the individual ramp report.",
+        "website": "https://parks.traviscountytx.gov/parks/sandy-creek",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 16.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jones-brothers-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.925711,
+          30.487351
+        ]
+      },
+      "properties": {
+        "name": "Jones Brothers Park",
+        "town": "Jonestown",
+        "address": "10301 Lakeside Dr, Jonestown, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City pass or day fee"
+        ],
+        "access": [
+          "Multiple ramps"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "Jonestown manages three ramps. The city distinguishes resident permits, visitor fees and water-level availability.",
+        "website": "https://www.jonestown.org/pages/parks-and-recreation",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 18.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pace-bend-park-tatum-cove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.024607,
+          30.443341
+        ]
+      },
+      "properties": {
+        "name": "Pace Bend Park – Tatum Cove",
+        "town": "Spicewood",
+        "address": "2805 Pace Bend Rd N, follow Tatum Cove signs, Spicewood, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Cove launch"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "A second Pace Bend launch. The county reports Tatum and Collier separately, so one may be usable while the other is closed.",
+        "website": "https://parks.traviscountytx.gov/parks/pace-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "osm": "way/384931691",
+        "position": "Boat launch.",
+        "miles": 20.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pace-bend-park-tournament-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.00722,
+          30.47522
+        ]
+      },
+      "properties": {
+        "name": "Pace Bend Park – Tournament Point",
+        "town": "Spicewood",
+        "address": "2805 Pace Bend Rd N, north end, Spicewood, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Low-water alternative"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "Tournament Point serves a different water-level range from the other Pace Bend ramps. Check the county's opening rule before driving to the point.",
+        "website": "https://parks.traviscountytx.gov/parks/pace-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "position": "Boat launch.",
+        "miles": 21.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pace-bend-park-collier-cove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.028113,
+          30.460662
+        ]
+      },
+      "properties": {
+        "name": "Pace Bend Park – Collier Cove",
+        "town": "Spicewood",
+        "address": "2805 Pace Bend Rd N, follow Collier Cove signs, Spicewood, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park entry"
+        ],
+        "access": [
+          "Cove launch"
+        ],
+        "detail": [
+          "Check county status"
+        ],
+        "note": "Follow Collier Cove signs after entering Pace Bend. Check this ramp by name on the county list.",
+        "website": "https://parks.traviscountytx.gov/parks/pace-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "osm": "way/384934583",
+        "position": "Boat launch.",
+        "miles": 21.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gloster-bend-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.076702,
+          30.466324
+        ]
+      },
+      "properties": {
+        "name": "Gloster Bend Recreation Area",
+        "town": "Marble Falls",
+        "address": "3533 Hollingsworth Rd, Marble Falls, TX",
+        "kind": "LCRA ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Park entry"
+        ],
+        "access": [
+          "Two lanes"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "An upper Lake Travis ramp on the north shore. Use the park's Hollingsworth Road approach.",
+        "website": "https://lcraparks.com/parks/gloster-bend-recreation-area",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 24.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "muleshoe-bend-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.09127,
+          30.480199
+        ]
+      },
+      "properties": {
+        "name": "Muleshoe Bend – boat ramp",
+        "town": "Spicewood",
+        "address": "2820 County Road 414, follow boat ramp signs, Spicewood, TX",
+        "kind": "LCRA ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Park entry"
+        ],
+        "access": [
+          "Upper lake"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "Follow the boat ramp signs after entering Muleshoe Bend. LCRA publishes a minimum usable level for this launch.",
+        "website": "https://lcraparks.com/parks/muleshoe-bend-recreation-area",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 25.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-narrows-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.147638,
+          30.523072
+        ]
+      },
+      "properties": {
+        "name": "The Narrows Recreation Area",
+        "town": "Spicewood",
+        "address": "2550 County Road 411, Spicewood, TX",
+        "kind": "Public ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Park access"
+        ],
+        "access": [
+          "Upper lake"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "Check The Narrows entry on LCRA's list before trailering to this remote upper-lake launch.",
+        "website": "https://lcraparks.com/parks/narrows-recreation-area",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 29.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camp-creek-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.191203,
+          30.563203
+        ]
+      },
+      "properties": {
+        "name": "Camp Creek Recreation Area",
+        "town": "Marble Falls",
+        "address": "1221 County Road 343, Marble Falls, TX",
+        "kind": "LCRA ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Park access"
+        ],
+        "access": [
+          "Upper lake"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "A small upper-lake alternative near the river arm. Confirm conditions for the Camp Creek ramp with LCRA.",
+        "website": "https://lcraparks.com/parks/camp-creek-park",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 33.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeside-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.278761,
+          30.567403
+        ]
+      },
+      "properties": {
+        "name": "Lakeside Park",
+        "town": "Marble Falls",
+        "address": "305 Buena Vista Dr, Marble Falls, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City park access"
+        ],
+        "access": [
+          "Downtown access"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "One of the two public launches on the Marble Falls waterfront. Approach from Buena Vista Drive.",
+        "website": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/marble_falls/access.phtml",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "source": "https://www.marblefallstx.gov/399/Lakeside-Park",
+        "position": "Boat launch.",
+        "miles": 38.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "johnson-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.281231,
+          30.567508
+        ]
+      },
+      "properties": {
+        "name": "Johnson Park",
+        "town": "Marble Falls",
+        "address": "230 Avenue J S, Marble Falls, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City park access"
+        ],
+        "access": [
+          "Downtown access"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "Use the Avenue J approach to the Backbone Creek side of the downtown waterfront. Check city notices for event access.",
+        "website": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/marble_falls/access.phtml",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "source": "https://marblefallstx.gov/185/Johnson-Park",
+        "position": "Boat launch.",
+        "miles": 38.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hays-addition-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.283754,
+          30.562398
+        ]
+      },
+      "properties": {
+        "name": "Hays Addition Boat Ramp",
+        "town": "Marble Falls",
+        "address": "800 Lake Shore Dr, Marble Falls, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City park access"
+        ],
+        "access": [
+          "Neighborhood ramp"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "LCRA identifies this city-maintained launch as Hays. The Marble Falls visitor guide calls it Hays Addition. Use the Lake Shore Drive approach.",
+        "website": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/marblefallstx/23MF035_FieldGuide_FINAL_176c4c75-ae56-46ab-8aaf-d102e42e2eec.pdf#page=49",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Park entrance. Follow boat ramp signs.",
+        "miles": 38.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cottonwood-shores-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.319527,
+          30.563137
+        ]
+      },
+      "properties": {
+        "name": "Cottonwood Shores Boat Ramp",
+        "town": "Cottonwood Shores",
+        "address": "3729 Lakeview Dr, Cottonwood Shores, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City park access"
+        ],
+        "access": [
+          "Restrooms"
+        ],
+        "detail": [
+          "Check city access"
+        ],
+        "note": "Use the city ramp at 3729 Lakeview Drive. Noah Thompson Park farther along the street serves walk-in canoes and kayaks. Check posted underwater-hazard notices.",
+        "website": "https://www.cottonwoodshores.org/living/boat-ramps/",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Park entrance. Follow boat ramp signs.",
+        "miles": 39.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-lbj-yacht-club-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.337208,
+          30.550603
+        ]
+      },
+      "properties": {
+        "name": "Lake LBJ Yacht Club & Marina",
+        "town": "Horseshoe Bay",
+        "address": "200 S Wirtz Dam Rd, Horseshoe Bay, TX",
+        "kind": "Marina ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Private launch fee"
+        ],
+        "access": [
+          "Marina services"
+        ],
+        "detail": [
+          "Contact marina"
+        ],
+        "note": "A paid launch near Wirtz Dam. Confirm trailer parking, launch hours and fees directly with the marina.",
+        "website": "https://new.lakelbjmarina.com/location/",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 40.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crockett-memorial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.370508,
+          30.584761
+        ]
+      },
+      "properties": {
+        "name": "Crockett Memorial Park",
+        "town": "Granite Shoals",
+        "address": "702 Sherwood Forest Dr, Granite Shoals, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City launch permit"
+        ],
+        "access": [
+          "Restrooms",
+          "Picnic area"
+        ],
+        "detail": [
+          "Check city permit"
+        ],
+        "note": "The municipal launch shares this park with a fishing area. Obtain the correct city launch pass before using the ramp.",
+        "website": "https://www.visitgraniteshoals.com/cityparks-1/henry-j.-crockett-memorial-park",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.graniteshoals.org/209/Boat-Launch-Permit",
+        "position": "Boat launch.",
+        "miles": 43.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "castleshoals-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.389842,
+          30.594089
+        ]
+      },
+      "properties": {
+        "name": "Castleshoals Park",
+        "town": "Granite Shoals",
+        "address": "599 N Shorewood Dr, Granite Shoals, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City launch permit"
+        ],
+        "access": [
+          "Neighborhood park",
+          "Picnic area"
+        ],
+        "detail": [
+          "Check city permit"
+        ],
+        "note": "The city lists a launch on North Shorewood Drive and requires a resident decal or visitor launch permit.",
+        "website": "https://www.graniteshoals.org/facilities",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.graniteshoals.org/209/Boat-Launch-Permit",
+        "position": "Boat launch.",
+        "miles": 44.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bluebriar-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.395156,
+          30.593392
+        ]
+      },
+      "properties": {
+        "name": "Bluebriar Park",
+        "town": "Granite Shoals",
+        "address": "100 N Shorewood Dr, Granite Shoals, TX",
+        "kind": "City ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "City launch permit"
+        ],
+        "access": [
+          "Neighborhood park"
+        ],
+        "detail": [
+          "Check city permit"
+        ],
+        "note": "Granite Shoals requires a vehicle decal for resident privileges or a paid visitor pass to launch.",
+        "website": "https://www.graniteshoals.org/Facilities/Facility/Details/Bluebriar-Park-10",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.graniteshoals.org/209/Boat-Launch-Permit",
+        "position": "Boat launch.",
+        "miles": 44.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingsland-community-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.436011,
+          30.653214
+        ]
+      },
+      "properties": {
+        "name": "Kingsland Community Park",
+        "town": "Kingsland",
+        "address": "Lions Park Rd at the lake, Kingsland, TX",
+        "kind": "Community park ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Launch fee"
+        ],
+        "access": [
+          "Fishing pier",
+          "Picnic area"
+        ],
+        "detail": [
+          "Check park access"
+        ],
+        "note": "The community park separates free shore recreation from its launch fee. The park lists an extended launch ramp.",
+        "website": "https://kingslandchamber.org/community-park/",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 49.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-state-park-main-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.367449,
+          30.743037
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake State Park – main boat ramp",
+        "town": "Burnet",
+        "address": "3630 Park Road 4 W, follow boat ramp signs, Burnet, TX",
+        "kind": "State park ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "State park entry"
+        ],
+        "access": [
+          "Two lanes",
+          "Park facilities"
+        ],
+        "detail": [
+          "Check state park alerts"
+        ],
+        "note": "Use the marked boat ramp inside Inks Lake State Park. Reserve day entry when the park expects to reach capacity.",
+        "website": "https://tpwd.texas.gov/state-parks/inks-lake",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "osm": "node/9275531472",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Boat launch.",
+        "miles": 49.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thunderbird-lodge-boat-launch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.340517,
+          30.839363
+        ]
+      },
+      "properties": {
+        "name": "Thunderbird Lodge boat launch",
+        "town": "Burnet",
+        "address": "200 Greenwood Hills Trl, Burnet, TX",
+        "kind": "Resort ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Private launch fee"
+        ],
+        "access": [
+          "Marina services"
+        ],
+        "detail": [
+          "Contact marina"
+        ],
+        "note": "The lodge offers a boat launch and on-water fuel on Buchanan. Confirm day access and check trailer clearance at the current water level.",
+        "website": "https://www.spidermountain.com/marina-and-water-rentals/",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Park entrance. Follow boat ramp signs.",
+        "miles": 53.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "llano-county-public-boat-ramp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.45247,
+          30.76675
+        ]
+      },
+      "properties": {
+        "name": "Llano County Public Boat Ramp",
+        "town": "Buchanan Dam",
+        "address": "SH 261 next to Black Rock Park, Buchanan Dam, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "West shore"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "The TPWD access guide identifies this county ramp beside Black Rock Park. Use the county ramp entrance.",
+        "website": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/buchanan/access.phtml",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 54.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burnet-county-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.38964,
+          30.84742
+        ]
+      },
+      "properties": {
+        "name": "Burnet County Park",
+        "town": "Burnet",
+        "address": "FM 2341 at the county boat ramp, Burnet, TX",
+        "kind": "County ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "County park access"
+        ],
+        "access": [
+          "East shore"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "The county park serves the eastern shore of Lake Buchanan. Check the Burnet County Park line on the regional ramp report.",
+        "website": "https://www.burnetcountytexas.org/1346/The-Lakes",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 55.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-point-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.45175,
+          30.86861
+        ]
+      },
+      "properties": {
+        "name": "Cedar Point Recreation Area",
+        "town": "Tow",
+        "address": "545 RM 3014, Tow, TX",
+        "kind": "LCRA ramp",
+        "tech": [
+          "Motorboat trailer"
+        ],
+        "mode": [
+          "Park access"
+        ],
+        "access": [
+          "Upper lake"
+        ],
+        "detail": [
+          "Check lake level"
+        ],
+        "note": "Approach the Cedar Point ramp via RM 3014 at Tow. Water levels can leave the launching surface out of reach.",
+        "website": "https://lcraparks.com/parks/cedar-point-recreation-area",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Boat launch.",
+        "miles": 59.2
+      }
+    }
+  ]
+}

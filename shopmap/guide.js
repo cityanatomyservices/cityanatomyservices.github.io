@@ -102,8 +102,12 @@ function details(f) {
   const facts = [['Location',p.address || p.town],...cfg.details.map(([k,label])=>[label,display(p[k])]),['From downtown',p.miles.toFixed(1)+' mi straight-line']];
   const urls = new Map();
   const add = (u,title) => { if (safeURL(u) && !urls.has(u)) urls.set(u,title); };
-  if (!p.bookingArea) add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(lat+','+lon),'Directions');
+  if (!p.bookingArea) {
+    const destination = p.roadArrival || lat+','+lon;
+    add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(destination),p.roadArrival ? 'Directions to park entrance' : 'Directions');
+  }
   add(p.website,'Venue information');
+  add(p.conditionUrl,'Access and conditions');
   add(p.source,'Listing source');
   add(p.health_url,'Inspection record');
   add(p.feeSource,'Rate source');
@@ -220,7 +224,7 @@ async function init() {
     const choices=[...new Set(all.flatMap(f=>values(f.properties[key])))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
     selectField(key,label,choices.map(value=>[value,value]));
   }
-  selectField('distance','Miles from downtown Austin',[3,5,10,20,35,50].map(n=>[n,'Within '+n+' miles']));
+  selectField('distance','Miles from downtown Austin',(cfg.distanceOptions || [3,5,10,20,35,50]).map(n=>[n,'Within '+n+' miles']));
   updateFilterGroups();
   $('table-head').innerHTML=[cfg.noun,'Town','Type',cfg.column[1],'Miles'].map(t=>'<th scope="col">'+esc(t)+'</th>').join('');
   matches=all; drawTable();

@@ -1,0 +1,467 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "the-foundry-fiber-arts-lab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732054,
+          30.286657
+        ]
+      },
+      "properties": {
+        "name": "The Foundry – fiber arts lab",
+        "town": "Austin",
+        "address": "2306 Trinity St, Austin, TX",
+        "kind": "University makerspace",
+        "tech": [
+          "Sewing",
+          "Embroidery"
+        ],
+        "mode": [
+          "Use equipment"
+        ],
+        "access": [
+          "University affiliation and training"
+        ],
+        "detail": [
+          "Sewing machines",
+          "Embroidery machines"
+        ],
+        "note": "UT students, faculty and staff can train on the sewing and embroidery equipment at the Fine Arts Library. Check the reservation requirements.",
+        "website": "https://www.lib.utexas.edu/visit-us/library-spaces/foundry",
+        "position": "Visitor or service address.",
+        "miles": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hill-country-weavers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.787587,
+          30.231969
+        ]
+      },
+      "properties": {
+        "name": "Hill Country Weavers",
+        "town": "Austin",
+        "address": "4102 Menchaca Rd, Austin, TX",
+        "kind": "Yarn and weaving shop",
+        "tech": [
+          "Knitting",
+          "Weaving",
+          "Crochet"
+        ],
+        "mode": [
+          "Buy supplies",
+          "Class"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Yarn",
+          "Weaving supplies"
+        ],
+        "note": "Compare yarn for knitting and crochet with materials for weaving. The South Austin shop also lists classes and local events.",
+        "website": "https://hillcountryweavers.com/",
+        "osm": "node/12209568118",
+        "position": "Visitor or service address.",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northwest-sewing-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740243,
+          30.329816
+        ]
+      },
+      "properties": {
+        "name": "Northwest Sewing Center",
+        "town": "Austin",
+        "address": "5448 Burnet Rd Ste 1, Austin, TX",
+        "kind": "Machine dealer & classroom",
+        "tech": [
+          "Garment sewing",
+          "Quilting"
+        ],
+        "mode": [
+          "Class",
+          "Machine repair",
+          "Buy supplies"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Sewing machines"
+        ],
+        "note": "Compare sewing machines and local classes or arrange a repair. Ask about service for your machine's make and model.",
+        "website": "https://nwsewingcenter.com/",
+        "position": "Visitor or service address.",
+        "miles": 4.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-creative-reuse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.688104,
+          30.3136
+        ]
+      },
+      "properties": {
+        "name": "Austin Creative Reuse",
+        "town": "Austin",
+        "address": "2005 Wheless Ln, Austin, TX",
+        "kind": "Creative reuse store",
+        "tech": [
+          "Machine sewing",
+          "Quilting",
+          "Fiber crafts"
+        ],
+        "mode": [
+          "Buy supplies",
+          "Class"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Reused materials",
+          "Fabric"
+        ],
+        "note": "Browse donated fabric, notions and fiber supplies. Inventory changes with donations, and workshops have separate registration.",
+        "website": "https://austincreativereuse.org/visit-us",
+        "position": "Visitor or service address.",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "that-s-sew-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736325,
+          30.347936
+        ]
+      },
+      "properties": {
+        "name": "That's Sew Austin",
+        "town": "Austin",
+        "address": "7112 Burnet Rd Unit A, Austin, TX",
+        "kind": "Sewing studio",
+        "tech": [
+          "Garment sewing"
+        ],
+        "mode": [
+          "Class",
+          "Studio time"
+        ],
+        "access": [
+          "Appointment"
+        ],
+        "detail": [
+          "Sewing machines"
+        ],
+        "note": "Appointment-only sewing clubhouse. Book the right session for instruction or project time. The studio does not offer a longarm machine.",
+        "website": "https://www.thats-sew.com/faqs",
+        "position": "Visitor or service address.",
+        "miles": 5.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "knit-atx",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.837378,
+          30.202238
+        ]
+      },
+      "properties": {
+        "name": "KNIT ATX",
+        "town": "Austin",
+        "address": "8103 Brodie Ln Ste 9, Austin, TX",
+        "kind": "Yarn shop",
+        "tech": [
+          "Knitting",
+          "Crochet"
+        ],
+        "mode": [
+          "Buy supplies",
+          "Class"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Yarn"
+        ],
+        "note": "The Brodie Lane shop offers yarn and knitting lessons. Check the schedule if you want help starting a particular project.",
+        "website": "https://knitatx.com/",
+        "position": "Visitor or service address.",
+        "miles": 7.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asmbly-textiles-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.672599,
+          30.354771
+        ]
+      },
+      "properties": {
+        "name": "Asmbly Textiles Shop",
+        "town": "Austin",
+        "address": "9701 Dessau Rd Ste 304, Austin, TX",
+        "kind": "Shared textile shop",
+        "tech": [
+          "Machine sewing"
+        ],
+        "mode": [
+          "Member shop",
+          "Class"
+        ],
+        "access": [
+          "Membership and training"
+        ],
+        "detail": [
+          "Sewing machines"
+        ],
+        "note": "Use the textiles department after the required orientation and tool training. Check the current machine list before bringing a large project.",
+        "website": "https://asmbly.org/space/",
+        "position": "Visitor or service address.",
+        "miles": 7.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yarning-fiber-arts",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.633569,
+          30.401928
+        ]
+      },
+      "properties": {
+        "name": "Yarning Fiber Arts",
+        "town": "Pflugerville",
+        "address": "1900 E Howard Ln Ste A7, Pflugerville, TX",
+        "kind": "Fiber arts studio",
+        "tech": [
+          "Knitting",
+          "Crochet",
+          "Spinning"
+        ],
+        "mode": [
+          "Class",
+          "Buy supplies"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Yarn"
+        ],
+        "note": "Pflugerville fiber studio with instructors for several crafts. Check the class description for tools, materials and skill level.",
+        "website": "https://yarningfiberarts.com/contact",
+        "position": "Visitor or service address.",
+        "miles": 11.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "honey-bee-quilt-store",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.784127,
+          30.451303
+        ]
+      },
+      "properties": {
+        "name": "Honey Bee Quilt Store",
+        "town": "Austin",
+        "address": "9308 Anderson Mill Rd Ste 300, Austin, TX",
+        "kind": "Quilt shop",
+        "tech": [
+          "Quilting"
+        ],
+        "mode": [
+          "Longarm rental",
+          "Class",
+          "Buy supplies"
+        ],
+        "access": [
+          "Reserve equipment"
+        ],
+        "detail": [
+          "Longarm machine",
+          "Fabric"
+        ],
+        "note": "Reserve a longarm session and check training or rental prerequisites. The store publishes its deposit and cancellation terms.",
+        "website": "https://www.honeybeequiltstore.com/Classes.htm",
+        "position": "Visitor or service address.",
+        "miles": 12.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-sewing-machines-and-quilting",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.676671,
+          30.494758
+        ]
+      },
+      "properties": {
+        "name": "Austin Sewing Machines and Quilting",
+        "town": "Round Rock",
+        "address": "1601 S Interstate 35 Ste 300, Round Rock, TX",
+        "kind": "Machine dealer & quilt shop",
+        "tech": [
+          "Quilting",
+          "Machine sewing"
+        ],
+        "mode": [
+          "Buy supplies",
+          "Buy equipment",
+          "Class"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Fabric",
+          "Sewing machines"
+        ],
+        "note": "The Round Rock shop carries quilting fabric and precuts as well as machines. Check the class calendar and bring your model details for machine questions.",
+        "website": "https://austinsewing.com/",
+        "position": "Visitor or service address.",
+        "miles": 16.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sew-crazy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.834252,
+          30.528833
+        ]
+      },
+      "properties": {
+        "name": "Sew Crazy",
+        "town": "Cedar Park",
+        "address": "1625 N Bell Blvd Ste B, Cedar Park, TX",
+        "kind": "Fabric shop & studio",
+        "tech": [
+          "Machine sewing",
+          "Quilting"
+        ],
+        "mode": [
+          "Buy supplies",
+          "Class"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Fabric"
+        ],
+        "note": "A working sewing studio with curated fabric collections. Check the current class calendar before planning a visit for instruction.",
+        "website": "https://www.sewcrazyaustin.com/",
+        "position": "Visitor or service address.",
+        "miles": 18.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wimberley-valley-saori",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.039527,
+          30.018183
+        ]
+      },
+      "properties": {
+        "name": "Wimberley Valley SAORI",
+        "town": "Wimberley",
+        "address": "765 Gardenia Dr, Wimberley, TX",
+        "kind": "Weaving studio",
+        "tech": [
+          "Weaving"
+        ],
+        "mode": [
+          "Class",
+          "Buy supplies"
+        ],
+        "access": [
+          "By appointment"
+        ],
+        "detail": [
+          "SAORI looms"
+        ],
+        "note": "Arrange a lesson at this Hill Country studio or ask about looms. The operator warns that some GPS apps miss Gardenia Drive and supplies arrival directions.",
+        "website": "https://www.wimberleyvalleysaori.com/",
+        "position": "Visitor or service address.",
+        "miles": 24.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poppy-quilt-n-sew",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.69327,
+          30.663748
+        ]
+      },
+      "properties": {
+        "name": "Poppy Quilt N Sew",
+        "town": "Georgetown",
+        "address": "3010 Williams Dr Ste 156, Georgetown, TX",
+        "kind": "Quilt shop",
+        "tech": [
+          "Quilting",
+          "Garment sewing"
+        ],
+        "mode": [
+          "Class",
+          "Buy supplies"
+        ],
+        "access": [
+          "Retail or registered class"
+        ],
+        "detail": [
+          "Fabric and notions"
+        ],
+        "note": "A Georgetown fabric and quilting stop. Compare the workshop calendar and supply list before visiting for a class.",
+        "website": "https://poppyquiltnsew.com/pages/visit-the-store",
+        "position": "Visitor or service address.",
+        "miles": 27.5
+      }
+    }
+  ]
+}

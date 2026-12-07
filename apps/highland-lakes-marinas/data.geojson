@@ -1,0 +1,475 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lake-austin-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.784906,
+          30.302502
+        ]
+      },
+      "properties": {
+        "name": "Lake Austin Marina",
+        "town": "Austin",
+        "address": "2215 Westlake Dr, Austin, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Wet slip"
+        ],
+        "mode": [
+          "Slip inquiry",
+          "Short visit"
+        ],
+        "access": [
+          "Confirm landside access"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "This Westlake Drive marina lists covered boat slips and a ship store with fuel. Call the ship store directly for fuel access and hours.",
+        "website": "https://www.lakeaustinmarina.com/",
+        "waterbody": "Lake Austin",
+        "position": "Visitor or service address.",
+        "miles": 3.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riviera-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.885082,
+          30.432193
+        ]
+      },
+      "properties": {
+        "name": "Riviera Marina",
+        "town": "Leander",
+        "address": "14297 FM 2769, Leander, TX",
+        "kind": "Marina",
+        "tech": [
+          "Wet slip",
+          "Boat service"
+        ],
+        "mode": [
+          "Slip inquiry",
+          "Service appointment"
+        ],
+        "access": [
+          "Contact marina"
+        ],
+        "detail": [
+          "Service department"
+        ],
+        "note": "A north-side marina with an on-site service department. Ask about slip availability, storage and any limits on drop-off.",
+        "website": "https://www.rivieramarina.com/contact/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 14.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hurst-harbor-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.962623,
+          30.377255
+        ]
+      },
+      "properties": {
+        "name": "Hurst Harbor Marina",
+        "town": "Austin",
+        "address": "16405 Clara Van St, Austin, TX",
+        "kind": "Marina",
+        "tech": [
+          "Wet slip",
+          "Boat service"
+        ],
+        "mode": [
+          "Slip inquiry",
+          "Service appointment"
+        ],
+        "access": [
+          "Reservation or inquiry"
+        ],
+        "detail": [
+          "Service department"
+        ],
+        "note": "A Lake Travis option for keeping and servicing a boat. Ask about slip dimensions and the service department's intake schedule.",
+        "website": "https://hurstharbor.com/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 15.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-travis-lodges-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.919127,
+          30.430677
+        ]
+      },
+      "properties": {
+        "name": "Lake Travis Lodges Marina",
+        "town": "Austin",
+        "address": "6410 Hudson Bend Rd, Austin, TX",
+        "kind": "Marina",
+        "tech": [
+          "Wet slip"
+        ],
+        "mode": [
+          "Slip inquiry"
+        ],
+        "access": [
+          "Contact marina"
+        ],
+        "detail": [
+          "Slip storage"
+        ],
+        "note": "Contact the marina office to confirm current space and how to enter the dock area from Hudson Bend Road.",
+        "website": "https://laketravislodgesmarina.com/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 15.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crosswater-yacht-club",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.966804,
+          30.392754
+        ]
+      },
+      "properties": {
+        "name": "Crosswater Yacht Club",
+        "town": "Austin",
+        "address": "1505 Hurst Creek Rd, Austin, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Wet slip"
+        ],
+        "mode": [
+          "Short visit",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Confirm landside access"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "Contact the marina about slip sizing, dock access and fuel hours. Use the Hurst Creek Road address for a landside visit.",
+        "website": "https://crosswateryachtclub.com/marina/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 15.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeway-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.986133,
+          30.373311
+        ]
+      },
+      "properties": {
+        "name": "Lakeway Marina",
+        "town": "Lakeway",
+        "address": "103 A Lakeway Dr, Lakeway, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Wet slip",
+          "Boat rental"
+        ],
+        "mode": [
+          "Short visit",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Contact marina"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "A stop below the Lakeway Resort. Ask the fuel dock about operating hours and the office about short-term or longer-term slips.",
+        "website": "https://www.lakewaymarina.com/boat-slips/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 16.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "safe-harbor-emerald-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.94318,
+          30.432381
+        ]
+      },
+      "properties": {
+        "name": "Safe Harbor Emerald Point",
+        "town": "Austin",
+        "address": "5973 Hiline Rd, Austin, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Transient slip",
+          "Wet slip"
+        ],
+        "mode": [
+          "Overnight inquiry",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Reservation or inquiry"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "The operator lists transient slips, a fuel dock and a ship store. Contact the marina for space for your length and beam.",
+        "website": "https://safeharbor.com/locations/safe-harbor-emerald-point/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 16.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northshore-marina-at-the-hollows",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.934286,
+          30.442032
+        ]
+      },
+      "properties": {
+        "name": "Northshore Marina at The Hollows",
+        "town": "Jonestown",
+        "address": "6612 Lantern View Dr, Jonestown, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Wet slip",
+          "Pump-out"
+        ],
+        "mode": [
+          "Short visit",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Visitor services"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "The operator lists a four-pump fuel dock and pump-out station by the store. Shoreside arrival is through The Hollows.",
+        "website": "https://northshoremarinahollows.com/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 16.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rough-hollow-yacht-club-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.009864,
+          30.365881
+        ]
+      },
+      "properties": {
+        "name": "Rough Hollow Yacht Club & Marina",
+        "town": "Lakeway",
+        "address": "105 Yacht Club Cove, Lakeway, TX",
+        "kind": "Yacht club marina",
+        "tech": [
+          "Fuel",
+          "Wet slip"
+        ],
+        "mode": [
+          "Membership inquiry"
+        ],
+        "access": [
+          "Member or guest rules"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "A club marina serving Rough Hollow. Ask the office which services are available to visiting boaters and which require membership.",
+        "website": "https://www.roughhollowclub.com/",
+        "waterbody": "Lake Travis",
+        "osm": "node/2637011932",
+        "position": "Visitor or service address.",
+        "miles": 17.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "briarcliff-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.046388,
+          30.417372
+        ]
+      },
+      "properties": {
+        "name": "Briarcliff Marina",
+        "town": "Briarcliff",
+        "address": "406 Sleat Dr, Briarcliff, TX",
+        "kind": "Marina",
+        "tech": [
+          "Fuel",
+          "Wet slip",
+          "Boat rental"
+        ],
+        "mode": [
+          "Short visit",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Visitor services"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "The marina combines a fuel dock and ship store with rental and slip services. Check seasonal hours before making a fuel run.",
+        "website": "https://www.briarcliffmarina.com/amenities/",
+        "waterbody": "Lake Travis",
+        "position": "Visitor or service address.",
+        "miles": 20.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-lbj-yacht-club-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.336846,
+          30.551364
+        ]
+      },
+      "properties": {
+        "name": "Lake LBJ Yacht Club & Marina",
+        "town": "Horseshoe Bay",
+        "address": "200 S Wirtz Dam Rd, Horseshoe Bay, TX",
+        "kind": "Marina and ramp",
+        "tech": [
+          "Fuel",
+          "Trailer launch",
+          "Wet slip"
+        ],
+        "mode": [
+          "Short visit",
+          "Slip inquiry"
+        ],
+        "access": [
+          "Private launch fee"
+        ],
+        "detail": [
+          "Boat ramp"
+        ],
+        "note": "A commercial access option at Wirtz Dam. TPWD lists boat gas and a public-use ramp here. Contact the marina for hours and launch fees.",
+        "website": "https://new.lakelbjmarina.com/location/",
+        "waterbody": "Lake LBJ",
+        "position": "Visitor or service address.",
+        "miles": 40.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wakepoint-lbj",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.427228,
+          30.657137
+        ]
+      },
+      "properties": {
+        "name": "Wakepoint LBJ",
+        "town": "Kingsland",
+        "address": "14757 W FM 1431, Kingsland, TX",
+        "kind": "Marina fuel stop",
+        "tech": [
+          "Fuel"
+        ],
+        "mode": [
+          "Short visit"
+        ],
+        "access": [
+          "Visitor services"
+        ],
+        "detail": [
+          "Ship store"
+        ],
+        "note": "The Kingsland waterfront operator lists fuel and a convenience store. Ask the marina about current fuel dock and courtesy mooring availability.",
+        "website": "https://wakepointlbj.com/about-us-wakepoint-lbj/",
+        "waterbody": "Lake LBJ",
+        "position": "Visitor or service address.",
+        "miles": 48.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thunderbird-lodge-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.340517,
+          30.839363
+        ]
+      },
+      "properties": {
+        "name": "Thunderbird Lodge Marina",
+        "town": "Burnet",
+        "address": "200 Greenwood Hills Trl, Burnet, TX",
+        "kind": "Resort marina",
+        "tech": [
+          "Fuel",
+          "Transient slip",
+          "Boat rental"
+        ],
+        "mode": [
+          "Short visit",
+          "Overnight inquiry"
+        ],
+        "access": [
+          "Resort terms or day pass"
+        ],
+        "detail": [
+          "Boat ramp"
+        ],
+        "note": "Spider Mountain lists on-water fuel, boat rentals and daily slips at Thunderbird Lodge. Ask about the day pass and current launch depth.",
+        "website": "https://www.spidermountain.com/marina-and-water-rentals/",
+        "waterbody": "Lake Buchanan",
+        "position": "Visitor or service address.",
+        "miles": 53.1
+      }
+    }
+  ]
+}

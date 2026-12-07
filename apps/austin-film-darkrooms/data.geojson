@@ -1,0 +1,370 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dougherty-arts-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.756065,
+          30.26078
+        ]
+      },
+      "properties": {
+        "name": "Dougherty Arts Center",
+        "town": "Austin",
+        "address": "1110 Barton Springs Rd, Austin, TX",
+        "kind": "Teaching darkroom",
+        "tech": [
+          "Black & white"
+        ],
+        "mode": [
+          "Class",
+          "Make your own prints"
+        ],
+        "access": [
+          "Course registration"
+        ],
+        "detail": [
+          "Enlarging & printing"
+        ],
+        "note": "The city's Beginning Darkroom course teaches traditional darkroom practice. Register through the city and confirm the current session before visiting.",
+        "website": "https://www.austintexas.gov/dougherty/contact-dougherty-arts-center",
+        "position": "Visitor or service address.",
+        "miles": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "darkroom-co-op",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.746814,
+          30.284188
+        ]
+      },
+      "properties": {
+        "name": "Darkroom Co-op",
+        "town": "Austin",
+        "address": "2000 Pearl St, Austin, TX",
+        "kind": "Community darkroom",
+        "tech": [
+          "Black & white"
+        ],
+        "mode": [
+          "Make your own prints",
+          "Member darkroom"
+        ],
+        "access": [
+          "Membership inquiry"
+        ],
+        "detail": [
+          "Enlarging & printing"
+        ],
+        "note": "A member-maintained community darkroom. Contact the co-op about joining and access before going to the building.",
+        "website": "https://www.darkroomcoop.net/",
+        "position": "Visitor or service address.",
+        "miles": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ut-austin-photography-media",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732948,
+          30.28639
+        ]
+      },
+      "properties": {
+        "name": "UT Austin Photography & Media",
+        "town": "Austin",
+        "address": "2301 San Jacinto Blvd, Austin, TX",
+        "kind": "University darkroom",
+        "tech": [
+          "Black & white"
+        ],
+        "mode": [
+          "Course series",
+          "Make your own prints"
+        ],
+        "access": [
+          "Enrollment required"
+        ],
+        "detail": [
+          "Enlarging & printing"
+        ],
+        "note": "The department describes its darkroom and analog printing facilities. Check eligibility with Photography and Media before planning to use the university lab.",
+        "website": "https://sites.utexas.edu/photography-media/facilities/",
+        "position": "Visitor or service address.",
+        "miles": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lago-vista-film-lab-guadalupe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.743052,
+          30.295043
+        ]
+      },
+      "properties": {
+        "name": "Lago Vista Film Lab – Guadalupe",
+        "town": "Austin",
+        "address": "2828 Guadalupe St, Austin, TX",
+        "kind": "Film lab",
+        "tech": [
+          "Color negative"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film"
+        ],
+        "access": [
+          "Counter drop-off"
+        ],
+        "detail": [
+          "35mm",
+          "Disposable camera"
+        ],
+        "note": "The Austin shop is on Guadalupe near campus. Confirm turnaround for your film stock before relying on one-hour service.",
+        "website": "https://www.lagovistafilmlab.com/",
+        "position": "Visitor or service address.",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "holland-photo-imaging",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.773342,
+          30.248313
+        ]
+      },
+      "properties": {
+        "name": "Holland Photo Imaging",
+        "town": "Austin",
+        "address": "2125A Goodrich Ave, Austin, TX",
+        "kind": "Film lab",
+        "tech": [
+          "Color negative",
+          "Black & white",
+          "Slide film"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film",
+          "Archival work"
+        ],
+        "access": [
+          "Counter drop-off"
+        ],
+        "detail": [
+          "35mm",
+          "120"
+        ],
+        "note": "A South Austin lab for film processing, scanning and archiving. Ask about handling mounted slides, old negatives or unusual formats.",
+        "website": "https://www.hollandphoto.com/",
+        "position": "Visitor or service address.",
+        "miles": 2.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-camera-imaging",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739921,
+          30.327505
+        ]
+      },
+      "properties": {
+        "name": "Austin Camera & Imaging",
+        "town": "Austin",
+        "address": "5350 Burnet Rd Ste 8, Austin, TX",
+        "kind": "Film lab & camera shop",
+        "tech": [
+          "Color negative",
+          "Black & white",
+          "Slide film"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film",
+          "Shop cameras"
+        ],
+        "access": [
+          "Counter drop-off"
+        ],
+        "detail": [
+          "35mm",
+          "120"
+        ],
+        "note": "Compare development and scanning options with tested used camera bodies and lenses. Check which service matches the markings on your film.",
+        "website": "https://austincamera.com/",
+        "osm": "node/3676836839",
+        "position": "Visitor or service address.",
+        "miles": 4.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atx-film-lab-turbo-photo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.81252,
+          30.212813
+        ]
+      },
+      "properties": {
+        "name": "ATX Film Lab – Turbo Photo",
+        "town": "Austin",
+        "address": "2612 McGregor Dr, Austin, TX",
+        "kind": "Film drop box",
+        "tech": [
+          "Color negative",
+          "Black & white"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film"
+        ],
+        "access": [
+          "Contactless drop box"
+        ],
+        "detail": [
+          "35mm",
+          "120",
+          "Disposable camera"
+        ],
+        "note": "Use the operator's posted 24-hour drop-box instructions. This lab handles C-41 and black-and-white film. Its FAQ excludes ECN-2 and E-6.",
+        "website": "https://atxfilmlab.com/drop-off-film.html",
+        "position": "Visitor or service address.",
+        "miles": 5.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "precision-camera-video-north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73132,
+          30.357105
+        ]
+      },
+      "properties": {
+        "name": "Precision Camera & Video – North",
+        "town": "Austin",
+        "address": "2438 W Anderson Ln Ste B4, Austin, TX",
+        "kind": "Film lab",
+        "tech": [
+          "Color negative",
+          "Black & white",
+          "Slide film"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film"
+        ],
+        "access": [
+          "Counter drop-off",
+          "Mail-in"
+        ],
+        "detail": [
+          "35mm",
+          "120",
+          "Sheet film"
+        ],
+        "note": "The lab publishes processing and scanning options by film size and chemistry. Send mail orders to the West Anderson address.",
+        "website": "https://precisionphotolab.com/film-developing",
+        "position": "Visitor or service address.",
+        "miles": 6.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "precision-camera-video-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.790515,
+          30.160036
+        ]
+      },
+      "properties": {
+        "name": "Precision Camera & Video – South",
+        "town": "Austin",
+        "address": "9600 S Interstate 35 Frontage Rd, Austin, TX",
+        "kind": "Film drop-off counter",
+        "tech": [
+          "Color negative",
+          "Black & white",
+          "Slide film"
+        ],
+        "mode": [
+          "Drop off for lab",
+          "Scan film"
+        ],
+        "access": [
+          "Counter drop-off"
+        ],
+        "detail": [
+          "35mm",
+          "120"
+        ],
+        "note": "This is an intake location for the Precision lab. Ask about cutoff and return arrangements when using the south counter.",
+        "website": "https://precisionphotolab.com/film-developing",
+        "position": "Visitor or service address.",
+        "miles": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "san-marcos-film-lab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.939645,
+          29.881212
+        ]
+      },
+      "properties": {
+        "name": "San Marcos Film Lab",
+        "town": "San Marcos",
+        "address": "145 S LBJ Dr, San Marcos, TX",
+        "kind": "Film lab",
+        "tech": [
+          "Color negative"
+        ],
+        "mode": [
+          "Develop film",
+          "Scan film"
+        ],
+        "access": [
+          "Counter drop-off"
+        ],
+        "detail": [
+          "35mm",
+          "120",
+          "110",
+          "Disposable camera"
+        ],
+        "note": "Downtown San Marcos counter. The operator lists 35mm, 120, 110 pocket film and disposable cameras. Check availability for same-day work.",
+        "website": "https://sanmarcosfilmlab.com/",
+        "osm": "node/13938615101",
+        "position": "Visitor or service address.",
+        "miles": 29.1
+      }
+    }
+  ]
+}

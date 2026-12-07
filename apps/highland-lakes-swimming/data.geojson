@@ -1,0 +1,552 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "emma-long-metropolitan-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.842128,
+          30.327559
+        ]
+      },
+      "properties": {
+        "name": "Emma Long Metropolitan Park",
+        "town": "Austin",
+        "address": "1600 City Park Rd, Austin, TX",
+        "kind": "City park swim area",
+        "tech": [
+          "Lakeside beach"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "City park entry"
+        ],
+        "detail": [
+          "Designated swim area",
+          "Restrooms"
+        ],
+        "note": "Use the designated swimming area rather than the trailer launch. The city may require an advance vehicle-entry reservation.",
+        "website": "https://www.austintexas.gov/parks/emma-long-metropolitan-park",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures",
+        "roadArrival": "1600 City Park Rd, Austin, TX",
+        "position": "Lakeside beach approach beside the picnic area.",
+        "miles": 7.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tom-hughes-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.880616,
+          30.39713
+        ]
+      },
+      "properties": {
+        "name": "Tom Hughes Park",
+        "town": "Austin",
+        "address": "12714 Hughes Park Rd, Austin, TX",
+        "kind": "Natural shoreline",
+        "tech": [
+          "Steep rocky shore"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Foot trail"
+        ],
+        "note": "A steep trail leads from parking to the water. The county may close this park after rain when the approach is unsafe.",
+        "website": "https://parks.traviscountytx.gov/parks/tom-hughes",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "12714 Hughes Park Rd, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 12.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jessica-hollis-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.91164,
+          30.387325
+        ]
+      },
+      "properties": {
+        "name": "Jessica Hollis Park",
+        "town": "Austin",
+        "address": "14100 Low Water Crossing Rd, Austin, TX",
+        "kind": "Tailwater park",
+        "tech": [
+          "River-like channel"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "LCRA park entry"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "LCRA lists swimming below Mansfield Dam. Check the operator's release information and respect barriers near the structure.",
+        "website": "https://lcraparks.com/parks/jessica-hollis-park",
+        "waterbody": "Lake Austin",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "14100 Low Water Crossing Rd, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hippie-hollow-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.88538,
+          30.414453
+        ]
+      },
+      "properties": {
+        "name": "Hippie Hollow Park",
+        "town": "Austin",
+        "address": "7000 Comanche Trl, Austin, TX",
+        "kind": "Clothing-optional park",
+        "tech": [
+          "Rocky shoreline"
+        ],
+        "mode": [
+          "Adults 18+"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Designated swim area"
+        ],
+        "note": "Hippie Hollow limits admission to adults age 18 and older. The shoreline is steep and rocky. Use the designated swimming area.",
+        "website": "https://parks.traviscountytx.gov/parks/hippie-hollow",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "7000 Comanche Trl, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mansfield-dam-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.908991,
+          30.397921
+        ]
+      },
+      "properties": {
+        "name": "Mansfield Dam Park",
+        "town": "Austin",
+        "address": "4370 Mansfield Dam Park Rd, Austin, TX",
+        "kind": "Designated swim cove",
+        "tech": [
+          "Sheltered cove"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Designated swim area",
+          "Restrooms"
+        ],
+        "note": "Use the signed swim cove. The boat launch and underwater scuba park are separate areas of the park.",
+        "website": "https://parks.traviscountytx.gov/parks/mansfield-dam",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "4370 Mansfield Dam Park Rd, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bob-wentz-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.897014,
+          30.415774
+        ]
+      },
+      "properties": {
+        "name": "Bob Wentz Park",
+        "town": "Austin",
+        "address": "7144 Comanche Trl, Austin, TX",
+        "kind": "County swim park",
+        "tech": [
+          "Peninsula shore"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Restrooms",
+          "Showers"
+        ],
+        "note": "The Point offers open-water swimming with wind exposure. Check park notices for shoreline or dock restrictions.",
+        "website": "https://parks.traviscountytx.gov/parks/bob-wentz",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "7144 Comanche Trl, Austin, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 13.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeway-city-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.968075,
+          30.379432
+        ]
+      },
+      "properties": {
+        "name": "Lakeway City Park",
+        "town": "Lakeway",
+        "address": "502 Hurst Creek Rd, Lakeway, TX",
+        "kind": "City swim area",
+        "tech": [
+          "Cove shoreline"
+        ],
+        "mode": [
+          "City park rules"
+        ],
+        "access": [
+          "City park access"
+        ],
+        "detail": [
+          "Designated swim area",
+          "Picnic area"
+        ],
+        "note": "Use the city's designated swimming area in Hurst Creek Cove. The city reports no lifeguard on duty.",
+        "website": "https://www.lakeway-tx.gov/126/City-Park",
+        "waterbody": "Lake Travis",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 15.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pace-bend-park-swim-coves",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.040087,
+          30.439889
+        ]
+      },
+      "properties": {
+        "name": "Pace Bend Park – swim coves",
+        "town": "Spicewood",
+        "address": "2805 Pace Bend Rd N, park entrance, Spicewood, TX",
+        "kind": "Designated swim coves",
+        "tech": [
+          "Sheltered cove"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "County park entry"
+        ],
+        "detail": [
+          "Designated swim area",
+          "Camping"
+        ],
+        "note": "Use the park map for Mudd, Kate's and Gracy coves, where boats are restricted. This pin marks the park entrance.",
+        "website": "https://parks.traviscountytx.gov/parks/pace-bend",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://parks.traviscountytx.gov/news",
+        "roadArrival": "2805 Pace Bend Rd N, Spicewood, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 21.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "muleshoe-bend-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.098673,
+          30.48729
+        ]
+      },
+      "properties": {
+        "name": "Muleshoe Bend Recreation Area",
+        "town": "Spicewood",
+        "address": "2820 County Road 414, Spicewood, TX",
+        "kind": "Lakeside park",
+        "tech": [
+          "Natural shoreline"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "LCRA park entry"
+        ],
+        "detail": [
+          "Camping",
+          "Picnic area"
+        ],
+        "note": "LCRA lists swimming at Muleshoe Bend. Ask at the entrance which stretch of shore is accessible at the current level.",
+        "website": "https://lcraparks.com/parks/muleshoe-bend-recreation-area",
+        "waterbody": "Lake Travis",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "2820 County Road 414, Spicewood, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 26.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pedernales-falls-state-park-river-swim-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.257649,
+          30.308054
+        ]
+      },
+      "properties": {
+        "name": "Pedernales Falls State Park – river swim area",
+        "town": "Johnson City",
+        "address": "2585 Park Road 6026, park headquarters, Johnson City, TX",
+        "kind": "State park river area",
+        "tech": [
+          "River shoreline"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "State park entry"
+        ],
+        "detail": [
+          "Foot trail"
+        ],
+        "note": "Stop at headquarters for the designated downstream swim area. The approach includes steep rock stairs. Swimming at the falls is prohibited. Check flow and park alerts.",
+        "website": "https://tpwd.texas.gov/state-parks/pedernales-falls",
+        "waterbody": "Pedernales River",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/pedernales-falls/alert",
+        "roadArrival": "2585 Park Road 6026, Johnson City, TX",
+        "position": "Park headquarters. Staff can direct you to the downstream swim area.",
+        "miles": 30.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeside-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.278761,
+          30.567403
+        ]
+      },
+      "properties": {
+        "name": "Lakeside Park",
+        "town": "Marble Falls",
+        "address": "305 Buena Vista Dr, Marble Falls, TX",
+        "kind": "City beach",
+        "tech": [
+          "Lakeside beach"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "City park access"
+        ],
+        "detail": [
+          "Designated swim area",
+          "Restrooms"
+        ],
+        "note": "Follow signs for Lakeside Park and Beach. Check the city's current beach notices and posted hours before entering the water.",
+        "website": "https://www.marblefallstx.gov/399/Lakeside-Park",
+        "waterbody": "Lake Marble Falls",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "source": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/marble_falls/access.phtml",
+        "position": "Waterfront park access. Follow the signs to the beach or shoreline.",
+        "miles": 38.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingsland-community-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.436011,
+          30.653214
+        ]
+      },
+      "properties": {
+        "name": "Kingsland Community Park",
+        "town": "Kingsland",
+        "address": "Lions Park Rd at the lake, Kingsland, TX",
+        "kind": "Community park",
+        "tech": [
+          "Open lake shoreline"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "Public shore access"
+        ],
+        "detail": [
+          "Picnic area"
+        ],
+        "note": "The park welcomes visitors to swim from the public shoreline. Keep away from the extended boat ramp and fishing pier.",
+        "website": "https://kingslandchamber.org/community-park/",
+        "waterbody": "Lake LBJ",
+        "conditionUrl": "https://www.lcra.org/water/boat-ramp-information/",
+        "position": "Community park waterfront. The pier and boat launch share this site.",
+        "miles": 49.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-state-park-devil-s-waterhole",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3593,
+          30.7477
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake State Park – Devil's Waterhole",
+        "town": "Burnet",
+        "address": "Park Road 4, follow Devil's Waterhole trail, Burnet, TX",
+        "kind": "State park swimming hole",
+        "tech": [
+          "Rocky swimming hole"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "State park entry"
+        ],
+        "detail": [
+          "Foot trail"
+        ],
+        "note": "The waterhole sits where Spring Creek meets Inks Lake. Use the marked trail and check the park's capacity and alerts before departing.",
+        "website": "https://tpwd.texas.gov/state-parks/inks-lake",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "source": "https://tpwd.texas.gov/state-parks/inks-lake/trails-info",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Swimming hole. Approach on the marked park trail.",
+        "miles": 49.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inks-lake-state-park-valley-spring-creek-waterfall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3566,
+          30.7485
+        ]
+      },
+      "properties": {
+        "name": "Inks Lake State Park – Valley Spring Creek waterfall",
+        "town": "Burnet",
+        "address": "Valley Spring Creek Trail, Burnet, TX",
+        "kind": "State park creek",
+        "tech": [
+          "Seasonal creek"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "State park entry"
+        ],
+        "detail": [
+          "Foot trail"
+        ],
+        "note": "TPWD identifies the Valley Spring Creek waterfall as a swimming stop when the creek is flowing. Check flow and stay on designated paths.",
+        "website": "https://tpwd.texas.gov/state-parks/inks-lake/trails-info",
+        "waterbody": "Inks Lake",
+        "conditionUrl": "https://tpwd.texas.gov/state-parks/inks-lake/alert",
+        "source": "https://tpwd.texas.gov/state-parks/inks-lake/trails-info",
+        "roadArrival": "Inks Lake State Park, 3630 Park Road 4 W, Burnet, TX",
+        "position": "Swimming hole. Approach on the marked park trail.",
+        "miles": 49.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-rock-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.456002,
+          30.76402
+        ]
+      },
+      "properties": {
+        "name": "Black Rock Park",
+        "town": "Buchanan Dam",
+        "address": "3400 SH 261, Buchanan Dam, TX",
+        "kind": "Lakeside park",
+        "tech": [
+          "Lakeside beach"
+        ],
+        "mode": [
+          "General admission"
+        ],
+        "access": [
+          "LCRA park entry"
+        ],
+        "detail": [
+          "Camping",
+          "Picnic area"
+        ],
+        "note": "The park lists lake swimming on the western shore of Buchanan. The shape and length of the beach depend on the water level.",
+        "website": "https://lcraparks.com/parks/black-rock-park",
+        "waterbody": "Lake Buchanan",
+        "conditionUrl": "https://www.lcra.org/water/river-operations/",
+        "roadArrival": "3400 SH 261, Buchanan Dam, TX",
+        "position": "Park access. Follow the park map and signs to the shoreline.",
+        "miles": 54.6
+      }
+    }
+  ]
+}
