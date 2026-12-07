@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap');
+:root { --line:#ccd3d3; --blue:#27538c; --ochre:#99402a; }
+#mast { background:#183351; border-color:#183351; }
+#mast,dialog,#card { border-radius:5px; }
+#mast .art,.guide-art { object-position:48% 54%; }
+#mast h1,.dialog-head h2,.card-head h2,.guide-copy h3 {
+  font-family:'Barlow Condensed','Arial Narrow',sans-serif;
+  font-weight:700;
+  line-height:1;
+}
+#mast h1 { color:#fffaf0; font-size:2rem; }
+#mast .mast-detail { color:#f3e8d9; }
+.mast-copy { border-image:none; border-top:3px solid #eb6847; }
+.dialog-head { border-image:none; border-bottom:3px solid #bd492e; }
+#tour-bar { border-top:3px solid #d95738; }
+#tour-bar button:focus-visible { outline:2px solid #ffe3a3; outline-offset:-3px; }
+#compare::backdrop { background:rgb(27 44 63 / 20%); }
+th:last-child,td:last-child { white-space:nowrap; }
+@media(max-width:650px),(max-height:540px) {
+  #mast h1 { font-size:1.5rem; }
+  .mast-copy { border-top:0; border-left:3px solid #eb6847; }
+}

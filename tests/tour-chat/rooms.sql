@@ -25,7 +25,7 @@ declare
   va uuid:=gen_random_uuid(); vb uuid:=gen_random_uuid(); vc uuid:=gen_random_uuid(); vp uuid:=gen_random_uuid();
   ta uuid; tb uuid; tc uuid; tp uuid; req uuid:=gen_random_uuid();
   msg text:='tour-qa-'||req::text; r jsonb; room text; other_room text;
-  paid_guides text[]:=array['austin-horseback-riding','austin-golf-courses','austin-bike-shops','austin-vintage-guitar','austin-toy-stores','PoolOpenings','austin-pizza','austin-high-fashion','austin-boot-trail','austin-hifi','austin-spas-and-hot-tubs'];
+  paid_guides text[]:=array['austin-horseback-riding','austin-golf-courses','austin-bike-shops','austin-vintage-guitar','austin-toy-stores','PoolOpenings','austin-pizza','austin-high-fashion','austin-boot-trail','austin-hifi','austin-spas-and-hot-tubs','austin-exercise'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

@@ -1,5 +1,15 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin in Motion
+
+Paid Features → Shopping & Services includes Austin in Motion. Its 477 locations cover 19 Greater Austin communities. The map opens at street level between Second Street and Congress Avenue with the full directory loaded. The bottom table filters workout, discipline, activity cost, visit format, access, setting, season, program details, city and distance. Every selected activity criterion must match a single offer. A free weekend open mat at Modern Art Jiu Jitsu and its paid instruction therefore have separate filter results.
+
+The directory includes 113 martial arts and boxing locations, 66 gyms, 61 fitness studios, 92 public parks and court sites, 80 trail entries, 34 municipal pools, 20 recreation centers, six climbing gyms, three community workouts and two rowing or paddling operators. There are 215 locations offering ongoing free access, including seasonal activities. Free trials and optional donations have distinct labels. The city trail directory flags trails with an accessible section. Cards identify seasonal swimming and reported closures including Deep Eddy and Bartholomew.
+
+Research used Austin Parks and Recreation asset inventories, recreation-center pages, pool status, trail and closure directories, public agencies around the metro, operator and studio directories, Grapplr and local organizers. School addresses were checked with the operators. The December 5 Texas OpenStreetMap extract was used to review venue and park locations. Listings and filters live in `apps/austin-exercise/`. Migration `0041_exercise_map_chat.sql` registers the Pro room.
+
+The built-in ImageGen masthead is `shopmap/art/exercise.webp`. Its prompt was “Wide analog sports editorial photograph in Austin. Low three-quarter view along two vermilion outdoor calisthenics bars beside a lakeside gravel running trail, one runner in a cobalt shirt moving through the middle distance, oak canopy and a glimpse of downtown across the water. Clear morning light, bold geometric composition, natural textures, no lettering or logos.”
+
 ## 2026-12-06 – Austin Soaks
 
 Paid Features → Shopping & Services includes Austin Soaks. The guide opens on the downtown hotel district with all 47 Greater Austin locations loaded. Eighteen showrooms and builders sell or design tubs. Twenty-nine bathhouses, spas, hotels and clubs offer a way to soak across a region of 15 communities.
