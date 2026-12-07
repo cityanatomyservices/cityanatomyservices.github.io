@@ -4,7 +4,7 @@
 
 The 1885 Murder Tour starts at Mollie Smith’s stop. The Moontower tour starts at West 22nd and Nueces. Both open at street level with a 57-degree tilt. Day and night styles use the basemap’s building heights. Map layers → Fit map shows the entire route. Both bottom bars follow the walking tours’ layout and use Walk and Bike labels.
 
-The home map also has text-only round buttons for [$10 Geofences](/geofences/manage/), [Geofence Games](/geofencegames/) and [What can I build here?](/what-can-i-build-here/). Geofence Games sits directly below the geofence creator and opens the existing collection of spatial and chat game mechanics.
+The home map also has text-only round buttons for [$10 Geofences](/geofences/manage/) and [Geofence Games](/geofencegames/). Geofence Games sits directly below the geofence creator and opens the existing collection of spatial and chat game mechanics. The owner removed the parcel shortcut from the home map.
 
 ## 2026-12-07 – Public map and guide directories
 

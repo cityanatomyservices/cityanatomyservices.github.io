@@ -24,14 +24,13 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   page.on('request',r=>{if(/\/(zipcodes|council_districts)\.geojson/.test(r.url()))boundaryRequests.push(r.url());});
   await page.goto(base);let f=await ready(page);
   assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)), [
-    'ctrlAroundMe', 'ctrlDayPlan', 'ctrlFreeChatMaps', 'ctrlShoppingGuides', 'ctrlGeofences', 'ctrlGeofenceGames', 'ctrlBuildHere'
+    'ctrlAroundMe', 'ctrlDayPlan', 'ctrlFreeChatMaps', 'ctrlShoppingGuides', 'ctrlGeofences', 'ctrlGeofenceGames'
   ]);
   assert.deepEqual(await f.locator('#stack a').evaluateAll(links=>links.map(a=>[a.getAttribute('aria-label'),a.pathname,a.target])), [
     ['Free chat maps','/chatmaps/','_top'],
     ['$3 Shopping guides','/shopping-guides/','_top'],
     ['$10 Geofences','/geofences/manage/','_top'],
-    ['Geofence Games','/geofencegames/','_top'],
-    ['What can I build here?','/what-can-i-build-here/','_top']
+    ['Geofence Games','/geofencegames/','_top']
   ]);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlLocate').count(),1);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlMapLayers').count(),1);

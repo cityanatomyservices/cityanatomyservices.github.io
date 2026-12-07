@@ -23,13 +23,12 @@ The main map's left-hand **P** button independently toggles City street parking
 and zones plus OpenStreetMap lots/garages. Parking starts off and has no Day
 Planner selections or edits. See [parking sources and refresh](../tools/parking/README.md).
 
-The main map’s right column includes **Around me now**, **Day Plan**, **Free chat maps**, **$3 Shopping guides**, **$10 Geofences**, **Geofence Games** and **What can I build here?**. The five links open their destinations in the main window. Running `node tools/make-pages.js` builds the two map and guide directories.
+The main map’s right column includes **Around me now**, **Day Plan**, **Free chat maps**, **$3 Shopping guides**, **$10 Geofences** and **Geofence Games**. The four links open their destinations in the main window. Running `node tools/make-pages.js` builds the two map and guide directories.
 
 GPS, Map layers and Parking are small square MapLibre controls under the zoom/compass on
 the left. Day Plan → Create New Day → Places contains the former Explore
 categories, filters and listings, including Free classifieds and Special Events.
-The What can I build here? button opens the parcel map and
-[City Hall](city-hall/README.md). The Pro Tier Apps catalog retains its categories and favorites.
+The parcel workspace includes the parcel map and [City Hall](city-hall/README.md). The Pro Tier Apps catalog retains its categories and favorites.
 Classifieds retains the sign-in requirement, ad editing and category
 page links. Other map layouts retain their existing control columns.
 The **Businesses** tab in **Around me now** uses a one-time location fix to
