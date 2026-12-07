@@ -1,0 +1,448 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "harvest-lumber-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.705424,
+          30.257733
+        ]
+      },
+      "properties": {
+        "name": "Harvest Lumber Company",
+        "town": "Austin",
+        "address": "3210 Holton St Ste 130, Austin, TX",
+        "kind": "Sawmill",
+        "product": [
+          "Hardwoods",
+          "Live-edge slabs"
+        ],
+        "task": [
+          "Cabinetry & furniture"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "East Austin urban sawmill with a searchable slab inventory and limited showroom hours.",
+        "website": "https://www.harvestlumberco.com/contact/",
+        "miles": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dakota-premium-hardwoods",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.718548,
+          30.205907
+        ]
+      },
+      "properties": {
+        "name": "Dakota Premium Hardwoods",
+        "town": "Austin",
+        "address": "6320 E Stassney Ln Bldg 5 Ste 500, Austin, TX",
+        "kind": "Hardwood supplier",
+        "product": [
+          "Hardwoods",
+          "Plywood"
+        ],
+        "task": [
+          "Cabinetry & furniture"
+        ],
+        "service": [
+          "Trade supply"
+        ],
+        "note": "A source for cabinetmakers comparing solid lumber and sheet goods. Contact the Austin branch for order requirements.",
+        "website": "https://www.dakotahardwoods.com/locations/austin-texas/",
+        "miles": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mccoy-s-building-supply-burleson-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717452,
+          30.206266
+        ]
+      },
+      "properties": {
+        "name": "McCoy's Building Supply – Burleson Road",
+        "town": "Austin",
+        "address": "6200 Burleson Rd, Austin, TX",
+        "kind": "Lumberyard",
+        "product": [
+          "Cedar",
+          "Treated lumber"
+        ],
+        "task": [
+          "Decks",
+          "Framing"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "A drive-through lumberyard option for framing and outdoor projects. Check stock by store, grade and board length before pickup.",
+        "website": "https://www.mccoys.com/stores/austin-s-tx",
+        "osm": "node/3581833093",
+        "miles": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eastside-lumber-decking",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.709287,
+          30.200115
+        ]
+      },
+      "properties": {
+        "name": "Eastside Lumber & Decking",
+        "town": "Austin",
+        "address": "4001 Smith School Rd, Austin, TX",
+        "kind": "Decking yard",
+        "product": [
+          "Cedar",
+          "Composite decking",
+          "Plywood"
+        ],
+        "task": [
+          "Decks",
+          "Framing"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "Compare decking lines with cedar and sheet goods. Bring joist spacing and board lengths for a material takeoff.",
+        "website": "https://www.eastsidelumberaustin.com/products/",
+        "miles": 5.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fine-lumber-plywood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.670488,
+          30.349474
+        ]
+      },
+      "properties": {
+        "name": "Fine Lumber & Plywood",
+        "town": "Austin",
+        "address": "9407 Brown Ln, Austin, TX",
+        "kind": "Hardwood supplier",
+        "product": [
+          "Hardwoods",
+          "Plywood",
+          "Veneers"
+        ],
+        "task": [
+          "Cabinetry & furniture",
+          "Interior trim"
+        ],
+        "service": [
+          "Custom milling",
+          "Yard selection"
+        ],
+        "note": "Furniture-grade hardwoods, panels and veneers. The yard also supplies custom moulding and trim.",
+        "website": "https://www.finelumber.com/",
+        "miles": 7.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gtown-lumber-supply",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.67194,
+          30.349552
+        ]
+      },
+      "properties": {
+        "name": "GTown Lumber & Supply",
+        "town": "Austin",
+        "address": "9400 Brown Ln, Austin, TX",
+        "kind": "Lumberyard",
+        "product": [
+          "Dimensional lumber",
+          "Deck boards",
+          "Timbers"
+        ],
+        "task": [
+          "Decks",
+          "Framing",
+          "Cladding"
+        ],
+        "service": [
+          "Quote available"
+        ],
+        "note": "Despite the name, the listed yard is on Brown Lane in Austin. It specializes in dimensional lumber, decking, siding and timbers.",
+        "website": "https://www.gtownlumber.com/",
+        "miles": 7.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-wholesale-decking",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.688475,
+          30.379113
+        ]
+      },
+      "properties": {
+        "name": "Austin Wholesale Decking",
+        "town": "Austin",
+        "address": "10900 N Lamar Blvd, Austin, TX",
+        "kind": "Decking yard",
+        "product": [
+          "Cedar",
+          "Composite decking",
+          "Tropical hardwoods",
+          "Redwood"
+        ],
+        "task": [
+          "Decks"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "Compare cedar and redwood with ipe and composite boards at the North Lamar supplier.",
+        "website": "https://www.austinwholesale.com/",
+        "miles": 8.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mccoy-s-building-supply-manchaca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.838019,
+          30.139661
+        ]
+      },
+      "properties": {
+        "name": "McCoy's Building Supply – Manchaca",
+        "town": "Manchaca",
+        "address": "1305 FM 1626, Manchaca, TX",
+        "kind": "Lumberyard",
+        "product": [
+          "Cedar",
+          "Treated lumber"
+        ],
+        "task": [
+          "Decks",
+          "Framing"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "A drive-through lumberyard option for framing and outdoor projects. Check stock by store, grade and board length before pickup.",
+        "website": "https://www.mccoys.com/stores/austin-manchaca-tx?search=TX",
+        "osm": "way/39804786",
+        "miles": 10.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "timbertown-austin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.664577,
+          30.451435
+        ]
+      },
+      "properties": {
+        "name": "TimberTown Austin",
+        "town": "Pflugerville",
+        "address": "15607 Grand St, Pflugerville, TX",
+        "kind": "Decking yard",
+        "product": [
+          "Composite decking",
+          "Cedar",
+          "Tropical hardwoods"
+        ],
+        "task": [
+          "Decks",
+          "Cladding"
+        ],
+        "service": [
+          "Showroom selection",
+          "Delivery available"
+        ],
+        "note": "The Pflugerville showroom and lumberyard specialize in outdoor wood and composite systems, including ipe.",
+        "website": "https://www.timbertown.com/austin/",
+        "miles": 13.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mccoy-s-building-supply-290-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.966816,
+          30.212144
+        ]
+      },
+      "properties": {
+        "name": "McCoy's Building Supply – 290 West",
+        "town": "Austin",
+        "address": "11811 Highway 290 W, Austin, TX",
+        "kind": "Lumberyard",
+        "product": [
+          "Cedar",
+          "Treated lumber"
+        ],
+        "task": [
+          "Decks",
+          "Framing"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "A drive-through lumberyard option for framing and outdoor projects. Check stock by store, grade and board length before pickup.",
+        "website": "https://www.mccoys.com/stores/austin-290-west-tx",
+        "osm": "node/1835699158",
+        "miles": 13.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "southwest-trading-post",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.006789,
+          30.298571
+        ]
+      },
+      "properties": {
+        "name": "Southwest Trading Post",
+        "town": "Austin",
+        "address": "16016 Hamilton Pool Rd, Austin, TX",
+        "kind": "Sawmill",
+        "product": [
+          "Cedar",
+          "Hardwoods",
+          "Timbers"
+        ],
+        "task": [
+          "Interior trim",
+          "Cladding",
+          "Cabinetry & furniture"
+        ],
+        "service": [
+          "Custom milling",
+          "Yard selection"
+        ],
+        "note": "The Hill Country mill offers cut-to-order beams, siding and trim. Its materials list distinguishes native woods and reclaimed beams.",
+        "website": "https://www.swtpinc.com/materials",
+        "miles": 15.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-supply",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.875623,
+          29.970397
+        ]
+      },
+      "properties": {
+        "name": "Cedar Supply",
+        "town": "Kyle",
+        "address": "23400 Interstate 35 S, Kyle, TX",
+        "kind": "Cedar supplier",
+        "product": [
+          "Cedar"
+        ],
+        "task": [
+          "Decks",
+          "Cladding"
+        ],
+        "service": [
+          "Yard selection"
+        ],
+        "note": "The Kyle branch specializes in cedar. Specify the grade, profile and finished dimensions when requesting a quote.",
+        "website": "https://cedarsupply.net/",
+        "miles": 22.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berdoll-sawmill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.457405,
+          30.041237
+        ]
+      },
+      "properties": {
+        "name": "Berdoll Sawmill",
+        "town": "Cedar Creek",
+        "address": "4754 FM 535, Cedar Creek, TX",
+        "kind": "Sawmill",
+        "product": [
+          "Hardwoods",
+          "Live-edge slabs"
+        ],
+        "task": [
+          "Cabinetry & furniture"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "Local sawmill and slab showroom east of Austin. Ask about the dimensions and moisture content of the specific slab.",
+        "website": "https://berdollsawmill.com/",
+        "miles": 23.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texas-urban-sawmill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.169676,
+          30.201871
+        ]
+      },
+      "properties": {
+        "name": "Texas Urban Sawmill",
+        "town": "Dripping Springs",
+        "address": "4610 W Highway 290, Dripping Springs, TX",
+        "kind": "Sawmill",
+        "product": [
+          "Hardwoods",
+          "Live-edge slabs"
+        ],
+        "task": [
+          "Cabinetry & furniture"
+        ],
+        "service": [
+          "Quote available"
+        ],
+        "note": "Source locally recovered wood for custom work. Call the Dripping Springs mill to discuss dimensions and available slabs.",
+        "website": "https://www.txurbansawmill.com/",
+        "miles": 25.8
+      }
+    }
+  ]
+}

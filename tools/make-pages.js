@@ -44,12 +44,12 @@ for (const app of apps.filter(a => a.mapChat)) {
   const output = existing.test(html) ? html.replace(existing,block) : html.replace('</head>','  '+block+'\n</head>');
   if (output !== html) fs.writeFileSync(file,output);
 }
-// Ship both Paid Features directories in the home map so they open immediately.
+// Ship Paid Features directories in the home map so they open immediately.
 const shoppingCategory = home.reportsCategory || 'Shopping Apps';
 const catalog = [
   ...apps.filter(app => app.slug),
   ...reports.map(report => ({
-    ...report, kind: home.reportsKind || 'maps', slug: report.id, category: shoppingCategory
+    ...report, kind: home.reportsKind || 'maps', slug: report.id, category: report.menuGroup || shoppingCategory
   }))
 ];
 const mapPage = path.join(root, 'chat', 'index.html');
@@ -61,7 +61,8 @@ function drawerLink(app) {
 let updatedMap = mapHtml;
 for (const [id, category] of [
   ['walk-bike-tour-list', 'Walking and Biking Apps'],
-  ['shopping-services-list', shoppingCategory]
+  ['shopping-services-list', shoppingCategory],
+  ['home-construction-list', 'Home Construction Guide Maps']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');

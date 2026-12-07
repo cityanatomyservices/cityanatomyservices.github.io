@@ -1,5 +1,37 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Home Construction Guide Maps
+
+Paid Features → Home Construction Guide Maps opens nine individual Pro maps. The same group appears in the Apps catalog. There are 128 topic listings at 109 distinct addresses across 17 Greater Austin communities. Suppliers appear in multiple guides when their inventory serves multiple projects. Each map opens on a supplier district, loads its full directory, and has a filter table, CSV export, region fit and its own Pro chat room.
+
+| Guide | Listings | Opening district |
+| --- | ---: | --- |
+| [Gravel & Landscape Supply Yards](/apps/austin-landscape-supply/) | 16 | North Bagdad Road in Leander |
+| [Native Plants & Shade Trees](/apps/austin-native-nurseries/) | 16 | The Tillery Street nursery district in East Austin |
+| [Appliance Outlets & Builder Packages](/apps/austin-appliance-outlets/) | 12 | The Burnet Road appliance showrooms |
+| [Patio Stone, Brick & Pavers](/apps/austin-masonry-yards/) | 12 | The Dalton Lane stone and brick yards |
+| [Countertop Slabs & Remnants](/apps/austin-countertop-slabs/) | 14 | The Scarbrough Drive slab galleries |
+| [Architectural Salvage & Reclaimed Materials](/apps/austin-architectural-salvage/) | 11 | The East Austin mill district near East Fifth Street |
+| [Decking, Cedar & Specialty Lumber](/apps/austin-specialty-lumber/) | 14 | The Brown Lane lumber yards in northeast Austin |
+| [Cabinets & Bathroom Vanities](/apps/austin-cabinets-vanities/) | 16 | The Scarbrough and Picadilly cabinet district |
+| [Rainwater Tanks, Irrigation & Drainage](/apps/austin-rainwater-irrigation/) | 17 | The Picadilly Drive and Joe Barbee Drive supply district |
+
+Location cards link to supplier, manufacturer, public-agency or trade-association information. Research included supplier branch lists, product catalogs, visit policies, the Native Plant Society of Texas, Lady Bird Johnson Wildflower Center, City of Round Rock water conservation and Habitat ReStores. The December 5 Texas OpenStreetMap extract was reviewed for venues and nearby addresses. Address placements use matching OSM features when available and matched street addresses from Esri otherwise. Recheck quantities, deliveries, showroom access and changing salvage or remnant stock with the operator.
+
+Migration `0042_home_construction_map_chat.sql` registers the nine independent rooms. The catalog uses `menuGroup` for the dedicated menu. Each directory inherits the existing guide card, controls and protected map delivery.
+
+The mastheads in `shopmap/art/` are separate generated editorial illustrations. Their prompts share this opening: “Wide editorial architectural photograph, landscape framing, tactile materials, realistic natural light. No people, words or logos.”
+
+- [aggregate.webp](/shopmap/art/aggregate.webp) — A landscape supply yard in Central Texas, close low view of separate open bins of cream limestone gravel, rosy decomposed granite and dark river pebble. A weathered steel scoop rests against one pile. Warm ochre and graphite.
+- [canopy.webp](/shopmap/art/canopy.webp) — At an independent Texas plant nursery, an aisle of young native shade trees in large nursery pots, a flowering salvia and a live oak branch in front, late afternoon spring light. Leaf green and violet.
+- [appliance.webp](/shopmap/art/appliance.webp) — An appliance outlet showroom, a row of freestanding brushed stainless ranges, navy enamel drawer and sculptural oven knobs, stainless backsplash catching cool daylight, incidental cabinetry. Cobalt and chrome.
+- [masonry.webp](/shopmap/art/masonry.webp) — A Central Texas masonry yard displaying staggered stacks of red handmade brick, honey limestone flagstone and thin clay pavers, side light on broken edges. Terracotta and pale sand.
+- [slabs.webp](/shopmap/art/slabs.webp) — A real stone slab gallery, upright full slabs of sea-green veined quartzite alternating with pale marble on steel A-frames, a polished remnant in the foreground. Deep petrol green and pearl.
+- [salvage.webp](/shopmap/art/salvage.webp) — An architectural salvage shop, antique raised-panel doors stacked in receding rows and a shallow drawer of aged brass escutcheons and porcelain knobs, worn old pine and peeling blue paint.
+- [decking.webp](/shopmap/art/decking.webp) — A specialty lumber yard, long orderly boards of fresh-cut red cedar viewed along their length, annual rings sharp on the cut ends and dark green open shed behind. Warm cedar and forest green.
+- [cabinetry.webp](/shopmap/art/cabinetry.webp) — A cabinet design showroom with a deep burgundy Shaker base cabinet, an open dovetailed maple drawer and neatly placed oak door samples, warm ivory stone surface.
+- [rainworks.webp](/shopmap/art/rainworks.webp) — A corrugated galvanized rainwater cistern beside a Texas limestone garden shed, roof gutter feeding a downspout, blue-gray tank reflecting storm light, rain garden grasses in foreground.
+
 ## 2026-12-06 – Austin in Motion
 
 Paid Features → Shopping & Services includes Austin in Motion. Its 477 locations cover 19 Greater Austin communities. The map opens at street level between Second Street and Congress Avenue with the full directory loaded. The bottom table filters workout, discipline, activity cost, visit format, access, setting, season, program details, city and distance. Every selected activity criterion must match a single offer. A free weekend open mat at Modern Art Jiu Jitsu and its paid instruction therefore have separate filter results.

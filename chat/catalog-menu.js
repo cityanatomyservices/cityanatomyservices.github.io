@@ -92,7 +92,7 @@
     access();
   }
   async function renderApps(data, holder) {
-    const reports = await read('/apps/reports/reports.json?v=20261206move1'), lists = new Map();
+    const reports = await read('/apps/reports/reports.json?v=20261207build1'), lists = new Map();
     const listFor = name => {
       if (!lists.has(name)) lists.set(name, group(holder, name));
       return lists.get(name);
@@ -105,7 +105,7 @@
       if (kind === 'maps' && !lists.has(app.category)) return;
       add(listFor(app.category || 'Apps'), app.title, `/${kind}/${app.slug}/`,false,app.requiredPlan);
     });
-    reports.forEach(report => add(listFor(data.reportsCategory || 'Shopping Apps'), report.title, `/${data.reportsKind || 'maps'}/${report.id}/`,false,report.requiredPlan));
+    reports.forEach(report => add(listFor(report.menuGroup || data.reportsCategory || 'Shopping Apps'), report.title, `/${data.reportsKind || 'maps'}/${report.id}/`,false,report.requiredPlan));
   }
   menu('Apps', renderApps, '/apps/');
   window.AustinProApps = { init() {

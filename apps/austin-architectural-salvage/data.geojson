@@ -1,0 +1,353 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "harvest-lumber-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.705424,
+          30.257733
+        ]
+      },
+      "properties": {
+        "name": "Harvest Lumber Company",
+        "town": "Austin",
+        "address": "3210 Holton St Ste 130, Austin, TX",
+        "kind": "Urban wood mill",
+        "product": [
+          "Live-edge slabs",
+          "Lumber"
+        ],
+        "task": [
+          "Recovered urban trees"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "The mill turns locally recovered trees into slabs and furniture. Its published showroom hours are limited. Choose a slab from the inventory before visiting.",
+        "website": "https://www.harvestlumberco.com/contact/",
+        "miles": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "save-the-good-stuff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.735714,
+          30.304069
+        ]
+      },
+      "properties": {
+        "name": "Save the Good Stuff",
+        "town": "Austin",
+        "address": "3908 Avenue B Rm 101, Austin, TX",
+        "kind": "Architectural salvage",
+        "product": [
+          "Doors & windows",
+          "Hardware",
+          "Lighting",
+          "Flooring",
+          "Mantels"
+        ],
+        "task": [
+          "Historic building salvage"
+        ],
+        "service": [
+          "Call on arrival"
+        ],
+        "note": "Inside the Baker School. Call at the locked exterior door. Bring photos and exact dimensions when matching period hardware or longleaf pine.",
+        "website": "https://www.savethegoodstuff.com/",
+        "miles": 2.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delta-millworks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.70302,
+          30.253365
+        ]
+      },
+      "properties": {
+        "name": "Delta Millworks",
+        "town": "Austin",
+        "address": "4701 E 5th St, Austin, TX",
+        "kind": "Reclaimed timber supplier",
+        "product": [
+          "Cladding",
+          "Lumber"
+        ],
+        "task": [
+          "Reclaimed timber"
+        ],
+        "service": [
+          "Project inquiry"
+        ],
+        "note": "The East Austin mill offers reclaimed barnwood for cladding. Contact its team for project quantities, samples and visit arrangements.",
+        "website": "https://deltamillworks.com/about/contact/",
+        "source": "https://deltamillworks.com/product-line/reclaimed-barnwood-alta/",
+        "miles": 2.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-habitat-for-humanity-restore-ben-white",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.768074,
+          30.226688
+        ]
+      },
+      "properties": {
+        "name": "Austin Habitat for Humanity ReStore – Ben White",
+        "town": "Austin",
+        "address": "500 W Ben White Blvd, Austin, TX",
+        "kind": "Building-material reuse store",
+        "product": [
+          "Cabinetry",
+          "Doors & windows",
+          "Fixtures"
+        ],
+        "task": [
+          "Donated new & used"
+        ],
+        "service": [
+          "Public retail",
+          "Accepts donations"
+        ],
+        "note": "Visit for changing donations of building materials. Measure rough openings first and check the store's donation rules before bringing materials.",
+        "website": "https://austinhabitat.org/restore/locations/construction-materials/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "osm": "node/13463427501",
+        "miles": 3.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ace-hardwood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.808239,
+          30.278128
+        ]
+      },
+      "properties": {
+        "name": "Ace Hardwood",
+        "town": "Austin",
+        "address": "923 Westbank Dr, Austin, TX",
+        "kind": "Reclaimed flooring showroom",
+        "product": [
+          "Flooring"
+        ],
+        "task": [
+          "Reclaimed timber"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "The showroom's antique pine and antique oak collections are reclaimed flooring options. Bring dimensions and ask about board widths and matching lots.",
+        "website": "https://acehardwood.com/collection/antiquepine",
+        "miles": 4.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-texas-brick-stone",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.670149,
+          30.230156
+        ]
+      },
+      "properties": {
+        "name": "South Texas Brick & Stone",
+        "town": "Austin",
+        "address": "925 Dalton Ln, Austin, TX",
+        "kind": "Reclaimed masonry supplier",
+        "product": [
+          "Reclaimed brick"
+        ],
+        "task": [
+          "Reclaimed masonry"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "Source antique and reclaimed brick for infill or matching work. Bring a sample and ask about lot size and delivery.",
+        "website": "https://www.southtexasbrick.com/",
+        "miles": 5.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-habitat-for-humanity-restore-lake-creek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.795979,
+          30.463217
+        ]
+      },
+      "properties": {
+        "name": "Austin Habitat for Humanity ReStore – Lake Creek",
+        "town": "Austin",
+        "address": "13804 N US Highway 183, Austin, TX",
+        "kind": "Building-material reuse store",
+        "product": [
+          "Cabinetry",
+          "Doors & windows",
+          "Fixtures"
+        ],
+        "task": [
+          "Donated new & used"
+        ],
+        "service": [
+          "Public retail",
+          "Accepts donations"
+        ],
+        "note": "Visit for changing donations of building materials. Measure rough openings first and check the store's donation rules before bringing materials.",
+        "website": "https://austinhabitat.org/restore/locations/construction-materials/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "osm": "node/13951837201",
+        "miles": 13.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "southwest-trading-post",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.006789,
+          30.298571
+        ]
+      },
+      "properties": {
+        "name": "Southwest Trading Post",
+        "town": "Austin",
+        "address": "16016 Hamilton Pool Rd, Austin, TX",
+        "kind": "Reclaimed timber supplier",
+        "product": [
+          "Mantels",
+          "Beams",
+          "Lumber"
+        ],
+        "task": [
+          "Reclaimed timber"
+        ],
+        "service": [
+          "Showroom selection"
+        ],
+        "note": "The sawmill sources antique timbers for mantels and architectural pieces. Ask which pieces are reclaimed when comparing them with newly milled stock.",
+        "website": "https://www.swtpinc.com/materials",
+        "miles": 15.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texas-urban-sawmill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.169676,
+          30.201871
+        ]
+      },
+      "properties": {
+        "name": "Texas Urban Sawmill",
+        "town": "Dripping Springs",
+        "address": "4610 W Highway 290, Dripping Springs, TX",
+        "kind": "Urban wood mill",
+        "product": [
+          "Live-edge slabs",
+          "Lumber"
+        ],
+        "task": [
+          "Recovered urban trees"
+        ],
+        "service": [
+          "Call before visit"
+        ],
+        "note": "The mill recovers local trees and turns them into lumber and furniture. Call ahead about material available for your project.",
+        "website": "https://www.txurbansawmill.com/",
+        "miles": 25.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "williamson-county-habitat-restore",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.66869,
+          30.661804
+        ]
+      },
+      "properties": {
+        "name": "Williamson County Habitat ReStore",
+        "town": "Georgetown",
+        "address": "2108 N Austin Ave, Georgetown, TX",
+        "kind": "Building-material reuse store",
+        "product": [
+          "Building materials",
+          "Appliances",
+          "Fixtures"
+        ],
+        "task": [
+          "Donated new & used"
+        ],
+        "service": [
+          "Public retail",
+          "Accepts donations"
+        ],
+        "note": "The retail and donation center sells gently used and surplus goods. The retail store and separate materials intake operations have different addresses.",
+        "website": "https://williamsonhabitat.org/restore/",
+        "osm": "node/12324104680",
+        "miles": 27.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-habitat-for-humanity-restore-san-marcos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.959723,
+          29.850073
+        ]
+      },
+      "properties": {
+        "name": "Austin Habitat for Humanity ReStore – San Marcos",
+        "town": "San Marcos",
+        "address": "2521 S Interstate 35, San Marcos, TX",
+        "kind": "Building-material reuse store",
+        "product": [
+          "Cabinetry",
+          "Doors & windows",
+          "Fixtures"
+        ],
+        "task": [
+          "Donated new & used"
+        ],
+        "service": [
+          "Public retail",
+          "Accepts donations"
+        ],
+        "note": "Visit for changing donations of building materials. Measure rough openings first and check the store's donation rules before bringing materials.",
+        "website": "https://austinhabitat.org/restore/locations/construction-materials/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "osm": "way/1324294774",
+        "miles": 31.6
+      }
+    }
+  ]
+}
