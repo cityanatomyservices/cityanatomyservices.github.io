@@ -1,0 +1,164 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bat",
+      "properties": {
+        "name": "Bat City Games & Comics",
+        "address": "5001 W Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Play night",
+        "off": [
+          "Warhammer",
+          "Tabletop armies"
+        ],
+        "mode": [
+          "Play night"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "The south Austin store publishes different nights for open-seat board games, role-playing and miniatures. Choose the program before traveling.",
+        "website": "https://batcitygc.com/pages/warhammer-night",
+        "source": "https://batcitygc.com/pages/visit-us",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821362,
+          30.233015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sneak",
+      "properties": {
+        "name": "Sneaky Pete’s Hobby Hideaway",
+        "address": "7739 Northcross Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy hobby supplies",
+        "off": [
+          "Paints",
+          "Miniatures",
+          "Warhammer"
+        ],
+        "mode": [
+          "Buy hobby supplies"
+        ],
+        "access": [
+          "Shop counter"
+        ],
+        "note": "A north Austin hobby shop for miniature wargames, painting supplies and hobby tools. Confirm specific colors or model kits before travel.",
+        "website": "https://sneakypeteshobbyhideaway.com/",
+        "source": "https://sneakypeteshobbyhideaway.com/",
+        "position": "Published service address.",
+        "miles": 6.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736067,
+          30.356037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "drag",
+      "properties": {
+        "name": "Dragon’s Lair Comics & Fantasy – Austin",
+        "address": "2438 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Meetup",
+        "off": [
+          "Warhammer",
+          "Tabletop armies"
+        ],
+        "mode": [
+          "Meetup"
+        ],
+        "access": [
+          "Check meetup listing"
+        ],
+        "note": "The Anderson Lane store has organized meetups as well as a separate reservation process for a group bringing its own game.",
+        "website": "https://www.dlair.net/austin/regular-event-meetups/",
+        "source": "https://www.dlair.net/austin/table-reservations/",
+        "position": "Published service address.",
+        "miles": 6.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73132,
+          30.357105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kast",
+      "properties": {
+        "name": "Game Kastle Austin",
+        "address": "3407 Wells Branch Pkwy, Austin, TX",
+        "town": "Austin",
+        "kind": "Store and events",
+        "off": [
+          "Tabletop miniatures"
+        ],
+        "mode": [
+          "Store and events"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "The Austin store has its own local event calendar. Check the posted organizer, game system and table rules.",
+        "website": "https://gamekastle.live/pages/austin-tx",
+        "source": "https://gamekastle.live/pages/austin-tx",
+        "position": "Published service address.",
+        "miles": 12.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.696272,
+          30.439412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wyld",
+      "properties": {
+        "name": "Wylder Gaming",
+        "address": "18619 Hamilton Pool Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Hobby events",
+        "off": [
+          "Miniature painting"
+        ],
+        "mode": [
+          "Hobby events"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Open play and scheduled tournaments operate differently. Larger groups can call to ask for a table hold.",
+        "website": "https://wyldergaming.com/events",
+        "source": "https://wyldergaming.com/visit",
+        "position": "Published service address.",
+        "miles": 19.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.063143,
+          30.284562
+        ]
+      }
+    }
+  ]
+}

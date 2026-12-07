@@ -1,0 +1,384 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "spark",
+      "properties": {
+        "name": "SparkleKids",
+        "address": "4800 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop buyback",
+        "off": [
+          "Children’s clothing",
+          "Baby items"
+        ],
+        "mode": [
+          "Shop buyback"
+        ],
+        "access": [
+          "Check current buying list"
+        ],
+        "note": "A children's resale counter on Burnet. Check the shop's selling instructions and season before choosing what to bring.",
+        "website": "https://sparklekidsresale.com/pages/selling",
+        "source": "https://sparklekidsresale.com/pages/selling",
+        "position": "Published service address.",
+        "miles": 3.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739561,
+          30.318846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pias",
+      "properties": {
+        "name": "Play It Again Sports – South Austin",
+        "address": "4211 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop buyback",
+        "off": [
+          "Sports gear"
+        ],
+        "mode": [
+          "Shop buyback"
+        ],
+        "access": [
+          "Bring equipment"
+        ],
+        "note": "The South Lamar branch carries used sports and fitness gear. Ask about the exact size or sport before bringing items to sell.",
+        "website": "https://playitagainsports.com/locations/austin-tx-south/",
+        "source": "https://playitagainsports.com/locations/austin-tx-south/",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.792598,
+          30.23425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abf",
+      "properties": {
+        "name": "Austin Bike Farm",
+        "address": "5440 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Trade-in evaluation",
+        "off": [
+          "Bicycles"
+        ],
+        "mode": [
+          "Trade-in evaluation"
+        ],
+        "access": [
+          "Submit bike details"
+        ],
+        "note": "The shop has a used-bike department and a separate trade-in process. Ask whether a bike in the child's wheel size is currently available.",
+        "website": "https://www.austinbikefarm.com/service/sell-your-bike-with-austin-bike-farm/",
+        "source": "https://www.austinbikefarm.com/bikes/used-bikes/",
+        "position": "Published service address.",
+        "miles": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740176,
+          30.329515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ks",
+      "properties": {
+        "name": "Kid to Kid – South Austin",
+        "address": "5300 S Mopac Expy, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop buyback",
+        "off": [
+          "Children’s clothing",
+          "Baby items"
+        ],
+        "mode": [
+          "Shop buyback"
+        ],
+        "access": [
+          "Check current buying list"
+        ],
+        "note": "The south shop buys and sells children's items. Check today's buying hours and accepted categories before packing the car.",
+        "website": "https://kidtokid.com/location/south-austin/",
+        "source": "https://kidtokid.com/location/south-austin/",
+        "position": "Published service address.",
+        "miles": 5.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.828849,
+          30.233817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dbs",
+      "properties": {
+        "name": "Austin Diaper Bank – Special Addition",
+        "address": "7301 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Donate to families",
+        "off": [
+          "Diapers"
+        ],
+        "mode": [
+          "Donate to families"
+        ],
+        "access": [
+          "See donation list"
+        ],
+        "note": "This is a partner collection point for diapers. Check the bank's current list of accepted items and the host store's hours.",
+        "website": "https://austindiapers.org/donate-diapers/",
+        "source": "https://austindiapers.org/donate-diapers/",
+        "position": "Published service address.",
+        "miles": 5.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.734632,
+          30.348581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pian",
+      "properties": {
+        "name": "Play It Again Sports – North Austin",
+        "address": "2933 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop buyback",
+        "off": [
+          "Sports gear"
+        ],
+        "mode": [
+          "Shop buyback"
+        ],
+        "access": [
+          "Bring equipment"
+        ],
+        "note": "The north store buys and sells sports gear. Take the player for fit or bring league specifications and current measurements.",
+        "website": "https://playitagainsports.com/locations/austin-tx-north/about",
+        "source": "https://playitagainsports.com/locations/austin-tx-north/about",
+        "position": "Published service address.",
+        "miles": 6.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739054,
+          30.359131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dbw",
+      "properties": {
+        "name": "Austin Diaper Bank warehouse",
+        "address": "2210 Denton Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Donate to families",
+        "off": [
+          "Diapers"
+        ],
+        "mode": [
+          "Donate to families"
+        ],
+        "access": [
+          "See donation list"
+        ],
+        "note": "The warehouse in Suite 103 accepts diaper donations during its own intake hours. Call before bringing a large shipment.",
+        "website": "https://austindiapers.org/donate-diapers/",
+        "source": "https://austindiapers.org/donate-diapers/",
+        "position": "Published service address.",
+        "miles": 8.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.715731,
+          30.387161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "svd",
+      "properties": {
+        "name": "St. Vincent de Paul Thrift Store",
+        "address": "901 W Braker Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Donate to families",
+        "off": [
+          "Children’s clothing"
+        ],
+        "mode": [
+          "Donate to families"
+        ],
+        "access": [
+          "See donation list"
+        ],
+        "note": "Use the donation center at the side of the building. Furniture and housewares have different condition rules. Check exclusions for mattresses and baby furniture.",
+        "website": "https://ssvdp.org/donate-items",
+        "source": "https://ssvdp.org/donate-items",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689374,
+          30.382098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kn",
+      "properties": {
+        "name": "Kid to Kid – North Austin",
+        "address": "14010 N US 183, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop buyback",
+        "off": [
+          "Children’s clothing",
+          "Baby items"
+        ],
+        "mode": [
+          "Shop buyback"
+        ],
+        "access": [
+          "Check current buying list"
+        ],
+        "note": "The north shop is in the Lakeline area. Its buying counter has separate conditions for drop-off, sorting and payment.",
+        "website": "https://kidtokid.com/location/austin/",
+        "source": "https://kidtokid.com/location/austin/",
+        "position": "Published service address.",
+        "miles": 14.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.801325,
+          30.473719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ft",
+      "properties": {
+        "name": "Fairytale Threads – Cedar Park event",
+        "address": "1420 Toro Grande Blvd, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Consignment proceeds",
+        "off": [
+          "Children’s clothing",
+          "Toys",
+          "Baby items"
+        ],
+        "mode": [
+          "Consignment proceeds"
+        ],
+        "access": [
+          "Register and tag"
+        ],
+        "note": "This is a seasonal consignment sale venue. Use the organizer's calendar and consignor intake instructions before traveling.",
+        "website": "https://fairytalethreads.com/",
+        "source": "https://fairytalethreads.com/",
+        "position": "Published service address.",
+        "miles": 19.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.776939,
+          30.543843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jbf",
+      "properties": {
+        "name": "Just Between Friends – Williamson County event",
+        "address": "8220 183A Toll Rd, Leander, TX",
+        "town": "Leander",
+        "kind": "Consignment proceeds",
+        "off": [
+          "Children’s clothing",
+          "Toys",
+          "Baby items"
+        ],
+        "mode": [
+          "Consignment proceeds"
+        ],
+        "access": [
+          "Register and tag"
+        ],
+        "note": "The PAC was the organizer's published sale venue. Trips and seller drop-offs require a current event listing. Regular retail hours do not apply.",
+        "website": "https://www.jbfsale.com/williamsoncounty/",
+        "source": "https://www.jbfsale.com/williamsoncounty/",
+        "position": "Published service address.",
+        "miles": 22.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.827935,
+          30.576956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ss",
+      "properties": {
+        "name": "The Second String Sports Consignment",
+        "address": "609 E University Ave, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Consignment proceeds",
+        "off": [
+          "Sports gear"
+        ],
+        "mode": [
+          "Consignment proceeds"
+        ],
+        "access": [
+          "Review consignment terms"
+        ],
+        "note": "The Georgetown shop publishes its consignment split, condition standards and return deadline for unsold gear.",
+        "website": "https://the-second-string-sports-consignment.square.site/",
+        "source": "https://the-second-string-sports-consignment.square.site/",
+        "position": "Published service address.",
+        "miles": 25.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.671192,
+          30.633597
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rrol",
+      "properties": {
+        "name": "Rock N Roll Rentals – South",
+        "address": "1420 W Oltorf St, Austin, TX",
+        "town": "Austin",
+        "kind": "Gig or project rental",
+        "off": [
+          "Guitars",
+          "Amplifiers",
+          "PA equipment"
+        ],
+        "mode": [
+          "Gig or project rental"
+        ],
+        "access": [
+          "Reserve at branch"
+        ],
+        "note": "Reserve the instrument, amp, stand and cables for the same branch and pickup time.",
+        "website": "https://www.rocknrollrentals.com/category/80/rental-gear-pricing",
+        "source": "https://www.rocknrollrentals.com/contact/",
+        "position": "Published service address.",
+        "miles": 2.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.769502,
+          30.247999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sts",
+      "properties": {
+        "name": "Strait Music – Westlake",
+        "address": "3201 Bee Caves Rd, West Lake Hills, TX",
+        "town": "West Lake Hills",
+        "kind": "School rental",
+        "off": [
+          "Band instruments",
+          "Orchestral strings"
+        ],
+        "mode": [
+          "School rental"
+        ],
+        "access": [
+          "Request instrument"
+        ],
+        "note": "The south-side Strait store is on Bee Caves Road. Confirm the correct branch for rental or service.",
+        "website": "https://www.straitmusic.com/pages/band-and-orchestra-instrument-rentals",
+        "source": "https://www.straitmusic.com/pages/south-location",
+        "position": "Published service address.",
+        "miles": 3.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.800276,
+          30.27349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scheck",
+      "properties": {
+        "name": "Soundcheck Austin",
+        "address": "3714 Bluestein Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Gig or project rental",
+        "off": [
+          "Amplifiers",
+          "PA equipment",
+          "Backline"
+        ],
+        "mode": [
+          "Gig or project rental"
+        ],
+        "access": [
+          "Contact rental desk"
+        ],
+        "note": "Soundcheck offers rehearsal space, professional backline and PA rental. Ask for separate quotes for in-house rehearsal gear and equipment taken to a venue.",
+        "website": "https://www.soundcheckaustin.com/soundcheck-austin/",
+        "source": "https://www.soundcheckaustin.com/soundcheck-austin/",
+        "position": "Published service address.",
+        "miles": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.672505,
+          30.27554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bln",
+      "properties": {
+        "name": "Blackerby Violin Shop – Anderson",
+        "address": "1111 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Student rental",
+        "off": [
+          "Orchestral strings"
+        ],
+        "mode": [
+          "Student rental"
+        ],
+        "access": [
+          "Arrange sizing"
+        ],
+        "note": "The north shop is one of two Blackerby locations. Ask about sizing, bow and case when arranging a string rental.",
+        "website": "https://www.violinshop.com/",
+        "source": "https://www.violinshop.com/contact-us",
+        "position": "Published service address.",
+        "miles": 5.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717247,
+          30.349333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rrbu",
+      "properties": {
+        "name": "Rock N Roll Rentals – North",
+        "address": "8335 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Gig or project rental",
+        "off": [
+          "Guitars",
+          "Amplifiers",
+          "PA equipment"
+        ],
+        "mode": [
+          "Gig or project rental"
+        ],
+        "access": [
+          "Reserve at branch"
+        ],
+        "note": "The Burnet Road counter is separate from the Oltorf store. Confirm the return location and rental period.",
+        "website": "https://www.rocknrollrentals.com/category/80/rental-gear-pricing",
+        "source": "https://www.rocknrollrentals.com/contact/",
+        "position": "Published service address.",
+        "miles": 6.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.728263,
+          30.364181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bls",
+      "properties": {
+        "name": "Blackerby Violin Shop – Slaughter",
+        "address": "3401 W Slaughter Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Student rental",
+        "off": [
+          "Orchestral strings"
+        ],
+        "mode": [
+          "Student rental"
+        ],
+        "access": [
+          "Arrange sizing"
+        ],
+        "note": "The Slaughter Lane shop is a south-side rental option. Select the correct branch for fittings and exchanges.",
+        "website": "https://www.violinshop.com/",
+        "source": "https://www.violinshop.com/contact-us",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.848128,
+          30.182327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stn",
+      "properties": {
+        "name": "Strait Music – North",
+        "address": "13945 N Highway 183, Austin, TX",
+        "town": "Austin",
+        "kind": "School rental",
+        "off": [
+          "Band instruments",
+          "Orchestral strings"
+        ],
+        "mode": [
+          "School rental"
+        ],
+        "access": [
+          "Request instrument"
+        ],
+        "note": "The North Austin store offers school instrument rentals. Give the counter the director's instrument and accessory list.",
+        "website": "https://www.straitmusic.com/pages/band-and-orchestra-instrument-rentals",
+        "source": "https://www.straitmusic.com/pages/north-location",
+        "position": "Published service address.",
+        "miles": 14.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.796001,
+          30.470807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "btn",
+      "properties": {
+        "name": "Better Than New Band Repair",
+        "address": "1402 Chisholm Trail Rd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "School rental",
+        "off": [
+          "Band instruments"
+        ],
+        "mode": [
+          "School rental"
+        ],
+        "access": [
+          "Make appointment"
+        ],
+        "note": "The shop asks customers to call or email for an appointment. Identify the wind instrument and the date it must be playable.",
+        "website": "https://www.btnbandrepair.com/rentals.htm",
+        "source": "https://www.btnbandrepair.com/contact.htm",
+        "position": "Published service address.",
+        "miles": 17.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.692478,
+          30.520346
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "cactus",
+      "properties": {
+        "name": "Cactus Cafe – Texas Union",
+        "address": "2247 Guadalupe St, Austin, TX",
+        "town": "Austin",
+        "kind": "Songwriter open mic",
+        "off": [
+          "Original songs"
+        ],
+        "mode": [
+          "Songwriter open mic"
+        ],
+        "access": [
+          "Check host signup"
+        ],
+        "note": "The UT songwriter event is for original songs. The cafe is inside the Texas Union. Verify the current calendar and signup before arriving.",
+        "website": "https://universityunions.utexas.edu/events/cactus-cafe-songwriters-open-mic-hosted-jake-farr",
+        "source": "https://universityunions.utexas.edu/events/cactus-cafe-songwriters-open-mic-hosted-jake-farr",
+        "position": "Published service address.",
+        "miles": 1.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741601,
+          30.28612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moz",
+      "properties": {
+        "name": "Mozart’s Coffee Roasters",
+        "address": "3825 Lake Austin Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Short solo set",
+        "off": [
+          "Original songs",
+          "Cover songs"
+        ],
+        "mode": [
+          "Short solo set"
+        ],
+        "access": [
+          "Separate signup sheets"
+        ],
+        "note": "Late at the Lake publishes separate signup sheets for originals, covers and poetry. Read the rules for your kind of set.",
+        "website": "https://mozartscoffee.com/pages/late-at-the-lake",
+        "source": "https://mozartscoffee.com/pages/late-at-the-lake",
+        "position": "Published service address.",
+        "miles": 3.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.784238,
+          30.295237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "monk",
+      "properties": {
+        "name": "Monks Jazz Club",
+        "address": "310 E St Elmo Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Sit-in jam",
+        "off": [
+          "Jazz"
+        ],
+        "mode": [
+          "Sit-in jam"
+        ],
+        "access": [
+          "Check jam listing"
+        ],
+        "note": "The Wednesday jazz jam is at the relocated South Austin club. Check the night's listing for admission and how players join.",
+        "website": "https://tickets.monksjazz.com/r/monks-wednesday-jazz-jam",
+        "source": "https://tickets.monksjazz.com/r/monks-wednesday-jazz-jam",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.763511,
+          30.215951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kick",
+      "properties": {
+        "name": "Kick Butt Coffee",
+        "address": "5775 Airport Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Short solo set",
+        "off": [
+          "Songs",
+          "Mixed open mic"
+        ],
+        "mode": [
+          "Short solo set"
+        ],
+        "access": [
+          "Check host signup"
+        ],
+        "note": "The Anything Goes program includes musicians as well as spoken performers. Read the host's signup and song-limit rules.",
+        "website": "https://kickbuttcoffee.com/shows/",
+        "source": "https://kickbuttcoffee.com/shows/",
+        "position": "Published service address.",
+        "miles": 4.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.713799,
+          30.322312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roots",
+      "properties": {
+        "name": "Roots Bistro",
+        "address": "118 W 8th St, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Local open mic",
+        "off": [
+          "Songs"
+        ],
+        "mode": [
+          "Local open mic"
+        ],
+        "access": [
+          "Check host signup"
+        ],
+        "note": "The bistro publishes an open-mic night on the Georgetown square. Confirm the signup window and how long a set runs.",
+        "website": "https://www.rootsonthesquare.com/",
+        "source": "https://www.rootsonthesquare.com/",
+        "position": "Published service address.",
+        "miles": 25.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.67778,
+          30.63634
+        ]
+      }
+    }
+  ]
+}

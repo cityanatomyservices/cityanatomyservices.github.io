@@ -1,0 +1,330 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rs",
+      "properties": {
+        "name": "Austin Habitat ReStore – Ben White",
+        "address": "500 W Ben White Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation door",
+        "off": [
+          "Furniture",
+          "Home goods",
+          "Building materials"
+        ],
+        "mode": [
+          "Donation door",
+          "Request pickup"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "Use the ReStore donation entrance. The organization publishes intake hours separately from shopping hours.",
+        "website": "https://austinhabitat.org/restore/donate/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "position": "Published service address.",
+        "miles": 3.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.767991,
+          30.226673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bet",
+      "properties": {
+        "name": "Better ATX Thrift House",
+        "address": "4901 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation door",
+        "off": [
+          "Furniture",
+          "Home goods",
+          "Clothes"
+        ],
+        "mode": [
+          "Donation door"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "The volunteer-run Burnet Road thrift shop redistributes donated goods. Check today's intake hours and the condition of larger furniture before loading.",
+        "website": "https://www.betteratx.org/",
+        "source": "https://www.betteratx.org/",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73883,
+          30.320376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gwlam",
+      "properties": {
+        "name": "Goodwill Central Texas – North Lamar",
+        "address": "5555 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation door",
+        "off": [
+          "Clothes",
+          "Home goods"
+        ],
+        "mode": [
+          "Donation door"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "The operator lists this North Lamar store and donation center separately from the Lamar Oaks branch in South Austin. Verify intake and today's selection with this location.",
+        "website": "https://www.goodwillcentraltexas.org/locations/",
+        "source": "https://www.goodwillcentraltexas.org/locations/",
+        "position": "Published service address.",
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725726,
+          30.323702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acr",
+      "properties": {
+        "name": "Austin Creative Reuse",
+        "address": "2005 Wheless Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation intake",
+        "off": [
+          "Art supplies",
+          "Craft materials"
+        ],
+        "mode": [
+          "Donation intake"
+        ],
+        "access": [
+          "Check appointment and limits"
+        ],
+        "note": "The reuse center sorts art, craft and creative materials. Check appointment rules, container limits and the current list before bringing a studio cleanout.",
+        "website": "https://austincreativereuse.org/material-donations",
+        "source": "https://austincreativereuse.org/material-donations",
+        "position": "Published service address.",
+        "miles": 4.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.688104,
+          30.3136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dbs",
+      "properties": {
+        "name": "Austin Diaper Bank – Special Addition",
+        "address": "7301 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Specialist collection",
+        "off": [
+          "Diapers"
+        ],
+        "mode": [
+          "Specialist collection"
+        ],
+        "access": [
+          "See donation list"
+        ],
+        "note": "This is a partner collection point for diapers. Check the bank's current list of accepted items and the host store's hours.",
+        "website": "https://austindiapers.org/donate-diapers/",
+        "source": "https://austindiapers.org/donate-diapers/",
+        "position": "Published service address.",
+        "miles": 5.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.734632,
+          30.348581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "reusewh",
+      "properties": {
+        "name": "Austin Reuse Warehouse",
+        "address": "9201 Metric Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Appointment drop-off",
+        "off": [
+          "Furniture"
+        ],
+        "mode": [
+          "Appointment drop-off"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "The city accepts gently used furniture by appointment for people transitioning out of homelessness. Contact the warehouse about the exact piece before loading it.",
+        "website": "https://www.austintexas.gov/resource-recovery/locations",
+        "source": "https://www.austintexas.gov/resource-recovery/locations",
+        "position": "Published service address.",
+        "miles": 7.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721124,
+          30.373967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dbw",
+      "properties": {
+        "name": "Austin Diaper Bank warehouse",
+        "address": "2210 Denton Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Specialist collection",
+        "off": [
+          "Diapers"
+        ],
+        "mode": [
+          "Specialist collection"
+        ],
+        "access": [
+          "See donation list"
+        ],
+        "note": "The warehouse in Suite 103 accepts diaper donations during its own intake hours. Call before bringing a large shipment.",
+        "website": "https://austindiapers.org/donate-diapers/",
+        "source": "https://austindiapers.org/donate-diapers/",
+        "position": "Published service address.",
+        "miles": 8.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.715731,
+          30.387161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "svd",
+      "properties": {
+        "name": "St. Vincent de Paul Thrift Store",
+        "address": "901 W Braker Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation door",
+        "off": [
+          "Furniture",
+          "Home goods",
+          "Clothes"
+        ],
+        "mode": [
+          "Donation door"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "Use the donation center at the side of the building. Furniture and housewares have different condition rules. Check exclusions for mattresses and baby furniture.",
+        "website": "https://ssvdp.org/donate-items",
+        "source": "https://ssvdp.org/donate-items",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689374,
+          30.382098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rn",
+      "properties": {
+        "name": "Austin Habitat ReStore – Lake Creek",
+        "address": "13804 N US 183, Austin, TX",
+        "town": "Austin",
+        "kind": "Donation door",
+        "off": [
+          "Furniture",
+          "Home goods",
+          "Building materials"
+        ],
+        "mode": [
+          "Donation door",
+          "Request pickup"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "The Lake Creek store accepts approved home goods at its donation door. Check dimensions and condition against the list first.",
+        "website": "https://austinhabitat.org/restore/donate/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "position": "Published service address.",
+        "miles": 13.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.795901,
+          30.463339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rsm",
+      "properties": {
+        "name": "Austin Habitat ReStore – San Marcos",
+        "address": "2521 S Interstate 35, San Marcos, TX",
+        "town": "San Marcos",
+        "kind": "Donation door",
+        "off": [
+          "Furniture",
+          "Home goods",
+          "Building materials"
+        ],
+        "mode": [
+          "Donation door",
+          "Request pickup"
+        ],
+        "access": [
+          "Check item condition"
+        ],
+        "note": "This is the San Marcos donation location. Leave enough time for intake before the donation door closes.",
+        "website": "https://austinhabitat.org/restore/donate/",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "position": "Published service address.",
+        "miles": 31.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.959752,
+          29.850089
+        ]
+      }
+    }
+  ]
+}

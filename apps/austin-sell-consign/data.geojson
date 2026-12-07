@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fbw",
+      "properties": {
+        "name": "Furniture Brokers – West Austin",
+        "address": "703 Newman Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Consignment",
+        "off": [
+          "Furniture",
+          "Home décor"
+        ],
+        "mode": [
+          "Consignment"
+        ],
+        "access": [
+          "Request appraisal"
+        ],
+        "note": "The Newman Drive showroom is separate from Lakeway. Confirm which store wants the item before booking movers.",
+        "website": "https://furniturebrokerswestlake.myshopify.com/",
+        "source": "https://furniturebrokerswestlake.myshopify.com/",
+        "position": "Published service address.",
+        "miles": 2.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.775725,
+          30.282907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "upt",
+      "properties": {
+        "name": "Uptown Cheapskate – South Austin",
+        "address": "3005 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Resale buyback",
+        "off": [
+          "Clothing",
+          "Accessories"
+        ],
+        "mode": [
+          "Resale buyback"
+        ],
+        "access": [
+          "Buying counter"
+        ],
+        "note": "A selling option for current apparel and accessories. Ask about the buying window before bringing a clean, sorted batch.",
+        "website": "https://www.uptowncheapskate.com/location/austin/",
+        "source": "https://www.uptowncheapskate.com/location/austin/",
+        "position": "Published service address.",
+        "miles": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783737,
+          30.241345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newt",
+      "properties": {
+        "name": "It’s New To Me",
+        "address": "7719 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Consignment",
+        "off": [
+          "Furniture",
+          "Home décor"
+        ],
+        "mode": [
+          "Consignment"
+        ],
+        "access": [
+          "Request appraisal"
+        ],
+        "note": "A furniture consignment shop near Anderson Lane. Send photographs, measurements and a condition description before moving a large piece.",
+        "website": "https://itsnewtomeaustin.com/contact/",
+        "source": "https://itsnewtomeaustin.com/contact/",
+        "position": "Published service address.",
+        "miles": 6.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.731457,
+          30.354078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hcc",
+      "properties": {
+        "name": "Home Consignment Center – Austin",
+        "address": "10515 N Mopac Expy, Austin, TX",
+        "town": "Austin",
+        "kind": "Consignment",
+        "off": [
+          "Furniture",
+          "Home décor"
+        ],
+        "mode": [
+          "Consignment"
+        ],
+        "access": [
+          "Request appraisal"
+        ],
+        "note": "The Mopac showroom handles furniture and jewelry. Ask whether staff want photographs first and who arranges transport.",
+        "website": "https://thehomeconsignmentcenter.com/location/visit-our-austin-store/",
+        "source": "https://thehomeconsignmentcenter.com/location/visit-our-austin-store/",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732002,
+          30.391045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fbl",
+      "properties": {
+        "name": "Furniture Brokers – Lakeway",
+        "address": "2300 Lohmans Spur Rd, Lakeway, TX",
+        "town": "Lakeway",
+        "kind": "Consignment",
+        "off": [
+          "Furniture",
+          "Home décor"
+        ],
+        "mode": [
+          "Consignment"
+        ],
+        "access": [
+          "Request appraisal"
+        ],
+        "note": "The Lakeway showroom publishes consignment instructions. Get approval for the particular piece and agree on a delivery date.",
+        "website": "https://furniture-brokers.com/pages/how-to-consign",
+        "source": "https://furniture-brokers.com/pages/how-to-consign",
+        "position": "Published service address.",
+        "miles": 14.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.971263,
+          30.337539
+        ]
+      }
+    }
+  ]
+}

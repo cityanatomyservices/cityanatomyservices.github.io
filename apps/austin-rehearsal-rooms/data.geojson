@@ -1,0 +1,192 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "myjam",
+      "properties": {
+        "name": "My Jam Room",
+        "address": "4800 S 1st St, Austin, TX",
+        "town": "Austin",
+        "kind": "Reserve a session",
+        "off": [
+          "Practice room"
+        ],
+        "mode": [
+          "Reserve a session"
+        ],
+        "access": [
+          "See room inventory"
+        ],
+        "note": "Use the booking page for the South First practice room. Verify instruments, guest count and session length in the reservation.",
+        "website": "https://myjamroom.com/booking/",
+        "source": "https://myjamroom.com/booking/",
+        "position": "Published service address.",
+        "miles": 4.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.77735,
+          30.215111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scheck",
+      "properties": {
+        "name": "Soundcheck Austin",
+        "address": "3714 Bluestein Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Reserve a session",
+        "off": [
+          "Band room"
+        ],
+        "mode": [
+          "Reserve a session"
+        ],
+        "access": [
+          "Ask about gear rental"
+        ],
+        "note": "Soundcheck offers rehearsal space, professional backline and PA rental. Ask for separate quotes for in-house rehearsal gear and equipment taken to a venue.",
+        "website": "https://www.soundcheckaustin.com/soundcheck-austin/",
+        "source": "https://www.soundcheckaustin.com/soundcheck-austin/",
+        "position": "Published service address.",
+        "miles": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.672505,
+          30.27554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "satx",
+      "properties": {
+        "name": "Space ATX",
+        "address": "7915 Menchaca Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Hourly session",
+        "off": [
+          "Band room"
+        ],
+        "mode": [
+          "Hourly session"
+        ],
+        "access": [
+          "Equipped rooms"
+        ],
+        "note": "The South Austin facility rents rehearsal rooms. Check which amps and drums are included, especially during festival weeks.",
+        "website": "https://spaceatx.com/rehearse/",
+        "source": "https://spaceatx.com/rehearse/",
+        "position": "Published service address.",
+        "miles": 6.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.811262,
+          30.191699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coop",
+      "properties": {
+        "name": "Band Co-Op Rehearsal Studios",
+        "address": "9201 Brown Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Hourly session",
+        "off": [
+          "Band room"
+        ],
+        "mode": [
+          "Hourly session",
+          "Monthly tenancy"
+        ],
+        "access": [
+          "Ask about gear rental"
+        ],
+        "note": "The Brown Lane complex offers monthly and hourly rooms. Ask separately about vacancies and gear rentals.",
+        "website": "https://i68596.wixsite.com/bandcoopstudios",
+        "source": "https://i68596.wixsite.com/bandcoopstudios",
+        "position": "Published service address.",
+        "miles": 7.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.671984,
+          30.348072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "found",
+      "properties": {
+        "name": "Found Sound ATX",
+        "address": "305 Victor St, Austin, TX",
+        "town": "Austin",
+        "kind": "Reserve a session",
+        "off": [
+          "Practice room"
+        ],
+        "mode": [
+          "Reserve a session"
+        ],
+        "access": [
+          "See room inventory"
+        ],
+        "note": "The operator gives detailed directions and parking notes for the Victor Street rooms. Confirm room size and load-in time.",
+        "website": "https://foundsoundatx.com/general-info-faq",
+        "source": "https://foundsoundatx.com/general-info-faq",
+        "position": "Published service address.",
+        "miles": 8.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.681012,
+          30.375907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riff",
+      "properties": {
+        "name": "The Riff House",
+        "address": "894 Summit St, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Hourly session",
+        "off": [
+          "Band room"
+        ],
+        "mode": [
+          "Hourly session"
+        ],
+        "access": [
+          "Equipped rooms"
+        ],
+        "note": "The Round Rock facility publishes separate room descriptions. Select a room for the band's size and check the listed equipment.",
+        "website": "https://www.theriffhouse.com/rooms-1",
+        "source": "https://www.theriffhouse.com/rooms-1",
+        "position": "Published service address.",
+        "miles": 17.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.685288,
+          30.513797
+        ]
+      }
+    }
+  ]
+}

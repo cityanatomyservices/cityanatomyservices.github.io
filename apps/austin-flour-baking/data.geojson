@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sd",
+      "properties": {
+        "name": "Sour Duck Market",
+        "address": "1814 E Martin Luther King Jr Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bakery stockist",
+        "off": [
+          "Texas flour"
+        ],
+        "mode": [
+          "Bakery stockist"
+        ],
+        "access": [
+          "Check shelf stock"
+        ],
+        "note": "The mill lists this east Austin bakery as a stockist. Ask what is bagged for retail that day.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://bartonspringsmill.com/pages/where-to-buy",
+        "position": "Published service address.",
+        "miles": 1.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721613,
+          30.280031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cmn",
+      "properties": {
+        "name": "Central Market – North Lamar",
+        "address": "4001 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bulk department",
+        "off": [
+          "Texas flour",
+          "Bulk ingredients"
+        ],
+        "mode": [
+          "Bulk department"
+        ],
+        "access": [
+          "Check bin stock"
+        ],
+        "note": "The mill names this Central Market bulk section as an Austin stockist. Check the current bin label for the particular grain.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://bartonspringsmill.com/pages/where-to-buy",
+        "position": "Published service address.",
+        "miles": 2.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7399,
+          30.307356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cms",
+      "properties": {
+        "name": "Central Market – Westgate",
+        "address": "4477 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bulk department",
+        "off": [
+          "Texas flour",
+          "Bulk ingredients"
+        ],
+        "mode": [
+          "Bulk department"
+        ],
+        "access": [
+          "Check bin stock"
+        ],
+        "note": "The South Lamar bulk department is on the mill's stockist list. Call if the recipe depends on a specific flour.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://bartonspringsmill.com/pages/where-to-buy",
+        "position": "Published service address.",
+        "miles": 4.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.797309,
+          30.231031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ott",
+      "properties": {
+        "name": "Over the Top Cake Supplies – Austin",
+        "address": "9070 Research Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Baking supplier",
+        "off": [
+          "Decorating supplies",
+          "Baking tools"
+        ],
+        "mode": [
+          "Baking supplier"
+        ],
+        "access": [
+          "Shop counter"
+        ],
+        "note": "The Austin baking-supply store is in Suite 203. Bring the pan dimensions when matching boards, boxes or decorating supplies.",
+        "website": "https://overthetopcakesupplies.com/location/austin/",
+        "source": "https://overthetopcakesupplies.com/location/austin/",
+        "position": "Published service address.",
+        "miles": 7.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.727901,
+          30.372625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bsmi",
+      "properties": {
+        "name": "Barton Springs Mill – order pickup",
+        "address": "16604 Fitzhugh Rd Unit B, Dripping Springs, TX",
+        "town": "Dripping Springs",
+        "kind": "Mill",
+        "off": [
+          "Texas flour",
+          "Grain"
+        ],
+        "mode": [
+          "Mill"
+        ],
+        "access": [
+          "Preorder pickup"
+        ],
+        "note": "Order from the mill online before collecting at Unit B. The neighboring bakehouse has a different purchasing arrangement.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://bartonspringsmill.com/pages/where-to-buy",
+        "position": "Published service address.",
+        "miles": 18.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.05606,
+          30.245974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abby",
+      "properties": {
+        "name": "Abby Jane Bakeshop",
+        "address": "16604 Fitzhugh Rd Unit C, Dripping Springs, TX",
+        "town": "Dripping Springs",
+        "kind": "Bakery stockist",
+        "off": [
+          "Texas flour"
+        ],
+        "mode": [
+          "Bakery stockist"
+        ],
+        "access": [
+          "Check shelf stock"
+        ],
+        "note": "Use the shared Treaty Oak entrance and follow signs to the white building beside the mill. Confirm shelf stock before a flour-only trip.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://abbyjanebakes.com/location--hours",
+        "position": "Published service address.",
+        "miles": 18.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.05588,
+          30.245931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sanford",
+      "properties": {
+        "name": "Sanford Sourdough Bakery",
+        "address": "1025 Sendero Springs Dr, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Bakery stockist",
+        "off": [
+          "Texas flour"
+        ],
+        "mode": [
+          "Bakery stockist"
+        ],
+        "access": [
+          "Check shelf stock"
+        ],
+        "note": "A Round Rock stop on the mill's retailer list. Check the current availability of flour for home baking.",
+        "website": "https://bartonspringsmill.com/pages/where-to-buy",
+        "source": "https://bartonspringsmill.com/pages/where-to-buy",
+        "position": "Published service address.",
+        "miles": 19.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.737195,
+          30.54983
+        ]
+      }
+    }
+  ]
+}

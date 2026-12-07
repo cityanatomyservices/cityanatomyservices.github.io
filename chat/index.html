@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="/planner/wizard.css?v=20261129b">
   <link rel="stylesheet" href="/classifieds/style.css?v=20261104c">
   <link rel="stylesheet" href="/shared/comments.css?v=20261030e">
-<script src="/shared/map-ui.js?v=20261207gather1"></script>
+<script src="/shared/map-ui.js?v=20261207atlas7"></script>
 </head>
 <body>
   <div class="page">
@@ -150,6 +150,7 @@
       <h2 id="paid-features-title">Paid Features</h2>
       <form method="dialog"><button class="map-card-close" aria-label="Close Paid Features" autofocus>×</button></form>
     </header>
+    <p id="guide-testing-note" hidden>Maps, field guides and their chats are free during site testing.</p>
     <section>
       <h3><a href="/geofences/manage/" target="_top">Geofences</a></h3>
       <p>Create a chat circle for a place and set the hours people can join.</p>
@@ -180,6 +181,27 @@
       <h3><button type="button" class="feature-menu-button" id="open-life-with-pets" aria-haspopup="dialog" aria-controls="life-with-pets">Life With Pets Guides <span aria-hidden="true">›</span></button></h3>
     </section>
     <section>
+      <h3><button type="button" class="feature-menu-button" id="open-backyard-barbecue" aria-haspopup="dialog" aria-controls="backyard-barbecue">Austin Backyard Barbecue Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-move-out" aria-haspopup="dialog" aria-controls="move-out">Austin Move-Out Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-specialty-pantry" aria-haspopup="dialog" aria-controls="specialty-pantry">Austin Specialty Pantry Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-kids-for-less" aria-haspopup="dialog" aria-controls="kids-for-less">Growing Up in Austin for Less Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-repair-shops" aria-haspopup="dialog" aria-controls="repair-shops">Austin Repair Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-play-music" aria-haspopup="dialog" aria-controls="play-music">Play Music in Austin Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
+      <h3><button type="button" class="feature-menu-button" id="open-game-tables" aria-haspopup="dialog" aria-controls="game-tables">Find a Game Table in Austin Guides <span aria-hidden="true">›</span></button></h3>
+    </section>
+    <section>
       <h3><a href="/merch/" target="_top">Merch</a></h3>
       <p>Find updates on merchandise inspired by Austin.chat’s maps and tours.</p>
     </section>
@@ -191,8 +213,8 @@
     </header>
     <nav aria-labelledby="walk-bike-tours-title">
       <ul id="walk-bike-tour-list">
-        <li><a href="/apps/moontower/" target="_top"><span>Moontower</span><small>Pro</small></a></li>
-        <li><a href="/apps/1885/" target="_top"><span>The 1885 Murder Tour</span><small>Pro</small></a></li>
+        <li><a href="/apps/moontower/" target="_top"><span>Moontower</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/1885/" target="_top"><span>The 1885 Murder Tour</span><small data-pro-label>Pro</small></a></li>
         <li><a href="/apps/tejano-trail/" target="_top"><span>Austin Tejano Trails</span><small>Free</small></a></li>
         <li><a href="/apps/red-river-after-dark/" target="_top"><span>Red River After Dark</span><small>Free</small></a></li>
         <li><a href="/apps/south-congress-neon/" target="_top"><span>South Congress Neon</span><small>Free</small></a></li>
@@ -212,18 +234,18 @@
         <li><a href="/maps/austin-records/" target="_top"><span>Austin Record Shops</span><small>Free</small></a></li>
         <li><a href="/maps/austin-vintage/" target="_top"><span>Austin Vintage &amp; Thrift</span><small>Free</small></a></li>
         <li><a href="/maps/austin-golf/" target="_top"><span>Austin Golf Guide</span><small>Free</small></a></li>
-        <li><a href="/apps/austin-horseback-riding/" target="_top"><span>Recreational Horseback Riding in Greater Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-golf-courses/" target="_top"><span>Golf in the Austin Region</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-bike-shops/" target="_top"><span>E-Bike and Bicycle Shops in Greater Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-vintage-guitar/" target="_top"><span>Vintage and Used Guitar Shops in Greater Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-toy-stores/" target="_top"><span>Toy Stores &amp; Children's Specialty Retailers in Greater Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/PoolOpenings/" target="_top"><span>Austin Pool Openings</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-pizza/" target="_top"><span>Pizza in Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-high-fashion/" target="_top"><span>High Fashion in Greater Austin</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-boot-trail/" target="_top"><span>The Austin Boot Trail</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-hifi/" target="_top"><span>Austin Hi-Fi</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-spas-and-hot-tubs/" target="_top"><span>Austin Soaks – Spas &amp; Hot Tubs</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-exercise/" target="_top"><span>Austin in Motion</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-horseback-riding/" target="_top"><span>Recreational Horseback Riding in Greater Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-golf-courses/" target="_top"><span>Golf in the Austin Region</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-bike-shops/" target="_top"><span>E-Bike and Bicycle Shops in Greater Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-vintage-guitar/" target="_top"><span>Vintage and Used Guitar Shops in Greater Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-toy-stores/" target="_top"><span>Toy Stores &amp; Children's Specialty Retailers in Greater Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/PoolOpenings/" target="_top"><span>Austin Pool Openings</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-pizza/" target="_top"><span>Pizza in Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-high-fashion/" target="_top"><span>High Fashion in Greater Austin</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-boot-trail/" target="_top"><span>The Austin Boot Trail</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-hifi/" target="_top"><span>Austin Hi-Fi</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-spas-and-hot-tubs/" target="_top"><span>Austin Soaks – Spas &amp; Hot Tubs</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-exercise/" target="_top"><span>Austin in Motion</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -235,15 +257,15 @@
     <nav aria-labelledby="home-construction-title">
       <ul id="home-construction-list">
         <li><a href="/field-guides/austin-home-construction/" target="_top"><span>The Austin Materials Book</span><small>PDF · 40 pages</small></a></li>
-        <li><a href="/apps/austin-landscape-supply/" target="_top"><span>Gravel &amp; Landscape Supply Yards</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-native-nurseries/" target="_top"><span>Native Plants &amp; Shade Trees</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-appliance-outlets/" target="_top"><span>Appliance Outlets &amp; Builder Packages</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-masonry-yards/" target="_top"><span>Patio Stone, Brick &amp; Pavers</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-countertop-slabs/" target="_top"><span>Countertop Slabs &amp; Remnants</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-architectural-salvage/" target="_top"><span>Architectural Salvage &amp; Reclaimed Materials</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-specialty-lumber/" target="_top"><span>Decking, Cedar &amp; Specialty Lumber</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-cabinets-vanities/" target="_top"><span>Cabinets &amp; Bathroom Vanities</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-rainwater-irrigation/" target="_top"><span>Rainwater Tanks, Irrigation &amp; Drainage</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-landscape-supply/" target="_top"><span>Gravel &amp; Landscape Supply Yards</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-native-nurseries/" target="_top"><span>Native Plants &amp; Shade Trees</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-appliance-outlets/" target="_top"><span>Appliance Outlets &amp; Builder Packages</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-masonry-yards/" target="_top"><span>Patio Stone, Brick &amp; Pavers</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-countertop-slabs/" target="_top"><span>Countertop Slabs &amp; Remnants</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-architectural-salvage/" target="_top"><span>Architectural Salvage &amp; Reclaimed Materials</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-specialty-lumber/" target="_top"><span>Decking, Cedar &amp; Specialty Lumber</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-cabinets-vanities/" target="_top"><span>Cabinets &amp; Bathroom Vanities</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-rainwater-irrigation/" target="_top"><span>Rainwater Tanks, Irrigation &amp; Drainage</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -255,13 +277,13 @@
     <nav aria-labelledby="maker-workshops-title">
       <ul id="maker-workshops-list">
         <li><a href="/field-guides/austin-maker-workshops/" target="_top"><span>Made in Austin</span><small>PDF · 40 pages</small></a></li>
-        <li><a href="/apps/austin-pottery-kilns/" target="_top"><span>Pottery Studios, Kilns &amp; Clay</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-woodworking/" target="_top"><span>Woodworking Shops, Classes &amp; Lumber</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-sewing-fiber/" target="_top"><span>Sewing, Quilting &amp; Fiber Arts</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-jewelry-metalsmithing/" target="_top"><span>Jewelry, Metalsmithing &amp; Lapidary</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-printmaking-bookarts/" target="_top"><span>Printmaking, Letterpress &amp; Book Arts</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-film-darkrooms/" target="_top"><span>Film Labs, Camera Counters &amp; Darkrooms</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-digital-fabrication/" target="_top"><span>3D Printing, Laser Cutting &amp; CNC</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-pottery-kilns/" target="_top"><span>Pottery Studios, Kilns &amp; Clay</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-woodworking/" target="_top"><span>Woodworking Shops, Classes &amp; Lumber</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-sewing-fiber/" target="_top"><span>Sewing, Quilting &amp; Fiber Arts</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-jewelry-metalsmithing/" target="_top"><span>Jewelry, Metalsmithing &amp; Lapidary</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-printmaking-bookarts/" target="_top"><span>Printmaking, Letterpress &amp; Book Arts</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-film-darkrooms/" target="_top"><span>Film Labs, Camera Counters &amp; Darkrooms</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-digital-fabrication/" target="_top"><span>3D Printing, Laser Cutting &amp; CNC</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -273,12 +295,12 @@
     <nav aria-labelledby="highland-lakes-title">
       <ul id="highland-lakes-list">
         <li><a href="/field-guides/highland-lakes-river-life/" target="_top"><span>Ashore in the Highland Lakes</span><small>PDF · 40 pages</small></a></li>
-        <li><a href="/apps/highland-lakes-boat-ramps/" target="_top"><span>Boat Ramps &amp; Trailer Launches</span><small>Pro</small></a></li>
-        <li><a href="/apps/highland-lakes-paddling/" target="_top"><span>Kayak, Canoe &amp; Paddleboard Access</span><small>Pro</small></a></li>
-        <li><a href="/apps/highland-lakes-marinas/" target="_top"><span>Marinas, Fuel Docks &amp; Slips</span><small>Pro</small></a></li>
-        <li><a href="/apps/highland-lakes-shore-fishing/" target="_top"><span>Shore Fishing &amp; Public Piers</span><small>Pro</small></a></li>
-        <li><a href="/apps/highland-lakes-swimming/" target="_top"><span>Swim Coves, Beaches &amp; River Access</span><small>Pro</small></a></li>
-        <li><a href="/apps/highland-lakes-boat-repair/" target="_top"><span>Boat Repair, Propellers &amp; Marine Service</span><small>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-boat-ramps/" target="_top"><span>Boat Ramps &amp; Trailer Launches</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-paddling/" target="_top"><span>Kayak, Canoe &amp; Paddleboard Access</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-marinas/" target="_top"><span>Marinas, Fuel Docks &amp; Slips</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-shore-fishing/" target="_top"><span>Shore Fishing &amp; Public Piers</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-swimming/" target="_top"><span>Swim Coves, Beaches &amp; River Access</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/highland-lakes-boat-repair/" target="_top"><span>Boat Repair, Propellers &amp; Marine Service</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -290,12 +312,12 @@
     <nav aria-labelledby="party-events-title">
       <ul id="party-events-list">
         <li><a href="/field-guides/austin-parties-weddings-events/" target="_top"><span>Gather in Austin</span><small>PDF · 40 pages</small></a></li>
-        <li><a href="/apps/austin-wedding-event-venues/" target="_top"><span>Wedding &amp; Event Venues</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-private-dining/" target="_top"><span>Private Dining &amp; Group Rooms</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-party-event-rentals/" target="_top"><span>Tents, Tables &amp; Event Rentals</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-event-catering/" target="_top"><span>Caterers &amp; Party Food</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-event-flowers/" target="_top"><span>Wedding Flowers &amp; Event Florists</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-event-sound-lighting/" target="_top"><span>Event Sound, Lighting &amp; AV</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-wedding-event-venues/" target="_top"><span>Wedding &amp; Event Venues</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-private-dining/" target="_top"><span>Private Dining &amp; Group Rooms</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-party-event-rentals/" target="_top"><span>Tents, Tables &amp; Event Rentals</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-event-catering/" target="_top"><span>Caterers &amp; Party Food</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-event-flowers/" target="_top"><span>Wedding Flowers &amp; Event Florists</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-event-sound-lighting/" target="_top"><span>Event Sound, Lighting &amp; AV</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -307,11 +329,123 @@
     <nav aria-labelledby="life-with-pets-title">
       <ul id="life-with-pets-list">
         <li><a href="/field-guides/austin-life-with-pets/" target="_top"><span>Austin With Pets</span><small>PDF · 40 pages</small></a></li>
-        <li><a href="/apps/austin-off-leash-dog-parks/" target="_top"><span>Off-Leash Dog Parks &amp; Trails</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-pet-boarding-daycare/" target="_top"><span>Pet Boarding &amp; Daycare</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-groomers-dog-washes/" target="_top"><span>Groomers &amp; Self-Service Pet Washes</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-dog-training-agility/" target="_top"><span>Dog Training, Agility &amp; Classes</span><small>Pro</small></a></li>
-        <li><a href="/apps/austin-low-cost-pet-clinics/" target="_top"><span>Low-Cost Pet Clinics &amp; Mobile Stops</span><small>Pro</small></a></li>
+        <li><a href="/apps/austin-off-leash-dog-parks/" target="_top"><span>Off-Leash Dog Parks &amp; Trails</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-pet-boarding-daycare/" target="_top"><span>Pet Boarding &amp; Daycare</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-groomers-dog-washes/" target="_top"><span>Groomers &amp; Self-Service Pet Washes</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-dog-training-agility/" target="_top"><span>Dog Training, Agility &amp; Classes</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-low-cost-pet-clinics/" target="_top"><span>Low-Cost Pet Clinics &amp; Mobile Stops</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="backyard-barbecue" aria-labelledby="backyard-barbecue-title">
+    <header>
+      <h2 id="backyard-barbecue-title">Austin Backyard Barbecue Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="backyard-barbecue-title">
+      <ul id="backyard-barbecue-list">
+        <li><a href="/field-guides/austin-backyard-barbecue/" target="_top"><span>Your First Austin Brisket</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-butchers-brisket/" target="_top"><span>Butchers &amp; Barbecue Cuts</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-cooking-wood/" target="_top"><span>Cooking Wood, Charcoal &amp; Pellets</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-smokers-grills/" target="_top"><span>Smokers &amp; Grill Showrooms</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-barbecue-provisions/" target="_top"><span>Barbecue Tools, Rubs &amp; Supplies</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-barbecue-classes/" target="_top"><span>Barbecue Classes &amp; Pit Lessons</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="move-out" aria-labelledby="move-out-title">
+    <header>
+      <h2 id="move-out-title">Austin Move-Out Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="move-out-title">
+      <ul id="move-out-list">
+        <li><a href="/field-guides/austin-move-out/" target="_top"><span>Keys Back on Sunday</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-sell-consign/" target="_top"><span>Sell &amp; Consign Before Moving</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-donate-household/" target="_top"><span>Furniture &amp; Household Donations</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-hard-to-recycle/" target="_top"><span>Hard-to-Recycle Materials</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-moving-containers/" target="_top"><span>Moving Boxes, Bins &amp; Supplies</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-bulky-items/" target="_top"><span>Bulky Pickup &amp; Self-Haul</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="specialty-pantry" aria-labelledby="specialty-pantry-title">
+    <header>
+      <h2 id="specialty-pantry-title">Austin Specialty Pantry Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="specialty-pantry-title">
+      <ul id="specialty-pantry-list">
+        <li><a href="/field-guides/austin-specialty-pantry/" target="_top"><span>The Austin Pantry Run</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-tortillas-masa/" target="_top"><span>Tortillas, Masa &amp; Corn</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-east-asian-groceries/" target="_top"><span>East &amp; Southeast Asian Groceries</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-south-asian-groceries/" target="_top"><span>South Asian Groceries</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-mediterranean-markets/" target="_top"><span>Middle Eastern &amp; Mediterranean Markets</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-flour-baking/" target="_top"><span>Texas Grains, Flour &amp; Baking Supplies</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="kids-for-less" aria-labelledby="kids-for-less-title">
+    <header>
+      <h2 id="kids-for-less-title">Growing Up in Austin for Less Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="kids-for-less-title">
+      <ul id="kids-for-less-list">
+        <li><a href="/field-guides/austin-kids-for-less/" target="_top"><span>The Hand-Me-Down Years</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-kids-resale/" target="_top"><span>Children’s Resale Shops &amp; Sales</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-family-gear-rentals/" target="_top"><span>Baby &amp; Travel Gear Rentals</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-play-lending/" target="_top"><span>Toy Libraries, Play Kits &amp; Exchanges</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-youth-sports-resale/" target="_top"><span>Used Youth Sports Gear</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-kids-gear-buyback/" target="_top"><span>Sell, Swap &amp; Pass On Kids’ Gear</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="repair-shops" aria-labelledby="repair-shops-title">
+    <header>
+      <h2 id="repair-shops-title">Austin Repair Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="repair-shops-title">
+      <ul id="repair-shops-list">
+        <li><a href="/field-guides/austin-repair-shops/" target="_top"><span>Who Can Fix This in Austin?</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-boot-shoe-repair/" target="_top"><span>Boot &amp; Shoe Repair</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-denim-alterations/" target="_top"><span>Alterations, Denim &amp; Zippers</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-bag-leather-repair/" target="_top"><span>Bags, Luggage &amp; Leather Repair</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-edge-sharpening/" target="_top"><span>Kitchen &amp; Garden Sharpening</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-lamp-appliance-repair/" target="_top"><span>Lamp &amp; Small Appliance Repair</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="play-music" aria-labelledby="play-music-title">
+    <header>
+      <h2 id="play-music-title">Play Music in Austin Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="play-music-title">
+      <ul id="play-music-list">
+        <li><a href="/field-guides/austin-play-music/" target="_top"><span>From Practice Room to Stage</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-rehearsal-rooms/" target="_top"><span>Rehearsal &amp; Practice Rooms</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-instrument-hire/" target="_top"><span>Instrument &amp; Amplifier Rentals</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-instrument-repair/" target="_top"><span>Instrument &amp; Amplifier Repair</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-recording-rooms/" target="_top"><span>Recording Studios &amp; Engineers</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-jams-open-mics/" target="_top"><span>Open Mics &amp; Music Jams</span><small data-pro-label>Pro</small></a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <dialog class="home-map-card feature-drawer" id="game-tables" aria-labelledby="game-tables-title">
+    <header>
+      <h2 id="game-tables-title">Find a Game Table in Austin Guides</h2>
+      <form method="dialog"><button class="feature-back" aria-label="Back to Paid Features" autofocus>‹ Back</button></form>
+    </header>
+    <nav aria-labelledby="game-tables-title">
+      <ul id="game-tables-list">
+        <li><a href="/field-guides/austin-game-tables/" target="_top"><span>A Seat at the Table</span><small>PDF · 40 pages</small></a></li>
+        <li><a href="/apps/austin-board-game-libraries/" target="_top"><span>Board-Game Cafés &amp; Libraries</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-trading-card-play/" target="_top"><span>Trading Cards &amp; Organized Play</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-role-playing-tables/" target="_top"><span>Role-Playing Tables &amp; Groups</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-miniatures-paint/" target="_top"><span>Miniatures, Paint &amp; Hobby Nights</span><small data-pro-label>Pro</small></a></li>
+        <li><a href="/apps/austin-book-a-game-table/" target="_top"><span>Reservable Game Tables &amp; Rooms</span><small data-pro-label>Pro</small></a></li>
       </ul>
     </nav>
   </dialog>
@@ -423,6 +557,6 @@
   <script type="module" src="./around-me.mjs?v=20261129d"></script>
   <!-- End home map only -->
   <script src="./parking.js?v=20261115b"></script>
-  <script src="./map.js?v=20261206shop"></script>
+  <script src="./map.js?v=20261207atlas7"></script>
 </body>
 </html>

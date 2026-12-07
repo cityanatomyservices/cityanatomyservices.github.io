@@ -56,7 +56,8 @@ const mapPage = path.join(root, 'chat', 'index.html');
 const mapHtml = fs.readFileSync(mapPage, 'utf8');
 function drawerLink(app) {
   const href = '/' + encodeURIComponent(app.kind || 'apps') + '/' + encodeURIComponent(app.slug) + '/';
-  return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span><small>${app.requiredPlan === 'pro' ? 'Pro' : 'Free'}</small></a></li>`;
+  const badge = app.requiredPlan === 'pro' ? '<small data-pro-label>Pro</small>' : '<small>Free</small>';
+  return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span>${badge}</a></li>`;
 }
 let updatedMap = mapHtml;
 for (const [id, category] of [
@@ -66,7 +67,14 @@ for (const [id, category] of [
   ['maker-workshops-list', 'Austin Maker & Workshop Guides'],
   ['highland-lakes-list', 'Highland Lakes & River Life Guides'],
   ['party-events-list', 'Parties, Weddings & Event Services Guides'],
-  ['life-with-pets-list', 'Life With Pets Guides']
+  ['life-with-pets-list', 'Life With Pets Guides'],
+  ['backyard-barbecue-list', 'Austin Backyard Barbecue Guides'],
+  ['move-out-list', 'Austin Move-Out Guides'],
+  ['specialty-pantry-list', 'Austin Specialty Pantry Guides'],
+  ['kids-for-less-list', 'Growing Up in Austin for Less Guides'],
+  ['repair-shops-list', 'Austin Repair Guides'],
+  ['play-music-list', 'Play Music in Austin Guides'],
+  ['game-tables-list', 'Find a Game Table in Austin Guides']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');

@@ -58,7 +58,42 @@ declare
     'austin-pet-boarding-daycare',
     'austin-groomers-dog-washes',
     'austin-dog-training-agility',
-    'austin-low-cost-pet-clinics'];
+    'austin-low-cost-pet-clinics',
+    'austin-butchers-brisket',
+    'austin-cooking-wood',
+    'austin-smokers-grills',
+    'austin-barbecue-provisions',
+    'austin-barbecue-classes',
+    'austin-sell-consign',
+    'austin-donate-household',
+    'austin-hard-to-recycle',
+    'austin-moving-containers',
+    'austin-bulky-items',
+    'austin-tortillas-masa',
+    'austin-east-asian-groceries',
+    'austin-south-asian-groceries',
+    'austin-mediterranean-markets',
+    'austin-flour-baking',
+    'austin-kids-resale',
+    'austin-family-gear-rentals',
+    'austin-play-lending',
+    'austin-youth-sports-resale',
+    'austin-kids-gear-buyback',
+    'austin-boot-shoe-repair',
+    'austin-denim-alterations',
+    'austin-bag-leather-repair',
+    'austin-edge-sharpening',
+    'austin-lamp-appliance-repair',
+    'austin-rehearsal-rooms',
+    'austin-instrument-hire',
+    'austin-instrument-repair',
+    'austin-recording-rooms',
+    'austin-jams-open-mics',
+    'austin-board-game-libraries',
+    'austin-trading-card-play',
+    'austin-role-playing-tables',
+    'austin-miniatures-paint',
+    'austin-book-a-game-table'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');
@@ -114,5 +149,27 @@ begin
         where m->>'body'=msg and not (m->>'self')::boolean), 'Wrong room history for '||room||' in '||other_room;
     end loop;
   end loop;
+end$$;
+reset role;
+update billing_private.testing_settings set visitors_enabled=true,pro_enabled=true where singleton;
+set local role authenticated;
+do $$
+declare
+  sender_visit uuid:=gen_random_uuid(); reader_visit uuid:=gen_random_uuid(); other_visit uuid:=gen_random_uuid();
+  sender_ticket uuid; reader_ticket uuid; other_ticket uuid;
+  body text:='visitor-qa-'||gen_random_uuid();
+  snapshot jsonb;
+begin
+  perform set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('tourqa.b'),'is_anonymous',true)::text,true);
+  reader_ticket:=(public.tour_chat('austin-cooking-wood',reader_visit)->>'ticket')::uuid;
+  other_ticket:=(public.tour_chat('austin-smokers-grills',other_visit)->>'ticket')::uuid;
+  perform set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('tourqa.a'),'is_anonymous',true)::text,true);
+  sender_ticket:=(public.tour_chat('austin-cooking-wood',sender_visit)->>'ticket')::uuid;
+  perform public.tour_chat('austin-cooking-wood',sender_visit,sender_ticket,body,gen_random_uuid());
+  perform set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('tourqa.b'),'is_anonymous',true)::text,true);
+  snapshot:=public.tour_chat('austin-cooking-wood',reader_visit,reader_ticket);
+  assert exists(select 1 from jsonb_array_elements(snapshot->'messages') m where m->>'body'=body);
+  snapshot:=public.tour_chat('austin-smokers-grills',other_visit,other_ticket);
+  assert not exists(select 1 from jsonb_array_elements(snapshot->'messages') m where m->>'body'=body);
 end$$;
 rollback;

@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sam",
+      "properties": {
+        "name": "South Austin Music",
+        "address": "1402 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Repair",
+        "off": [
+          "Guitar",
+          "Amplifier"
+        ],
+        "mode": [
+          "Repair"
+        ],
+        "access": [
+          "Confirm intake"
+        ],
+        "note": "This shop publishes guitar and amplifier repair information. Confirm intake for the specific instrument or amp.",
+        "website": "https://www.southaustinmusic.com/instrument-repair/",
+        "source": "https://www.southaustinmusic.com/instrument-repair/",
+        "position": "Published service address.",
+        "miles": 1.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.765031,
+          30.253886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "avg",
+      "properties": {
+        "name": "Austin Vintage Guitars",
+        "address": "4306 Red River St, Austin, TX",
+        "town": "Austin",
+        "kind": "Setup",
+        "off": [
+          "Guitar",
+          "Bass"
+        ],
+        "mode": [
+          "Setup",
+          "Fretwork"
+        ],
+        "access": [
+          "Ask workshop"
+        ],
+        "note": "The Red River shop has a repair department. Describe the playing problem and ask about the bench queue.",
+        "website": "https://www.austinvintageguitars.com/repairs",
+        "source": "https://www.austinvintageguitars.com/repairs",
+        "position": "Published service address.",
+        "miles": 2.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721288,
+          30.302712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sts",
+      "properties": {
+        "name": "Strait Music – Westlake",
+        "address": "3201 Bee Caves Rd, West Lake Hills, TX",
+        "town": "West Lake Hills",
+        "kind": "Band instrument service",
+        "off": [
+          "Brass",
+          "Woodwinds",
+          "Orchestral strings"
+        ],
+        "mode": [
+          "Band instrument service"
+        ],
+        "access": [
+          "Confirm intake"
+        ],
+        "note": "The south-side Strait store is on Bee Caves Road. Confirm the correct branch for rental or service.",
+        "website": "https://www.straitmusic.com/pages/repairs",
+        "source": "https://www.straitmusic.com/pages/south-location",
+        "position": "Published service address.",
+        "miles": 3.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.800276,
+          30.27349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sf",
+      "properties": {
+        "name": "Straight Frets",
+        "address": "5214 Burleson Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Setup",
+        "off": [
+          "Guitar",
+          "Bass"
+        ],
+        "mode": [
+          "Setup",
+          "Fretwork"
+        ],
+        "access": [
+          "Ask workshop"
+        ],
+        "note": "The Austin workshop is in Suite 501. Discuss fretwork or setup and give the technician your usual tuning and string gauge.",
+        "website": "https://straightfrets.com/",
+        "source": "https://straightfrets.com/",
+        "position": "Published service address.",
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.726668,
+          30.211083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stn",
+      "properties": {
+        "name": "Strait Music – North",
+        "address": "13945 N Highway 183, Austin, TX",
+        "town": "Austin",
+        "kind": "Band instrument service",
+        "off": [
+          "Brass",
+          "Woodwinds",
+          "Orchestral strings"
+        ],
+        "mode": [
+          "Band instrument service"
+        ],
+        "access": [
+          "Confirm intake"
+        ],
+        "note": "The North Austin store offers school instrument rentals. Give the counter the director's instrument and accessory list.",
+        "website": "https://www.straitmusic.com/pages/repairs",
+        "source": "https://www.straitmusic.com/pages/north-location",
+        "position": "Published service address.",
+        "miles": 14.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.796001,
+          30.470807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "btn",
+      "properties": {
+        "name": "Better Than New Band Repair",
+        "address": "1402 Chisholm Trail Rd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Band instrument service",
+        "off": [
+          "Brass",
+          "Woodwinds"
+        ],
+        "mode": [
+          "Band instrument service"
+        ],
+        "access": [
+          "Make appointment"
+        ],
+        "note": "The shop asks customers to call or email for an appointment. Identify the wind instrument and the date it must be playable.",
+        "website": "https://www.btnbandrepair.com/contact.htm",
+        "source": "https://www.btnbandrepair.com/contact.htm",
+        "position": "Published service address.",
+        "miles": 17.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.692478,
+          30.520346
+        ]
+      }
+    }
+  ]
+}

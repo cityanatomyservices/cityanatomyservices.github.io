@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "KG",
+      "properties": {
+        "name": "KG BBQ at Oddwood",
+        "address": "3108 Manor Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Restaurant pit class",
+        "off": [
+          "Brisket",
+          "Lamb"
+        ],
+        "mode": [
+          "Restaurant pit class"
+        ],
+        "access": [
+          "Dated ticket"
+        ],
+        "note": "The Egyptian-Texan barbecue operator sells tickets to brisket and lamb classes. Use the event listing for the meeting place and arrival time.",
+        "website": "https://www.kgbbq.com/classes-and-events/",
+        "source": "https://www.kgbbq.com/classes-and-events/",
+        "position": "Published service address.",
+        "miles": 2.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.705291,
+          30.286818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hisign",
+      "properties": {
+        "name": "BrisketU at Hi Sign Brewing",
+        "address": "730 Shady Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Hosted brewery class",
+        "off": [
+          "Brisket",
+          "Fire management"
+        ],
+        "mode": [
+          "Hosted brewery class"
+        ],
+        "access": [
+          "Dated ticket"
+        ],
+        "note": "A scheduled BrisketU host in East Austin. Reserve the dated class through the instructor. The brewery also has ordinary taproom hours.",
+        "website": "https://brisketu.com/events/january-23rd-2027-brisketu-hi-sign-brewing/",
+        "source": "https://brisketu.com/events/january-23rd-2027-brisketu-hi-sign-brewing/",
+        "position": "Published service address.",
+        "miles": 2.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.697033,
+          30.254639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "celis",
+      "properties": {
+        "name": "BrisketU at Celis Brewery",
+        "address": "10001 Metric Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Hosted brewery class",
+        "off": [
+          "Poultry",
+          "Fire management"
+        ],
+        "mode": [
+          "Hosted brewery class"
+        ],
+        "access": [
+          "Dated ticket"
+        ],
+        "note": "The brewery hosts dated classes on the BrisketU calendar. Check the topic carefully. The published winter schedule includes a poultry session.",
+        "website": "https://brisketu.com/austin/",
+        "source": "https://brisketu.com/austin/",
+        "position": "Published service address.",
+        "miles": 7.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.715975,
+          30.379733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chud",
+      "properties": {
+        "name": "Chuds Provisions",
+        "address": "12109 Twin Creek Rd, Manchaca, TX",
+        "town": "Manchaca",
+        "kind": "Shop workshop",
+        "off": [
+          "Sausage making"
+        ],
+        "mode": [
+          "Shop workshop"
+        ],
+        "access": [
+          "Check next release"
+        ],
+        "note": "The Chud Shop is appointment-only. Arrange a visit through the operator before driving to Twin Creek Road. The shop has taught a hands-on grind, mix and casing class. The archived session shows the format. Ask for the next release before planning a visit.",
+        "website": "https://www.chudsbbq.com/products/sausage-making-class",
+        "source": "https://www.chudsbbq.com/pages/contact",
+        "position": "Published service address.",
+        "miles": 10.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.828289,
+          30.139747
+        ]
+      }
+    }
+  ]
+}

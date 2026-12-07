@@ -1,0 +1,163 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tip",
+      "properties": {
+        "name": "Tipler’s Lamp Shop",
+        "address": "5200 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Repair or shade matching",
+        "off": [
+          "Lamps",
+          "Shades"
+        ],
+        "mode": [
+          "Repair or shade matching"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "This Burnet Road shop handles lamp repair and shades. Photograph the full lamp and bring the existing shade when matching proportions.",
+        "website": "https://tiplerslampshop.com/",
+        "source": "https://tiplerslampshop.com/",
+        "position": "Published service address.",
+        "miles": 3.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739877,
+          30.323635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nws",
+      "properties": {
+        "name": "Northwest Sewing Center",
+        "address": "5448 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Machine service",
+        "off": [
+          "Sewing machines"
+        ],
+        "mode": [
+          "Machine service"
+        ],
+        "access": [
+          "Check model"
+        ],
+        "note": "The Burnet Road dealer provides sewing-machine service. Check model eligibility before transporting a heavy machine.",
+        "website": "https://nwsewingcenter.com/",
+        "source": "https://nwsewingcenter.com/",
+        "position": "Published service address.",
+        "miles": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740243,
+          30.329816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vac",
+      "properties": {
+        "name": "ATX Vacuum Solutions",
+        "address": "6720 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Appliance service",
+        "off": [
+          "Vacuums"
+        ],
+        "mode": [
+          "Appliance service"
+        ],
+        "access": [
+          "Check model"
+        ],
+        "note": "Use the shop's repair service for vacuums. Record the full model and symptoms, and ask whether to bring the hose or power head.",
+        "website": "https://www.atxvacuumsolutions.com/pages/repair-service",
+        "source": "https://www.atxvacuumsolutions.com/pages/repair-service",
+        "position": "Published service address.",
+        "miles": 5.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.738815,
+          30.343589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aussew",
+      "properties": {
+        "name": "Austin Sewing Machines & Quilting",
+        "address": "1601 S Interstate 35, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Machine service",
+        "off": [
+          "Sewing machines"
+        ],
+        "mode": [
+          "Machine service"
+        ],
+        "access": [
+          "Check model"
+        ],
+        "note": "The Round Rock shop publishes machine repair and intake information. Ask which foot pedal, power cord or accessories are needed.",
+        "website": "https://austinsewing.com/pages/machine-service-repair",
+        "source": "https://austinsewing.com/pages/machine-service-repair",
+        "position": "Published service address.",
+        "miles": 16.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.676671,
+          30.494758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "starl",
+      "properties": {
+        "name": "Star Antique",
+        "address": "301 River Rd, Wimberley, TX",
+        "town": "Wimberley",
+        "kind": "Restoration and repair",
+        "off": [
+          "Lamps",
+          "Shades",
+          "Vintage light fixtures"
+        ],
+        "mode": [
+          "Restoration and repair"
+        ],
+        "access": [
+          "Contact shop"
+        ],
+        "note": "The Wimberley shop specializes in vintage lighting, shades and restoration. The owner asks visitors to call ahead because buying trips can affect opening hours.",
+        "website": "https://www.starantique.com/index.html",
+        "source": "https://www.starantique.com/index.html",
+        "position": "Published service address.",
+        "miles": 28.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.10033,
+          29.996031
+        ]
+      }
+    }
+  ]
+}

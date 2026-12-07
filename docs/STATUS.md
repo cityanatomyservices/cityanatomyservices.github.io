@@ -1,5 +1,23 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Seven Austin activity guides
+
+Paid Features contains seven additional collections. Each opens with an illustrated 40-page PDF and five maps. The 35 maps carry 261 listings across the seven directories. A location may serve more than one buying or planning decision.
+
+| Field book | Individual map directories | Listings |
+| --- | --- | ---: |
+| [Your First Austin Brisket](/field-guides/austin-backyard-barbecue/) | [Butchers & Barbecue Cuts](/apps/austin-butchers-brisket/), [Cooking Wood, Charcoal & Pellets](/apps/austin-cooking-wood/), [Smokers & Grill Showrooms](/apps/austin-smokers-grills/), [Barbecue Tools, Rubs & Supplies](/apps/austin-barbecue-provisions/), [Barbecue Classes & Pit Lessons](/apps/austin-barbecue-classes/) | 44 |
+| [Keys Back on Sunday](/field-guides/austin-move-out/) | [Sell & Consign Before Moving](/apps/austin-sell-consign/), [Furniture & Household Donations](/apps/austin-donate-household/), [Hard-to-Recycle Materials](/apps/austin-hard-to-recycle/), [Moving Boxes, Bins & Supplies](/apps/austin-moving-containers/), [Bulky Pickup & Self-Haul](/apps/austin-bulky-items/) | 46 |
+| [The Austin Pantry Run](/field-guides/austin-specialty-pantry/) | [Tortillas, Masa & Corn](/apps/austin-tortillas-masa/), [East & Southeast Asian Groceries](/apps/austin-east-asian-groceries/), [South Asian Groceries](/apps/austin-south-asian-groceries/), [Middle Eastern & Mediterranean Markets](/apps/austin-mediterranean-markets/), [Texas Grains, Flour & Baking Supplies](/apps/austin-flour-baking/) | 32 |
+| [The Hand-Me-Down Years](/field-guides/austin-kids-for-less/) | [Children’s Resale Shops & Sales](/apps/austin-kids-resale/), [Baby & Travel Gear Rentals](/apps/austin-family-gear-rentals/), [Toy Libraries, Play Kits & Exchanges](/apps/austin-play-lending/), [Used Youth Sports Gear](/apps/austin-youth-sports-resale/), [Sell, Swap & Pass On Kids’ Gear](/apps/austin-kids-gear-buyback/) | 40 |
+| [Who Can Fix This in Austin?](/field-guides/austin-repair-shops/) | [Boot & Shoe Repair](/apps/austin-boot-shoe-repair/), [Alterations, Denim & Zippers](/apps/austin-denim-alterations/), [Bags, Luggage & Leather Repair](/apps/austin-bag-leather-repair/), [Kitchen & Garden Sharpening](/apps/austin-edge-sharpening/), [Lamp & Small Appliance Repair](/apps/austin-lamp-appliance-repair/) | 35 |
+| [From Practice Room to Stage](/field-guides/austin-play-music/) | [Rehearsal & Practice Rooms](/apps/austin-rehearsal-rooms/), [Instrument & Amplifier Rentals](/apps/austin-instrument-hire/), [Instrument & Amplifier Repair](/apps/austin-instrument-repair/), [Recording Studios & Engineers](/apps/austin-recording-rooms/), [Open Mics & Music Jams](/apps/austin-jams-open-mics/) | 33 |
+| [A Seat at the Table](/field-guides/austin-game-tables/) | [Board-Game Cafés & Libraries](/apps/austin-board-game-libraries/), [Trading Cards & Organized Play](/apps/austin-trading-card-play/), [Role-Playing Tables & Groups](/apps/austin-role-playing-tables/), [Miniatures, Paint & Hobby Nights](/apps/austin-miniatures-paint/), [Reservable Game Tables & Rooms](/apps/austin-book-a-game-table/) | 31 |
+
+Every map opens on a local cluster with all entries loaded. Use the bottom bar for the filter table, regional extent, CSV or that map's chat. Each book includes a regional atlas, five chapter maps with scannable map links, complete directories, operator and public-agency links, and image credits. Service-area bookings have no drive-to action. Event entries point to the organizer's calendar.
+
+Visitor testing is enabled. Guests can use the maps, PDFs and map chats. The menu reads the live testing state when labeling access. Pricing combinations and payment work are deferred to a separate session. Migration 0045 registers all 35 rooms. The room test exercises both membership access and two test guests talking in one room while a different room stays isolated. The private asset manifest contains 82 apps and 277 resources.
+
 ## 2026-12-07 – Parties, Weddings & Event Services and Life With Pets
 
 Two Paid Features directories cover 178 Greater Austin listings across eleven Pro maps. Each directory opens with a 40-page illustrated field book. Each map loads its full directory, starts in a local cluster, and has a filter table, CSV export, directions and its own chat room. Migration 0044 registers the eleven room slugs.

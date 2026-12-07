@@ -1,0 +1,381 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ausb",
+      "properties": {
+        "name": "Austin Resource Recovery – curbside booking",
+        "address": "2514 Business Center Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Home pickup",
+        "off": [
+          "Large household items"
+        ],
+        "mode": [
+          "Home pickup"
+        ],
+        "access": [
+          "Eligible service address"
+        ],
+        "note": "Service-area reference only. Book collection for an eligible residence online. A large apartment complex can have a private hauler.",
+        "website": "https://www.austintexas.gov/resource-recovery/programs/demand-bulk-brush-and-household-hazardous-waste-collection",
+        "source": "https://www.austintexas.gov/resource-recovery/programs/demand-bulk-brush-and-household-hazardous-waste-collection",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.737816,
+          30.213303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arr",
+      "properties": {
+        "name": "Austin Recycle and Reuse Center",
+        "address": "2514 Business Center Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "City recycling drop-off",
+        "off": [
+          "Large appliances",
+          "Exercise equipment"
+        ],
+        "mode": [
+          "City recycling drop-off"
+        ],
+        "access": [
+          "Book appointment"
+        ],
+        "note": "Book an appointment for your material stream. The city lists different rules for household chemicals, electronics and other materials. The city lists washers, dryers, stoves and other specified appliances.",
+        "website": "https://www.austintexas.gov/resource-recovery/locations/recycle-and-reuse-drop-center",
+        "source": "https://www.austintexas.gov/services/schedule-drop-recycle-reuse-drop-center",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.737816,
+          30.213303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cmcs",
+      "properties": {
+        "name": "CMC Recycling – Austin South",
+        "address": "710 Industrial Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Metal recycler",
+        "off": [
+          "Scrap metal"
+        ],
+        "mode": [
+          "Metal recycler"
+        ],
+        "access": [
+          "Confirm material and ID"
+        ],
+        "note": "The Industrial Boulevard yard serves individual scrap-metal sellers and publishes identification requirements. Call with the metal type and ask about excluded items before loading.",
+        "website": "https://www.cmcrecycling.com/locations/austin-south",
+        "source": "https://www.cmcrecycling.com/locations/austin-south",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.756633,
+          30.215045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wmcl",
+      "properties": {
+        "name": "Austin Community Landfill",
+        "address": "9900 Giles Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Self-haul",
+        "off": [
+          "Bulky solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check gate rate"
+        ],
+        "note": "WM lists a public disposal gate on Giles Road. Check current disposal hours, accepted loads, safety vest requirements and charges before arriving.",
+        "website": "https://www.wm.com/us/en/facility/austin-community",
+        "source": "https://www.wm.com/us/en/facility/austin-community",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.622656,
+          30.334288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tds",
+      "properties": {
+        "name": "TDS Landfill – Creedmoor",
+        "address": "3016 FM 1327, Creedmoor, TX",
+        "town": "Creedmoor",
+        "kind": "Self-haul",
+        "off": [
+          "Bulky solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check gate rate"
+        ],
+        "note": "A staffed disposal facility. Ask about gate rates, load covering, vehicle requirements and the item before driving.",
+        "website": "https://www.texasdisposal.com/contact/austin-landfill/",
+        "source": "https://www.texasdisposal.com/contact/austin-landfill/",
+        "position": "Published service address.",
+        "miles": 11.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.760132,
+          30.10236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gard",
+      "properties": {
+        "name": "Gardner Metal Recycling",
+        "address": "9701 US Highway 290 E, Austin, TX",
+        "town": "Austin",
+        "kind": "Metal recycler",
+        "off": [
+          "Scrap metal"
+        ],
+        "mode": [
+          "Metal recycler"
+        ],
+        "access": [
+          "Confirm material and ID"
+        ],
+        "note": "Use the signed entrance from the US 290 service road near Giles Lane. Give the recycler your metal type and confirm household-load acceptance and preparation before transport.",
+        "website": "https://www.gardnermetals.com/contact/",
+        "source": "https://www.gardnermetals.com/contact/",
+        "position": "Published service address.",
+        "miles": 11.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.936419,
+          30.230043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rrb",
+      "properties": {
+        "name": "Round Rock – residential large-item service",
+        "address": "310 Deepwood Dr, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Home pickup",
+        "off": [
+          "Large household items"
+        ],
+        "mode": [
+          "Home pickup"
+        ],
+        "access": [
+          "Eligible service address"
+        ],
+        "note": "Service-area reference only. Ask the city or the collection provider which account and service apply to your address.",
+        "website": "https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/",
+        "source": "https://www.roundrocktexas.gov/city-departments/utilities-and-environmental-services/garbage-and-recycling/",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 16.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.700522,
+          30.505623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hayd",
+      "properties": {
+        "name": "Hays County Recycling & Solid Waste – Driftwood",
+        "address": "20290 FM 150 W, Driftwood, TX",
+        "town": "Driftwood",
+        "kind": "Self-haul",
+        "off": [
+          "Household solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check local fee"
+        ],
+        "note": "The Driftwood station serves the western corridor. Check the county material and fee list before loading a trailer.",
+        "website": "https://www.hayscountytx.gov/927/Recycling-and-Solid-Waste-Fee-Schedule",
+        "source": "https://www.tceq.texas.gov/assets/public/comm_exec/agendas/comm/backup/MISC/2020-1089-MSW-EDR.pdf#page=23",
+        "position": "County facility coordinates at Darden Hill Road.",
+        "miles": 20.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.050944,
+          30.148111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whu",
+      "properties": {
+        "name": "Williamson County Landfill",
+        "address": "600 Landfill Rd, Hutto, TX",
+        "town": "Hutto",
+        "kind": "Self-haul",
+        "off": [
+          "Bulky solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check gate rate"
+        ],
+        "note": "Use the disposal entrance and confirm current load restrictions. The separate recycling center at this site has different acceptance rules.",
+        "website": "https://www.wm.com/us/en/facilities/williamson-county-landfill",
+        "source": "https://www.wm.com/us/en/facilities/williamson-county-landfill",
+        "position": "Published service address.",
+        "miles": 25.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.550266,
+          30.603754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gtt",
+      "properties": {
+        "name": "Georgetown Transfer Station",
+        "address": "250 W L Walden Rd, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Self-haul",
+        "off": [
+          "Bulky solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check gate rate"
+        ],
+        "note": "Use the operator's gate rates for a self-haul. Georgetown's curbside bulky collection uses a separate request process.",
+        "website": "https://www.texasdisposal.com/contact/georgetown/",
+        "source": "https://www.texasdisposal.com/contact/georgetown/",
+        "position": "Published service address.",
+        "miles": 26.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.663429,
+          30.648487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gtb",
+      "properties": {
+        "name": "Georgetown – home bulky collection",
+        "address": "250 W L Walden Rd, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Home pickup",
+        "off": [
+          "Large household items"
+        ],
+        "mode": [
+          "Home pickup"
+        ],
+        "access": [
+          "Eligible service address"
+        ],
+        "note": "Service-area reference only. Arrange pickup for the customer's address using the city's bulky-item instructions.",
+        "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/664",
+        "source": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/664",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 26.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.663429,
+          30.648487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hayw",
+      "properties": {
+        "name": "Hays County Recycling & Solid Waste – Wimberley",
+        "address": "1691 Carney Ln, Wimberley, TX",
+        "town": "Wimberley",
+        "kind": "Self-haul",
+        "off": [
+          "Household solid waste"
+        ],
+        "mode": [
+          "Self-haul"
+        ],
+        "access": [
+          "Check local fee"
+        ],
+        "note": "Use the county fee schedule to price the actual material and load. Household trash and recyclable streams have different rules.",
+        "website": "https://www.hayscountytx.gov/927/Recycling-and-Solid-Waste-Fee-Schedule",
+        "source": "https://www.hayscountytx.gov/927/Recycling-and-Solid-Waste-Fee-Schedule",
+        "position": "Published service address.",
+        "miles": 29.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.115059,
+          29.993423
+        ]
+      }
+    }
+  ]
+}

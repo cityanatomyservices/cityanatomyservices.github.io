@@ -1,0 +1,256 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "apl",
+      "properties": {
+        "name": "Austin Central Library",
+        "address": "710 W Cesar Chavez St, Austin, TX",
+        "town": "Austin",
+        "kind": "Public program",
+        "off": [
+          "Game library",
+          "Board-game meetup"
+        ],
+        "mode": [
+          "Public program"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "Board with Books uses the library's collection. Look at the listed floor, age group and session date.",
+        "website": "https://library.austintexas.gov/event/board-games/board-books-7772605",
+        "source": "https://library.austintexas.gov/event/board-games/board-books-7772605",
+        "position": "Published service address.",
+        "miles": 0.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751785,
+          30.26613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vigi",
+      "properties": {
+        "name": "Vigilante Gastropub & Games",
+        "address": "7010 Easy Wind Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site play",
+        "off": [
+          "Game library",
+          "Food and drink"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Reserve or check walk-in"
+        ],
+        "note": "A North Austin gastropub built around tabletop play. The reservation and hosted role-playing pages describe different bookings.",
+        "website": "https://vigilantebar.com/",
+        "source": "https://vigilantebar.com/",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.718335,
+          30.339194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bat",
+      "properties": {
+        "name": "Bat City Games & Comics",
+        "address": "5001 W Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Hosted store night",
+        "off": [
+          "Open-seat board games"
+        ],
+        "mode": [
+          "Hosted store night"
+        ],
+        "access": [
+          "Come solo or with friends"
+        ],
+        "note": "The south Austin store publishes different nights for open-seat board games, role-playing and miniatures. Choose the program before traveling.",
+        "website": "https://batcitygc.com/pages/open-seat-board-game-night",
+        "source": "https://batcitygc.com/pages/visit-us",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821362,
+          30.233015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "klego3",
+      "properties": {
+        "name": "St. John Branch – afterschool games",
+        "address": "7500 Blessing Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Public program",
+        "off": [
+          "Board-game meetup"
+        ],
+        "mode": [
+          "Public program"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "Afterschool board games use the branch's play materials. The event listing publishes its date and recommended ages.",
+        "website": "https://library.austintexas.gov/events/board-games",
+        "source": "https://library.austintexas.gov/events/board-games",
+        "position": "Published service address.",
+        "miles": 5.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.693233,
+          30.33206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emer",
+      "properties": {
+        "name": "Emerald Tavern Games & Cafe",
+        "address": "9012 Research Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site game library",
+        "off": [
+          "Game library",
+          "Food and drink"
+        ],
+        "mode": [
+          "On-site game library"
+        ],
+        "access": [
+          "Check table policy"
+        ],
+        "note": "A café, games library and game shop. Check library access separately from the table or private-room reservation.",
+        "website": "https://emeraldtaverngames.com/game-library/",
+        "source": "https://emeraldtaverngames.com/game-library/",
+        "position": "Published service address.",
+        "miles": 7.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725727,
+          30.370678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spicegam",
+      "properties": {
+        "name": "Spicewood Springs Branch Library",
+        "address": "8637 Spicewood Springs Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Public program",
+        "off": [
+          "Board-game meetup"
+        ],
+        "mode": [
+          "Public program"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "The library's games calendar includes Go and board-game sessions at this branch. Consult each event for its audience, date and whether newcomers can join.",
+        "website": "https://library.austintexas.gov/events/board-games",
+        "source": "https://library.austintexas.gov/events/board-games",
+        "position": "Published service address.",
+        "miles": 11.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.77286,
+          30.433535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cpg",
+      "properties": {
+        "name": "Cedar Park Public Library",
+        "address": "425 S Parkwest Dr, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Library checkout",
+        "off": [
+          "Borrow for home"
+        ],
+        "mode": [
+          "Library checkout"
+        ],
+        "access": [
+          "Check catalog"
+        ],
+        "note": "The Library of Things includes games and puzzles to borrow. Use the catalog to choose a game for a table at home.",
+        "website": "https://www.cedarparktexas.gov/1183/Library-of-Things",
+        "source": "https://www.cedarparktexas.gov/1183/Library-of-Things",
+        "position": "Published service address.",
+        "miles": 17.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.82307,
+          30.505082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wyld",
+      "properties": {
+        "name": "Wylder Gaming",
+        "address": "18619 Hamilton Pool Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Store tables",
+        "off": [
+          "Open play"
+        ],
+        "mode": [
+          "Store tables"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Open play and scheduled tournaments operate differently. Larger groups can call to ask for a table hold.",
+        "website": "https://wyldergaming.com/visit",
+        "source": "https://wyldergaming.com/visit",
+        "position": "Published service address.",
+        "miles": 19.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.063143,
+          30.284562
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bg",
+      "properties": {
+        "name": "Austin baby-gear delivery – Baby’s Away",
+        "address": "Austin service area • arrange at your address",
+        "town": "Austin",
+        "kind": "Multi-day use",
+        "off": [
+          "Crib",
+          "Stroller",
+          "Travel gear"
+        ],
+        "mode": [
+          "Multi-day use"
+        ],
+        "access": [
+          "Delivery and collection"
+        ],
+        "note": "Service-area marker only. Book travel gear for a home or accommodation. Arrange delivery and collection directly with the Austin provider.",
+        "website": "https://www.travelingbaby.com/austin-texas-baby-gear-crib-stroller-car-seat-rental",
+        "source": "https://www.travelingbaby.com/austin-texas-baby-gear-crib-stroller-car-seat-rental",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7431,
+          30.2672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bmall",
+      "properties": {
+        "name": "Barton Creek Square",
+        "address": "2901 S Capital of Texas Hwy, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site use",
+        "off": [
+          "Stroller"
+        ],
+        "mode": [
+          "On-site use"
+        ],
+        "access": [
+          "Rental kiosk"
+        ],
+        "note": "Stroller rentals are for use at the mall. Consult the center's amenities page for kiosk locations.",
+        "website": "https://www.simon.com/mall/barton-creek-square/about",
+        "source": "https://www.simon.com/mall/barton-creek-square/about",
+        "position": "Published service address.",
+        "miles": 3.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.80701,
+          30.257893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spad",
+      "properties": {
+        "name": "Special Addition – equipment rentals",
+        "address": "7301 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Take-home rental",
+        "off": [
+          "Infant scale",
+          "Breast pump"
+        ],
+        "mode": [
+          "Take-home rental"
+        ],
+        "access": [
+          "Arrange pickup"
+        ],
+        "note": "The maternity and nursing shop lists take-home scale and pump rentals. Confirm availability, kit contents and the return date with the rental counter.",
+        "website": "https://maternityandnursing.com/pages/rentals/hospital-grade-breast-pump-baby-scale-rentals-affordable-convenient",
+        "source": "https://maternityandnursing.com/pages/location",
+        "position": "Published service address.",
+        "miles": 5.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.734632,
+          30.348581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bfs",
+      "properties": {
+        "name": "Breastfeeding Success – William Cannon",
+        "address": "2500 W William Cannon Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Take-home rental",
+        "off": [
+          "Infant scale",
+          "Breast pump"
+        ],
+        "mode": [
+          "Take-home rental"
+        ],
+        "access": [
+          "Arrange pickup"
+        ],
+        "note": "The provider rents infant scales and pumps. Arrange the rental and a specific pickup rather than arriving for an unscheduled visit.",
+        "website": "https://www.bfsuccess.com/support-for-parents/scale-and-breast-pump-rentals/",
+        "source": "https://www.bfsuccess.com/support-for-parents/scale-and-breast-pump-rentals/",
+        "position": "Published service address.",
+        "miles": 5.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.81289,
+          30.20657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bfsn",
+      "properties": {
+        "name": "Breastfeeding Success – North Mopac",
+        "address": "8500 N Mopac Expy, Austin, TX",
+        "town": "Austin",
+        "kind": "Take-home rental",
+        "off": [
+          "Infant scale",
+          "Breast pump"
+        ],
+        "mode": [
+          "Take-home rental"
+        ],
+        "access": [
+          "Arrange pickup"
+        ],
+        "note": "The provider lists this clinic in Suite 604. Confirm equipment availability and pickup instructions with the rental team.",
+        "website": "https://www.bfsuccess.com/support-for-parents/scale-and-breast-pump-rentals/",
+        "source": "https://www.bfsuccess.com/locations/",
+        "position": "Published service address.",
+        "miles": 7.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741575,
+          30.372446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lmall",
+      "properties": {
+        "name": "Lakeline Mall",
+        "address": "11200 Lakeline Mall Dr, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "On-site use",
+        "off": [
+          "Stroller"
+        ],
+        "mode": [
+          "On-site use"
+        ],
+        "access": [
+          "Rental kiosk"
+        ],
+        "note": "Use the mall's stroller-rental locations for this shopping visit. These are different from a multi-day travel rental.",
+        "website": "https://www.simon.com/mall/lakeline-mall/about",
+        "source": "https://www.simon.com/mall/lakeline-mall/about",
+        "position": "Published service address.",
+        "miles": 14.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.806548,
+          30.470565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rrshop",
+      "properties": {
+        "name": "Round Rock Premium Outlets",
+        "address": "4401 N Interstate 35, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "On-site use",
+        "off": [
+          "Stroller"
+        ],
+        "mode": [
+          "On-site use"
+        ],
+        "access": [
+          "Rental kiosk"
+        ],
+        "note": "The outlet center lists on-site stroller rental. Check the current amenities and kiosk conditions.",
+        "website": "https://www.premiumoutlets.com/outlet/round-rock/about",
+        "source": "https://www.premiumoutlets.com/outlet/round-rock/about",
+        "position": "Published service address.",
+        "miles": 20.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.689763,
+          30.565493
+        ]
+      }
+    }
+  ]
+}

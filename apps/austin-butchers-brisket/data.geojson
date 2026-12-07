@@ -1,0 +1,294 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "radius",
+      "properties": {
+        "name": "Radius Butcher & Grocery",
+        "address": "1912 E 7th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Butcher counter",
+        "off": [
+          "Beef cuts"
+        ],
+        "mode": [
+          "Butcher counter"
+        ],
+        "access": [
+          "Ask about special orders"
+        ],
+        "note": "This East Austin whole-animal shop is a place to ask what the butcher is cutting this week. Reserve a particular size before your cook.",
+        "website": "https://www.eatradius.com/",
+        "source": "https://www.eatradius.com/",
+        "position": "Published service address.",
+        "miles": 1.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721143,
+          30.262665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hud",
+      "properties": {
+        "name": "Hudson Meat Market",
+        "address": "1800 S Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Meat market",
+        "off": [
+          "Sausage"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "Check the case"
+        ],
+        "note": "The South Congress counter specializes in meat processing and sausage. Ask which retail sausages are available for the pit.",
+        "website": "https://www.hudsonsmeatmarket.com/locations",
+        "source": "https://www.hudsonsmeatmarket.com/locations",
+        "position": "Published service address.",
+        "miles": 1.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751483,
+          30.245952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long",
+      "properties": {
+        "name": "Longhorn Meat Market",
+        "address": "9001 Brodie Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Butcher counter",
+        "off": [
+          "Beef cuts"
+        ],
+        "mode": [
+          "Butcher counter"
+        ],
+        "access": [
+          "Ask about special orders"
+        ],
+        "note": "Use the Brodie Lane shop for the service counter. Ask for the cut and raw weight before placing a special order.",
+        "website": "https://longhornmeatmarket.com/pages/longhorn-meat-market-south",
+        "source": "https://longhornmeatmarket.com/pages/longhorn-meat-market-south",
+        "position": "Published service address.",
+        "miles": 7.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.84263,
+          30.193963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arb",
+      "properties": {
+        "name": "Southside Market – Arbor Walk",
+        "address": "10515 N Mopac Expy, Austin, TX",
+        "town": "Austin",
+        "kind": "Meat market",
+        "off": [
+          "Whole brisket",
+          "Raw sausage",
+          "Pork ribs"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "By weight"
+        ],
+        "note": "Use the Arbor Walk meat market for an uncooked order. The restaurant also sells fully smoked food to reheat.",
+        "website": "https://southsidemarket.com/pages/in-store-meat-market",
+        "source": "https://southsidemarket.com/pages/in-store-meat-market",
+        "position": "Published service address.",
+        "miles": 8.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732002,
+          30.391045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lea",
+      "properties": {
+        "name": "Southside Market – Leander",
+        "address": "1420 Shimmering Ln, Leander, TX",
+        "town": "Leander",
+        "kind": "Meat market",
+        "off": [
+          "Whole brisket",
+          "Raw sausage",
+          "Pork ribs"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "By weight"
+        ],
+        "note": "The Leander location has the operator's in-store meat market. Call about the weight of a whole brisket for your date.",
+        "website": "https://southsidemarket.com/pages/in-store-meat-market",
+        "source": "https://southsidemarket.com/pages/in-store-meat-market",
+        "position": "Published service address.",
+        "miles": 20.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821823,
+          30.560339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elg",
+      "properties": {
+        "name": "Southside Market – Elgin",
+        "address": "1212 Highway 290, Elgin, TX",
+        "town": "Elgin",
+        "kind": "Meat market",
+        "off": [
+          "Whole brisket",
+          "Raw sausage",
+          "Pork ribs"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "By weight"
+        ],
+        "note": "Southside's Elgin market sells raw cuts and fresh rope sausage by weight alongside its cooked barbecue.",
+        "website": "https://southsidemarket.com/pages/in-store-meat-market",
+        "source": "https://southsidemarket.com/pages/in-store-meat-market",
+        "position": "Published service address.",
+        "miles": 22.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.386113,
+          30.349823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hut",
+      "properties": {
+        "name": "Southside Market – Hutto",
+        "address": "106 Co-Op Blvd, Hutto, TX",
+        "town": "Hutto",
+        "kind": "Meat market",
+        "off": [
+          "Whole brisket",
+          "Raw sausage",
+          "Pork ribs"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "By weight"
+        ],
+        "note": "The Hutto counter is an east Williamson County stop for sausage and fresh meat by weight.",
+        "website": "https://southsidemarket.com/pages/in-store-meat-market",
+        "source": "https://southsidemarket.com/pages/in-store-meat-market",
+        "position": "Published service address.",
+        "miles": 22.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.550658,
+          30.542913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wph",
+      "properties": {
+        "name": "Westphalia Market – Hutto",
+        "address": "409 W Front St, Hutto, TX",
+        "town": "Hutto",
+        "kind": "Meat market",
+        "off": [
+          "Barbecue cuts"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "Check the case"
+        ],
+        "note": "The Hutto meat market also lists bagged fuel for outdoor cooking. Confirm the cut, fuel type and pack size you want with this shop.",
+        "website": "https://westphaliamarket.com/products/grilling-supplies/",
+        "source": "https://westphaliamarket.com/products/grilling-supplies/",
+        "position": "Published service address.",
+        "miles": 22.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.548969,
+          30.541322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bas",
+      "properties": {
+        "name": "Southside Market – Bastrop",
+        "address": "534 Highway 71 W, Bastrop, TX",
+        "town": "Bastrop",
+        "kind": "Meat market",
+        "off": [
+          "Whole brisket",
+          "Raw sausage",
+          "Pork ribs"
+        ],
+        "mode": [
+          "Meat market"
+        ],
+        "access": [
+          "By weight"
+        ],
+        "note": "The Bastrop meat counter sells fresh and preseasoned cuts. Specify uncooked ribs or brisket when ordering.",
+        "website": "https://southsidemarket.com/pages/in-store-meat-market",
+        "source": "https://southsidemarket.com/pages/in-store-meat-market",
+        "position": "Published service address.",
+        "miles": 26.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.341603,
+          30.108741
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "as2",
+      "properties": {
+        "name": "Asahi Imports – South Lamar",
+        "address": "3005 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Specialty pantry",
+        "off": [
+          "Japanese"
+        ],
+        "mode": [
+          "Specialty pantry",
+          "Prepared foods"
+        ],
+        "access": [
+          "Specialty grocery"
+        ],
+        "note": "The South Lamar branch is in Suite B-105B. Use its own contact for prepared items or a special trip.",
+        "website": "https://asahiimports.com/contact-us/",
+        "source": "https://asahiimports.com/contact-us/",
+        "position": "Published service address.",
+        "miles": 3.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783737,
+          30.241345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "as1",
+      "properties": {
+        "name": "Asahi Imports – Burnet",
+        "address": "6105 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Specialty pantry",
+        "off": [
+          "Japanese"
+        ],
+        "mode": [
+          "Specialty pantry",
+          "Prepared foods"
+        ],
+        "access": [
+          "Specialty grocery"
+        ],
+        "note": "A Japanese specialty grocer with a separate onigiri contact. Bring a photo of the exact rice, seasoning or wrapper you need.",
+        "website": "https://asahiimports.com/contact-us/",
+        "source": "https://asahiimports.com/contact-us/",
+        "position": "Published service address.",
+        "miles": 4.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73902,
+          30.336406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "han",
+      "properties": {
+        "name": "Han Yang Market",
+        "address": "6808 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Specialty pantry",
+        "off": [
+          "Korean"
+        ],
+        "mode": [
+          "Specialty pantry"
+        ],
+        "access": [
+          "Specialty grocery"
+        ],
+        "note": "A Korean grocery on North Lamar. Ask for the Korean name if an English search term describes several different products.",
+        "website": "https://austinhanyangmarket.com/",
+        "source": "https://austinhanyangmarket.com/",
+        "position": "Published service address.",
+        "miles": 5.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721053,
+          30.336266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ranch",
+      "properties": {
+        "name": "99 Ranch Market – Airport Boulevard",
+        "address": "6929 Airport Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Produce",
+        "off": [
+          "Chinese",
+          "Pan-Asian"
+        ],
+        "mode": [
+          "Produce",
+          "Pantry"
+        ],
+        "access": [
+          "Supermarket"
+        ],
+        "note": "The Airport Boulevard market offers a central-north shopping stop for Chinese pantry ingredients and produce.",
+        "website": "https://global.utexas.edu/isss/life-at-ut/austin/food-shopping",
+        "source": "https://global.utexas.edu/isss/life-at-ut/austin/food-shopping",
+        "position": "Published service address.",
+        "miles": 5.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717593,
+          30.33762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mt",
+      "properties": {
+        "name": "MT Supermarket",
+        "address": "10901 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Produce",
+        "off": [
+          "Chinese",
+          "Southeast Asian"
+        ],
+        "mode": [
+          "Produce",
+          "Pantry"
+        ],
+        "access": [
+          "Supermarket"
+        ],
+        "note": "The Chinatown Center anchor is a starting point for Chinese and Southeast Asian groceries. Write down both the ingredient name and the form you need.",
+        "website": "https://chinatownaustin.com/retail",
+        "source": "https://chinatownaustin.com/retail",
+        "position": "Published service address.",
+        "miles": 8.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.686086,
+          30.377715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hmart",
+      "properties": {
+        "name": "H Mart – Austin",
+        "address": "11301 Lakeline Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Produce",
+        "off": [
+          "Korean",
+          "Pan-Asian"
+        ],
+        "mode": [
+          "Produce",
+          "Frozen",
+          "Pantry"
+        ],
+        "access": [
+          "Supermarket"
+        ],
+        "note": "The Lakeline store is a full-size Korean supermarket. Allow time to visit the fresh and frozen departments separately.",
+        "website": "https://www.hmart.com/our-story/04b0a0ad-dbc9-4888-9cba-026807c40986?id=04b0a0ad-dbc9-4888-9cba-026807c40986&v=bot",
+        "source": "https://www.hmart.com/our-story/04b0a0ad-dbc9-4888-9cba-026807c40986?id=04b0a0ad-dbc9-4888-9cba-026807c40986&v=bot",
+        "position": "Published service address.",
+        "miles": 15.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.79938,
+          30.479431
+        ]
+      }
+    }
+  ]
+}

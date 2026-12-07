@@ -1,0 +1,198 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "crate",
+      "properties": {
+        "name": "SpaceCrates by SpaceMan Moving",
+        "address": "2323 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Rent containers",
+        "off": [
+          "Reusable crates"
+        ],
+        "mode": [
+          "Rent containers"
+        ],
+        "access": [
+          "Delivery and collection"
+        ],
+        "note": "Delivery service based on South Lamar. Reusable crates are delivered before the move and collected afterward. Confirm both addresses and the rental period.",
+        "website": "https://spacemanmoving.com/box-rental",
+        "source": "https://spacemanmoving.com/box-rental",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 2.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.776477,
+          30.246705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us1",
+      "properties": {
+        "name": "U-Haul – East Ben White",
+        "address": "304 E Ben White Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy supplies",
+        "off": [
+          "Boxes",
+          "Packing materials"
+        ],
+        "mode": [
+          "Buy supplies"
+        ],
+        "access": [
+          "Branch pickup"
+        ],
+        "note": "Use the branch's moving-supplies listing for carton sizes and pickup availability.",
+        "website": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "source": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "position": "Published service address.",
+        "miles": 3.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.760983,
+          30.222222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us2",
+      "properties": {
+        "name": "U-Haul – North Lamar",
+        "address": "5412 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy supplies",
+        "off": [
+          "Boxes",
+          "Packing materials"
+        ],
+        "mode": [
+          "Buy supplies"
+        ],
+        "access": [
+          "Branch pickup"
+        ],
+        "note": "A central-north packing-supply counter. Reserve an unusual carton size before heading over.",
+        "website": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "source": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "position": "Published service address.",
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.728447,
+          30.323167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us4",
+      "properties": {
+        "name": "U-Haul – Manor Road",
+        "address": "5618 Manor Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy supplies",
+        "off": [
+          "Boxes",
+          "Packing materials"
+        ],
+        "mode": [
+          "Buy supplies"
+        ],
+        "access": [
+          "Branch pickup"
+        ],
+        "note": "An east-side supply stop for packing and moving. Use the branch-specific store listing when ordering.",
+        "website": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "source": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "position": "Published service address.",
+        "miles": 4.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.681815,
+          30.304467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us3",
+      "properties": {
+        "name": "U-Haul – Burnet Road",
+        "address": "6610 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy supplies",
+        "off": [
+          "Boxes",
+          "Packing materials"
+        ],
+        "mode": [
+          "Buy supplies"
+        ],
+        "access": [
+          "Branch pickup"
+        ],
+        "note": "A Burnet Road option for a second box run. Check supplies at this branch.",
+        "website": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "source": "https://www.uhaul.com/Locations/Supplies-near-Austin-TX/Results/",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739392,
+          30.342727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "texb",
+      "properties": {
+        "name": "TexanBox",
+        "address": "2100 S A W Grimes Blvd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Buy supplies",
+        "off": [
+          "Boxes",
+          "Tape",
+          "Packing materials"
+        ],
+        "mode": [
+          "Buy supplies"
+        ],
+        "access": [
+          "Local supplier"
+        ],
+        "note": "The supplier moved to this Round Rock address in 2025. Ask for the carton dimensions, pack count and suitable tape.",
+        "website": "https://www.texanbox.com/contact-us",
+        "source": "https://www.texanbox.com/contact-us",
+        "position": "Published service address.",
+        "miles": 16.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.652657,
+          30.490098
+        ]
+      }
+    }
+  ]
+}

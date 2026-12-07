@@ -1,0 +1,287 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gn",
+      "properties": {
+        "name": "Good Neighbor Toy Library – Austin delivery",
+        "address": "Austin service area • arrange at your address",
+        "town": "Austin",
+        "kind": "Take home",
+        "off": [
+          "Toys"
+        ],
+        "mode": [
+          "Take home"
+        ],
+        "access": [
+          "Subscription delivery"
+        ],
+        "note": "Service-area marker only. This toy subscription exchanges sets at your door. Check whether the operator serves your ZIP code.",
+        "website": "https://www.goodneighbortoylibrary.com/",
+        "source": "https://www.goodneighbortoylibrary.com/",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7431,
+          30.2672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kcentral",
+      "properties": {
+        "name": "Austin Central Library – Board with Books",
+        "address": "710 W Cesar Chavez St, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site play",
+        "off": [
+          "Games"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "The library runs an on-site board game program. Check the event listing for the session's age group and floor before bringing children.",
+        "website": "https://library.austintexas.gov/event/board-games/board-books-7772605",
+        "source": "https://library.austintexas.gov/event/board-games/board-books-7772605",
+        "position": "Published service address.",
+        "miles": 0.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751785,
+          30.26613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "klego1",
+      "properties": {
+        "name": "Yarborough Branch – LEGO Lab",
+        "address": "2200 Hancock Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site play",
+        "off": [
+          "Building toys"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "The branch hosts sessions with building pieces provided by Austin Public Library. Use the latest date and age information. Pieces stay with the program.",
+        "website": "https://library.austintexas.gov/events/lego-lab",
+        "source": "https://library.austintexas.gov/events/lego-lab",
+        "position": "Published service address.",
+        "miles": 3.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740634,
+          30.323553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toy",
+      "properties": {
+        "name": "Toybrary Austin",
+        "address": "2001 Justin Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Take home",
+        "off": [
+          "Toys"
+        ],
+        "mode": [
+          "Take home",
+          "On-site play"
+        ],
+        "access": [
+          "Membership or visit"
+        ],
+        "note": "Members borrow toys; the operator also offers on-site play. Check the current loan count, condition and return terms.",
+        "website": "https://toybraryaustin.com/faqs/",
+        "source": "https://toybraryaustin.com/faqs/",
+        "position": "Published service address.",
+        "miles": 5.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.734582,
+          30.34383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "klego3",
+      "properties": {
+        "name": "St. John Branch – afterschool games",
+        "address": "7500 Blessing Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site play",
+        "off": [
+          "Games"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "Afterschool board games use the branch's play materials. The event listing publishes its date and recommended ages.",
+        "website": "https://library.austintexas.gov/events/board-games",
+        "source": "https://library.austintexas.gov/events/board-games",
+        "position": "Published service address.",
+        "miles": 5.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.693233,
+          30.33206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "klego2",
+      "properties": {
+        "name": "John Gillum Branch – LEGO Lab",
+        "address": "2505 Steck Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "On-site play",
+        "off": [
+          "Building toys"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "The Steck Avenue library hosts children's building sessions. Check the current event page and the age range before a trip.",
+        "website": "https://library.austintexas.gov/events/lego-lab",
+        "source": "https://library.austintexas.gov/events/lego-lab",
+        "position": "Published service address.",
+        "miles": 6.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.730519,
+          30.362127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cpl",
+      "properties": {
+        "name": "Cedar Park Public Library",
+        "address": "425 S Parkwest Dr, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Take home",
+        "off": [
+          "Games",
+          "Puzzles"
+        ],
+        "mode": [
+          "Take home"
+        ],
+        "access": [
+          "Library card"
+        ],
+        "note": "The Library of Things circulates puzzles and games by age range. Check the catalog and card eligibility before a trip.",
+        "website": "https://www.cedarparktexas.gov/1183/Library-of-Things",
+        "source": "https://www.cedarparktexas.gov/1183/Library-of-Things",
+        "position": "Published service address.",
+        "miles": 17.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.82307,
+          30.505082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rrl",
+      "properties": {
+        "name": "Round Rock Public Library",
+        "address": "200 E Liberty Ave, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "On-site play",
+        "off": [
+          "Preschool toys"
+        ],
+        "mode": [
+          "On-site play"
+        ],
+        "access": [
+          "Public library"
+        ],
+        "note": "The family play area offers interactive toys for preschoolers and caregivers to use in the building.",
+        "website": "https://www.roundrocktexas.gov/city-departments/library-home/kids/family-friendly-spaces/",
+        "source": "https://www.roundrocktexas.gov/city-departments/library-home/kids/family-friendly-spaces/",
+        "position": "Published service address.",
+        "miles": 17.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.677876,
+          30.510131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gtl",
+      "properties": {
+        "name": "Georgetown Public Library",
+        "address": "402 W 8th St, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Take home",
+        "off": [
+          "Learning kits"
+        ],
+        "mode": [
+          "Take home"
+        ],
+        "access": [
+          "Library card"
+        ],
+        "note": "Borrowable kits and specialty items have different loan periods. Look for the actual item in the catalog.",
+        "website": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/534",
+        "source": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/534",
+        "position": "Published service address.",
+        "miles": 25.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.679606,
+          30.636333
+        ]
+      }
+    }
+  ]
+}

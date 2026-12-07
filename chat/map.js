@@ -38,7 +38,20 @@
   const paidFeatures = $('ctrlPaidFeatures');
   if (paidFeatures) {
     const card = $('paid-features-dialog');
-    paidFeatures.addEventListener('click', () => card.showModal());
+    const membership = window.AustinMembership;
+    const showTestingAccess = state => {
+      const free = state?.freeTesting === true;
+      $('guide-testing-note').hidden = !free;
+      document.querySelectorAll('.feature-drawer [data-pro-label]').forEach(label => {
+        label.textContent = free ? 'Free during testing' : 'Pro';
+      });
+    };
+    membership?.subscribe(showTestingAccess);
+    paidFeatures.addEventListener('click', () => {
+      card.showModal();
+      showTestingAccess(membership?.state);
+      membership?.load().catch(() => {});
+    });
     for (const button of card.querySelectorAll('button[aria-haspopup="dialog"]')) {
       const drawer = $(button.getAttribute('aria-controls'));
       button.addEventListener('click', () => drawer.showModal());

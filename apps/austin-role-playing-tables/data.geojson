@@ -1,0 +1,191 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "apl",
+      "properties": {
+        "name": "Austin Central Library",
+        "address": "710 W Cesar Chavez St, Austin, TX",
+        "town": "Austin",
+        "kind": "Adults",
+        "off": [
+          "Guided public session"
+        ],
+        "mode": [
+          "Adults"
+        ],
+        "access": [
+          "Check library calendar"
+        ],
+        "note": "Board with Books uses the library's collection. Look at the listed floor, age group and session date.",
+        "website": "https://library.austintexas.gov/event/board-games/board-books-tabletop-rpg-edition-7789872",
+        "source": "https://library.austintexas.gov/event/board-games/board-books-7772605",
+        "position": "Published service address.",
+        "miles": 0.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751785,
+          30.26613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bat",
+      "properties": {
+        "name": "Bat City Games & Comics",
+        "address": "5001 W Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Check event ages",
+        "off": [
+          "Store role-playing night"
+        ],
+        "mode": [
+          "Check event ages"
+        ],
+        "access": [
+          "Contact organizer"
+        ],
+        "note": "The south Austin store publishes different nights for open-seat board games, role-playing and miniatures. Choose the program before traveling.",
+        "website": "https://batcitygc.com/pages/role-playing-night",
+        "source": "https://batcitygc.com/pages/visit-us",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821362,
+          30.233015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vigi",
+      "properties": {
+        "name": "Vigilante Gastropub & Games",
+        "address": "7010 Easy Wind Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Private group",
+        "off": [
+          "Hosted private adventure"
+        ],
+        "mode": [
+          "Private group"
+        ],
+        "access": [
+          "Book game master"
+        ],
+        "note": "A North Austin gastropub built around tabletop play. The reservation and hosted role-playing pages describe different bookings.",
+        "website": "https://vigilantebar.com/private-dungeons-and-dragons/",
+        "source": "https://vigilantebar.com/",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.718335,
+          30.339194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "drag",
+      "properties": {
+        "name": "Dragon’s Lair Comics & Fantasy – Austin",
+        "address": "2438 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Check event ages",
+        "off": [
+          "RPG meetup"
+        ],
+        "mode": [
+          "Check event ages"
+        ],
+        "access": [
+          "Check meetup listing"
+        ],
+        "note": "The Anderson Lane store has organized meetups as well as a separate reservation process for a group bringing its own game.",
+        "website": "https://www.dlair.net/austin/regular-event-meetups/",
+        "source": "https://www.dlair.net/austin/table-reservations/",
+        "position": "Published service address.",
+        "miles": 6.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73132,
+          30.357105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wal",
+      "properties": {
+        "name": "Little Walnut Creek Branch Library",
+        "address": "835 W Rundberg Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Teens",
+        "off": [
+          "Library D&D"
+        ],
+        "mode": [
+          "Teens"
+        ],
+        "access": [
+          "Check library signup"
+        ],
+        "note": "The library publishes teen Dungeons & Dragons sessions here. Check the age range and date on the current calendar.",
+        "website": "https://library.austintexas.gov/events/gaming",
+        "source": "https://library.austintexas.gov/events/gaming",
+        "position": "Published service address.",
+        "miles": 7.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.698554,
+          30.363132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lelib",
+      "properties": {
+        "name": "Leander Public Library",
+        "address": "1011 S Bagdad Rd, Leander, TX",
+        "town": "Leander",
+        "kind": "Teens",
+        "off": [
+          "Library D&D"
+        ],
+        "mode": [
+          "Teens"
+        ],
+        "access": [
+          "Check library signup"
+        ],
+        "note": "The December teen calendar includes Dungeons and Dragons for ages 11–17. Use the library registration instructions for the next session.",
+        "website": "https://www.leandertx.gov/DocumentCenter/View/7386/December-2026-Teen-Calendar#page=2",
+        "source": "https://www.leandertx.gov/DocumentCenter/View/7386/December-2026-Teen-Calendar#page=2",
+        "position": "Published service address.",
+        "miles": 21.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.862454,
+          30.560014
+        ]
+      }
+    }
+  ]
+}

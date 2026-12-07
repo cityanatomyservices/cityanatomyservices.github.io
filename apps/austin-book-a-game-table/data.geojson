@@ -1,0 +1,192 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "terrz",
+      "properties": {
+        "name": "Terrazas Branch Library",
+        "address": "1105 E Cesar Chavez St, Austin, TX",
+        "town": "Austin",
+        "kind": "Small learning group",
+        "off": [
+          "Shared learning room"
+        ],
+        "mode": [
+          "Small learning group"
+        ],
+        "access": [
+          "Library request"
+        ],
+        "note": "Use the shared learning room request for a small rules workshop. Check the room capacity and library use policy. No food is permitted in these rooms.",
+        "website": "https://library.austintexas.gov/slr/request",
+        "source": "https://library.austintexas.gov/terrazas-branch",
+        "position": "Published service address.",
+        "miles": 0.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7333,
+          30.259888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carv",
+      "properties": {
+        "name": "Carver Branch Library",
+        "address": "1161 Angelina St, Austin, TX",
+        "town": "Austin",
+        "kind": "Small learning group",
+        "off": [
+          "Shared learning room"
+        ],
+        "mode": [
+          "Small learning group"
+        ],
+        "access": [
+          "Library request"
+        ],
+        "note": "The branch has shared learning rooms. Select Carver on the reservation calendar and describe the learning activity. Confirm capacity and permitted use.",
+        "website": "https://library.austintexas.gov/slr/request",
+        "source": "https://library.austintexas.gov/carver-branch",
+        "position": "Published service address.",
+        "miles": 1.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.724187,
+          30.269556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vigi",
+      "properties": {
+        "name": "Vigilante Gastropub & Games",
+        "address": "7010 Easy Wind Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Dining and play",
+        "off": [
+          "Dining game table"
+        ],
+        "mode": [
+          "Dining and play"
+        ],
+        "access": [
+          "Online reservation"
+        ],
+        "note": "A North Austin gastropub built around tabletop play. The reservation and hosted role-playing pages describe different bookings.",
+        "website": "https://vigilantebar.com/reservations/",
+        "source": "https://vigilantebar.com/",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.718335,
+          30.339194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "drag",
+      "properties": {
+        "name": "Dragon’s Lair Comics & Fantasy – Austin",
+        "address": "2438 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Bring your own game",
+        "off": [
+          "Store game table"
+        ],
+        "mode": [
+          "Bring your own game"
+        ],
+        "access": [
+          "Request a table"
+        ],
+        "note": "The Anderson Lane store has organized meetups as well as a separate reservation process for a group bringing its own game.",
+        "website": "https://www.dlair.net/austin/table-reservations/",
+        "source": "https://www.dlair.net/austin/table-reservations/",
+        "position": "Published service address.",
+        "miles": 6.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73132,
+          30.357105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emer",
+      "properties": {
+        "name": "Emerald Tavern Games & Cafe",
+        "address": "9012 Research Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bring a group",
+        "off": [
+          "Shared game table",
+          "Private room"
+        ],
+        "mode": [
+          "Bring a group"
+        ],
+        "access": [
+          "Online reservation"
+        ],
+        "note": "A café, games library and game shop. Check library access separately from the table or private-room reservation.",
+        "website": "https://emeraldtaverngames.com/reservations/",
+        "source": "https://emeraldtaverngames.com/game-library/",
+        "position": "Published service address.",
+        "miles": 7.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725727,
+          30.370678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wyld",
+      "properties": {
+        "name": "Wylder Gaming",
+        "address": "18619 Hamilton Pool Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Large group or birthday",
+        "off": [
+          "Store game table"
+        ],
+        "mode": [
+          "Large group or birthday"
+        ],
+        "access": [
+          "Call to arrange"
+        ],
+        "note": "Open play and scheduled tournaments operate differently. Larger groups can call to ask for a table hold.",
+        "website": "https://wyldergaming.com/visit",
+        "source": "https://wyldergaming.com/visit",
+        "position": "Published service address.",
+        "miles": 19.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.063143,
+          30.284562
+        ]
+      }
+    }
+  ]
+}

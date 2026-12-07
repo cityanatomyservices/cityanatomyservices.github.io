@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "yb",
+      "properties": {
+        "name": "Austin Yellow Bike Project",
+        "address": "1216 Webberville Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy used",
+        "off": [
+          "Bicycles"
+        ],
+        "mode": [
+          "Buy used"
+        ],
+        "access": [
+          "Check wheel size"
+        ],
+        "note": "The nonprofit shop sells used bikes. Confirm child-sized stock and bring the rider to check fit.",
+        "website": "https://austinyellowbike.org/in-store/",
+        "source": "https://austinyellowbike.org/in-store/",
+        "position": "Published service address.",
+        "miles": 3.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.684457,
+          30.278912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pias",
+      "properties": {
+        "name": "Play It Again Sports – South Austin",
+        "address": "4211 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy used",
+        "off": [
+          "Multi-sport gear"
+        ],
+        "mode": [
+          "Buy used",
+          "Sell gear"
+        ],
+        "access": [
+          "Check size at branch"
+        ],
+        "note": "The South Lamar branch carries used sports and fitness gear. Ask about the exact size or sport before bringing items to sell.",
+        "website": "https://playitagainsports.com/locations/austin-tx-south/",
+        "source": "https://playitagainsports.com/locations/austin-tx-south/",
+        "position": "Published service address.",
+        "miles": 3.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.792598,
+          30.23425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abf",
+      "properties": {
+        "name": "Austin Bike Farm",
+        "address": "5440 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy used",
+        "off": [
+          "Bicycles"
+        ],
+        "mode": [
+          "Buy used"
+        ],
+        "access": [
+          "Check wheel size"
+        ],
+        "note": "The shop has a used-bike department and a separate trade-in process. Ask whether a bike in the child's wheel size is currently available.",
+        "website": "https://www.austinbikefarm.com/bikes/used-bikes/",
+        "source": "https://www.austinbikefarm.com/bikes/used-bikes/",
+        "position": "Published service address.",
+        "miles": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740176,
+          30.329515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pian",
+      "properties": {
+        "name": "Play It Again Sports – North Austin",
+        "address": "2933 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Buy used",
+        "off": [
+          "Multi-sport gear"
+        ],
+        "mode": [
+          "Buy used",
+          "Sell gear"
+        ],
+        "access": [
+          "Check size at branch"
+        ],
+        "note": "The north store buys and sells sports gear. Take the player for fit or bring league specifications and current measurements.",
+        "website": "https://playitagainsports.com/locations/austin-tx-north/about",
+        "source": "https://playitagainsports.com/locations/austin-tx-north/about",
+        "position": "Published service address.",
+        "miles": 6.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739054,
+          30.359131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ss",
+      "properties": {
+        "name": "The Second String Sports Consignment",
+        "address": "609 E University Ave, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Buy used",
+        "off": [
+          "Baseball and softball",
+          "Soccer",
+          "Multi-sport gear"
+        ],
+        "mode": [
+          "Buy used",
+          "Consign"
+        ],
+        "access": [
+          "Check size at branch"
+        ],
+        "note": "The Georgetown shop publishes its consignment split, condition standards and return deadline for unsold gear.",
+        "website": "https://the-second-string-sports-consignment.square.site/",
+        "source": "https://the-second-string-sports-consignment.square.site/",
+        "position": "Published service address.",
+        "miles": 25.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.671192,
+          30.633597
+        ]
+      }
+    }
+  ]
+}

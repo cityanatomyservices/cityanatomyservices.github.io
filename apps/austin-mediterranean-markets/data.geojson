@@ -1,0 +1,232 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "phs",
+      "properties": {
+        "name": "Phoenicia Bakery & Deli – South Lamar",
+        "address": "2912 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bakery",
+        "off": [
+          "Bread",
+          "Mediterranean pantry"
+        ],
+        "mode": [
+          "Bakery",
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The South Lamar location is a separate bakery and deli counter. Check the branch's baking and pickup times.",
+        "website": "https://phoeniciatx.com/locations/",
+        "source": "https://phoeniciatx.com/locations/",
+        "position": "Published service address.",
+        "miles": 2.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783187,
+          30.243479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phn",
+      "properties": {
+        "name": "Phoenicia Bakery & Deli – Burnet",
+        "address": "4701 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Bakery",
+        "off": [
+          "Bread",
+          "Mediterranean pantry"
+        ],
+        "mode": [
+          "Bakery",
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The North Austin bakery and deli is a stop for pita and Mediterranean provisions. Call ahead for a large bread order.",
+        "website": "https://phoeniciatx.com/locations/",
+        "source": "https://phoeniciatx.com/locations/",
+        "position": "Published service address.",
+        "miles": 3.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739307,
+          30.317795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "afgh",
+      "properties": {
+        "name": "Afghan Halal Market",
+        "address": "9200 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Meat counter",
+        "off": [
+          "Halal meat",
+          "Pantry staples"
+        ],
+        "mode": [
+          "Meat counter",
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "An Afghan grocery and halal market on North Lamar. Compare packaged pantry ingredients with what is available at the meat counter.",
+        "website": "https://afghanhalalaustin.com/",
+        "source": "https://afghanhalalaustin.com/",
+        "position": "Published service address.",
+        "miles": 7.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.698629,
+          30.361405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "world",
+      "properties": {
+        "name": "World Food & Halal Market",
+        "address": "9616 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Meat counter",
+        "off": [
+          "Halal meat",
+          "Pantry staples"
+        ],
+        "mode": [
+          "Meat counter",
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The market offers spices, frozen groceries, vegetables and meat. Bring a cooler if this is the first stop on a longer route.",
+        "website": "https://austinmosque.org/local-muslim-businesses-services/",
+        "source": "https://austinmosque.org/local-muslim-businesses-services/",
+        "position": "Published service address.",
+        "miles": 7.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.695605,
+          30.366803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shahi",
+      "properties": {
+        "name": "Shahi Foods",
+        "address": "12410 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Groceries",
+        "off": [
+          "Imported pantry staples"
+        ],
+        "mode": [
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The local community directory lists Indian, Pakistani, Turkish and Bangladeshi imports at this North Lamar store.",
+        "website": "https://austinmosque.org/local-muslim-businesses-services/",
+        "source": "https://austinmosque.org/local-muslim-businesses-services/",
+        "position": "Published service address.",
+        "miles": 10.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.678869,
+          30.40669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zay",
+      "properties": {
+        "name": "Al Zaytoon Market",
+        "address": "616 FM 685, Pflugerville, TX",
+        "town": "Pflugerville",
+        "kind": "Bakery",
+        "off": [
+          "Bread",
+          "Mediterranean pantry"
+        ],
+        "mode": [
+          "Bakery",
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The community directory identifies this shop's bakery and samoon bread. Ask about the baking run before ordering a large quantity.",
+        "website": "https://austinmosque.org/local-muslim-businesses-services/",
+        "source": "https://austinmosque.org/local-muslim-businesses-services/",
+        "position": "Published service address.",
+        "miles": 14.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.61134,
+          30.4429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qual",
+      "properties": {
+        "name": "Quality Halal Market",
+        "address": "12920 W Parmer Ln, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Groceries",
+        "off": [
+          "Imported pantry staples"
+        ],
+        "mode": [
+          "Groceries"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "This Parmer Lane market carries Indo-Pak and Mediterranean groceries. Ask about the exact package, cut or ingredient.",
+        "website": "https://austinmosque.org/local-muslim-businesses-services/",
+        "source": "https://austinmosque.org/local-muslim-businesses-services/",
+        "position": "Published service address.",
+        "miles": 18.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.780059,
+          30.531891
+        ]
+      }
+    }
+  ]
+}

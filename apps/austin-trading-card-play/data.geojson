@@ -1,0 +1,193 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pats",
+      "properties": {
+        "name": "Pat’s Games",
+        "address": "2308 Hancock Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Store events",
+        "off": [
+          "Magic: The Gathering"
+        ],
+        "mode": [
+          "Store events",
+          "Singles"
+        ],
+        "access": [
+          "Check posted format"
+        ],
+        "note": "A specialist Magic shop with singles and an event calendar. Match your deck to the event format.",
+        "website": "https://patsgames.com/",
+        "source": "https://patsgames.com/",
+        "position": "Published service address.",
+        "miles": 3.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742697,
+          30.324306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "homec",
+      "properties": {
+        "name": "Home Town Cards & Collectibles",
+        "address": "1514 Ed Bluestein Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Organized play",
+        "off": [
+          "Trading cards"
+        ],
+        "mode": [
+          "Organized play"
+        ],
+        "access": [
+          "Check entry for event"
+        ],
+        "note": "The east Austin shop has in-store events and also promotes shows in other buildings. Use the address on the individual event.",
+        "website": "https://www.hometown.cards/",
+        "source": "https://www.hometown.cards/",
+        "position": "Published service address.",
+        "miles": 4.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.677506,
+          30.257296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bat",
+      "properties": {
+        "name": "Bat City Games & Comics",
+        "address": "5001 W Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Organized play",
+        "off": [
+          "Trading cards"
+        ],
+        "mode": [
+          "Organized play"
+        ],
+        "access": [
+          "Check entry for event"
+        ],
+        "note": "The south Austin store publishes different nights for open-seat board games, role-playing and miniatures. Choose the program before traveling.",
+        "website": "https://batcitygc.com/pages/visit-us",
+        "source": "https://batcitygc.com/pages/visit-us",
+        "position": "Published service address.",
+        "miles": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821362,
+          30.233015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "drag",
+      "properties": {
+        "name": "Dragon’s Lair Comics & Fantasy – Austin",
+        "address": "2438 W Anderson Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Store meetups",
+        "off": [
+          "Trading cards"
+        ],
+        "mode": [
+          "Store meetups"
+        ],
+        "access": [
+          "Check entry for event"
+        ],
+        "note": "The Anderson Lane store has organized meetups as well as a separate reservation process for a group bringing its own game.",
+        "website": "https://www.dlair.net/austin/regular-event-meetups/",
+        "source": "https://www.dlair.net/austin/table-reservations/",
+        "position": "Published service address.",
+        "miles": 6.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73132,
+          30.357105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moth",
+      "properties": {
+        "name": "Mothership Books and Games",
+        "address": "2121 W Parmer Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Organized play",
+        "off": [
+          "Trading cards"
+        ],
+        "mode": [
+          "Organized play"
+        ],
+        "access": [
+          "Check entry for event"
+        ],
+        "note": "Use the Parmer Lane store calendar to check game, format and entry for the date you intend to attend.",
+        "website": "https://mothershipatx.com/pages/events",
+        "source": "https://mothershipatx.com/pages/events",
+        "position": "Published service address.",
+        "miles": 10.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.697569,
+          30.415649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wyld",
+      "properties": {
+        "name": "Wylder Gaming",
+        "address": "18619 Hamilton Pool Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Organized play",
+        "off": [
+          "Magic: The Gathering",
+          "Pokémon"
+        ],
+        "mode": [
+          "Organized play"
+        ],
+        "access": [
+          "Check entry for event"
+        ],
+        "note": "Open play and scheduled tournaments operate differently. Larger groups can call to ask for a table hold.",
+        "website": "https://wyldergaming.com/events",
+        "source": "https://wyldergaming.com/visit",
+        "position": "Published service address.",
+        "miles": 19.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.063143,
+          30.284562
+        ]
+      }
+    }
+  ]
+}

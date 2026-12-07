@@ -1,0 +1,192 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mil",
+      "properties": {
+        "name": "El Milagro Tortilleria",
+        "address": "905 E 7th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Tortillería counter",
+        "off": [
+          "Tortillas"
+        ],
+        "mode": [
+          "Tortillería counter"
+        ],
+        "access": [
+          "Check daily stock"
+        ],
+        "note": "The East Seventh Street shop offers tortillas. Ask the counter which fresh items and package sizes are available today.",
+        "website": "https://coverage-eea54d09b5bc4a410dc3305e1ee1dfad.web.ordersave.com/page/texas",
+        "source": "https://coverage-eea54d09b5bc4a410dc3305e1ee1dfad.web.ordersave.com/page/texas",
+        "position": "Published service address.",
+        "miles": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.732859,
+          30.265991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nix",
+      "properties": {
+        "name": "Nixta Taqueria",
+        "address": "2512 E 12th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Advance order",
+        "off": [
+          "Fresh masa",
+          "Tortillas"
+        ],
+        "mode": [
+          "Advance order"
+        ],
+        "access": [
+          "Order form"
+        ],
+        "note": "Use the dedicated masa order form. Specify dough or finished tortillas and confirm quantity, lead time and collection before visiting.",
+        "website": "https://www.nixtataqueria.com/masa-order-form",
+        "source": "https://www.nixtataqueria.com/masa-order-form",
+        "position": "Published service address.",
+        "miles": 1.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.713255,
+          30.274966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "socoheb",
+      "properties": {
+        "name": "H-E-B – South Congress & Oltorf",
+        "address": "2400 S Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "In-store bakery",
+        "off": [
+          "Tortillas"
+        ],
+        "mode": [
+          "In-store bakery"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The reopened South Congress store has an in-house tortillería. Choose the right package and ask about today's production.",
+        "website": "https://newsroom.heb.com/h-e-b-reopens-landmark-store-at-historic-austin-location/",
+        "source": "https://newsroom.heb.com/h-e-b-reopens-landmark-store-at-historic-austin-location/",
+        "position": "Published service address.",
+        "miles": 2.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.754551,
+          30.238829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marq",
+      "properties": {
+        "name": "Tortillería Taquito Marisquero – North Lamar",
+        "address": "8610 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Tortillería counter",
+        "off": [
+          "Tortillas"
+        ],
+        "mode": [
+          "Tortillería counter"
+        ],
+        "access": [
+          "Check daily stock"
+        ],
+        "note": "The published North Lamar branch is in Suite 114. Call the tortillería about the day's tortilla run and quantity.",
+        "website": "https://tortilleriataquitomarisquero.com/contacto/",
+        "source": "https://tortilleriataquitomarisquero.com/contacto/",
+        "position": "Published service address.",
+        "miles": 6.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.70365,
+          30.355161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nhheb",
+      "properties": {
+        "name": "H-E-B – North Hills",
+        "address": "10710 Research Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "In-store bakery",
+        "off": [
+          "Tortillas"
+        ],
+        "mode": [
+          "In-store bakery"
+        ],
+        "access": [
+          "Walk-in"
+        ],
+        "note": "The remodeled North Hills bakery makes tortillas in-house. A convenient northwest stop for ready-to-eat tortillas.",
+        "website": "https://newsroom.heb.com/north-hills-h%E2%80%91e%E2%80%91b-in-austin-introduces-renovated-store-with-new-upgraded-departments/",
+        "source": "https://newsroom.heb.com/north-hills-h%E2%80%91e%E2%80%91b-in-austin-introduces-renovated-store-with-new-upgraded-departments/",
+        "position": "Published service address.",
+        "miles": 9.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.748364,
+          30.398544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mar2",
+      "properties": {
+        "name": "Tortillería Taquito Marisquero – Del Valle",
+        "address": "2825 FM 812, Del Valle, TX",
+        "town": "Del Valle",
+        "kind": "Tortillería counter",
+        "off": [
+          "Tortillas"
+        ],
+        "mode": [
+          "Tortillería counter"
+        ],
+        "access": [
+          "Check daily stock"
+        ],
+        "note": "The FM 812 branch is a southeast alternative. Confirm pickup at the Del Valle counter when ordering for a group.",
+        "website": "https://tortilleriataquitomarisquero.com/contacto/",
+        "source": "https://tortilleriataquitomarisquero.com/contacto/",
+        "position": "Published service address.",
+        "miles": 14.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.602212,
+          30.095981
+        ]
+      }
+    }
+  ]
+}

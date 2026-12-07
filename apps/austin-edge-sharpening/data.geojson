@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "aedge",
+      "properties": {
+        "name": "Austin Edge Works – collection service",
+        "address": "Austin service area • arrange at your address",
+        "town": "Austin",
+        "kind": "Pickup service",
+        "off": [
+          "Kitchen knives"
+        ],
+        "mode": [
+          "Pickup service"
+        ],
+        "access": [
+          "Book collection"
+        ],
+        "note": "A pickup and return service. Enter your address for coverage and the collection window. The pin represents the service area.",
+        "website": "https://austinedgeworks.com/",
+        "source": "https://austinedgeworks.com/",
+        "bookingArea": true,
+        "position": "Service-area reference. Arrange at your address.",
+        "miles": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7431,
+          30.2672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "breedfix",
+      "properties": {
+        "name": "Breed & Co – Central hardware services",
+        "address": "718 W 29th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Hardware store",
+        "off": [
+          "Kitchen knives",
+          "Scissors",
+          "Mower blades"
+        ],
+        "mode": [
+          "Hardware store"
+        ],
+        "access": [
+          "Confirm tool type"
+        ],
+        "note": "The store lists knife, scissors and mower-blade sharpening. Ask which item to bring and the expected turnaround.",
+        "website": "https://westlakehardware.com/store/19140/",
+        "source": "https://westlakehardware.com/store/19140/",
+        "position": "Published service address.",
+        "miles": 2.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.744663,
+          30.296728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spa",
+      "properties": {
+        "name": "Southpaw Bladeworks – Mueller market",
+        "address": "2006 Philomena St, Austin, TX",
+        "town": "Austin",
+        "kind": "Market vendor",
+        "off": [
+          "Kitchen knives"
+        ],
+        "mode": [
+          "Market vendor"
+        ],
+        "access": [
+          "Check market date"
+        ],
+        "note": "A vendor at the Texas Farmers' Market at Mueller. Verify that the sharpener will attend the market you plan to visit.",
+        "website": "https://texasfarmersmarket.org/bell-vendors/southpaw-bladeworks/",
+        "source": "https://texasfarmersmarket.org/bell-vendors/southpaw-bladeworks/",
+        "position": "Published service address.",
+        "miles": 3.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.702657,
+          30.300187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abc",
+      "properties": {
+        "name": "Austin Blade Co.",
+        "address": "7600 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop counter",
+        "off": [
+          "Kitchen knives"
+        ],
+        "mode": [
+          "Shop counter"
+        ],
+        "access": [
+          "Bring to store"
+        ],
+        "note": "The North Lamar shop offers sharpening. Describe the kitchen blade, damage and intended repair when asking for a quote.",
+        "website": "https://austinbladeco.com/contact",
+        "source": "https://austinbladeco.com/contact",
+        "position": "Published service address.",
+        "miles": 5.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.715258,
+          30.344381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aksharp",
+      "properties": {
+        "name": "Austin’s Knife Sharpest",
+        "address": "3101 Paisano Trl, Austin, TX",
+        "town": "Austin",
+        "kind": "Appointment workshop",
+        "off": [
+          "Kitchen knives",
+          "Tools"
+        ],
+        "mode": [
+          "Appointment workshop"
+        ],
+        "access": [
+          "Call ahead"
+        ],
+        "note": "The sharpener directs customers to Paisano Trail in South Austin and asks for a call to arrange an appointment. Confirm the tool type before visiting.",
+        "website": "https://www.austinsknifesharpest.com/",
+        "source": "https://www.austinsknifesharpest.com/",
+        "position": "Published service address.",
+        "miles": 6.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.826656,
+          30.204576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "surl",
+      "properties": {
+        "name": "Sur La Table – Domain Northside",
+        "address": "11800 Domain Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Shop counter",
+        "off": [
+          "Kitchen knives"
+        ],
+        "mode": [
+          "Shop counter"
+        ],
+        "access": [
+          "Bring to store"
+        ],
+        "note": "The store sharpens kitchen knives and lists exclusions including ceramic or damaged blades and scissors.",
+        "website": "https://www.surlatable.com/locations/tx/austin/store-152.html",
+        "source": "https://www.surlatable.com/locations/tx/austin/store-152.html",
+        "position": "Published service address.",
+        "miles": 9.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721557,
+          30.404494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spb",
+      "properties": {
+        "name": "Southpaw Bladeworks – Bell market",
+        "address": "200 S Bell Blvd, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Market vendor",
+        "off": [
+          "Kitchen knives"
+        ],
+        "mode": [
+          "Market vendor"
+        ],
+        "access": [
+          "Check market date"
+        ],
+        "note": "The Bell market is the operator's Cedar Park host. Check both the market calendar and the vendor listing.",
+        "website": "https://texasfarmersmarket.org/bell-vendors/southpaw-bladeworks/",
+        "source": "https://texasfarmersmarket.org/bell-vendors/southpaw-bladeworks/",
+        "position": "Published service address.",
+        "miles": 17.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.821887,
+          30.508013
+        ]
+      }
+    }
+  ]
+}
