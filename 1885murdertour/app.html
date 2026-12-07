@@ -16,7 +16,7 @@
 <script src="vendor/stops.js"></script>
 <script src="vendor/routes.js"></script>
 <script src="vendor/stops-content.js"></script>
-<link href="/webtour/tour-bar.css?v=20261201f" rel="stylesheet">
+<link href="/webtour/tour-bar.css?v=20261207historic1" rel="stylesheet">
 <style>
   /* The app's gaslight palette (src/modules/servantgirlmurdertour/palette.ts):
      ink, raised ink, hairline border, parchment text, dim parchment, amber. */
@@ -33,7 +33,7 @@
     --safe-bottom: env(safe-area-inset-bottom, 0px);
     --tour-accent: var(--amber);
     --tour-text: var(--parchment);
-    --tour-bar-height: calc(48px + var(--safe-bottom));
+    --tour-bar-height: calc(53px + var(--safe-bottom));
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: var(--ink); color: var(--parchment);
@@ -62,7 +62,7 @@
   .banner-close { border: 0; background: none; color: var(--dim); font-size: 15px; padding: 0 4px; }
 
   /* ---- the stop card ----------------------------------------------------- */
-  #card-bounds { position: absolute; z-index: 5; pointer-events: none;
+  #card-bounds { position: absolute; z-index: 6; pointer-events: none;
     inset: calc(max(var(--site-header-height, 0px), var(--safe-top)) + 12px) 12px calc(var(--tour-bar-height) + 8px); }
   #card { position: absolute; width: min(340px, 82vw, 100%); max-height: 100%; overflow: auto;
     pointer-events: auto; border-radius: 6px; padding: 14px 16px; font-family: var(--serif);
@@ -152,18 +152,18 @@
 
   <button id="btn-mode" type="button" hidden></button>
 
-  <div id="tour-bar" role="group" aria-label="Tour controls">
+  <div id="tour-bar" class="historic-tour-bar" role="group" aria-label="Tour controls">
     <button id="chip" type="button" aria-expanded="false" aria-controls="picker">
-      <span><span id="chip-count">0</span> of <span id="chip-total">8</span> <span id="chip-label">stops visited</span></span>
+      <span><span id="chip-count">0</span> / <span id="chip-total">8</span> <span id="chip-label">stops visited</span></span>
       <span id="chip-chevron" aria-hidden="true">▴</span>
     </button>
     <div id="picker" class="raised" hidden></div>
-    <button id="distance" type="button">
+    <button id="distance" type="button" aria-pressed="false">
       <span class="pill-value" hidden></span>
       <span class="pill-hint">Track distance</span>
     </button>
-    <button id="btn-travel" type="button" aria-label="Switch to biking paths">🚶</button>
-    <button id="btn-tilt" type="button" aria-label="Switch to tilted 3D view">3D</button>
+    <button id="btn-travel" type="button" aria-label="Switch to biking paths">Walk</button>
+    <button id="btn-tilt" type="button" aria-label="Map is tilted 3D. Switch to flat 2D view">2D</button>
     <button id="btn-info" type="button" aria-label="About the tour">ⓘ</button>
   </div>
 
@@ -192,6 +192,6 @@
   <script src="/shared/member.js?v=20261122v"></script>
   <script src="/shared/preferences.js?v=20261104a"></script>
   <script src="/shared/favorite-button.js?v=20261122v"></script>
-  <script type="module" src="js/main.js?v=20261207show2"></script>
+  <script type="module" src="js/main.js?v=20261207historic1"></script>
 </body>
 </html>

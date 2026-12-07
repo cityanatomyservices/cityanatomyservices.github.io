@@ -21,6 +21,10 @@
   #distance.active .pill-hint { color: var(--dim); font-size: 12px; }
   #tour-bar #btn-travel, #tour-bar #btn-info { font-size: 20px; }
   #tour-bar #btn-tilt { font-weight: 700; }
+  #tour-bar.historic-tour-bar { border-top: 3px solid var(--tour-accent); }
+  #tour-bar.historic-tour-bar > button { font-weight: 600; }
+  #tour-bar.historic-tour-bar #btn-travel { font-size: 15px; }
+  .historic-tour-bar #chip-label { font-size: 11px; }
   @media (max-width: 420px) {
     #chip { flex: none; white-space: nowrap; }
     #chip-label { display: block; }

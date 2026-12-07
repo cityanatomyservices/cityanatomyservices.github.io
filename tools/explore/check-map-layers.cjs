@@ -23,39 +23,16 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   const page=await context.newPage(),errors=[],boundaryRequests=[];page.setDefaultTimeout(45000);page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{if(/\/(zipcodes|council_districts)\.geojson/.test(r.url()))boundaryRequests.push(r.url());});
   await page.goto(base);let f=await ready(page);
-  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlAroundMe','ctrlDayPlan','ctrlFreeChatMaps','ctrlShoppingGuides']);
-  const paidButton=f.getByRole('button',{name:'Paid Features',exact:true});
-  const paidCard=f.getByRole('dialog',{name:'Paid Features',exact:true});
-  const homeURL=page.url();
-  await paidButton.click();
-  await paidCard.getByRole('heading',{name:'Paid Features',exact:true}).waitFor();
-  assert.equal(page.url(),homeURL);
-  assert.deepEqual(await paidCard.getByRole('link').evaluateAll(links=>links.map(a=>[a.textContent,a.pathname,a.target])),[
-    ['Geofences','/geofences/manage/','_top'],
-    ['What Can I Build Here?','/what-can-i-build-here/','_top'],
-    ['Merch','/merch/','_top']
+  assert.deepEqual(await f.locator('#stack > .round').evaluateAll(buttons=>buttons.map(b=>b.id)), [
+    'ctrlAroundMe', 'ctrlDayPlan', 'ctrlFreeChatMaps', 'ctrlShoppingGuides', 'ctrlGeofences', 'ctrlGeofenceGames', 'ctrlBuildHere'
   ]);
-  assert.ok(await paidCard.locator('section:has(h3 a)').evaluateAll(sections => sections.every(section => section.querySelector('p')?.textContent.trim())));
-  const toursButton=paidCard.getByRole('button',{name:'Walk/Bike Tours'});
-  const toursDrawer=f.getByRole('dialog',{name:'Walk/Bike Tours'});
-  await toursButton.click();
-  const tourCards=require('../../home.json').chips.find(chip=>chip.label==='Apps').cards.filter(app=>app.category==='Walking and Biking Apps');
-  assert.deepEqual(await toursDrawer.getByRole('link').evaluateAll(links=>links.map(a=>[a.querySelector('span').textContent,a.pathname,a.target,a.querySelector('small').textContent])),
-    tourCards.map(app=>[app.title,'/'+app.kind+'/'+app.slug+'/','_top',app.requiredPlan==='pro'?'Pro':'Free']));
-  await toursDrawer.getByRole('button',{name:'Back to Paid Features'}).click();
-  assert.ok(await toursButton.evaluate(b=>b===document.activeElement));
-  await toursButton.press('Enter');
-  await toursDrawer.waitFor();
-  await page.keyboard.press('Escape');
-  await toursDrawer.waitFor({state:'hidden'});
-  assert.ok(await paidCard.isVisible());
-  await paidCard.getByRole('button',{name:'Close Paid Features'}).click();
-  assert.equal(await paidCard.isVisible(),false);
-  await paidButton.press('Enter');
-  await paidCard.waitFor();
-  await page.keyboard.press('Escape');
-  await paidCard.waitFor({state:'hidden'});
-  assert.ok(await paidButton.evaluate(button=>button===document.activeElement));
+  assert.deepEqual(await f.locator('#stack a').evaluateAll(links=>links.map(a=>[a.getAttribute('aria-label'),a.pathname,a.target])), [
+    ['Free chat maps','/chatmaps/','_top'],
+    ['$3 Shopping guides','/shopping-guides/','_top'],
+    ['$10 Geofences','/geofences/manage/','_top'],
+    ['Geofence Games','/geofencegames/','_top'],
+    ['What can I build here?','/what-can-i-build-here/','_top']
+  ]);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlLocate').count(),1);
   assert.equal(await f.locator('.maplibregl-ctrl-top-left #ctrlMapLayers').count(),1);
   assert.equal(await f.locator('#explore-panel #ctrlClassifieds').count(),1);
@@ -110,13 +87,14 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
   await f.locator('#layerZipCodes').check();await f.waitForFunction(()=>chatMap.getLayer('boundary-zip-line')&&chatMap.getLayoutProperty('boundary-zip-line','visibility')==='visible');
   assert.deepEqual(errors,[]);
   console.log(`${width}px: order, exclusive panels, view controls, both real boundary layers, stable camera, light/dark layout, refresh, failed-load retry and pending-load toggles passed.`);
-  // The public wrapper is gated; render the source locally to check its controls.
+  // The fixture rejects membership lookups. Check its gate, then the map itself.
   await page.goto(base+'/apps/austin-pizza/');await page.locator('.pro-app-gate p').filter({hasText:'Sign in'}).waitFor();
   assert.equal(await page.locator('#app-window').isHidden(),true);
   await page.goto(base+'/apps/austin-pizza/map.html');const catalog=page;await catalog.locator('[data-map-ui-ready=true]').waitFor();
-  assert.deepEqual(await catalog.locator('#stack > button').evaluateAll(buttons=>buttons.map(b=>b.id)),['ctrlApps','ctrlMedia','ctrlDayPlan','ctrlChat','ctrlExplore']);
-  assert.equal(await catalog.locator('.maplibregl-ctrl-top-left #map-utilities button').count(),3);await catalog.locator('#ctrlMedia').click();assert.equal(await catalog.locator('#media-panel').isVisible(),true);
-  console.log(`${width}px: catalog map has the shared left controls and its Media menu.`);
+  assert.deepEqual(await catalog.locator('#tour-bar > button').evaluateAll(buttons=>buttons.map(b=>b.id)),['filter-button','extent','btn-tilt','guide-button']);
+  assert.equal(await catalog.locator('.maplibregl-ctrl-top-left #map-utilities button').count(),3);
+  await catalog.locator('#guide-button').click();assert.equal(await catalog.locator('#guide').isVisible(),true);
+  console.log(`${width}px: catalog map has the shared left controls and opens its guide info.`);
   for (const tour of ['1885murdertour', 'moontowertour']) {
     await page.goto(base + '/' + tour + '/app.html?standalone');
     await page.locator('[data-map-ui-ready=true]').waitFor();
@@ -143,16 +121,19 @@ async function layersOpen(f){if(await f.locator('#plan-panel').isVisible())await
     assert.ok(pickerBox.y + pickerBox.height <= barBox.y);
     await stops.press('Escape');
     assert.equal(await stops.getAttribute('aria-expanded'), 'false');
-    await bar.getByRole('button', {name:/Switch to tilted 3D view/}).click();
-    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() > 50);
+    assert.ok(await page.evaluate(() => austinMap.getPitch() > 50 && austinMap.getZoom() >= 16));
+    await page.waitForFunction(() => austinMap.queryRenderedFeatures({layers:['tour-buildings-3d']}).length > 0);
     await bar.getByRole('button', {name:/Switch to flat 2D view/}).click();
-    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() === 0);
+    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() === 0 && austinMap.getLayoutProperty('tour-buildings-3d','visibility') === 'none');
+    await bar.getByRole('button', {name:/Switch to tilted 3D view/}).click();
+    await page.waitForFunction(() => !austinMap.isMoving() && austinMap.getPitch() > 50 && austinMap.getLayoutProperty('tour-buildings-3d','visibility') === 'visible');
     await left.getByRole('button', {name:'Map layers'}).click();
     await page.locator('#layerZipCodes').check();
     await page.waitForFunction(() => !!austinMap.getLayer('boundary-zip-line'));
     await page.getByRole('button', {name:'Close Map layers'}).click();
     for (const mode of ['bike', 'foot']) {
       await page.getByRole('button', {name:mode === 'bike' ? /Switch to biking paths/i : /Switch to walking paths/i}).click();
+      assert.equal(await bar.locator('#btn-travel').textContent(), mode === 'bike' ? 'Bike' : 'Walk');
       await page.waitForFunction(async expected => {
         const data = await austinMap.getSource('routes')?.getData();
         return data?.features.length && data.features.every(feature => feature.properties.mode === expected);

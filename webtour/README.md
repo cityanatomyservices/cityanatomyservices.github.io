@@ -27,11 +27,11 @@ loads across visits/devices. Moontower lighting (`moontower`) and physical
 visits (`moontower-visits`) remain distinct; murder-tour completion uses `1885`.
 The cloud adapter saves stop IDs, not GPS trails. See [account docs](../auth/README.md).
 
-1. Loads its map style verbatim (the app's own style JSON, copied to
-   `vendor/` by `tools/sync-webapps.js`). The style ships its tour sources
-   empty; the page fills them after every `style.load`. **All map styling
-   lives in the style file, never in the page.**
-2. Both maps fit the tour's stops on opening. The bottom bar contains the
+1. Loads the app's day or night style from `vendor/`. The shared
+   `historic-tour-style.js` adds extruded buildings using the basemap's
+   building heights. The page fills the tour sources after every `style.load`.
+2. Both tours open at their first stop in a tilted street-level view.
+   Map layers → Fit map brings the full route into view. The bottom bar contains the
    visit count, upward-opening picker, distance tracking, walking/biking
    routes, 2D/3D view, and credits. Zoom, compass, GPS, Map layers and
    Parking are on the left. Stop cards follow their marker, replay a clip

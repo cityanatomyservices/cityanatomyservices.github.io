@@ -1,14 +1,12 @@
 // Wiring only: the map, the tour engine, GPS, and the chrome around them.
 // Each piece lives in its own file; this one connects them.
 //
-// The map style is the app's own midnight-1885 style, loaded verbatim. It
-// ships its "stops" and "routes" sources EMPTY; this page fills them with
-// the vendor data after every style load (the night/day toggle reloads the
-// style). ALL map styling stays in the style file, never here. The one thing
-// the page adds to the map is the visitor's own location dot.
+// The shared web style adds building heights to the app's day and night maps.
+// Restore tour data and visitor overlays after every style change.
 
 import { COPY, CREDITS } from './copy.js?v=20261201e';
 import { stopDisplayName } from './names.js';
+import { historicTourStyle, showHistoricBuildings } from '../../webtour/historic-tour-style.js?v=20261207historic1';
 import { esc } from '../../webtour/text.js';
 import { evaluatePosition } from '../../webtour/engine.js';
 import { createStore } from '../../webtour/store.js?v=20261122v';
@@ -84,10 +82,11 @@ function boot() {
   // --------------------------------------------------------------- map
   const map = new maplibregl.Map({
     container: 'map',
-    style: cloneStyle(STYLE.night),
-    bounds: stopBounds,
+    style: historicTourStyle(STYLE.night, mapMode, tilted),
+    center: stops[0].geometry.coordinates,
+    zoom: window.innerWidth <= 650 ? 16.2 : 16.5,
     pitch: PICK_PITCH,
-    fitBoundsOptions: { pitch: PICK_PITCH, padding: { top: 70, right: 24, bottom: 64, left: 24 } },
+    bearing: -13,
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
   const card = createCard($('card'), map);
@@ -387,13 +386,13 @@ function boot() {
     mapMode = mapMode === 'night' ? 'day' : 'night';
     renderMode();
     // setStyle throws the sources away; 'style.load' refills them.
-    map.setStyle(cloneStyle(STYLE[mapMode]));
+    map.setStyle(historicTourStyle(STYLE[mapMode], mapMode, map.getPitch() > 1), { diff: false });
   });
   renderMode();
 
   const travelBtn = $('btn-travel');
   function renderTravel() {
-    travelBtn.textContent = travelMode === 'foot' ? '🚶' : '🚲';
+    travelBtn.textContent = travelMode === 'foot' ? 'Walk' : 'Bike';
     travelBtn.title = travelMode === 'foot' ? COPY.toBike : COPY.toFoot;
     travelBtn.setAttribute('aria-label', travelBtn.title);
   }
@@ -408,6 +407,7 @@ function boot() {
   const tiltBtn = $('btn-tilt');
   function renderTilt() {
     const is3D = map.getPitch() > 1;
+    showHistoricBuildings(map, is3D);
     tiltBtn.textContent = is3D ? '2D' : '3D';
     tiltBtn.title = is3D ? COPY.to2d : COPY.to3d;
     tiltBtn.setAttribute('aria-label', tiltBtn.title);
@@ -418,6 +418,7 @@ function boot() {
   }
   tiltBtn.addEventListener('click', () => setTilt(map.getPitch() <= 1));
   map.on('pitchend', renderTilt);
+  map.on('style.load', renderTilt);
   renderTilt();
 
   // Every stop in frame, flat and north-up: the way back after wandering.
@@ -478,10 +479,4 @@ function boot() {
   }
   window.addEventListener('hashchange', applyHash);
   applyHash(); // a link straight to a story opens on it
-}
-
-// MapLibre keeps and may edit the style object it is given; hand it a fresh
-// copy each time so the vendor original stays clean for the next toggle.
-function cloneStyle(style) {
-  return JSON.parse(JSON.stringify(style));
 }
