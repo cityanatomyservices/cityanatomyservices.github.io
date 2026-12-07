@@ -23,7 +23,7 @@ $('coverage').textContent = cfg.coverage;
 $('sources').innerHTML = [...cfg.sources,['OpenStreetMap contributors','https://www.openstreetmap.org/copyright']].map(([name,url])=>link(url,name)).join(' · ');
 
 function points() {
-  return {type:'FeatureCollection',features:matches.map(f=>({
+  return {type:'FeatureCollection',features:matches.filter(f=>f.geometry).map(f=>({
     type:'Feature',geometry:f.geometry,properties:{id:f.id,name:f.properties.name,color:colors.get(f.properties.kind)}
   }))};
 }
@@ -37,12 +37,14 @@ function selectField(key,label,options) {
 }
 function drawTable() {
   $('bar-count').textContent = matches.length;
-  $('result-count').textContent = matches.length+' of '+all.length+' locations';
+  $('result-count').textContent = matches.length+' of '+all.length+' '+(cfg.countNoun || 'locations');
   $('empty').hidden = matches.length > 0;
-  $('export').disabled = $('show-map').disabled = !matches.length;
+  $('export').disabled = !matches.length;
+  $('show-map').disabled = !matches.some(f=>f.geometry);
   $('rows').innerHTML = matches.map(f=>{
     const p = f.properties;
-    return '<tr><th scope="row"><button type="button" data-id="'+esc(f.id)+'"><i class="swatch" aria-hidden="true" style="background:'+colors.get(p.kind)+'"></i>'+esc(p.name)+'</button><small class="mobile-details">'+esc(p.town+' · '+p.kind)+'</small></th><td>'+esc(p.town)+'</td><td>'+esc(p.kind)+'</td><td>'+esc(display(p[cfg.column[0]]) || '—')+'</td><td>'+p.miles.toFixed(1)+'</td></tr>';
+    const miles = f.geometry ? p.miles.toFixed(1) : '—';
+    return '<tr><th scope="row"><button type="button" data-id="'+esc(f.id)+'"><i class="swatch" aria-hidden="true" style="background:'+colors.get(p.kind)+'"></i>'+esc(p.name)+'</button><small class="mobile-details">'+esc(p.town+' · '+p.kind)+'</small></th><td>'+esc(p.town)+'</td><td>'+esc(p.kind)+'</td><td>'+esc(display(p[cfg.column[0]]) || '—')+'</td><td>'+miles+'</td></tr>';
   }).join('');
 }
 function hidePlace() { popup?.hide(); card.hidden = true; }
@@ -58,10 +60,11 @@ function fitOptions() {
 }
 function fit(animate=true) {
   hidePlace();
-  if (!map || !matches.length) return;
+  const places = matches.filter(f=>f.geometry);
+  if (!map || !places.length) return;
   overview = true;
   const bounds = new maplibregl.LngLatBounds();
-  for (const f of matches) bounds.extend(f.geometry.coordinates);
+  for (const f of places) bounds.extend(f.geometry.coordinates);
   map.fitBounds(bounds,{...fitOptions(),duration:animate ? duration() : 0,pitch:0,bearing:0});
 }
 function updateFilterGroups() {
@@ -82,7 +85,7 @@ function refresh() {
   const data = Object.fromEntries(new FormData(form));
   const words = fold(data.query.trim()).split(/\s+/).filter(Boolean);
   const offerFilters = (cfg.offerFilters || []).filter(key=>data[key]);
-  matches = all.filter(f=> (!data.distance || f.properties.miles <= Number(data.distance)) &&
+  matches = all.filter(f=> (!data.distance || (f.geometry && f.properties.miles <= Number(data.distance))) &&
     cfg.filters.every(([key])=>{
       if (!data[key]) return true;
       const scope = cfg.filterScopes?.[key];
@@ -98,23 +101,26 @@ function refresh() {
   fit(false);
 }
 function details(f) {
-  const p = f.properties, [lon,lat] = f.geometry.coordinates;
-  const facts = [['Location',p.address || p.town],...cfg.details.map(([k,label])=>[label,display(p[k])]),['From downtown',p.miles.toFixed(1)+' mi straight-line']];
+  const p = f.properties, [lon,lat] = f.geometry?.coordinates || [];
+  const facts = [['Location',p.address || p.town],...cfg.details.map(([k,label])=>[label,display(p[k])])];
+  if (f.geometry) facts.push(['From downtown',p.miles.toFixed(1)+' mi straight-line']);
   const urls = new Map();
   const add = (u,title) => { if (safeURL(u) && !urls.has(u)) urls.set(u,title); };
-  if (!p.bookingArea) {
+  if (f.geometry && !p.bookingArea) {
     const destination = p.roadArrival || lat+','+lon;
     add('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(destination),p.roadArrival ? 'Directions to park entrance' : 'Directions');
   }
-  add(p.website,'Venue information');
+  add(p.website,cfg.websiteLabel || 'Venue information');
   add(p.conditionUrl,'Access and conditions');
   add(p.source,'Listing source');
   add(p.health_url,'Inspection record');
   add(p.feeSource,'Rate source');
   add(p.magazine_url,'Local reporting');
   add(p.reddit_url,'Community discussion');
-  add('https://www.openstreetmap.org/'+(p.osm || '?mlat='+lat+'&mlon='+lon+'#map=18/'+lat+'/'+lon),'OpenStreetMap');
-  return '<header class="card-head"><div><small>'+esc(p.town+' · '+p.kind)+'</small><h2>'+esc(p.name)+'</h2></div><button type="button" class="card-close" aria-label="Close place details">×</button></header><div class="venue-copy">'+(p.note?'<p>'+esc(p.note)+'</p>':'')+'<dl>'+facts.filter(([,v])=>v).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl></div><nav class="card-links" aria-label="Directions and sources">'+[...urls].map(([u,title])=>link(u,title)).join('')+'</nav>';
+  if (f.geometry) add('https://www.openstreetmap.org/'+(p.osm || '?mlat='+lat+'&mlon='+lon+'#map=18/'+lat+'/'+lon),'OpenStreetMap');
+  const call = cfg.callLinks && /^\d{3}-\d{3}-\d{4}(?: ext\. \d+)?$/.test(p.phone)
+    ? '<a href="tel:+1'+p.phone.slice(0,12).replaceAll('-','')+(p.phone.includes(' ext. ')?';ext='+p.phone.split(' ext. ')[1]:'')+'">Call '+esc(p.phone)+'</a>' : '';
+  return '<header class="card-head"><div><small>'+esc(p.town+' · '+p.kind)+'</small><h2>'+esc(p.name)+'</h2></div><button type="button" class="card-close" aria-label="Close place details">×</button></header><div class="venue-copy">'+(p.note?'<p>'+esc(p.note)+'</p>':'')+'<dl>'+facts.filter(([,v])=>v).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl></div><nav class="card-links" aria-label="Contact and sources">'+call+[...urls].map(([u,title])=>link(u,title)).join('')+'</nav>';
 }
 function openPlace(id,focus=false) {
   const f = matches.find(f=>f.id===id);
@@ -122,10 +128,12 @@ function openPlace(id,focus=false) {
   if (sheet.open) sheet.close();
   overview = false;
   card.style.setProperty('--marker',colors.get(f.properties.kind));
-  if (popup) {
+  if (popup && f.geometry) {
     map.easeTo({center:f.geometry.coordinates,zoom:Math.max(16.4,map.getZoom()),duration:duration()});
     popup.show(f,details(f));
   } else {
+    popup?.hide();
+    card.style.left = '0'; card.style.top = '0';
     card.innerHTML = details(f);
     card.hidden = false;
     card.querySelector('.card-close').onclick = hidePlace;
@@ -136,7 +144,7 @@ function openPin(id) {
   const selected = matches.find(f=>f.id===id);
   if (!selected) return;
   const [lon,lat] = selected.geometry.coordinates;
-  const shared = matches.filter(f=>Math.abs(f.geometry.coordinates[0]-lon)<0.000025 && Math.abs(f.geometry.coordinates[1]-lat)<0.000025);
+  const shared = matches.filter(f=>f.geometry && Math.abs(f.geometry.coordinates[0]-lon)<0.000025 && Math.abs(f.geometry.coordinates[1]-lat)<0.000025);
   if (shared.length<2) { openPlace(id); return; }
   const choices = shared.map(f=>'<button type="button" data-shared-place="'+esc(f.id)+'">'+esc(f.properties.name)+'</button>').join('');
   popup.hide();
@@ -207,7 +215,7 @@ async function init() {
   try {
     const response=await fetch('./data.geojson?v=20261206pro');
     if(!response.ok) throw Error();
-    all=(await response.json()).features.sort((a,b)=>a.properties.miles-b.properties.miles || a.properties.name.localeCompare(b.properties.name));
+    all=(await response.json()).features.sort((a,b)=>(a.properties.miles ?? Infinity)-(b.properties.miles ?? Infinity) || a.properties.name.localeCompare(b.properties.name));
   } catch {
     $('filter-button').disabled=$('extent').disabled=$('btn-tilt').disabled=true;
     notice('The directory could not load. Reload the guide to try again.');return;

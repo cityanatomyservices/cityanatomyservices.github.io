@@ -27,7 +27,7 @@ const guideTemplate = fs.readFileSync(path.join(__dirname, 'shop-guide-template.
 for (const report of reports.filter(report => report.guideArt)) {
   const chat = report.mapChat ? [
     ...sessionIncludes.map(tag => tag.trim().replace('<script src=', '<script defer src=')),
-    '<script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="' + report.id + '"></script>'
+    '<script defer src="/webtour/map-chat.js?v=20261207care1" data-map-room="' + report.id + '"></script>'
   ].join('\n  ') : '';
   const skin = report.guideSkin ? '\n  <link rel="stylesheet" href="/shopmap/' + report.guideArt + '.css?v=20261206fashion1">' : '';
   const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat, skin};
@@ -76,7 +76,8 @@ for (const [id, category] of [
   ['play-music-list', 'Play Music in Austin Guides'],
   ['game-tables-list', 'Find a Game Table in Austin Guides'],
   ['game-nights-list', 'Adult Game Night Guides'],
-  ['comedy-nights-list', 'Austin Comedy Guides']
+  ['comedy-nights-list', 'Austin Comedy Guides'],
+  ['substance-use-care-list', 'Substance Use Treatment Guides']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');

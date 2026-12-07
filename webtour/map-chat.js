@@ -43,6 +43,12 @@
     find('h2').textContent = title;
     const close = find('.tour-chat-close'), status = find('.tour-chat-who'), log = find('ol');
     const empty = find('.tour-chat-empty'), form = find('form'), input = find('input');
+    if (win.SHOP_CONFIG?.chatNotice) {
+      const note = doc.createElement('p');
+      note.className = 'tour-chat-who';
+      note.textContent = win.SHOP_CONFIG.chatNotice;
+      form.before(note);
+    }
     const send = find('button[type=submit]'), errorNote = find('.tour-chat-error');
     const toolbar = inlineRoom && doc.querySelector('[data-map-chat-bar]');
     (toolbar || doc.body).append(button);

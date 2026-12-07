@@ -1,5 +1,20 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Greater Austin substance use treatment
+
+Paid Features → Substance Use Treatment Guides opens with [Finding Substance Use Care in Greater Austin](/field-guides/austin-substance-use-treatment/), a 40-page field guide to treatment, intake and recovery support in Bastrop, Caldwell, Hays, Travis and Williamson counties.
+
+- [Assessment, Referrals & Paying for Care](/apps/austin-treatment-intake/) has 17 entries.
+- [Withdrawal, Residential & Hospital Care](/apps/austin-detox-residential/) has 31 entries.
+- [Outpatient, Intensive & Day Treatment](/apps/austin-outpatient-treatment/) has 73 entries.
+- [Medication & Addiction Medicine](/apps/austin-addiction-medication/) has 13 entries.
+- [Youth, Pregnancy & Family Services](/apps/austin-youth-family-recovery/) has 20 entries.
+- [Peer Support, Housing & Harm Reduction](/apps/austin-peer-harm-reduction/) has 12 entries.
+
+The book lists 112 distinct entries, including all 68 site records in the November 16 Texas chemical dependency facility roster for these counties and all five local opioid treatment programs in the separate roster. Programs may appear in several directories. The filter tables include 14 phone or online entries. Directions and distance filters apply to physical sites. Each entry links to its source. Availability, funding and individual admission decisions change between editions.
+
+Migration 0048 registers six separate rooms. Each room directs visitors to the program contact for private intake. The PDF includes six independently scannable map links.
+
 ## 2026-12-07 – Austin Comedy Guides
 
 Paid Features → Austin Comedy Guides opens with [Austin Gets the Mic](/field-guides/austin-comedy-nights/), a 40-page illustrated guide. The group has 35 program listings at 23 venues in Austin, Round Rock, Cedar Park and Bastrop.

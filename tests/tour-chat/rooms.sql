@@ -103,7 +103,13 @@ declare
     'austin-improv-sketch',
     'austin-open-mics-showcases',
     'austin-comedy-touring-stages',
-    'austin-comedy-classes-jams'];
+    'austin-comedy-classes-jams',
+    'austin-treatment-intake',
+    'austin-detox-residential',
+    'austin-outpatient-treatment',
+    'austin-addiction-medication',
+    'austin-youth-family-recovery',
+    'austin-peer-harm-reduction'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');
