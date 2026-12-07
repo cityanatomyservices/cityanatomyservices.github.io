@@ -1,5 +1,5 @@
 {
-  "release": "24f45223229ed8c36472a62f76a78f11dea8f82c2dcec4e84f54d070524a8346",
+  "release": "d8c3995abcbd11884d2fe45098c1e8b6d45705bd149a1426a7d198fdd63a5616",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -40,12 +40,16 @@
     "/apps/austin-high-fashion/": {
       "title": "High Fashion in Greater Austin",
       "entry": "/apps/austin-high-fashion/map.html"
+    },
+    "/apps/austin-boot-trail/": {
+      "title": "The Austin Boot Trail",
+      "entry": "/apps/austin-boot-trail/map.html"
     }
   },
   "files": {
     "/1885murdertour/app.html": {
-      "sha256": "8a24c7c930204352b83b840f48f9b3787d1294980b2ea483958549a0567bd3c4",
-      "size": 12870,
+      "sha256": "23abfc1465d4e33ba6f816f8376dc7c2364987b0152c84d8042382027ebae980",
+      "size": 12867,
       "mime": "text/html; charset=utf-8"
     },
     "/1885murdertour/js/card.js": {
@@ -119,8 +123,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-bike-shops/map.html": {
-      "sha256": "e38e629da813a3677bf2812f7b3042570f5c235c1ee57ba8064c64c0157e81fe",
-      "size": 3731,
+      "sha256": "c6b1a29c8bb8744e2c699f14dc27e57a127b7d630c661982ec7a63280592e478",
+      "size": 3728,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-boot-trail/config.js": {
+      "sha256": "771d0a22614736e1f8912153871ca6603ec3c5e0213a1be5adc13f87df1c5d1f",
+      "size": 3202,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-boot-trail/data.geojson": {
+      "sha256": "533b0947935292fc8390f84197b955263107358b8e04143486c769fa31b1b603",
+      "size": 70425,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-boot-trail/map.html": {
+      "sha256": "0b752e084c5184312797338c48cdfef50c7abbbed084cfb0aac98a3c9be7bfb9",
+      "size": 3730,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-golf-courses/config.js": {
@@ -134,8 +153,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-golf-courses/map.html": {
-      "sha256": "50c0b79e007c94f79b6addad462724d9ae8148cb67ff79c28bccaaf8862768b8",
-      "size": 3676,
+      "sha256": "1d43bfc6fc2c1f0b481dbc4958710e6a02eb79132cef40b3112ba28efe4b31d7",
+      "size": 3673,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-high-fashion/config.js": {
@@ -149,8 +168,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-high-fashion/map.html": {
-      "sha256": "6fd545b6eaff80fd649ce23463f69424f711a9411ccb0e503a3065afb8dcb722",
-      "size": 3744,
+      "sha256": "d954b9451b6947bb0a63a87ea39968a3a8bd428d12bbb60286a271a9f7cfa581",
+      "size": 3741,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-horseback-riding/config.js": {
@@ -164,8 +183,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-horseback-riding/map.html": {
-      "sha256": "ec4c52427dbffc8ec210af9ffd4233b16b4ec3f98ef304a9d41512ae100254d7",
-      "size": 3717,
+      "sha256": "7e12cb5a3effc9a00d9b1da84d86bd5c9683bb8625ac460b0c9d0656a4c74f4f",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-pizza/config.js": {
@@ -179,8 +198,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-pizza/map.html": {
-      "sha256": "bab52a7ef010025ffecbf022a8cbbe8708e6992b38fa2edb683a2bda129f4b2e",
-      "size": 3654,
+      "sha256": "6e38dbbd42c98372cb08e5576fd2ec80fa2acf1e1d60113e490aa5ec8a55f4c1",
+      "size": 3651,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-toy-stores/config.js": {
@@ -194,8 +213,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-toy-stores/map.html": {
-      "sha256": "5ba8affc5f53b85e337d9e05c82587cba677640893301b1ee5af7d09521d5e19",
-      "size": 3760,
+      "sha256": "48e1d542efe7a7b013585567b567041e936bc64a87e874213d8d8d795be5003a",
+      "size": 3757,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-vintage-guitar/config.js": {
@@ -209,8 +228,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-vintage-guitar/map.html": {
-      "sha256": "1d500e5ee4463ed099c88e69fddc37d9c814ac582114a4b51d049733ff45f099",
-      "size": 3749,
+      "sha256": "f9263c94e4960315832d5c6ac06721b891c8d3c1d323db8dfb3b0963855c8d0a",
+      "size": 3746,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/PoolOpenings/config.js": {
@@ -224,13 +243,13 @@
       "mime": "application/geo+json"
     },
     "/apps/PoolOpenings/map.html": {
-      "sha256": "102331e0c87302860c8cf7b77cf1abf1f2d151f12a45d124596819ae2fd58c77",
-      "size": 3671,
+      "sha256": "29184fb82e8a08e69f415cc9d24e1828fbfb334a374b8045cb79748ca59e5003",
+      "size": 3668,
       "mime": "text/html; charset=utf-8"
     },
     "/moontowertour/app.html": {
-      "sha256": "10ecd579e9ccc6570cdfb2bfa35f2a35cd04054a42f5e7a685c2dcc129216486",
-      "size": 12534,
+      "sha256": "6b9be3c4a40ce4dcfae093c4542f7068431f7e4e05a66a283ce2e70385ba1d3a",
+      "size": 12531,
       "mime": "text/html; charset=utf-8"
     },
     "/moontowertour/js/card.js": {

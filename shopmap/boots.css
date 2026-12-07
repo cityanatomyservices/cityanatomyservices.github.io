@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Montagu+Slab:wght@500;600&display=swap');
+
+:root { --line:#d6c4ab; --blue:#225957; --ochre:#784c2f; }
+html,body { background:var(--paper,#fff9ed); }
+#mast,dialog,#card { border-radius:5px; }
+#mast h1,.dialog-head h2,.guide-copy h3,.card-head h2 {
+  font-family:'Montagu Slab',Georgia,serif;
+  font-weight:600;
+  letter-spacing:-.035em;
+}
+#mast h1 { color:var(--raised); font-size:1.5rem; line-height:1.05; text-wrap:balance; }
+#mast .art,.guide-art { object-position:55% 52%; }
+.mast-copy { border-image:none; border-top:3px solid var(--pine); }
+.mast-detail { font-size:.78rem; }
+.dialog-head { border-image:none; border-bottom:2px solid var(--pine); }
+#tour-bar { border-top:2px solid #c5875c; }
+#tour-bar button:focus-visible { outline:2px solid #b9e5dd; outline-offset:-4px; }
+#bar-count { border-radius:3px; }
+@media(max-width:650px),(max-height:540px) {
+  .mast-copy { border-top:0; border-left:3px solid var(--pine); }
+  #mast h1 { font-size:1.15rem; }
+}
+@media(max-width:650px) {
+  #filters { gap:6px 8px; }
+  #filters .search-label { grid-column:auto; }
+  th:last-child,td:last-child { white-space:nowrap; }
+}

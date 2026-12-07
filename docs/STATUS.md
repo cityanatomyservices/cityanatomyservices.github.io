@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – The Austin Boot Trail
+
+Paid Features → Shopping & Services includes The Austin Boot Trail. Its 56 shops and workshops cover 14 Greater Austin communities. The opening camera frames the South Congress shops around Allens Boots, Tecovas and Lucchese. The full region loads immediately. The directory includes 38 stops for new boots, nine for vintage or used boots, four for custom orders and 12 for repairs. Shops can serve more than one purpose.
+
+The filter table includes boot prices, styles, brands, fitting and repair services, visit arrangements and distance. Price bands use published adult boot examples from the store or its retailer catalog. Cards distinguish catalog examples, secondhand stock and individual quotes. Stores and service details were checked against operators, brand stockist lists, shopping centers, chambers and visitor bureaus. The December 5 Texas OpenStreetMap extract supplied 25 matching shop features. Other pins use checked business or street addresses. Online-only and traveling sellers are outside the directory.
+
+Listings and filters live in `apps/austin-boot-trail/`. Migration `0038_boot_trail_map_chat.sql` registers the map’s Pro chat room. The built-in ImageGen tool produced the masthead at `shopmap/art/boots.webp` with the prompt “Wide editorial photograph of a Texas bootmaker hand-stitching a saddle-tan cowboy boot shaft at a worn workbench. Close view of hands, leather and turquoise stitching, an indigo denim sleeve and bone-white window light. Tactile natural grain, balanced horizontal composition that also crops to a square, no lettering or logos.”
+
 ## 2026-12-06 – High Fashion in Greater Austin
 
 The High Fashion guide opens at Century Oaks Terrace and Agave Lane in The Domain. Its 70 physical shopping stops include 48 in Austin, 19 at San Marcos Premium Outlets and one each in Rollingwood, Bee Cave and Georgetown. The filter table links 93 designer labels to specific shops. Store format distinguishes a fashion house’s own boutique from a concession, multi-brand stockist, resale shop or outlet. Place cards link to the research behind the listing. Resale selections and designer availability can vary by visit.
