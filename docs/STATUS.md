@@ -1,5 +1,17 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-07 – Adult Game Night Guides
+
+Paid Features → Adult Game Night Guides opens with [Game Night, Austin](/field-guides/austin-game-nights/), an illustrated 40-page manual, followed by five directories.
+
+- [Escape Rooms & Live Mysteries](/apps/austin-escape-mysteries/), 10 listings
+- [Team Challenges & Game Shows](/apps/austin-team-challenges/), 7 listings
+- [Arcades & Pinball](/apps/austin-arcades-pinball/), 12 listings
+- [Social Mini Golf](/apps/austin-social-mini-golf/), 9 listings
+- [Pub Trivia & Music Bingo](/apps/austin-trivia-bingo/), 13 listings
+
+The collection covers 44 physical venues and 51 activity listings. Venues and quiz hosts supply admission policies, booking formats and calendars. Street addresses were geocoded and checked against OpenStreetMap streets and points of interest. All entries load on opening. Use Fit map for the region or the bottom filter table to narrow by activity, booking or payment model, age policy and town. The five chats use separate rooms registered by migration 0046. Guests can open the manual, maps and chats during testing.
+
 ## 2026-12-07 – Seven Austin activity guides
 
 Paid Features contains seven additional collections. Each opens with an illustrated 40-page PDF and five maps. The 35 maps carry 261 listings across the seven directories. A location may serve more than one buying or planning decision.

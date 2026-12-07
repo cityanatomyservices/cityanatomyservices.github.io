@@ -1,0 +1,425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bear",
+      "properties": {
+        "name": "The Iron Bear",
+        "address": "301 W 6th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Bar",
+        "off": [
+          "Pub trivia"
+        ],
+        "mode": [
+          "Bar"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "The host lists a Thursday pub quiz at this downtown bar. Check the host calendar and the bar's entry policy when inviting your group.",
+        "website": "https://www.geekswhodrink.com/venues/57880532/",
+        "source": "https://www.geekswhodrink.com/venues/57880532/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 0.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.745515,
+          30.268511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lustre",
+      "properties": {
+        "name": "Lustre Pearl East",
+        "address": "114 Linden St, Austin, TX",
+        "town": "Austin",
+        "kind": "Bar",
+        "off": [
+          "Pub trivia"
+        ],
+        "mode": [
+          "Bar"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Check the host's listing for the East Austin location and its next quiz. The Linden Street address distinguishes this patio from the other Lustre Pearl bars.",
+        "website": "https://www.geekswhodrink.com/venues/407138600/",
+        "source": "https://www.geekswhodrink.com/venues/407138600/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 2.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.710752,
+          30.253054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vac",
+      "properties": {
+        "name": "Vacancy Brewing",
+        "address": "415 E St Elmo Rd Unit 1-D2, Austin, TX",
+        "town": "Austin",
+        "kind": "Brewery taproom",
+        "off": [
+          "Pub trivia"
+        ],
+        "mode": [
+          "Brewery taproom"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Look for Small Batch Trivia on the brewery calendar. Confirm the event date before heading to the St. Elmo taproom.",
+        "website": "https://www.vacancybrewing.com/events",
+        "source": "https://www.vacancybrewing.com/events",
+        "age": "Mixed ages with adult",
+        "position": "Published venue address.",
+        "miles": 3.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.762382,
+          30.214857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinthouse",
+      "properties": {
+        "name": "Pinthouse Pizza South Lamar",
+        "address": "4236 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Restaurant or pub",
+        "off": [
+          "Pub trivia"
+        ],
+        "mode": [
+          "Restaurant or pub"
+        ],
+        "access": [
+          "Selected weeks"
+        ],
+        "note": "The quiz host lists second and fourth Wednesdays at this South Lamar pizza pub. Confirm the next date before choosing a table.",
+        "website": "https://www.geekswhodrink.com/venues/3334829831/",
+        "source": "https://www.geekswhodrink.com/venues/3334829831/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 3.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.795858,
+          30.236082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beerworks",
+      "properties": {
+        "name": "Austin Beerworks at Sprinkle Valley",
+        "address": "10300 Springdale Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Brewery taproom",
+        "off": [
+          "Pub trivia"
+        ],
+        "mode": [
+          "Brewery taproom"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Look for Geeks Who Drink at Sprinkle Valley. The published quiz offers seven rounds for teams of up to six. The original taproom is a different destination.",
+        "website": "https://www.austinbeerworks.com/calendar",
+        "source": "https://www.austinbeerworks.com/calendar",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 7.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.647026,
+          30.344471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "suds",
+      "properties": {
+        "name": "Suds Monkey Kitchen & Brewery",
+        "address": "12024 W US Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Brewery taproom",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Brewery taproom"
+        ],
+        "access": [
+          "Weekend option"
+        ],
+        "note": "The host lists Saturday music bingo at the brewery on the way toward Dripping Springs. Confirm the performance before setting out.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 14.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.975277,
+          30.209331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burger",
+      "properties": {
+        "name": "The Burger Bar",
+        "address": "2005 Little Elm Trl Ste 100, Cedar Park, TX",
+        "town": "Cedar Park",
+        "kind": "Restaurant or pub",
+        "off": [
+          "Pub trivia",
+          "Music bingo"
+        ],
+        "mode": [
+          "Restaurant or pub"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "The Burger Bar appears under trivia and Name That Tune Bingo on the Texas Red schedule. Pick the night for the game you want.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 15.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.82981,
+          30.479509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "field",
+      "properties": {
+        "name": "The Fieldhouse at The Crossover",
+        "address": "1717 Scottsdale Dr Ste 160, Leander, TX",
+        "town": "Leander",
+        "kind": "Restaurant or pub",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Restaurant or pub"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Look for The Fieldhouse on the host's music bingo schedule. The game is inside the larger Crossover complex.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://www.thefieldhousetexas.com/visit-us",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 19.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.813588,
+          30.548045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "guaco",
+      "properties": {
+        "name": "Guaco Taco",
+        "address": "1840 E Crystal Falls Pkwy Ste 430, Leander, TX",
+        "town": "Leander",
+        "kind": "Restaurant or pub",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Restaurant or pub"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "The Texas Red schedule lists Name That Tune Bingo here. Listen for songs on your card while the group eats.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 20.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.866115,
+          30.544559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "winery",
+      "properties": {
+        "name": "Georgetown Winery",
+        "address": "715 S Main St, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Winery",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Winery"
+        ],
+        "access": [
+          "Selected weeks",
+          "Daytime option"
+        ],
+        "note": "Texas Red lists a fourth-Sunday daytime music bingo. Check for changes before heading to the square.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 25.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.676753,
+          30.636883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bark",
+      "properties": {
+        "name": "Barking Armadillo Brewing",
+        "address": "507 River Bend Dr, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Brewery taproom",
+        "off": [
+          "Pub trivia",
+          "Music bingo"
+        ],
+        "mode": [
+          "Brewery taproom"
+        ],
+        "access": [
+          "Selected weeks",
+          "Check event calendar"
+        ],
+        "note": "The host lists both pub trivia and a third-Friday music bingo. Choose the format from the current schedule.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 27.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.691079,
+          30.660798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rentsch",
+      "properties": {
+        "name": "Rentsch Brewery",
+        "address": "2500 NE Inner Loop Ste 3105, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Brewery taproom",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Brewery taproom"
+        ],
+        "access": [
+          "Selected weeks"
+        ],
+        "note": "The host lists Name That Tune Bingo on second and fourth Fridays. Count the Fridays in your travel month and confirm the date.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 28.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.656972,
+          30.667704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "liberty",
+      "properties": {
+        "name": "Liberty Tavern",
+        "address": "3000 Ranch Road 1869, Liberty Hill, TX",
+        "town": "Liberty Hill",
+        "kind": "Restaurant or pub",
+        "off": [
+          "Music bingo"
+        ],
+        "mode": [
+          "Restaurant or pub"
+        ],
+        "access": [
+          "Check event calendar"
+        ],
+        "note": "Name That Tune Bingo gives a Liberty Hill group a local game night. Confirm the start time on the host calendar.",
+        "website": "https://texasredentertainment.com/austin/",
+        "source": "https://texasredentertainment.com/austin/",
+        "age": "Check venue or event",
+        "position": "Published venue address.",
+        "miles": 29.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.918758,
+          30.666118
+        ]
+      }
+    }
+  ]
+}

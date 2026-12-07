@@ -1,5 +1,5 @@
 {
-  "release": "3abf18985afc5bd6ab783b04d0ce4bf3eda2af7468d911d9a8bdeae1c888896b",
+  "release": "98b4b67aae296711a0fb4068efd97d6aa1de5363736edcb0418becf68d2a406f",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -328,12 +328,32 @@
     "/apps/austin-book-a-game-table/": {
       "title": "Reservable Game Tables & Rooms",
       "entry": "/apps/austin-book-a-game-table/map.html"
+    },
+    "/apps/austin-escape-mysteries/": {
+      "title": "Escape Rooms & Live Mysteries",
+      "entry": "/apps/austin-escape-mysteries/map.html"
+    },
+    "/apps/austin-team-challenges/": {
+      "title": "Team Challenges & Game Shows",
+      "entry": "/apps/austin-team-challenges/map.html"
+    },
+    "/apps/austin-arcades-pinball/": {
+      "title": "Arcades & Pinball",
+      "entry": "/apps/austin-arcades-pinball/map.html"
+    },
+    "/apps/austin-social-mini-golf/": {
+      "title": "Social Mini Golf",
+      "entry": "/apps/austin-social-mini-golf/map.html"
+    },
+    "/apps/austin-trivia-bingo/": {
+      "title": "Pub Trivia & Music Bingo",
+      "entry": "/apps/austin-trivia-bingo/map.html"
     }
   },
   "files": {
     "/1885murdertour/app.html": {
-      "sha256": "6b84bb814ed84e9112e78b1aa763e351b3eb1b7cd5c781eebc6ed2d1a05f9539",
-      "size": 12868,
+      "sha256": "44be23f1ef7d01938d8fb5b0018cee7fad1fa24237f37b93a869b2fd7dc23496",
+      "size": 12867,
       "mime": "text/html; charset=utf-8"
     },
     "/1885murdertour/js/card.js": {
@@ -407,8 +427,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-appliance-outlets/map.html": {
-      "sha256": "5172604f46efc54a67b35f3b6cff72be7362575908badc84ae6b5b880aa89bc5",
-      "size": 3760,
+      "sha256": "bd6bfcf1a195ab5bcdc77d81a57c76be71221c27d7c7fa65c6ead536a9a425c6",
+      "size": 3759,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-arcades-pinball/config.js": {
+      "sha256": "ffca628dd126aa29af037a277d7bdf0706fca978fe001f9d47ce0409d1c0747f",
+      "size": 3688,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-arcades-pinball/data.geojson": {
+      "sha256": "dd3f07eb73fe508bcaade55331264fe39e53cde70491980446fb0c523144dd96",
+      "size": 11652,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-arcades-pinball/map.html": {
+      "sha256": "8c260315ecded7c61b93a1c22248f30b837da8348ff6852e833e0933870ed446",
+      "size": 3687,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-architectural-salvage/config.js": {
@@ -422,8 +457,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-architectural-salvage/map.html": {
-      "sha256": "c475368c1a7ea485ffe246c9374d65a78ae903472110064fa51268fed9df5c0b",
-      "size": 3741,
+      "sha256": "b31b70a1f0c5d48b1b87957c86badb846c8b8b771b8d0639bb1803cff848d828",
+      "size": 3740,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-bag-leather-repair/config.js": {
@@ -437,8 +472,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-bag-leather-repair/map.html": {
-      "sha256": "68c85ea3fb5b9165a271292aaebc54459f85a51404a012d19bb02a620278b581",
-      "size": 3718,
+      "sha256": "ca8a88c12e9aa2497f1eca33caff35fb1698e94c443b930daf36daf5ce6d52b3",
+      "size": 3717,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-barbecue-classes/config.js": {
@@ -452,8 +487,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-barbecue-classes/map.html": {
-      "sha256": "fb71636bbefa03feb43f20954762422e1b17f19fb8c1667a28de4b4d144fd5ce",
-      "size": 3715,
+      "sha256": "d3c08fbe5fee22ec021d4772799f8714a93fdcfc6e9211b887948cf33ec4ceaf",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-barbecue-provisions/config.js": {
@@ -467,8 +502,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-barbecue-provisions/map.html": {
-      "sha256": "25c8545217d9a614fd0bda65efc453770c69264bc1c4b808661d2bc324669491",
-      "size": 3725,
+      "sha256": "4200c7a4cc8e7a6450523f3272047b0044d19965305222ae8efc0b5841c6fb8e",
+      "size": 3724,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-bike-shops/config.js": {
@@ -482,8 +517,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-bike-shops/map.html": {
-      "sha256": "7fdd977a2824004784ff861113a17f16cfd95bdcf320ea0cf205be59f60c9634",
-      "size": 3731,
+      "sha256": "36cd6f8771d3ba5b4d91021ddb94937ab927dcf78f78e116aafd0151dadc1734",
+      "size": 3730,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-board-game-libraries/config.js": {
@@ -497,8 +532,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-board-game-libraries/map.html": {
-      "sha256": "af24802f6ae37c7325f436845799a1b0b59b6f89e334f3f6703dfc61be8a3ba8",
-      "size": 3720,
+      "sha256": "e384d9408a47fe84e864976adc5f659b2ba19cd9ddca7afa40abc2dbdf1adf9d",
+      "size": 3719,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-book-a-game-table/config.js": {
@@ -512,8 +547,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-book-a-game-table/map.html": {
-      "sha256": "c0c17a3d2fe47946850e5a92406cae679cc442298e13de7f8626914cd59ee3fd",
-      "size": 3741,
+      "sha256": "50aad92b264943afdeca01e025f5c2cb51c6d638709b52040035bafa2e8349e0",
+      "size": 3740,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-boot-shoe-repair/config.js": {
@@ -527,8 +562,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-boot-shoe-repair/map.html": {
-      "sha256": "23bcab7fa994c89a000d626db1858e6930604186213aab3d80b5791bf63d54e6",
-      "size": 3715,
+      "sha256": "f8b94da40ea25814ccdb42e9dd11ad4faba6071abd2d6fd66234b91c74eef9f9",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-boot-trail/config.js": {
@@ -542,8 +577,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-boot-trail/map.html": {
-      "sha256": "39082ba23f565a2ce2cd7b06a603ad320bdddc22200af957032729bacfe56793",
-      "size": 3733,
+      "sha256": "02951e1aeee4ccf79696715cd9363705aa616b23d31cda38d3fd4ce163ad89b4",
+      "size": 3732,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-bulky-items/config.js": {
@@ -557,8 +592,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-bulky-items/map.html": {
-      "sha256": "eb5f00080f1f643fa092542ff358639ab13c9ec5181b4378ecbe9da2573b464b",
-      "size": 3719,
+      "sha256": "bedab510005c4b1d329ca5b7d09c91fdcfc85050941dd5cf0beea26a73f11f56",
+      "size": 3718,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-butchers-brisket/config.js": {
@@ -572,8 +607,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-butchers-brisket/map.html": {
-      "sha256": "8de79ab09d331876deefd6d7416d74c3504ceb2491108dac30b93d1285555309",
-      "size": 3715,
+      "sha256": "fade41d3ac965dd31518dae95e46393bea3ca857c2f57de20c6313b232732f3b",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-cabinets-vanities/config.js": {
@@ -587,8 +622,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-cabinets-vanities/map.html": {
-      "sha256": "033ede749e61754075c81ea1c1f7f73d9ec69b8c8e88a88408228095eef55914",
-      "size": 3717,
+      "sha256": "7589ea6403ba340b50a526625a32153e675f6f7cdebfde1bba5253f87a8baab8",
+      "size": 3716,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-cooking-wood/config.js": {
@@ -602,8 +637,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-cooking-wood/map.html": {
-      "sha256": "ccc7e35b8be2eb6405130935381bfcf191d7dca081bda9cb04a69856cfe13605",
-      "size": 3712,
+      "sha256": "15182a6e62f2736f8bdc8217e8690f4ff028ce2c02d5299f438d50f97ee67415",
+      "size": 3711,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-countertop-slabs/config.js": {
@@ -617,8 +652,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-countertop-slabs/map.html": {
-      "sha256": "8887593a5c3813466c24475b18f8a2e8ef822aa7d470fd3dbd9b585c36a35606",
-      "size": 3730,
+      "sha256": "e68a84c775ff28d79196d9de0158084ded62d3aef3434f912d0ce7ecaf1408ed",
+      "size": 3729,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-denim-alterations/config.js": {
@@ -632,8 +667,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-denim-alterations/map.html": {
-      "sha256": "8aa0fd0a21533aec3f8be7d1b5b4d66398726c57f0a20f58cb517102064ff118",
-      "size": 3729,
+      "sha256": "9e3df360c7ebab1e46fb75a198a9944e59dc60aa891b9875680e2402089241d4",
+      "size": 3728,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-digital-fabrication/config.js": {
@@ -647,8 +682,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-digital-fabrication/map.html": {
-      "sha256": "c4a1c16c877e72e0e752012ad2e22ff090508cde3d9f78eae3492724d9c2c146",
-      "size": 3715,
+      "sha256": "abd57ca81296c625de09fdec2aa7f582cc93975bac60739469438082c70c2b5c",
+      "size": 3714,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-dog-training-agility/config.js": {
@@ -662,8 +697,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-dog-training-agility/map.html": {
-      "sha256": "ec3c74ec8e5781b1f326bd55a8cd6259f28171d91b9264fac818076dda84948f",
-      "size": 3719,
+      "sha256": "b21be1261f44e94650ae9d9e7cc8f7ab89e2bef88edaecb489a3c87064fa3fdb",
+      "size": 3718,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-donate-household/config.js": {
@@ -677,8 +712,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-donate-household/map.html": {
-      "sha256": "c88c75157b5869d212273c73c251643f02d66ea7fe165f67479be405b94f7e0b",
-      "size": 3717,
+      "sha256": "c5d1e1b59bdaec56ef35811711f488482c465df5049d9813ff5672de6e58316c",
+      "size": 3716,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-east-asian-groceries/config.js": {
@@ -692,8 +727,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-east-asian-groceries/map.html": {
-      "sha256": "cf330862f15ca2c6bcdf681d03b08e2d5c67c11a8dde8cd7784028875b028875",
-      "size": 3732,
+      "sha256": "a1aaff467e65445264d808b394e92358174e1e449e698e1946719e9273547a81",
+      "size": 3731,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-edge-sharpening/config.js": {
@@ -707,8 +742,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-edge-sharpening/map.html": {
-      "sha256": "6b6e91310aa84c519947fffa9a8c257e387207a514b144f608562d05c82a1d62",
-      "size": 3719,
+      "sha256": "40e5d46e9ebed889aea11750e486396fe9ba413ac64ab3c87ad547d993195020",
+      "size": 3718,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-escape-mysteries/config.js": {
+      "sha256": "ae0650312b3e3b85bb92d74f465fce0bf17bb5efd5fdf2a12e9db5620f73199e",
+      "size": 3489,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-escape-mysteries/data.geojson": {
+      "sha256": "656d0d999b3009d0c38a12e8d16f8aa0b53766d4f82a8548e7ecd24307246418",
+      "size": 9748,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-escape-mysteries/map.html": {
+      "sha256": "95e348f5893e9c58640f4d40255ee8a017d58507c405b4ba7087c376e5132f27",
+      "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-event-catering/config.js": {
@@ -722,8 +772,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-event-catering/map.html": {
-      "sha256": "7fd003feb5dae8c180f621a424a62e2c202355f468bf7426869fbb1ffc74f390",
-      "size": 3701,
+      "sha256": "62c154faa6bcf883d2a32eba86c14cefabb67ed479db0eed3fa646ffc1f53efe",
+      "size": 3700,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-event-flowers/config.js": {
@@ -737,8 +787,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-event-flowers/map.html": {
-      "sha256": "b62082d1205e8d8f2ec2cc66aa040e43fd5326994fe244196e607b1ac68fd2cb",
-      "size": 3729,
+      "sha256": "6e8de44159a7e39286412c3ad1efbf8197c2ea6529ef348359a9bf040952674a",
+      "size": 3728,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-event-sound-lighting/config.js": {
@@ -752,8 +802,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-event-sound-lighting/map.html": {
-      "sha256": "0e3956f7463bf79f67aec0528eabbae420405367e5882a51c615c7846d42ccb5",
-      "size": 3710,
+      "sha256": "d6411534555c1d1829e60d20b0fe9dea034cf6607c7f48b5df53940758373fa3",
+      "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-exercise/config.js": {
@@ -767,8 +817,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-exercise/map.html": {
-      "sha256": "4ad1284143fdbdf32b5ab0d968275ce55e5c1229accded15fa4c893d20070b85",
-      "size": 3727,
+      "sha256": "e2e1c84762d99d37cc645b9d9c49ef37aa1d054def680f1d168698d7c4776e22",
+      "size": 3726,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-family-gear-rentals/config.js": {
@@ -782,8 +832,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-family-gear-rentals/map.html": {
-      "sha256": "11089af9cb2eb8b232e86005db11d8f0477aae3bc0de64fa5ef78ff61d29aa0f",
-      "size": 3710,
+      "sha256": "b3b5f154b7d53028ea453de76df2b97d56d9491e7050d5813a91087716b36575",
+      "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-film-darkrooms/config.js": {
@@ -797,8 +847,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-film-darkrooms/map.html": {
-      "sha256": "d0c384a044fede8cae0048767b7f269e9b1809966747b9ccebec7ef3dafaab90",
-      "size": 3738,
+      "sha256": "495c4057bed7e123be0cba4fd4ddf31288e4007e540c955bd26b212f47c33b4a",
+      "size": 3737,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-flour-baking/config.js": {
@@ -812,8 +862,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-flour-baking/map.html": {
-      "sha256": "e3e2e814bab81d91c7dd3b0bc25442638d99b37f5463d6d9feeca98ad647c5eb",
-      "size": 3734,
+      "sha256": "7952b29b2b29c35947c039b29f79af33c017ea838f88eb0c18661ee8700b81d0",
+      "size": 3733,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-golf-courses/config.js": {
@@ -827,8 +877,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-golf-courses/map.html": {
-      "sha256": "38e2abc16bdcf5f3896773c64f4d9b1eb8587a1b9f985b7227115c845740ce01",
-      "size": 3676,
+      "sha256": "2c130c6d3325d517cc357935ec7b106fa9021297909dc22d2c5b0a9c9abe0cad",
+      "size": 3675,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-groomers-dog-washes/config.js": {
@@ -842,8 +892,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-groomers-dog-washes/map.html": {
-      "sha256": "1a75a8e50a5a81f6b4646646ca4b1e619c4a7868ba0d7f209eeb41751f73ff10",
-      "size": 3744,
+      "sha256": "fe1adbb44b182e61e91c25f4f66b505ccbfe7136a35fe6fcfbb7e9c138e3d36a",
+      "size": 3743,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-hard-to-recycle/config.js": {
@@ -857,8 +907,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-hard-to-recycle/map.html": {
-      "sha256": "28a3593110a5a7bc49bdf7d66b31ff4295baf16678ddf75c3225b35fd78d0bf5",
-      "size": 3707,
+      "sha256": "19940300f936998d098e88acedfe8674f9772097440e72b833537a2607b62be7",
+      "size": 3706,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-hifi/config.js": {
@@ -872,8 +922,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-hifi/map.html": {
-      "sha256": "cfe3733f548f27b63b53e94ba7099cc853df8543b35c00547381300c710c82c1",
-      "size": 3691,
+      "sha256": "feebac61e81624a29d6a52f5d31cb0967a47a49c8fe30f680aca9358636c0ea8",
+      "size": 3690,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-high-fashion/config.js": {
@@ -887,8 +937,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-high-fashion/map.html": {
-      "sha256": "0f3044ff28c1b75844a4cfec302ad94b0af39d4c446a5f4739d3f93652fc0848",
-      "size": 3744,
+      "sha256": "ca382342b672c379540d090aeec5e4c6dcd4c72cc323f1c8c66b4cec33274624",
+      "size": 3743,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-horseback-riding/config.js": {
@@ -902,8 +952,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-horseback-riding/map.html": {
-      "sha256": "b150bbc2167df35a0087986e9419fdb98cded7bca09dbfeb759fc1c205ad3a1a",
-      "size": 3717,
+      "sha256": "60f268f1d4f6e10e55c7dc82bc27dc55d26f8ca2d27df992d1c077750edd1d80",
+      "size": 3716,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-instrument-hire/config.js": {
@@ -917,8 +967,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-instrument-hire/map.html": {
-      "sha256": "78af81828fa31bef420d34e668345c42a97ad2099ce2e5ffb7027e8002f2ab7d",
-      "size": 3739,
+      "sha256": "9c768ab8b543d431c4113c25496d715909bffc44e575fedb973b186f6b3b9546",
+      "size": 3738,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-instrument-repair/config.js": {
@@ -932,8 +982,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-instrument-repair/map.html": {
-      "sha256": "f7e318604eca1c6971a61872609d92a432efd16d5a32d1c7061add618fdc875b",
-      "size": 3749,
+      "sha256": "b8f510899eaaac7ce39112ddb16f79f750e87c7153caa978c9b611c9fd791482",
+      "size": 3748,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-jams-open-mics/config.js": {
@@ -947,8 +997,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-jams-open-mics/map.html": {
-      "sha256": "cb09f614b9b54ba4e5d47512dba077451d3930e231117b60cd73c486ce0eeed4",
-      "size": 3712,
+      "sha256": "0fd6eee0752c8f90fcaac79ee514cb8a090d2e2ed57ac3c98da7f7a7ce63a87d",
+      "size": 3711,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-jewelry-metalsmithing/config.js": {
@@ -962,8 +1012,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-jewelry-metalsmithing/map.html": {
-      "sha256": "32c6e574efaa9043df5b34e955facf760c5e76e9d55b9e15afb9a9ad1cf4cd69",
-      "size": 3747,
+      "sha256": "f7cf297f661afe96364b7f9e43449a76959fdd2a4f736bcdd5d6a2411fa4d1f2",
+      "size": 3746,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-kids-gear-buyback/config.js": {
@@ -977,8 +1027,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-kids-gear-buyback/map.html": {
-      "sha256": "2d332c3040bd66d33cdc57ffc78c95003052f90ed34e9b339dfe4fce3f387360",
-      "size": 3755,
+      "sha256": "76b71baae2008888e950f0d8864a37a51128db88a055e0f1a8ee6d127cc70982",
+      "size": 3754,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-kids-resale/config.js": {
@@ -992,8 +1042,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-kids-resale/map.html": {
-      "sha256": "8f03822769be4a0b1577ee622bc09d420aafa29975461a7596038c05eadc8e04",
-      "size": 3720,
+      "sha256": "0dfd4707aa53fe23ac8c228b87ad1ab9bd54ffa74b098e6d36e39ffaae550ae4",
+      "size": 3719,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-lamp-appliance-repair/config.js": {
@@ -1007,8 +1057,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-lamp-appliance-repair/map.html": {
-      "sha256": "64d86add665ae2408ca2c3287f9567de5788153f8fb83741a01b67d8a2d64a6c",
-      "size": 3736,
+      "sha256": "1bf39bca0d46a9f14fb16721d9c7020faece49fabc26e2d1626cb32f9ee18254",
+      "size": 3735,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-landscape-supply/config.js": {
@@ -1022,8 +1072,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-landscape-supply/map.html": {
-      "sha256": "bce77b0034d43d811688d36f076dd552c921e6d6b6bd53e2ad72ac914a9dc1ad",
-      "size": 3737,
+      "sha256": "73250ca47eebcc8fd7602dd80d77cd335c77223d6503c7cb52e2ef4215b7ab2e",
+      "size": 3736,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-low-cost-pet-clinics/config.js": {
@@ -1037,8 +1087,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-low-cost-pet-clinics/map.html": {
-      "sha256": "721ab0542c7ea1d70d53e0504b6154d7582b141ae441ba9bf703bff899e74b42",
-      "size": 3744,
+      "sha256": "2d1383e14f0a91518ed65512418ed40c6732db9822d6e9be6fba9749148353a1",
+      "size": 3743,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-masonry-yards/config.js": {
@@ -1052,8 +1102,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-masonry-yards/map.html": {
-      "sha256": "eea8ae9b65ff22d2a32840df82d71b4ac606c9248e011ae09c20cc79ac44d4f7",
-      "size": 3731,
+      "sha256": "a05ab44725f07c39122a07606a686dd779b7fcced69f73d834e81e9eb51755af",
+      "size": 3730,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-mediterranean-markets/config.js": {
@@ -1067,8 +1117,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-mediterranean-markets/map.html": {
-      "sha256": "3a0cb50a714ed8d33e650bab26cdb2c9bfe35e7c9680aaa411a514e00fd8b6e3",
-      "size": 3782,
+      "sha256": "1cb41b20914dc4e2a14d51a27a2460a346f9a3f9dcb900508f3471ab4d91249e",
+      "size": 3781,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-miniatures-paint/config.js": {
@@ -1082,8 +1132,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-miniatures-paint/map.html": {
-      "sha256": "808de7e57351ceb57f4d0deb056c28d9583efad51473eb9363cfd6ca4a485a44",
-      "size": 3730,
+      "sha256": "148f6b4d598325b1e585f53f6ec970144172d939758f3c40cd677846591f1737",
+      "size": 3729,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-moving-containers/config.js": {
@@ -1097,8 +1147,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-moving-containers/map.html": {
-      "sha256": "4651ef595796c66c38a6da0c062d44523c9c9595d9cdca29850fecd86afebd44",
-      "size": 3719,
+      "sha256": "794ebe72d20bcb2214f14d06c87204ea83b63e30fe54f16a0b244ddc28838166",
+      "size": 3718,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-native-nurseries/config.js": {
@@ -1112,8 +1162,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-native-nurseries/map.html": {
-      "sha256": "c94a58373a8765c1739f28a542bc771f154d25a3ee98618db154436bd203b5cc",
-      "size": 3732,
+      "sha256": "ec5f06c2db1cd4e390b0be19c9924e56134fdf3cf3dff4b04f6bb81a79c9273e",
+      "size": 3731,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-off-leash-dog-parks/config.js": {
@@ -1127,8 +1177,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-off-leash-dog-parks/map.html": {
-      "sha256": "e2bd269a59627fb2d22e099133e8e541ba72097b6815c3e906678a53d099ffb5",
-      "size": 3713,
+      "sha256": "5d8fef736d1a0005c1ded0f1a41ec6471559bde273f65e6296f2ad1eaca1f4f4",
+      "size": 3712,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-party-event-rentals/config.js": {
@@ -1142,8 +1192,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-party-event-rentals/map.html": {
-      "sha256": "f8048fb40d711b59f9a8c8188b0d9092eaeb321008b5cab55e9e984c5219f94b",
-      "size": 3713,
+      "sha256": "36ec59a49b028f1adcdf772b83d5d7c2f5ad7ca78daee66bc7d265384df0a6d9",
+      "size": 3712,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-pet-boarding-daycare/config.js": {
@@ -1157,8 +1207,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-pet-boarding-daycare/map.html": {
-      "sha256": "7ec763e65ead1b64500d46e39eecdd845d771456376d7c4e1d2f64eafd829414",
-      "size": 3706,
+      "sha256": "aa612c85f06cb3bf1e0fbe8dd44d43b4cb11ab6837df097814534bcbe42cb749",
+      "size": 3705,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-pizza/config.js": {
@@ -1172,8 +1222,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-pizza/map.html": {
-      "sha256": "7ca7446150a0e6aaa99648849196061d988287e2e509f28e7246194cd2e8ed37",
-      "size": 3654,
+      "sha256": "87dc24b544c3aa0c448b2fcd083d00daf33951a47fbaa32a51daec381ebf1b7b",
+      "size": 3653,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-play-lending/config.js": {
@@ -1187,8 +1237,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-play-lending/map.html": {
-      "sha256": "d95912351d3ff1f4dcf1d70aaf24058ab8a58b4e3e913a0d018906b0839b6239",
-      "size": 3768,
+      "sha256": "3dcc09eedd2bd524a7e26eec833305250a6f7eca8b8d7b7e2db9a4e9bf844bbd",
+      "size": 3767,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-pottery-kilns/config.js": {
@@ -1202,8 +1252,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-pottery-kilns/map.html": {
-      "sha256": "e9dc852d035c6c4038e15ecfbede7a0a6d8b2a83a4e4ea7f5f252b96dfff47ac",
-      "size": 3701,
+      "sha256": "0131696bb0eeeae490953ae969d0e594170ecbec832348c725bceeb0845ccb3e",
+      "size": 3700,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-printmaking-bookarts/config.js": {
@@ -1217,8 +1267,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-printmaking-bookarts/map.html": {
-      "sha256": "b181cae6b7cab0a1c299243010bddce8fa2d27d4a16405b31f312c07a9569152",
-      "size": 3746,
+      "sha256": "bd1f5ca48ee1a21d79520c684b5e4f00c11cc0a346671b94c3312d7fe48bd2c4",
+      "size": 3745,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-private-dining/config.js": {
@@ -1232,8 +1282,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-private-dining/map.html": {
-      "sha256": "65cb65b70bf5d3c3829323087c87157b902410cb714670bc2f491fbda354a788",
-      "size": 3722,
+      "sha256": "0f0ccb04bd99baec6f93caeb4e321d969c1832675823352df18cdb3cb9cafcdb",
+      "size": 3721,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-rainwater-irrigation/config.js": {
@@ -1247,8 +1297,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-rainwater-irrigation/map.html": {
-      "sha256": "5574cffe7218c51ad35d22a8f09f77fa05498247b39735f7bb8a1b38eab17e24",
-      "size": 3779,
+      "sha256": "69a6764467bfcdfec2cbe029bd44703bd571ce89f4bbcd4365929e5550a20eca",
+      "size": 3778,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-recording-rooms/config.js": {
@@ -1262,8 +1312,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-recording-rooms/map.html": {
-      "sha256": "4f4d57f13d1419f4b85b49d009c8c6a343d6024edaae750167cac624b6250cde",
-      "size": 3728,
+      "sha256": "6a93ccfba46c0dcfe70a3212ca011c3213b5c7d2e853d6e44a120bf514f8bfce",
+      "size": 3727,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-rehearsal-rooms/config.js": {
@@ -1277,8 +1327,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-rehearsal-rooms/map.html": {
-      "sha256": "d1e86305c43f51c67775afa46b526dd633fa56f9425626375214b8952eb5961f",
-      "size": 3717,
+      "sha256": "b9ad299a7d5a9e303f8f1c9953fb3a09a926b5ed7188cf6c911694de881a9fd7",
+      "size": 3716,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-role-playing-tables/config.js": {
@@ -1292,8 +1342,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-role-playing-tables/map.html": {
-      "sha256": "7e1e67d068c38f3e10c41e5453f331e6522c5857ea0f9fa06ea3bb3dfe41ed96",
-      "size": 3709,
+      "sha256": "a42f9241eb1c1b8e90b98e7cf365c0c9e450821668dca66b73a08b9340a9be96",
+      "size": 3708,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-sell-consign/config.js": {
@@ -1307,8 +1357,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-sell-consign/map.html": {
-      "sha256": "a40a23d28a58dc531385b40366cd126f89b2c0b4228c7fff1a6665668ca65b7d",
-      "size": 3716,
+      "sha256": "25aa177fa7a0269e25db72e8fdb369ccfe52435539d17b1151545bf89020ea76",
+      "size": 3715,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-sewing-fiber/config.js": {
@@ -1322,8 +1372,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-sewing-fiber/map.html": {
-      "sha256": "742d37992dad86a408491dce4cb1d1a43da03f341ba40553220e4fe9aeddb1ad",
-      "size": 3714,
+      "sha256": "4dd0b58c2cfeac639a495df0b68063896367267edbf3021b902d57fc8ed9a962",
+      "size": 3713,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-smokers-grills/config.js": {
@@ -1337,8 +1387,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-smokers-grills/map.html": {
-      "sha256": "238b826d14d1f5be61f57f6f0060f8f424fea07787c1aceb7baefd6659be5574",
-      "size": 3694,
+      "sha256": "beab21dbffc1858f29c072bbbbd87bda2b9c73cd27f24b41d34882f1152ef036",
+      "size": 3693,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-social-mini-golf/config.js": {
+      "sha256": "67698768b1aedc8cbf04b736c1ff5d18e5f1dcf3311815af911bc1101fba2104",
+      "size": 3341,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-social-mini-golf/data.geojson": {
+      "sha256": "8cbbe359ae6712dd956c622f618c7f94a81dee3d61a1c9b847c5d6d88f912202",
+      "size": 8633,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-social-mini-golf/map.html": {
+      "sha256": "4a5aab3b39fb1157eb432771df9784ebfaf88a361517d678710da19421ceffec",
+      "size": 3662,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-south-asian-groceries/config.js": {
@@ -1352,8 +1417,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-south-asian-groceries/map.html": {
-      "sha256": "d64c87a23dbafbfe2deb06c446f2db4a00dd6ce77f7539573a34ac1d13592878",
-      "size": 3699,
+      "sha256": "c946458255b86f6253f1802956f20ce4670f924bd4eb1830121996dc369b95ea",
+      "size": 3698,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-spas-and-hot-tubs/config.js": {
@@ -1367,8 +1432,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-spas-and-hot-tubs/map.html": {
-      "sha256": "0d4b4f956c9b4804a6e8df09edb5b4ef7f2d37316c108f6f7eda2f8c1e77c5ba",
-      "size": 3755,
+      "sha256": "893e46385bfb2ab467934c38db272cd63ebf7f7d72f82357f1372f2721474da6",
+      "size": 3754,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-specialty-lumber/config.js": {
@@ -1382,8 +1447,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-specialty-lumber/map.html": {
-      "sha256": "73b6cc4d1d5168516ace91fdbfbbefe9e148cb5558506553148050b235406a24",
-      "size": 3743,
+      "sha256": "3040e36b20a996bbb3c1e203d9c84c4e6a29113f15d13167a271475a4d26f232",
+      "size": 3742,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-team-challenges/config.js": {
+      "sha256": "efb4527787cb3d5888f40e109cc708326b2515c70caa5f6fb2ad91a5a2d44e23",
+      "size": 3025,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-team-challenges/data.geojson": {
+      "sha256": "73145440920457db5492f805dc4d49408c9f30b2f6941f7f8ba12e7e75d3d65e",
+      "size": 6893,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-team-challenges/map.html": {
+      "sha256": "a054e0b89f6c8da6292f18ecf4198e85785dbe9390a8c4868691d93f5dbf0a19",
+      "size": 3725,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-tortillas-masa/config.js": {
@@ -1397,8 +1477,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-tortillas-masa/map.html": {
-      "sha256": "689a4fc84602653efee362b69f042c8354a2e379a9f5dc94715daeb8442cebc2",
-      "size": 3700,
+      "sha256": "834fd2f5e12aa118c0f623c7b1711ae17c3da9d4cddd0ddc1b2ca7f09c093a77",
+      "size": 3699,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-toy-stores/config.js": {
@@ -1412,8 +1492,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-toy-stores/map.html": {
-      "sha256": "2be2777b6919fc4dedeec49bb5981438ab812cb75c69c9d84e283f8e130c6498",
-      "size": 3760,
+      "sha256": "3ae40d7682c2406ef3c3961c8828d74cc800d933270ccb6f01914c9bc855bb7d",
+      "size": 3759,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-trading-card-play/config.js": {
@@ -1427,8 +1507,23 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-trading-card-play/map.html": {
-      "sha256": "71aad3cf83cc3328e9d1988739dab4d7b22ec82479cf9b9002082543f6d53955",
-      "size": 3711,
+      "sha256": "9d24b690ff3eddf74fe2f0ef70feadaa3961e053d69ff0f5e3e2c8d84273d5f7",
+      "size": 3710,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-trivia-bingo/config.js": {
+      "sha256": "ca0b355ebeb2704516c1b9d8fee9f6358d7810d66e3fb1216d9f79405a404a5a",
+      "size": 3681,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-trivia-bingo/data.geojson": {
+      "sha256": "db25b6a65be78921f67b214cdc8080ab50ba1a0002a79f0567b9d62ac8cac6e1",
+      "size": 12245,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-trivia-bingo/map.html": {
+      "sha256": "cb23727e1b44ad27f6ac553f1d53e84d6aa6ba076a5bb0852ba9e1b4f0a7a4c5",
+      "size": 3700,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-vintage-guitar/config.js": {
@@ -1442,8 +1537,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-vintage-guitar/map.html": {
-      "sha256": "176be331ae632c2e1599d8ced2c1c4d9fc5f29bf5f7cf9ea7b439fe343b5c93e",
-      "size": 3749,
+      "sha256": "8184f0dc112a49d864166e75107fca910d5c4fc30f4165772649d432036c2cd7",
+      "size": 3748,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-wedding-event-venues/config.js": {
@@ -1457,8 +1552,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-wedding-event-venues/map.html": {
-      "sha256": "af43b5152a1d47740be1de2c224fa115f290ee5028caccd1c1ecd6ed13fa752a",
-      "size": 3712,
+      "sha256": "646ef42bedfa69242f08c3cf1b62d3e36102643c3b8545ce593209242367dde2",
+      "size": 3711,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-woodworking/config.js": {
@@ -1472,8 +1567,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-woodworking/map.html": {
-      "sha256": "cf0891647f757b1a7c31e2ee3b345bc377118126337e0b2fc51235bfeb99b1d1",
-      "size": 3710,
+      "sha256": "c9289bdb98253e57a74fba8a1c0962d7d9d794b7ebb97742d1c4084f2a9467e7",
+      "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-youth-sports-resale/config.js": {
@@ -1487,8 +1582,8 @@
       "mime": "application/geo+json"
     },
     "/apps/austin-youth-sports-resale/map.html": {
-      "sha256": "74295ef46cd57a10d5abaae0cffca23d1de6e8ba12f5684b96fd4abf062eaa95",
-      "size": 3710,
+      "sha256": "21eb294396ed8bb6978c671246660329c5632e5a698c88d52a1bc1ddbd4ae890",
+      "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-boat-ramps/config.js": {
@@ -1502,8 +1597,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-boat-ramps/map.html": {
-      "sha256": "a420e4430595eb6969d08cffe345236b632e0a0874138c504e9c3374cb44f0a9",
-      "size": 3730,
+      "sha256": "a7a36c96befdc7deb5e382b852131e0e417419766c4b18ce3dbaef14aa714eb0",
+      "size": 3729,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-boat-repair/config.js": {
@@ -1517,8 +1612,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-boat-repair/map.html": {
-      "sha256": "054fc7d3283e1b68e6322b33018e7348c2704816d8ee46983225d0c9526cdb84",
-      "size": 3751,
+      "sha256": "e9c05353fdd289cbb61a17c0659390a7a72ef3a3599d7f370a5983181a28cae6",
+      "size": 3750,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-marinas/config.js": {
@@ -1532,8 +1627,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-marinas/map.html": {
-      "sha256": "0559be05153a2f17ea139729651b3fa060e9e3ab303b852b363767c5f9aafd32",
-      "size": 3714,
+      "sha256": "278f60e71d2154e7d5554cc45ab41122ccffa86c03e64e5ce4f6c84723609610",
+      "size": 3713,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-paddling/config.js": {
@@ -1547,8 +1642,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-paddling/map.html": {
-      "sha256": "0e27bc6748370685cfaf6fb346289f4805dc042deb3789a39b0e56426004bf07",
-      "size": 3746,
+      "sha256": "bd89a31effaf2e304f15e3a03125f3e23e60c1767afd00f79db5021d56e01db2",
+      "size": 3745,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-shore-fishing/config.js": {
@@ -1562,8 +1657,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-shore-fishing/map.html": {
-      "sha256": "c8d876cbfd6240603b21d484ffc67012a8af470d69fb0d8a7fe394889fa44b61",
-      "size": 3731,
+      "sha256": "02ddea560edae89f33107834b22c5eeff4c4137d00212be268dac92c04ca53e9",
+      "size": 3730,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/highland-lakes-swimming/config.js": {
@@ -1577,8 +1672,8 @@
       "mime": "application/geo+json"
     },
     "/apps/highland-lakes-swimming/map.html": {
-      "sha256": "8017b1cdffc646c68cdce9e6a2b288c14e71d0bf7ea37d5d2a40720417db1100",
-      "size": 3729,
+      "sha256": "48d330869fc624324c646b000efee43235326db7c47a590c721c56032ac22fbf",
+      "size": 3728,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/PoolOpenings/config.js": {
@@ -1592,13 +1687,18 @@
       "mime": "application/geo+json"
     },
     "/apps/PoolOpenings/map.html": {
-      "sha256": "6b356b4911dd897eb8ffd52170b43b5c753330c2d6c4434c515201f71ed22d81",
-      "size": 3671,
+      "sha256": "3f6f311f7d3d13a3ccf36937a9c171f4199e7acc91ab8b34028cbb0fe095914b",
+      "size": 3670,
       "mime": "text/html; charset=utf-8"
     },
     "/field-guides/austin-backyard-barbecue/austin-backyard-barbecue.pdf": {
       "sha256": "2cb77236d7fea1e4351ba3ab35d7244c575f58452a14c93441c4e81e96473006",
       "size": 3097384,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-game-nights/austin-game-nights.pdf": {
+      "sha256": "7a3b63da6076459d4279e03a18d1064e14ca09dca317821b120d943c819343ad",
+      "size": 3010154,
       "mime": "application/pdf"
     },
     "/field-guides/austin-game-tables/austin-game-tables.pdf": {
@@ -1657,8 +1757,8 @@
       "mime": "application/pdf"
     },
     "/moontowertour/app.html": {
-      "sha256": "0ebc1efde1b50f50675a9dbcfb22d38b269451462add3c28c97328c3576d063e",
-      "size": 12532,
+      "sha256": "bf1c5e6d081ce896d87a79a870589afa6d26937e5d45847469250421610a8ed2",
+      "size": 12531,
       "mime": "text/html; charset=utf-8"
     },
     "/moontowertour/js/card.js": {

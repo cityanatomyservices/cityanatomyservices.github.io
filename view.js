@@ -18,8 +18,8 @@
   const name = parts[1] || '';
 
   Promise.all([
-    fetch('/home.json?v=20261207atlas7').then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch('/apps/reports/reports.json?v=20261207atlas7').then((r) => (r.ok ? r.json() : [])).catch(() => [])
+    fetch('/home.json?v=20261207play1').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    fetch('/apps/reports/reports.json?v=20261207play1').then((r) => (r.ok ? r.json() : [])).catch(() => [])
   ]).then(([data, reports]) => {
     const chip = ((data && data.chips) || []).find((c) => c.label === 'Apps');
     const app = ((chip && chip.cards) || []).find((a) => a.slug === name && (a.kind || 'apps') === kind);

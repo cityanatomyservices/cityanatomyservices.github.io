@@ -93,7 +93,12 @@ declare
     'austin-trading-card-play',
     'austin-role-playing-tables',
     'austin-miniatures-paint',
-    'austin-book-a-game-table'];
+    'austin-book-a-game-table',
+    'austin-escape-mysteries',
+    'austin-team-challenges',
+    'austin-arcades-pinball',
+    'austin-social-mini-golf',
+    'austin-trivia-bingo'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

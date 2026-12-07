@@ -74,7 +74,8 @@ for (const [id, category] of [
   ['kids-for-less-list', 'Growing Up in Austin for Less Guides'],
   ['repair-shops-list', 'Austin Repair Guides'],
   ['play-music-list', 'Play Music in Austin Guides'],
-  ['game-tables-list', 'Find a Game Table in Austin Guides']
+  ['game-tables-list', 'Find a Game Table in Austin Guides'],
+  ['game-nights-list', 'Adult Game Night Guides']
 ]) {
   const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
   if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');
