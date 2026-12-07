@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin Soaks
+
+Paid Features → Shopping & Services includes Austin Soaks. The guide opens on the downtown hotel district with all 47 Greater Austin locations loaded. Eighteen showrooms and builders sell or design tubs. Twenty-nine bathhouses, spas, hotels and clubs offer a way to soak across a region of 15 communities.
+
+The bottom filter table lets visitors switch between shopping and soaking. Product, brand, condition and purchase budget must match one dealer offer. Water amenities, privacy, admission, age and price must match one visit option. This keeps dealer wet tests, hotel pool passes and private treatments distinct. Listings link directly to operators, manufacturers and booking or guest policy pages. Twenty-eight sites matched features in the December 5 Texas OpenStreetMap extract. Other markers use published directions, named properties or checked street addresses. Cards identify resort entrances and approximate arrival points.
+
+Listings and filters live in `apps/austin-spas-and-hot-tubs/`. Migration `0040_spas_map_chat.sql` registers the Pro room. The ImageGen masthead is `shopmap/art/soaks.webp`. Its prompt was “Wide editorial photograph of a circular cedar hot tub on a pale limestone terrace in the Texas Hill Country. The camera looks across the curved rim and gently rippling mineral-green water, with faint steam and soft morning light between live oaks. Natural materials, tactile surfaces, calm modern spa design. No people, lettering or logos.”
+
 ## 2026-12-06 – Austin Hi-Fi
 
 Paid Features → Shopping & Services now includes Austin Hi-Fi. The guide has 38 stops across Austin, Bastrop, Bee Cave, Cedar Park, Georgetown, Round Rock, San Marcos and West Lake Hills. It opens on the Burnet Road stretch between Austin Stereo Service and Telstar. All stops load on entry. Seven venues document listening sessions, nine sell parts and five take stereo or speaker repairs. Shops can serve several purposes.

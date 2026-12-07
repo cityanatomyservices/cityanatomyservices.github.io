@@ -31,7 +31,7 @@ function selectField(key,label,options) {
   const wrapper = document.createElement('label'), select = document.createElement('select');
   wrapper.append(label,select);
   select.name = key;
-  select.add(new Option('Any',''));
+  select.add(new Option(key === cfg.filterGroups?.field ? cfg.filterGroups.allLabel : 'Any',''));
   for (const [value,text] of options) select.add(new Option(text,value));
   form.append(wrapper);
 }
@@ -64,9 +64,24 @@ function fit(animate=true) {
   for (const f of matches) bounds.extend(f.geometry.coordinates);
   map.fitBounds(bounds,{...fitOptions(),duration:animate ? duration() : 0,pitch:0,bearing:0});
 }
+function updateFilterGroups() {
+  const groups = cfg.filterGroups;
+  if (!groups) return;
+  const selected = form.elements[groups.field].value;
+  for (const [choice,keys] of Object.entries(groups.choices)) {
+    for (const key of keys) {
+      const select = form.elements[key];
+      select.disabled = choice !== selected;
+      select.parentElement.hidden = select.disabled;
+      if (select.disabled) select.value = '';
+    }
+  }
+}
 function refresh() {
+  updateFilterGroups();
   const data = Object.fromEntries(new FormData(form));
   const words = fold(data.query.trim()).split(/\s+/).filter(Boolean);
+  const offerFilters = (cfg.offerFilters || []).filter(key=>data[key]);
   matches = all.filter(f=> (!data.distance || f.properties.miles <= Number(data.distance)) &&
     cfg.filters.every(([key])=>{
       if (!data[key]) return true;
@@ -74,6 +89,7 @@ function refresh() {
       const field = scope?.fields[data[scope.by]] || key;
       return values(f.properties[field]).includes(data[key]);
     }) &&
+    (!offerFilters.length || f.offers?.some(offer=>offerFilters.every(key=>values(offer[key]).includes(data[key])))) &&
     words.every(word=>searchIndex.get(f.id).includes(word)));
   drawTable();
   map?.getSource('placesGuide')?.setData(points());
@@ -205,6 +221,7 @@ async function init() {
     selectField(key,label,choices.map(value=>[value,value]));
   }
   selectField('distance','Miles from downtown Austin',[3,5,10,20,35,50].map(n=>[n,'Within '+n+' miles']));
+  updateFilterGroups();
   $('table-head').innerHTML=[cfg.noun,'Town','Type',cfg.column[1],'Miles'].map(t=>'<th scope="col">'+esc(t)+'</th>').join('');
   matches=all; drawTable();
   try {

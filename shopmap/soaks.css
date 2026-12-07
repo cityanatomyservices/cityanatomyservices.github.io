@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap');
+
+:root { --line:#c5d3c9; --blue:#225e59; --ochre:#895d40; }
+html,body { background:var(--paper,#faf9f1); }
+#mast,dialog,#card { border-radius:7px; }
+#mast { background:#193e3d; border-color:#365653; }
+#mast .art,.guide-art { object-position:52% 67%; }
+#mast h1,.dialog-head h2,.card-head h2,.guide-copy h3 {
+  font-family:'Instrument Serif',Georgia,serif;
+  font-weight:400;
+  letter-spacing:-.02em;
+}
+#mast h1 { font-size:2rem; line-height:.99; color:#fffcf2; }
+#mast .mast-detail { color:#e3ede5; font-size:.8rem; }
+.mast-copy { border-image:none; border-top:2px solid #b58a69; }
+.dialog-head { border-image:none; border-bottom:2px solid #658c80; }
+#tour-bar { border-top:2px solid #ac8c6c; }
+#tour-bar button:focus-visible { outline:2px solid #e7ce9c; outline-offset:-4px; }
+#compare::backdrop { background:rgb(27 57 53 / 20%); }
+#filters label[hidden] { display:none; }
+@media(max-width:650px),(max-height:540px) {
+  #mast h1 { font-size:1.48rem; }
+  .mast-copy { border-top:0; border-left:2px solid #b58a69; }
+}
+@media(max-width:650px) {
+  #filters { gap:6px 8px; }
+  #filters label:has([name=purpose]) { grid-column:1 / -1; }
+  th:last-child,td:last-child { white-space:nowrap; }
+}
