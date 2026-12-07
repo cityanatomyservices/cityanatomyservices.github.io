@@ -68,7 +68,12 @@ function refresh() {
   const data = Object.fromEntries(new FormData(form));
   const words = fold(data.query.trim()).split(/\s+/).filter(Boolean);
   matches = all.filter(f=> (!data.distance || f.properties.miles <= Number(data.distance)) &&
-    cfg.filters.every(([key])=>!data[key] || values(f.properties[key]).includes(data[key])) &&
+    cfg.filters.every(([key])=>{
+      if (!data[key]) return true;
+      const scope = cfg.filterScopes?.[key];
+      const field = scope?.fields[data[scope.by]] || key;
+      return values(f.properties[field]).includes(data[key]);
+    }) &&
     words.every(word=>searchIndex.get(f.id).includes(word)));
   drawTable();
   map?.getSource('placesGuide')?.setData(points());

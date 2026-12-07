@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-06 – Austin Hi-Fi
+
+Paid Features → Shopping & Services now includes Austin Hi-Fi. The guide has 38 stops across Austin, Bastrop, Bee Cave, Cedar Park, Georgetown, Round Rock, San Marcos and West Lake Hills. It opens on the Burnet Road stretch between Austin Stereo Service and Telstar. All stops load on entry. Seven venues document listening sessions, nine sell parts and five take stereo or speaker repairs. Shops can serve several purposes.
+
+The bottom filter table matches the selected equipment and budget to the activity. A shop that sells speakers appears in speaker repairs only when its listing also documents speaker service. Prices use retailer examples, and cards identify appointment requirements and quote-only work. Data came from shop and manufacturer directories, including Focal, Bang & Olufsen and Marantz, plus Vinyl Around Austin and local business listings. Twenty pins matched OpenStreetMap features in the December 5 Texas extract. Other precise pins use the shop’s named site, published coordinates or checked street address. TexaSound publishes a meeting area, so its marker identifies the intersection and its card omits directions. Guide info links two additional operators who arrange locations directly.
+
+Listings and filters live in `apps/austin-hifi/`. Migration `0039_hifi_map_chat.sql` registers the Pro room. The ImageGen masthead is `shopmap/art/hifi.webp`. Its prompt was “Wide editorial product photograph of a well-kept 1970s stereo receiver at dusk. Close up on its luminous amber analog radio tuning scale, slender pointer, brushed silver aluminum knobs and walnut cabinet. A dark charcoal listening room softly falls out of focus. Authentic industrial detail, strong horizontal composition, no logos or overlaid text.”
+
 ## 2026-12-06 – The Austin Boot Trail
 
 Paid Features → Shopping & Services includes The Austin Boot Trail. Its 56 shops and workshops cover 14 Greater Austin communities. The opening camera frames the South Congress shops around Allens Boots, Tecovas and Lucchese. The full region loads immediately. The directory includes 38 stops for new boots, nine for vintage or used boots, four for custom orders and 12 for repairs. Shops can serve more than one purpose.

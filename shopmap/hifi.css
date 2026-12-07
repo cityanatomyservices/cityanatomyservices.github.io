@@ -1,0 +1,30 @@
+:root {
+  --line: #d3c7b7;
+  --blue: #554235;
+  --ochre: #85501c;
+}
+html,body { background:var(--paper); }
+#mast, dialog, #card { border-radius:4px; }
+#mast { border-color:#443930; background:#272320; }
+#mast h1,.dialog-head h2,.card-head h2,.guide-copy h3 {
+  font-family:'Barlow Semi Condensed','Arial Narrow',system-ui,sans-serif;
+  font-weight:700;
+  letter-spacing:-.035em;
+}
+#mast h1 { color:#ffce83; line-height:1; font-size:1.7rem; }
+#mast .art,.guide-art { object-position:50% 54%; }
+.mast-copy { border-image:none; border-top:2px solid #aa7447; }
+#mast .mast-detail { color:#eee3d4; font-size:.78rem; }
+.dialog-head { border-image:none; border-bottom:2px solid #876649; }
+#tour-bar { border-top:2px solid #c28a4b; }
+#tour-bar button:focus-visible { outline:2px solid #ffcf8b; outline-offset:-4px; }
+#bar-count { border-radius:3px; }
+#compare::backdrop { background:rgb(43 34 29 / 22%); }
+@media(max-width:650px),(max-height:540px) {
+  .mast-copy { border-top:0; border-left:2px solid #aa7447; }
+  #mast h1 { font-size:1.22rem; }
+}
+@media(max-width:650px) {
+  #filters { gap:6px 8px; }
+  th:last-child,td:last-child { white-space:nowrap; }
+}

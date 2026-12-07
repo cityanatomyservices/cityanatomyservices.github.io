@@ -49,7 +49,7 @@
 
   Promise.all([
     fetch('/home.json?v=20261204s').then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch('/apps/reports/reports.json?v=20261206boot1').then((r) => (r.ok ? r.json() : [])).catch(() => []),
+    fetch('/apps/reports/reports.json?v=20261206hifi1').then((r) => (r.ok ? r.json() : [])).catch(() => []),
     window.siteFolder(kind).catch(() => [])
   ]).then(([data, reports, folder]) => {
     const seen = new Set((data?.retiredSpecialEvents||[]).map(p=>p.split('/')[2]));
