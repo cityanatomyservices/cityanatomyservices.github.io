@@ -7,14 +7,11 @@
 }
 .tour-chat-button {
   position:absolute;z-index:5;right:max(12px,env(safe-area-inset-right));top:12px;
-  width:50px;height:50px;padding:4px;display:flex;flex-direction:column;
-  justify-content:center;align-items:center;gap:2px;border-radius:50%;
-  font-size:11px;line-height:1.1;font-weight:700;cursor:pointer;
+  min-width:76px;min-height:44px;padding:8px 14px;display:flex;flex-direction:row;
+  justify-content:center;align-items:center;gap:7px;border-radius:24px;
+  font-size:14px;line-height:1.1;font-weight:700;cursor:pointer;
 }
 .tour-chat-button svg {width:20px;height:20px;fill:none;stroke:var(--tour-accent,currentColor);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-#tour-bar[data-map-chat-bar] > .tour-chat-button {position:relative;inset:auto;top:auto!important;width:auto;height:auto;flex-direction:row;border-radius:0;box-shadow:none;}
-[data-map-chat-bar] > .tour-chat-button svg {width:16px;height:16px;}
-@media(max-width:550px){[data-map-chat-bar] > .tour-chat-button svg {display:none;}}
 .tour-chat-button[data-unread]::after {content:'';position:absolute;right:4px;top:4px;width:9px;height:9px;background:#ffcb57;border:1px solid #382716;border-radius:50%;}
 .tour-chat-button:focus-visible,#tour-chat-window :focus-visible {outline:2px solid var(--tour-accent,currentColor);outline-offset:2px}
 #tour-chat-window {

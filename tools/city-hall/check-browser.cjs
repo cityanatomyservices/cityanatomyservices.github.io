@@ -16,7 +16,7 @@ async function serve() {
 }
 async function ready(page) {
   const frame = await (await page.locator('#app-window').elementHandle()).contentFrame();
-  await frame.locator('#ctrlPaidFeatures').waitFor();
+  await frame.locator('#ctrlFreeChatMaps').waitFor();
   assert.equal(await frame.locator('#ctrlCityHall').count(),0);
   await frame.getByRole('button',{name:'Paid Features',exact:true}).click();
   await frame.getByRole('link',{name:'What Can I Build Here?',exact:true}).click();

@@ -145,8 +145,8 @@ function setTilt(enabled) {
 
 function startMap() {
   if (!window.maplibregl) throw Error('Map unavailable');
-  map = new maplibregl.Map({container:'map',style:golfStyle(),bounds:boundsFor(matches),fitBoundsOptions:fitOptions(),
-    pitch:0,maxPitch:65,attributionControl:{compact:true}});
+  map = new maplibregl.Map({container:'map',style:golfStyle(),bounds:boundsFor(matches),fitBoundsOptions:{...fitOptions(),pitch:52},
+    pitch:52,maxPitch:65,attributionControl:{compact:true}});
   popup = createStopPopup(card,map);
   map.on('style.load',() => {
     addGolfLayers(map,collection(matches.map(point)),visibleOutlines());
@@ -173,7 +173,7 @@ function startMap() {
   });
   map.on('dragstart',() => { inOverview = false; });
   map.on('zoomstart',e => { if (e.originalEvent) inOverview = false; });
-  map.on('resize',() => { if (inOverview && matches.length) map.fitBounds(boundsFor(matches),{...fitOptions(),duration:0}); });
+  map.on('resize',() => { if (inOverview && matches.length) map.fitBounds(boundsFor(matches),{...fitOptions(),pitch:map.getPitch(),duration:0}); });
   map.on('pitchend',() => {
     const tilted = map.getPitch() > 1;
     byId('btn-tilt').textContent = tilted ? '2D' : '3D';

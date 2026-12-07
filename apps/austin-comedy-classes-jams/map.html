@@ -13,9 +13,9 @@
   <script defer src="/shared/map-ui.js?v=20261207care1"></script>
   <script src="./config.js?v=20261206pro"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
-  <script defer src="/shared/visit.js?v=20261109g"></script>
+  <script defer src="/shared/visit.js?v=20261207show2"></script>
   <script defer src="/shared/session.js?v=20261122v"></script>
-  <script defer src="/webtour/map-chat.js?v=20261207care1" data-map-room="austin-comedy-classes-jams"></script>
+  <script defer src="/webtour/map-chat.js?v=20261207show2" data-map-room="austin-comedy-classes-jams"></script>
 </head>
 <body>
   <div id="map" aria-label="Comedy Classes, Workshops &amp; Jams map"></div>
@@ -28,7 +28,7 @@
   <nav id="tour-bar" data-map-chat-bar aria-label="Guide controls">
     <button id="filter-button" type="button" aria-haspopup="dialog" aria-controls="compare">Filters &amp; table <b id="bar-count">…</b></button>
     <button id="extent" type="button">Fit map</button>
-    <button id="btn-tilt" type="button" aria-label="Switch to 3D view">3D</button>
+    <button id="btn-tilt" type="button" aria-label="Switch to 2D view">2D</button>
     <button id="guide-button" type="button" aria-haspopup="dialog" aria-controls="guide">Guide info</button>
   </nav>
   <dialog id="compare" aria-labelledby="compare-title">
@@ -50,6 +50,6 @@
     <img class="guide-art" src="/shopmap/art/austin-comedy-learn.webp" alt="">
     <div class="guide-copy"><p id="opening"></p><p id="visitor"></p><h3>Map key</h3><ul id="map-key"></ul><h3>Coverage and sources</h3><p id="coverage"></p><p class="sources" id="sources"></p></div>
   </dialog>
-  <script type="module" src="/shopmap/guide.js?v=20261207care1"></script>
+  <script type="module" src="/shopmap/guide.js?v=20261207show2"></script>
 </body>
 </html>

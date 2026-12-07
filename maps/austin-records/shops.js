@@ -91,7 +91,7 @@ function openShop(id,focus = false) {
 }
 function tilt(enabled) { map?.easeTo({pitch:enabled ? 52 : 0,duration:duration()}); }
 function startMap(requested) {
-  map = new maplibregl.Map({container:'map',style:shoppingStyle(),center:[-97.75135,30.27625],zoom:16.6,maxPitch:65,attributionControl:{compact:true}});
+  map = new maplibregl.Map({container:'map',style:shoppingStyle(),center:[-97.75135,30.27625],zoom:16.6,pitch:52,maxPitch:65,attributionControl:{compact:true}});
   popup = createStopPopup(card,map);
   map.on('style.load',() => {
     map.getSource('shops').setData(pointSet());

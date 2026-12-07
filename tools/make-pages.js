@@ -27,7 +27,7 @@ const guideTemplate = fs.readFileSync(path.join(__dirname, 'shop-guide-template.
 for (const report of reports.filter(report => report.guideArt)) {
   const chat = report.mapChat ? [
     ...sessionIncludes.map(tag => tag.trim().replace('<script src=', '<script defer src=')),
-    '<script defer src="/webtour/map-chat.js?v=20261207care1" data-map-room="' + report.id + '"></script>'
+    '<script defer src="/webtour/map-chat.js?v=20261207show2" data-map-room="' + report.id + '"></script>'
   ].join('\n  ') : '';
   const skin = report.guideSkin ? '\n  <link rel="stylesheet" href="/shopmap/' + report.guideArt + '.css?v=20261206fashion1">' : '';
   const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat, skin};
@@ -39,57 +39,16 @@ for (const app of apps.filter(a => a.mapChat)) {
   const file = path.join(root, app.app);
   const html = fs.readFileSync(file, 'utf8');
   const block = ['<!-- Map chat -->', ...sessionIncludes.map(tag => tag.replace('<script src=', '<script defer src=')),
-    `  <script defer src="/webtour/map-chat.js?v=20261206c" data-map-room="${app.slug}"></script>`, '  <!-- End map chat -->'].join('\n');
+    `  <script defer src="/webtour/map-chat.js?v=20261207show2" data-map-room="${app.slug}"></script>`, '  <!-- End map chat -->'].join('\n');
   const existing = /<!-- Map chat -->[\s\S]*?<!-- End map chat -->/;
   const output = existing.test(html) ? html.replace(existing,block) : html.replace('</head>','  '+block+'\n</head>');
   if (output !== html) fs.writeFileSync(file,output);
 }
-// Ship Paid Features directories in the home map so they open immediately.
-const shoppingCategory = home.reportsCategory || 'Shopping Apps';
-const catalog = [
-  ...apps.filter(app => app.slug),
-  ...reports.map(report => ({
-    ...report, kind: home.reportsKind || 'maps', slug: report.id, category: report.menuGroup || shoppingCategory
-  }))
-];
-const mapPage = path.join(root, 'chat', 'index.html');
-const mapHtml = fs.readFileSync(mapPage, 'utf8');
-function drawerLink(app) {
-  const href = '/' + encodeURIComponent(app.kind || 'apps') + '/' + encodeURIComponent(app.slug) + '/';
-  const badge = app.requiredPlan === 'pro' ? '<small data-pro-label>Pro</small>' : '<small>Free</small>';
-  return `        <li><a href="${href}" target="_top"><span>${escapeText(app.title)}</span>${badge}</a></li>`;
-}
-let updatedMap = mapHtml;
-for (const [id, category] of [
-  ['walk-bike-tour-list', 'Walking and Biking Apps'],
-  ['shopping-services-list', shoppingCategory],
-  ['home-construction-list', 'Home Construction Guide Maps'],
-  ['maker-workshops-list', 'Austin Maker & Workshop Guides'],
-  ['highland-lakes-list', 'Highland Lakes & River Life Guides'],
-  ['party-events-list', 'Parties, Weddings & Event Services Guides'],
-  ['life-with-pets-list', 'Life With Pets Guides'],
-  ['backyard-barbecue-list', 'Austin Backyard Barbecue Guides'],
-  ['move-out-list', 'Austin Move-Out Guides'],
-  ['specialty-pantry-list', 'Austin Specialty Pantry Guides'],
-  ['kids-for-less-list', 'Growing Up in Austin for Less Guides'],
-  ['repair-shops-list', 'Austin Repair Guides'],
-  ['play-music-list', 'Play Music in Austin Guides'],
-  ['game-tables-list', 'Find a Game Table in Austin Guides'],
-  ['game-nights-list', 'Adult Game Night Guides'],
-  ['comedy-nights-list', 'Austin Comedy Guides'],
-  ['substance-use-care-list', 'Substance Use Treatment Guides']
-]) {
-  const list = new RegExp('(<ul id="' + id + '">)[\\s\\S]*?(\\r?\\n      </ul>)');
-  if (!list.test(updatedMap)) throw new Error('Missing #' + id + ' in chat/index.html');
-  const links = catalog.filter(app => app.category === category).map(drawerLink);
-  const book = (home.fieldGuides || []).find(guide => guide.menuGroup === category);
-  if (book) {
-    const href = '/field-guides/' + encodeURIComponent(book.slug) + '/';
-    links.unshift(`        <li><a href="${href}" target="_top"><span>${escapeText(book.title)}</span><small>PDF · ${book.pages} pages</small></a></li>`);
-  }
-  updatedMap = updatedMap.replace(list, (_, start, end) => [start, ...links].join('\n') + end);
-}
-if (updatedMap !== mapHtml) fs.writeFileSync(mapPage, updatedMap);
+// Build public browsing pages from the same catalog as the map frames.
+require('./make-catalog.js')({root, home, apps, reports});
+const catalog = [...apps.filter(app => app.slug), ...reports.map(report => ({
+  kind: home.reportsKind || 'maps', slug: report.id
+}))];
 const pages = catalog.map(app => (app.kind || 'apps') + '/' + app.slug);
 
 // Folders the owner made by hand (say, one holding a PDF) get the same
@@ -118,7 +77,7 @@ for (const page of pages) {
   const entry = apps.find(a => (a.kind || 'apps') + '/' + a.slug === page);
   const layout = entry?.category === 'Walking and Biking Apps' ? template.replace('<body>', '<body data-walk-bike-tour>') : template;
   const html = room ? layout.replace('</body>',
-    `  <script src="/webtour/map-chat.js?v=20261206c" data-tour-room="${room}"></script>\n</body>`) : layout;
+    `  <script src="/webtour/map-chat.js?v=20261207show2" data-tour-room="${room}"></script>\n</body>`) : layout;
   const share = entry?.shareImage;
   const attr = value => escapeText(value).replaceAll('"', '&quot;');
   const head = share ? '<title>' + escapeText(entry.title) + ' · Austin.Chat</title>\n  ' + [

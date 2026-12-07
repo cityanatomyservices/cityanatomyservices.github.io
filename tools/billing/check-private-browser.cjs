@@ -19,7 +19,7 @@ const {chromium}=require('../video/node_modules/playwright-core'),{executablePat
     await frame.waitForFunction(()=>window.shopMap?.getLayer('venue-pins') && window.shopMap.getZoom()>11);
     const id=url.split('/')[2];
     assert.equal(await frame.locator('script[data-map-room]').getAttribute('data-map-room'),id);
-    await frame.locator('#tour-bar .tour-chat-button').click();
+    await frame.locator('body > .tour-chat-button').click();
     await frame.locator('#tour-chat-window[open]').waitFor();
     await frame.locator('.tour-chat-who').filter({hasText:/\d+ (?:person|people) on this map/}).waitFor();
     await frame.locator('.tour-chat-close').click();

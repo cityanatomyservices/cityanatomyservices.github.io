@@ -49,10 +49,10 @@ function fitOptions() {
   return {padding:{top:wide ? 55 : Math.min(100,innerHeight*.23),left:wide ? 282 : 46,right:26,bottom:Math.min(85,innerHeight*.22)},
     bearing:0,pitch:0,maxZoom:16,retainPadding:false};
 }
-function fit(animate = true) {
+function fit(animate = true, pitch = 0) {
   hideCard();
   overview = true;
-  if (map && matches.length) map.fitBounds(bounds(),{...fitOptions(),duration:animate ? duration() : 0});
+  if (map && matches.length) map.fitBounds(bounds(),{...fitOptions(),pitch,duration:animate ? duration() : 0});
 }
 function detail(shop) {
   const row = (name,value) => value ? '<dt>'+name+'</dt><dd>'+escape(value)+'</dd>' : '';
@@ -86,7 +86,7 @@ function openShop(id,focus = false) {
 }
 function tilt(enabled) { map?.easeTo({pitch:enabled ? 52 : 0,duration:duration()}); }
 function startMap(requested) {
-  map = new maplibregl.Map({container:'map',style:shoppingStyle(),bounds:bounds(),fitBoundsOptions:fitOptions(),maxPitch:65,attributionControl:{compact:true}});
+  map = new maplibregl.Map({container:'map',style:shoppingStyle(),bounds:bounds(),pitch:52,fitBoundsOptions:{...fitOptions(),pitch:52},maxPitch:65,attributionControl:{compact:true}});
   popup = createStopPopup(card,map);
   map.on('style.load',() => {
     map.getSource('shops').setData(pointSet());
@@ -108,7 +108,7 @@ function startMap(requested) {
   map.on('mousemove',event=>{ map.getCanvas().style.cursor = hits(event).length ? 'pointer' : ''; });
   map.on('dragstart',()=>{ overview = false; });
   map.on('zoomstart',event=>{ if (event.originalEvent) overview = false; });
-  map.on('resize',()=>{ if (overview && matches.length) fit(false); });
+  map.on('resize',()=>{ if (overview && matches.length) fit(false,map.getPitch()); });
   map.on('pitchend',()=>{
     const next = map.getPitch() > 1 ? '2D' : '3D';
     $('btn-tilt').textContent = next; $('btn-tilt').setAttribute('aria-label','Switch to '+next+' view');

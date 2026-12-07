@@ -111,7 +111,8 @@ function boot() {
     container: 'map',
     style: cloneStyle(STYLE.night),
     bounds: towerBounds,
-    fitBoundsOptions: { padding: { top: 70, right: 24, bottom: 64, left: 24 } },
+    pitch: FLY_PITCH,
+    fitBoundsOptions: { pitch: FLY_PITCH, padding: { top: 70, right: 24, bottom: 64, left: 24 } },
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
 

@@ -22,7 +22,7 @@
     const title = (frame?.title || doc.title) + ' chat';
     const css = doc.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/webtour/map-chat.css?v=20261206c';
+    css.href = '/webtour/map-chat.css?v=20261207show2';
     doc.head.append(css);
     const button = doc.createElement('button');
     button.className = 'tour-chat-button';
@@ -50,21 +50,17 @@
       form.before(note);
     }
     const send = find('button[type=submit]'), errorNote = find('.tour-chat-error');
-    const toolbar = inlineRoom && doc.querySelector('[data-map-chat-bar]');
-    (toolbar || doc.body).append(button);
-    doc.body.append(dialog);
+    doc.body.append(button,dialog);
 
     const badge = doc.querySelector('.marquee,#key,#mast');
     function position() {
       const top = badge ? badge.getBoundingClientRect().bottom - doc.body.getBoundingClientRect().top + 8 : 12;
-      button.style.top = Math.max(8,top) + 'px';
+      button.style.top = 'max(calc(var(--site-header-height, 0px) + 8px), '+Math.max(8,top)+'px)';
     }
     const observer = new win.ResizeObserver(position);
-    if (!toolbar) {
-      if (badge) observer.observe(badge);
-      observer.observe(doc.body);
-      position();
-    }
+    if (badge) observer.observe(badge);
+    observer.observe(doc.body);
+    position();
 
     let visit = null;
     function unread(value) {
@@ -76,7 +72,7 @@
       send.disabled = !visit?.ticket || !!visit.pending || !input.value.trim();
     }
     function draw(snapshot) {
-      const who = snapshot.name + ' · ' + snapshot.people + (snapshot.people === 1 ? ' person' : ' people') + (inlineRoom ? ' on this map' : ' in chat');
+      const who = snapshot.name + ' · ' + snapshot.people + (snapshot.people === 1 ? ' person' : ' people') + ' on this map';
       if (status.textContent !== who) status.textContent = who;
       const nearBottom = log.scrollHeight-log.scrollTop-log.clientHeight < 20;
       const ids = new Set(snapshot.messages.map(m => String(m.id)));
@@ -136,7 +132,7 @@
           if (error.code === '42501') {current.ticket = null;log.replaceChildren();empty.hidden = true;}
           throw Error(error.message || 'Chat could not connect.');
         }
-        if (inlineRoom && current.ticket && !dialog.open && data.messages.some(m => !m.self && !current.knownIds?.has(String(m.id)))) unread(true);
+        if (current.ticket && !dialog.open && data.messages.some(m => !m.self && !current.knownIds?.has(String(m.id)))) unread(true);
         current.knownIds = new Set(data.messages.map(m => String(m.id)));
         current.ticket = data.ticket;
         draw(data);
@@ -160,7 +156,7 @@
       }
     }
     function begin() {
-      if (visit || (!inlineRoom && !dialog.open) || doc.hidden) return;
+      if (visit || doc.hidden) return;
       visit = {id:crypto.randomUUID(),ticket:null,owner:null,busy:false,pending:null,retry:null};
       status.textContent = 'Connecting…';
       empty.hidden = true;
@@ -186,7 +182,6 @@
     };
     close.onclick = () => dialog.close();
     dialog.onclose = () => {
-      if (!inlineRoom) end();
       button.setAttribute('aria-expanded','false');
       button.focus({preventScroll:true});
     };
@@ -194,12 +189,12 @@
       if (doc.hidden) end(); else begin();
     }
     const unsubscribe = session.subscribe((_event,auth) => {
-      if (visit?.owner && visit.owner !== auth?.user?.id) {end();dialog.close();if (inlineRoom) begin();}
+      if (visit?.owner && visit.owner !== auth?.user?.id) {end();dialog.close();begin();}
     });
     doc.addEventListener('visibilitychange',visibility);
     win.addEventListener('pagehide',end);
     win.addEventListener('pageshow',begin);
-    if (inlineRoom) begin();
+    begin();
     return {doc,dispose() {
       end();
       unsubscribe();

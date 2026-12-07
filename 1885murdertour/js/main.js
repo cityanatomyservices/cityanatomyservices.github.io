@@ -86,7 +86,8 @@ function boot() {
     container: 'map',
     style: cloneStyle(STYLE.night),
     bounds: stopBounds,
-    fitBoundsOptions: { padding: { top: 70, right: 24, bottom: 64, left: 24 } },
+    pitch: PICK_PITCH,
+    fitBoundsOptions: { pitch: PICK_PITCH, padding: { top: 70, right: 24, bottom: 64, left: 24 } },
     attributionControl: false, // the ⓘ drawer carries the credits instead
   });
   const card = createCard($('card'), map);

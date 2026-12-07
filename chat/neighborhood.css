@@ -1,7 +1,7 @@
 /* Main map: businesses in Explore, people and conversation in Chat. */
 .stack { pointer-events: none; }
 .stack > .round { pointer-events: auto; }
-.stack .paid-control, .stack .around-control {
+.stack .around-control {
   box-sizing: border-box; align-content: center; gap: 0;
   font-size: 10px; line-height: 12px; text-decoration: none;
 }
@@ -19,31 +19,15 @@
 .home-map-card > header, #around-dialog footer { justify-content: space-between; }
 .home-map-card h2 { margin: 0; font-size: 19px; }
 .map-card-close, #around-dialog :where(#around-clear, .around-radii button) { cursor: pointer; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
-#paid-features-dialog section { border-top: 1px solid var(--line); padding-top: 8px; }
-#paid-features-dialog h3, #paid-features-dialog p { margin: 0; }
-#paid-features-dialog h3 { font-size: 16px; }
-#paid-features-dialog a { display: inline-flex; align-items: center; min-height: 36px; color: var(--accent); text-underline-offset: 3px; }
-#paid-features-dialog p { color: var(--muted); }
-.feature-menu-button, .feature-back {
-  display: flex; align-items: center; min-height: 44px; border: 0; background: transparent;
-  color: var(--accent); cursor: pointer; font: inherit;
+.stack:has(.directory-control) { align-items: flex-end; }
+#stack .directory-control {
+  width: auto; min-height: 44px; height: auto; max-width: min(155px, 43vw); padding: 7px 13px;
+  box-sizing: border-box; text-align: center; border-radius: 12px; text-decoration: none;
+  background: #164b41; color: #fff; border: 1px solid #bad6c7; font: 700 13px/1.2 system-ui,sans-serif;
 }
-.feature-menu-button { width: 100%; justify-content: space-between; padding: 0; }
-.feature-menu-button span { font-size: 24px; }
-.home-map-card.feature-drawer {
-  inset: auto 0 0 auto; width: min(360px, calc(100% - 12px)); height: var(--card-space);
-  max-height: 100%; border-radius: 14px 0 0 14px; overflow-y: auto; overscroll-behavior: contain;
-}
-.feature-drawer nav { overflow-y: auto; overscroll-behavior: contain; }
-.feature-drawer ul { margin: 0; padding: 0; list-style: none; }
-.feature-drawer a {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px;
-  border-top: 1px solid var(--line); color: var(--accent); font-weight: 650; text-underline-offset: 3px;
-}
-.feature-drawer small { color: var(--muted); font-weight: 500; }
-@media (prefers-reduced-motion: no-preference) {
-  .feature-drawer[open] { animation: open-feature-drawer 180ms ease-out; }
-  @keyframes open-feature-drawer { from { transform: translateX(100%); } to { transform: translateX(0); } }
+#stack .directory-control:hover, #stack .directory-control:focus-visible { background: #0e382f; }
+@media (forced-colors:active) {
+  #stack .directory-control { background:ButtonFace; color:ButtonText; border-color:ButtonText; }
 }
 .around-views { display: flex; gap: 14px; border-bottom: 1px solid var(--line); }
 .around-views button { min-height: 40px; padding: 4px 8px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: var(--muted); font: inherit; cursor: pointer; }

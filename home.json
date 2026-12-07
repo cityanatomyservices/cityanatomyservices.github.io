@@ -47,91 +47,121 @@
       "menuGroup": "Home Construction Guide Maps",
       "title": "The Austin Materials Book",
       "slug": "austin-home-construction",
-      "pages": 40
+      "pages": 40,
+      "topic": "Home construction",
+      "blurb": "Find the yards and showrooms that supply an Austin build, from gravel and reclaimed brick to cabinets, countertop remnants and rainwater tanks."
     },
     {
       "menuGroup": "Austin Maker & Workshop Guides",
       "title": "Made in Austin",
       "slug": "austin-maker-workshops",
-      "pages": 40
+      "pages": 40,
+      "topic": "Maker workshops",
+      "blurb": "Find a kiln for your pottery, a darkroom for your film or a shared shop for your next woodworking, printmaking or metal project."
     },
     {
       "menuGroup": "Highland Lakes & River Life Guides",
       "title": "Ashore in the Highland Lakes",
       "slug": "highland-lakes-river-life",
-      "pages": 40
+      "pages": 40,
+      "topic": "Highland Lakes & river life",
+      "blurb": "Plan a day on the water with launch ramps, paddle access, marinas, fishing piers, swim coves and boat repair around the Highland Lakes."
     },
     {
       "menuGroup": "Parties, Weddings & Event Services Guides",
       "title": "Gather in Austin",
       "slug": "austin-parties-weddings-events",
-      "pages": 40
+      "pages": 40,
+      "topic": "Parties & weddings",
+      "blurb": "Plan a gathering from the first venue tour to the last sound check. Compare private rooms, caterers, florists, rentals and event crews."
     },
     {
       "menuGroup": "Life With Pets Guides",
       "title": "Austin With Pets",
       "slug": "austin-life-with-pets",
-      "pages": 40
+      "pages": 40,
+      "topic": "Life with pets",
+      "blurb": "Find a place to run, a boarding kennel, a trainer or a lower-cost clinic for a pet in Greater Austin."
     },
     {
       "menuGroup": "Austin Backyard Barbecue Guides",
       "title": "Your First Austin Brisket",
       "slug": "austin-backyard-barbecue",
-      "pages": 40
+      "pages": 40,
+      "topic": "Backyard barbecue",
+      "blurb": "Follow a brisket from the butcher counter to the backyard pit. Find cooking wood, smokers, supplies and hands-on classes."
     },
     {
       "menuGroup": "Austin Move-Out Guides",
       "title": "Keys Back on Sunday",
       "slug": "austin-move-out",
-      "pages": 40
+      "pages": 40,
+      "topic": "Moving out",
+      "blurb": "Work through an Austin move in order, from selling furniture and finding boxes to donating useful things and arranging the final pickup."
     },
     {
       "menuGroup": "Austin Specialty Pantry Guides",
       "title": "The Austin Pantry Run",
       "slug": "austin-specialty-pantry",
-      "pages": 40
+      "pages": 40,
+      "topic": "Specialty groceries",
+      "blurb": "Plan a pantry run for fresh masa, South and East Asian groceries, Mediterranean staples and Texas-grown baking grains."
     },
     {
       "menuGroup": "Growing Up in Austin for Less Guides",
       "title": "The Hand-Me-Down Years",
       "slug": "austin-kids-for-less",
-      "pages": 40
+      "pages": 40,
+      "topic": "Kids’ gear for less",
+      "blurb": "Find secondhand clothes, borrow toys, rent baby gear and pass on outgrown shoes, strollers and sports equipment."
     },
     {
       "menuGroup": "Austin Repair Guides",
       "title": "Who Can Fix This in Austin?",
       "slug": "austin-repair-shops",
-      "pages": 40
+      "pages": 40,
+      "topic": "Repair shops",
+      "blurb": "Find someone to resole boots, replace a zipper, sharpen kitchen tools, mend a bag or get a favorite lamp working again."
     },
     {
       "menuGroup": "Play Music in Austin Guides",
       "title": "From Practice Room to Stage",
       "slug": "austin-play-music",
-      "pages": 40
+      "pages": 40,
+      "topic": "Making music",
+      "blurb": "Trace the steps from rehearsal to performance with practice rooms, instrument rentals, repair benches, recording studios and open jams."
     },
     {
       "menuGroup": "Find a Game Table in Austin Guides",
       "title": "A Seat at the Table",
       "slug": "austin-game-tables",
-      "pages": 40
+      "pages": 40,
+      "topic": "Tabletop games",
+      "blurb": "Find a seat for board games, trading cards, role-playing or miniatures, including shops with organized play and rooms you can reserve."
     },
     {
       "menuGroup": "Adult Game Night Guides",
       "title": "Game Night, Austin",
       "slug": "austin-game-nights",
-      "pages": 40
+      "pages": 40,
+      "topic": "Game nights",
+      "blurb": "Plan a night out around pinball, an escape room, a team challenge, indoor mini golf or a regular pub quiz."
     },
     {
       "menuGroup": "Austin Comedy Guides",
       "title": "Austin Gets the Mic",
       "slug": "austin-comedy-nights",
-      "pages": 40
+      "pages": 40,
+      "topic": "Comedy",
+      "blurb": "Pick a stand-up show, find a sketch or improv stage, sign up for an open mic or try a comedy class, workshop or jam."
     },
     {
       "menuGroup": "Substance Use Treatment Guides",
       "title": "Finding Substance Use Care in Greater Austin",
       "slug": "austin-substance-use-treatment",
-      "pages": 40
+      "pages": 40,
+      "topic": "Substance use treatment",
+      "blurb": "Find assessment, withdrawal care, outpatient treatment, medication, family services and recovery support across five Greater Austin counties."
     }
   ],
   "reportsKind": "apps",
@@ -145,10 +175,11 @@
           "slug": "moontower",
           "tourChat": true,
           "requiredPlan": "pro",
-          "blurb": "Austin, 1895 — light them all",
+          "blurb": "Follow Austin’s 1895 moonlight tower network on foot or by bike. Visit the tower sites and light them on the map as you go.",
           "src": "/moontower/",
           "app": "/moontowertour/app.html?v=20261031d",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/chatmaps/art/moontower.webp"
         },
         {
           "title": "The 1885 Murder Tour",
@@ -156,10 +187,11 @@
           "slug": "1885",
           "tourChat": true,
           "requiredPlan": "pro",
-          "blurb": "Austin, 1885 — The Servant Girl Murders",
+          "blurb": "Follow the Austin sites connected to the 1885 murders, with mapped stops and the stories of the people who lived there.",
           "src": "/1885murdertour/app.html?v=20261031d",
           "app": "/1885murdertour/app.html?v=20261031d",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/chatmaps/art/1885.webp"
         },
         {
           "title": "Austin Tejano Trails",
@@ -169,7 +201,8 @@
           "blurb": "Explore East Austin’s Tejano landmarks and Music Legends route.",
           "src": "/apps/tejano-trail/map.html",
           "app": "/apps/tejano-trail/map.html",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/apps/tejano-trail/media/trail-print.webp"
         },
         {
           "title": "Red River After Dark",
@@ -179,7 +212,8 @@
           "blurb": "Five music landmarks, five sidewalk clues along Red River.",
           "src": "/apps/red-river-after-dark/map.html",
           "app": "/apps/red-river-after-dark/map.html",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/apps/red-river-after-dark/media/one-knite.webp"
         },
         {
           "title": "South Congress Neon",
@@ -189,7 +223,8 @@
           "blurb": "Find five South Congress signs from cropped photos on a dusk walk or bike ride.",
           "src": "/apps/south-congress-neon/map.html",
           "app": "/apps/south-congress-neon/map.html",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/apps/south-congress-neon/media/austin-motel.jpg"
         },
         {
           "title": "Austin Black History",
@@ -199,7 +234,8 @@
           "blurb": "Walk or cycle through Austin’s freedom communities, Black businesses, schools and civil rights landmarks.",
           "src": "/apps/austin-black-history/map.html",
           "app": "/apps/austin-black-history/map.html",
-          "category": "Walking and Biking Apps"
+          "category": "Walking and Biking Apps",
+          "catalogImage": "/apps/austin-black-history/media/tour-print.webp"
         },
         {
           "title": "Austin German History",

@@ -154,16 +154,21 @@ begin
   foreach room in array rooms loop
     -- Respect the account-wide one-second send interval when changing rooms.
     if room <> rooms[1] then perform pg_sleep(1.05); end if;
+    other_room:=rooms[1 + array_position(rooms,room) % cardinality(rooms)];
+    perform set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('tourqa.reader'),'is_anonymous',false)::text,true);
+    vb:=gen_random_uuid(); tb:=(public.tour_chat(room,vb)->>'ticket')::uuid;
+    vc:=gen_random_uuid(); tc:=(public.tour_chat(other_room,vc)->>'ticket')::uuid;
     perform set_config('request.jwt.claims',jsonb_build_object('sub',pro,'is_anonymous',false)::text,true);
     vp:=gen_random_uuid(); msg:='tour-qa-'||room||'-'||req::text;
     tp:=(public.tour_chat(room,vp)->>'ticket')::uuid;
     perform public.tour_chat(room,vp,tp,msg,gen_random_uuid());
     perform set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('tourqa.reader'),'is_anonymous',false)::text,true);
-    foreach other_room in array rooms loop
-      r:=public.tour_chat(other_room,gen_random_uuid());
-      assert (room=other_room) = exists(select 1 from jsonb_array_elements(r->'messages') m
-        where m->>'body'=msg and not (m->>'self')::boolean), 'Wrong room history for '||room||' in '||other_room;
-    end loop;
+    r:=public.tour_chat(room,vb,tb);
+    assert exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg and not (m->>'self')::boolean),'Missing live message in '||room;
+    r:=public.tour_chat(other_room,vc,tc);
+    assert not exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg),'Leaked message from '||room;
+    r:=public.tour_chat(room,gen_random_uuid());
+    assert not exists(select 1 from jsonb_array_elements(r->'messages') m where m->>'body'=msg),'Late-arriving member saw prior chat in '||room;
   end loop;
 end$$;
 reset role;

@@ -151,7 +151,7 @@ function openPin(id) {
   popup.show(selected,'<header class="card-head"><h2>At this location</h2><button class="card-close" type="button" aria-label="Close place details">×</button></header><div class="shared-places">'+choices+'</div>');
 }
 function startMap() {
-  map = new maplibregl.Map({container:'map',style:guideStyle(cfg.palette,points()),bounds:cfg.opening.bounds,fitBoundsOptions:fitOptions(),maxPitch:65,attributionControl:{compact:true}});
+  map = new maplibregl.Map({container:'map',style:guideStyle(cfg.palette,points()),bounds:cfg.opening.bounds,pitch:50,fitBoundsOptions:{...fitOptions(),pitch:50},maxPitch:65,attributionControl:{compact:true}});
   window.shopMap = map;
   popup = createStopPopup(card,map);
   map.on('style.load',()=>{
