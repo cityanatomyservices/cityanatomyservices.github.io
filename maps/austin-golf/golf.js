@@ -183,7 +183,7 @@ function startMap() {
 }
 
 async function getData(file) {
-  const response = await fetch(file+'?v=20261206a');
+  const response = await fetch(file+'?v=20261208books');
   if (!response.ok) throw Error('Unable to load '+file);
   return response.json();
 }

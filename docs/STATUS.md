@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-08 – Shopping and service field books
+
+The [Shopping & service guides](/shopping-guides/#shopping) section collects all 15 former standalone maps. Each guide opens its own illustrated PDF and the original interactive map. The 16 earlier guide topics follow this section. [Free chat maps](/chatmaps/) lists the eight walking and biking tours and links to the shopping guides.
+
+The new books have 317 pages across 15 PDFs. Their directories reproduce 1,596 map listings, including places that appear in more than one guide. Each book has a regional locator, a neighborhood or facility map, three source-linked planning notes, a map QR code and a printable worksheet. Six topics also link to external planning maps. Related Austin.Chat maps use their existing addresses and chat rooms. The near-Austin golf book covers a 35-mile radius. The regional golf book includes Luling and Horseshoe Bay.
+
+The vintage directory adds Antiques by Anna at its published Great Hills Trail address and identifies the pin as the shopping center. Map updates include Deep Eddy’s dated repair closure, Yellow Bike’s workshop policy and Austin Stereo Service’s intake instructions. The PDF proof checks covered page counts, bookmarks, rendered pages, QR destinations and directory names. Browser checks opened all 15 map tables and compared the reader downloads with the authored files.
+
 ## 2026-12-08 – Neurology and ADHD shopping guide
 
 [Finding Neurology and ADHD Care in Austin](/shopping-guides/austin-neurology-adhd-treatment/) is the sixteenth shopping guide. Its 40-page field book covers assessment, stimulant and nonstimulant medication, behavioral treatment, school supports, adult CBT, migraine, seizures and tics. It includes a local cost example, a 24-entry contact directory, two printable worksheets and linked clinical sources.

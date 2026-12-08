@@ -2,12 +2,12 @@
 (() => {
   let home;
   async function read(url) {
-    const response = await fetch(url);
+    const response = await fetch(url, {cache:'no-cache'});
     if (!response.ok) throw new Error('Catalog unavailable');
     return response.json();
   }
   function catalog() {
-    if (!home) home = read('/home.json?v=20261207care1').catch(error => { home = null; throw error; });
+    if (!home) home = read('/home.json').catch(error => { home = null; throw error; });
     return home;
   }
   const registered=()=>(window.AustinSession?.registered || window.AustinSession?.testingGuest)===true;
@@ -92,7 +92,7 @@
     access();
   }
   async function renderApps(data, holder) {
-    const reports = await read('/apps/reports/reports.json?v=20261207care1'), lists = new Map();
+    const reports = await read('/apps/reports/reports.json'), lists = new Map();
     const listFor = name => {
       if (!lists.has(name)) lists.set(name, group(holder, name));
       return lists.get(name);
@@ -103,7 +103,7 @@
       const kind = app.kind || 'apps';
       // Uncategorised maps stay with the former Content links, now in Media.
       if (kind === 'maps' && !lists.has(app.category)) return;
-      add(listFor(app.category || 'Apps'), app.title, `/${kind}/${app.slug}/`,false,app.requiredPlan);
+      add(listFor(app.menuGroup || app.category || 'Apps'), app.title, `/${kind}/${app.slug}/`,false,app.requiredPlan);
     });
     (data.fieldGuides || []).forEach(book => {
       add(listFor(book.menuGroup), book.title + ' (PDF)', '/field-guides/' + encodeURIComponent(book.slug) + '/', false, 'pro', 'Pro');

@@ -138,7 +138,7 @@ card.addEventListener('click',event=>{ if (event.target.closest('.card-close')) 
 
 async function init() {
   try {
-    const response = await fetch('shops.json?v=20261206r');
+    const response = await fetch('shops.json?v=20261208books');
     if (!response.ok) throw Error();
     shops = await response.json();
   } catch {
