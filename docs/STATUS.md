@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-08 — Auto Repair shopping guide
+
+The shopping menu includes Auto Repair, a 29-page illustrated field book with a filterable companion directory (55 entries). 55 researched shops and service contacts across the five-county Austin area. Mobile and consultation-only services appear in the table.  Checked December 8, 2026. Operator links, service details and PDF map references are included. The companion map has its own room and protected assets.
+
 ## 2026-12-08 – Shopping and service field books
 
 The [Shopping & service guides](/shopping-guides/#shopping) section collects all 15 former standalone maps. Each guide opens its own illustrated PDF and the original interactive map. The 16 earlier guide topics follow this section. [Free chat maps](/chatmaps/) lists the eight walking and biking tours and links to the shopping guides.

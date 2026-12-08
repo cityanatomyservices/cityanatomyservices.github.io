@@ -114,7 +114,8 @@ declare
     'austin-adhd-prescribers',
     'austin-adhd-therapy',
     'austin-adhd-school-access',
-    'austin-neurology-referrals'];
+    'austin-neurology-referrals',
+    'austin-auto-repair'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

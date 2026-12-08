@@ -1,0 +1,1552 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "qual",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.830767,
+          30.448161
+        ]
+      },
+      "properties": {
+        "name": "QualTech Automotive",
+        "address": "10815 Ranch Rd 620 N, Austin, TX",
+        "town": "Austin",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Scheduled maintenance",
+          "Engine diagnosis",
+          "Cooling",
+          "Brakes",
+          "Air conditioning"
+        ],
+        "note": "The Austin service center works on engine faults, cooling systems, brakes and cabin air conditioning. Ask for diagnostic time and a list of maintenance items due at the current mileage.",
+        "website": "https://www.qualtechauto.com/locations/austin-tx",
+        "source": "https://www.qualtechauto.com/locations/austin-tx",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 13.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tech",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.746821,
+          30.402868
+        ]
+      },
+      "properties": {
+        "name": "Austin Auto Techs",
+        "address": "4918 Hamilton Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "On-board diagnostics",
+          "Air conditioning",
+          "Electrical",
+          "Brakes"
+        ],
+        "note": "Checks refrigerant pressures, cooling performance, fan operation and controls. Its electrical menu covers starting and charging faults, and its brake inspection includes measurement.",
+        "website": "https://www.austinautotechs.com/",
+        "source": "https://www.austinautotechs.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 9.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bobby",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.231456,
+          30.070392
+        ]
+      },
+      "properties": {
+        "name": "Bobby's Automotive",
+        "address": "116 Ponderosa Rd, Bastrop, TX",
+        "town": "Bastrop",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Oil and filters",
+          "Alignment",
+          "Steering",
+          "Transmission",
+          "Multi-point inspections"
+        ],
+        "note": "Offers tire rotation and alignment, battery testing, fluid service and steering or transmission repairs. A multi-point inspection is available for an overview before choosing work.",
+        "website": "https://www.bobbysautomotive.net/services",
+        "source": "https://www.bobbysautomotive.net/services",
+        "county": "Bastrop",
+        "delivery": "Mapped premises",
+        "miles": 33.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "local",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.890491,
+          30.096567
+        ]
+      },
+      "properties": {
+        "name": "Local Automotive",
+        "address": "3950 FM 967 Suite 100, Buda, TX",
+        "town": "Buda",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Scheduled maintenance",
+          "Steering",
+          "Light diesel",
+          "Hybrid service",
+          "Electrical"
+        ],
+        "note": "The Buda shop separates light diesel and hybrid work from routine oil, brake and steering service. Give the engine or powertrain type when scheduling a diagnostic visit.",
+        "website": "https://localautomotivetx.com/",
+        "source": "https://localautomotivetx.com/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 14.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dealer",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.949233,
+          29.861257
+        ]
+      },
+      "properties": {
+        "name": "Dealer Alternative Auto Care",
+        "address": "1810 S Interstate 35, San Marcos, TX",
+        "town": "San Marcos",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "ABS diagnostics",
+          "Timing belts",
+          "Radiators",
+          "Check-engine lights",
+          "Electrical"
+        ],
+        "note": "Lists anti-lock brake diagnosis, warning-light diagnosis, timing belts and radiator work. Give the warning lamp or maintenance interval when booking.",
+        "website": "https://www.daautocare.com/services",
+        "source": "https://www.daautocare.com/services",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 30.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "master",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.860519,
+          30.007454
+        ]
+      },
+      "properties": {
+        "name": "Master Tech Automotive",
+        "address": "170 Bunton Creek Rd, Kyle, TX",
+        "town": "Kyle",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Engine diagnosis",
+          "Air conditioning",
+          "Radiators",
+          "Oil and filters"
+        ],
+        "note": "Offers engine fault diagnosis, oil changes and heating or cooling work. The shop specifically identifies radiators and belts alongside air conditioning.",
+        "website": "https://master-techautomotive.com/",
+        "source": "https://master-techautomotive.com/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 19.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.667976,
+          29.845126
+        ]
+      },
+      "properties": {
+        "name": "Quick Lane at Lockhart Motor Company",
+        "address": "2330 S Colorado St, Lockhart, TX",
+        "town": "Lockhart",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Quick service",
+          "Tires",
+          "Oil and filters",
+          "Brakes"
+        ],
+        "note": "An all-makes routine-service lane at the Ford dealership. Use it to compare oil, tire and brake service and ask whether a problem needs the main service department.",
+        "website": "https://www.lockhartford.com/quick-lane.htm",
+        "source": "https://www.lockhartford.com/quick-lane.htm",
+        "county": "Caldwell",
+        "delivery": "Mapped premises",
+        "miles": 29.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.71656,
+          30.357568
+        ]
+      },
+      "properties": {
+        "name": "Group 1 Toyota North Austin Service",
+        "address": "8400 Research Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Factory service",
+          "Toyota",
+          "Brakes",
+          "Batteries"
+        ],
+        "note": "Toyota service department for factory-scheduled work and battery or brake service. Supply the VIN to check manufacturer campaigns and ask whether a diagnostic visit is required.",
+        "website": "https://www.group1toyotanorthaustin.com/service/",
+        "source": "https://www.group1toyotanorthaustin.com/service/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 6.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lube",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761398,
+          30.429126
+        ]
+      },
+      "properties": {
+        "name": "Mobil 1 Lube Express NW",
+        "address": "12538 Research Blvd Suite A, Austin, TX",
+        "town": "Austin",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Quick service",
+          "Pre-purchase inspection",
+          "Oil and filters"
+        ],
+        "note": "Offers pre-purchase inspections as well as quick maintenance. Ask whether the vehicle can be put on a lift, who arranges access and what written findings the buyer receives.",
+        "website": "https://www.oilchangeaustin.com/services/prepurchaseinspection",
+        "source": "https://www.oilchangeaustin.com/services/prepurchaseinspection",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 11.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lemon",
+      "geometry": null,
+      "properties": {
+        "name": "Lemon Squad Austin",
+        "address": "Service area or consultation by arrangement",
+        "town": "Austin area",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Mobile service",
+          "Pre-purchase inspection",
+          "Classic cars",
+          "EV inspection"
+        ],
+        "note": "The inspector travels to the vehicle. Package choices include standard, electric and vintage vehicles. Arrange the seller’s permission and ask whether a road test is possible.",
+        "website": "https://lemonsquad.com/local/austin-tx",
+        "source": "https://lemonsquad.com/local/austin-tx",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acme",
+      "geometry": null,
+      "properties": {
+        "name": "ACME Autoworks",
+        "address": "Service area or consultation by arrangement",
+        "town": "Austin area",
+        "kind": "Maintenance and diagnosis",
+        "services": [
+          "Mobile service",
+          "Brakes",
+          "Pre-purchase inspection",
+          "Diagnostics"
+        ],
+        "note": "Mobile repairs include pads, rotors and calipers. The operator offers scan reports and on-location buyer inspections. Describe the parking surface and vehicle access before booking.",
+        "website": "https://acmeautoworks.com/",
+        "source": "https://acmeautoworks.com/",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vick",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.680126,
+          30.429285
+        ]
+      },
+      "properties": {
+        "name": "Vick's Expertune",
+        "address": "1806 W Howard Ln Suite D, Austin, TX",
+        "town": "Austin",
+        "kind": "Electrical and emissions",
+        "services": [
+          "Emissions inspection",
+          "Ignition interlock",
+          "Diagnostics",
+          "Air conditioning"
+        ],
+        "note": "Offers emissions tests and repairs plus Intoxalock calibrations, resets and removals. State the device provider or bring the emissions failure report.",
+        "website": "https://vicks-expertune.com/services",
+        "source": "https://vicks-expertune.com/services",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 11.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761398,
+          30.429126
+        ]
+      },
+      "properties": {
+        "name": "Oak Knoll Automotive",
+        "address": "12538 Research Blvd Suite C, Austin, TX",
+        "town": "Austin",
+        "kind": "Electrical and emissions",
+        "services": [
+          "Alternators",
+          "Starters",
+          "Charging system",
+          "Electrical"
+        ],
+        "note": "Starting and charging diagnosis can distinguish a failing starter from a battery or alternator problem. The shop also lists ABS service and emissions inspections.",
+        "website": "https://www.oakknollauto.com/services/starteralternator",
+        "source": "https://www.oakknollauto.com/services/starteralternator",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 11.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rise",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761342,
+          30.255751
+        ]
+      },
+      "properties": {
+        "name": "Rising Sun Automotive South",
+        "address": "1001 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Electrical and emissions",
+        "services": [
+          "Alternators",
+          "Starters",
+          "Batteries",
+          "Electrical"
+        ],
+        "note": "The South Lamar shop lists battery replacement and work on both the charging and starting systems. Describe whether the engine cranks, clicks or loses power after starting.",
+        "website": "https://risingsunautomotive.com/services/auto-electrical-repair/",
+        "source": "https://risingsunautomotive.com/services/auto-electrical-repair/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zeph",
+      "geometry": null,
+      "properties": {
+        "name": "Zephyr Auto Electric Services",
+        "address": "Service area or consultation by arrangement",
+        "town": "Austin area",
+        "kind": "Electrical and emissions",
+        "services": [
+          "Custom wiring",
+          "Wiring harnesses",
+          "Classic cars"
+        ],
+        "note": "Consultation-based electrical work includes complete new harnesses and period-correct wiring for restorations. Send the year, existing modifications and photos before requesting an appointment.",
+        "website": "https://www.zephyrautoelectric.com/services-1",
+        "source": "https://www.zephyrautoelectric.com/services-1",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "key",
+      "geometry": null,
+      "properties": {
+        "name": "Car Locksmith Austin",
+        "address": "Service area or consultation by arrangement",
+        "town": "Austin area",
+        "kind": "Electrical and emissions",
+        "services": [
+          "Automotive locksmith",
+          "Transponder keys",
+          "Ignition repair"
+        ],
+        "note": "Offers replacement car keys, transponder work and ignition repair. Give the year, model and number of working keys and ask what proof of ownership the technician needs.",
+        "website": "https://austincarlocksmith.com/",
+        "source": "https://austincarlocksmith.com/",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "finest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.707347,
+          30.286754
+        ]
+      },
+      "properties": {
+        "name": "Austin's Finest Alignments & Brakes",
+        "address": "3710 Airport Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "Alignment",
+          "Wheel bearings",
+          "CV axles",
+          "Brakes",
+          "Suspension"
+        ],
+        "note": "Front-end work includes shocks and struts, CV axles, wheel bearings and frame-related alignment work. Ask for the alignment readings and any play found before adjustment.",
+        "website": "https://austinsfinestalignmentsandbrakes.com/",
+        "source": "https://austinsfinestalignmentsandbrakes.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pride",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.318345,
+          30.158474
+        ]
+      },
+      "properties": {
+        "name": "Texas Pride Automotive",
+        "address": "867 Highway 95 N, Bastrop, TX",
+        "town": "Bastrop",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "Tires",
+          "Brakes",
+          "Oil and filters"
+        ],
+        "note": "The Bastrop operator sells Firestone tires and handles brake repairs and tune-ups. Bring the tire size and load rating so the quote covers an appropriate replacement.",
+        "website": "https://www.texasprideauto.com/services",
+        "source": "https://www.texasprideauto.com/services",
+        "county": "Bastrop",
+        "delivery": "Mapped premises",
+        "miles": 26.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "luling",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.648022,
+          29.674791
+        ]
+      },
+      "properties": {
+        "name": "Luling Tire Service",
+        "address": "607 S Magnolia Ave, Luling, TX",
+        "town": "Luling",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "Tires",
+          "Farm tires",
+          "Shocks and struts",
+          "Roadside assistance"
+        ],
+        "note": "Installs passenger and light-truck tires and separately lists farm tires and roadside assistance. In-shop undercar work includes brakes, shocks, struts and transmission-fluid service.",
+        "website": "https://www.lulingtireservice.com/",
+        "source": "https://www.lulingtireservice.com/",
+        "county": "Caldwell",
+        "delivery": "Mapped premises",
+        "miles": 41.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wheel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.671392,
+          30.342355
+        ]
+      },
+      "properties": {
+        "name": "Wheel Technologies Austin",
+        "address": "8906 Wall St Suite 708, Austin, TX",
+        "town": "Austin",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "Wheel repair",
+          "Wheel refinishing",
+          "Wheel drop-off"
+        ],
+        "note": "The Austin site accepts wheels during posted drop-off hours. Send photos of the lip, spokes and finish and confirm whether a loose wheel is required and who will remount the tire.",
+        "website": "https://wheeltechnologies.com/",
+        "source": "https://wheeltechnologies.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 6.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "four",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717092,
+          30.350535
+        ]
+      },
+      "properties": {
+        "name": "4 Wheel Parts Austin",
+        "address": "7930 Anderson Square, Austin, TX",
+        "town": "Austin",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "4x4 accessories",
+          "Off-road suspension",
+          "Installation"
+        ],
+        "note": "Truck and 4x4 parts and installation. Bring the current tire and wheel dimensions, lift details and planned use to check fitment, clearance and installation scope.",
+        "website": "https://www.4wheelparts.com/find-a-store/4-wheel-parts-austin",
+        "source": "https://www.4wheelparts.com/find-a-store/4-wheel-parts-austin",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 6.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "soco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.76223,
+          30.226619
+        ]
+      },
+      "properties": {
+        "name": "SOCO Mufflers",
+        "address": "3716 S Congress Ave, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Custom exhaust",
+          "Mufflers",
+          "Radiators",
+          "Cooling"
+        ],
+        "note": "Fabricates or replaces exhaust systems and repairs radiators. Ask whether the problem is a pipe leak, a failed muffler or a cooling-system leak so the estimate addresses the right assembly.",
+        "website": "https://www.socomufflers.com/",
+        "source": "https://www.socomufflers.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 3.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dixon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.918745,
+          30.239486
+        ]
+      },
+      "properties": {
+        "name": "Jerry Dixon's Automotive & Klassic Kar Center",
+        "address": "9206 Circle Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Heating and cooling",
+          "Radiators",
+          "Air conditioning",
+          "Classic cars"
+        ],
+        "note": "The shop’s heating and cooling menu includes radiators and automotive air conditioning. Give the vehicle year, whether it overheats and whether the cabin cooling changes at idle.",
+        "website": "https://www.jerrydixonauto.net/Austin-auto-ac-repair.html",
+        "source": "https://www.jerrydixonauto.net/Austin-auto-ac-repair.html",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 10.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aamco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.939483,
+          29.862057
+        ]
+      },
+      "properties": {
+        "name": "AAMCO San Marcos",
+        "address": "1206 Highway 123, San Marcos, TX",
+        "town": "San Marcos",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Transmission rebuilds",
+          "Manual transmission",
+          "Clutch",
+          "Transfer cases"
+        ],
+        "note": "Offers automatic and manual transmission repair or rebuilding, clutch replacement and transfer-case work. Ask how the diagnostic findings affect rebuild, replacement and warranty choices.",
+        "website": "https://www.aamco-sanmarcostx.com/",
+        "source": "https://www.aamco-sanmarcostx.com/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 30.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.302017,
+          30.111253
+        ]
+      },
+      "properties": {
+        "name": "L & M Automotive & Transmissions",
+        "address": "2002 Chestnut St, Bastrop, TX",
+        "town": "Bastrop",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Transmission rebuilds",
+          "Towing",
+          "Engine repair",
+          "Alignment"
+        ],
+        "note": "Bastrop transmission rebuilder with towing, diagnostics and alignment. A single call can establish how to move a disabled vehicle and who will authorize teardown.",
+        "website": "https://www.autorepairbastrop.com/",
+        "source": "https://www.autorepairbastrop.com/",
+        "county": "Bastrop",
+        "delivery": "Mapped premises",
+        "miles": 28.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tsp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.671781,
+          30.682729
+        ]
+      },
+      "properties": {
+        "name": "Texas Speed & Performance",
+        "address": "1621 Aviation Dr Suite 105, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Cylinder heads",
+          "CNC machining",
+          "Performance engines"
+        ],
+        "note": "Precision Race Components offers CNC porting for named LS and LT castings supplied by the customer. Confirm casting number, acceptable condition, shipping or drop-off and assembly options before removing heads.",
+        "website": "https://www.texas-speed.com/cat/heads/cnc-porting-service/",
+        "source": "https://www.texas-speed.com/cat/heads/cnc-porting-service/",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 29.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "speed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.728458,
+          30.212451
+        ]
+      },
+      "properties": {
+        "name": "Austin Speed Shop",
+        "address": "3507 Chapman Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Engine swaps",
+          "Valvetrain",
+          "Forced induction",
+          "Classic cars"
+        ],
+        "note": "Domestic classics are a specialty. The drivetrain department lists crate-motor installation, cam and valvetrain upgrades and custom turbocharger or supercharger installations.",
+        "website": "https://www.austinspeedshop.com/services/drivetrain",
+        "source": "https://www.austinspeedshop.com/services/drivetrain",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 3.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "japan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.69251,
+          30.520531
+        ]
+      },
+      "properties": {
+        "name": "Japanese Motorsports",
+        "address": "1404 Chisholm Trail Rd, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "Japanese vehicles",
+          "Buyer inspections",
+          "Air conditioning",
+          "Suspension"
+        ],
+        "note": "Despite its name, the operator accepts foreign and domestic vehicles. Offers buyer inspections, scheduled maintenance, climate control, brake and suspension work.",
+        "website": "https://www.japanesemotorsports.net/",
+        "source": "https://www.japanesemotorsports.net/",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 17.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.95338,
+          30.22392
+        ]
+      },
+      "properties": {
+        "name": "Hill Country European Autoworks",
+        "address": "11190 Circle Dr Suite 400, Austin, TX",
+        "town": "Austin",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "German vehicles",
+          "Factory maintenance",
+          "Air conditioning",
+          "Buyer inspections"
+        ],
+        "note": "Lists Audi, BMW, Mercedes-Benz, MINI, Porsche and Volkswagen. Ask about the exact model when booking a pre-purchase inspection, scheduled service or air-conditioning diagnosis.",
+        "website": "https://www.hceuro.com/",
+        "source": "https://www.hceuro.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 12.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.67456,
+          30.549142
+        ]
+      },
+      "properties": {
+        "name": "ECC Tuned ATX",
+        "address": "3401 Sunrise Rd Suite 100, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "European vehicles",
+          "Dyno tuning",
+          "Track setup",
+          "Exhaust"
+        ],
+        "note": "Pairs routine European maintenance with dyno tuning, track setup, parts installation and exhaust work. Identify the engine, current software and modifications when discussing a baseline run.",
+        "website": "https://www.ecctunedatx.com/",
+        "source": "https://www.ecctunedatx.com/",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 19.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ev",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.691808,
+          30.373444
+        ]
+      },
+      "properties": {
+        "name": "Austin EV Only",
+        "address": "10410 N Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "BEV repair",
+          "Traction batteries",
+          "EV conversions",
+          "Tesla",
+          "Nissan Leaf"
+        ],
+        "note": "The operator describes out-of-warranty battery-electric work, battery reconditioning, Leaf pack upgrades and combustion-to-electric conversions. Provide the pack history and exact model before arranging transport.",
+        "website": "https://www.austinevonly.com/services",
+        "source": "https://www.austinevonly.com/services",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 8.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rokr",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.779663,
+          30.444052
+        ]
+      },
+      "properties": {
+        "name": "RoKr Auto",
+        "address": "13170 Pond Springs Rd Suite D, Austin, TX",
+        "town": "Austin",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "Hybrid service",
+          "High-voltage diagnosis",
+          "EV service"
+        ],
+        "note": "Lists high-voltage battery and system assessment and isolation procedures. Ask whether the quoted work covers testing alone, pack removal or a replacement assembly.",
+        "website": "https://www.rokrauto.com/services/hybrid-ev",
+        "source": "https://www.rokrauto.com/services/hybrid-ev",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 12.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ben",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.785566,
+          30.200066
+        ]
+      },
+      "properties": {
+        "name": "Ben White Automotive",
+        "address": "6401 S 1st St Suite E, Austin, TX",
+        "town": "Austin",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "Hybrid service",
+          "Hybrid diagnosis",
+          "Radiators",
+          "Drivetrain"
+        ],
+        "note": "A South Austin option for hybrid-system diagnosis alongside conventional drivetrain and radiator service. Describe warning messages and whether the vehicle can still enter ready mode.",
+        "website": "https://benwhiteautomotive.com/hybrid-repair-austin-tx/",
+        "source": "https://benwhiteautomotive.com/hybrid-repair-austin-tx/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 5.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wilco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.670557,
+          30.54451
+        ]
+      },
+      "properties": {
+        "name": "Wilco Classics & Speed",
+        "address": "9 Lake Dr Building B, Round Rock, TX",
+        "town": "Round Rock",
+        "kind": "Imports, EVs and performance",
+        "services": [
+          "Classic restoration",
+          "Restomods",
+          "Metal fabrication",
+          "Custom chassis"
+        ],
+        "note": "Undertakes frame-off and rotisserie restoration, metal fabrication and custom chassis work. Submit the build request with photos and scope to discuss the queue and staged work.",
+        "website": "https://www.wilcoclassics.com/",
+        "source": "https://www.wilcoclassics.com/",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 19.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "image",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.611119,
+          30.439974
+        ]
+      },
+      "properties": {
+        "name": "Image Auto Body",
+        "address": "407 FM 685, Pflugerville, TX",
+        "town": "Pflugerville",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Structural alignment",
+          "Bodywork",
+          "Paintless dent repair",
+          "Glass",
+          "Hail"
+        ],
+        "note": "Provides structure and frame alignment, collision work, paintless dent repair and glass replacement. Ask which operations and insurance supplements appear in the estimate.",
+        "website": "https://imageautobody.com/services/",
+        "source": "https://imageautobody.com/services/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 14.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "body",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.780937,
+          30.4433
+        ]
+      },
+      "properties": {
+        "name": "Autocraft Bodywerks North Austin",
+        "address": "12131 Roxie Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Tesla collision",
+          "Aluminum bodywork",
+          "Panel bonding",
+          "Refinishing"
+        ],
+        "note": "Named Tesla collision location. The operator describes aluminum welding and adhesive bonding for approved repairs. Supply the VIN, photos and tow-in details to the North Austin estimator.",
+        "website": "https://www.autocraftbodywerks.com/tesla-approved-body-shop-austin-san-marcos-tx",
+        "source": "https://www.autocraftbodywerks.com/tesla-approved-body-shop-austin-san-marcos-tx",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 12.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dent",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.72378,
+          30.380653
+        ]
+      },
+      "properties": {
+        "name": "Dent Works of Austin",
+        "address": "9705 Burnet Rd Suite 314, Austin, TX",
+        "town": "Austin",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Paintless dent repair",
+          "Hail",
+          "Door dings"
+        ],
+        "note": "Specializes in hail damage and door dings where the original finish can be retained. Send photos showing creases, paint damage and the affected panel edges.",
+        "website": "https://www.dentworks.com/",
+        "source": "https://www.dentworks.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "danda",
+      "geometry": null,
+      "properties": {
+        "name": "D&A Auto Glass",
+        "address": "Service area or consultation by arrangement",
+        "town": "Austin area",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Windshield glass",
+          "ADAS calibration",
+          "Mobile glass",
+          "Chip repair"
+        ],
+        "note": "Lists forward-collision and lane-departure recalibration, adaptive-cruise adjustments and chip or glass work. Confirm where the calibration can take place and request a completion report.",
+        "website": "https://www.dandaautoglass.com/adas-recalibration",
+        "source": "https://www.dandaautoglass.com/adas-recalibration",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tops",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.691309,
+          30.374837
+        ]
+      },
+      "properties": {
+        "name": "Texas Auto Tops",
+        "address": "818 N Meadows Dr, Austin, TX",
+        "town": "Austin",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Convertible tops",
+          "Sunroofs",
+          "Leather upholstery",
+          "Backup cameras"
+        ],
+        "note": "Replaces or repairs convertible tops and sunroofs and works on leather interiors. Also installs audio, screens and backup cameras. Identify roof fabric, seals and mechanism separately when asking for a quote.",
+        "website": "https://www.texasautotops.net/",
+        "source": "https://www.texasautotops.net/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 8.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761398,
+          30.429126
+        ]
+      },
+      "properties": {
+        "name": "Austin Sunshades Tint & Sound",
+        "address": "12538 Research Blvd Suite B, Austin, TX",
+        "town": "Austin",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Audio and electronics",
+          "Window film",
+          "RV accessories",
+          "Security systems"
+        ],
+        "note": "Fits tint, audio and security equipment, including RV-specific work. The operator evaluates windshield film and security fitment by vehicle and lists 12-foot shop doors for larger rigs.",
+        "website": "https://www.austinsunshades.com/auto-protection-services-austin/rv-audio-window-tint-installation-austin",
+        "source": "https://www.austinsunshades.com/auto-protection-services-austin/rv-audio-window-tint-installation-austin",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 11.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "detail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.763052,
+          30.273806
+        ]
+      },
+      "properties": {
+        "name": "Complete Auto Detail & Car Wash",
+        "address": "1516 W 5th St, Austin, TX",
+        "town": "Austin",
+        "kind": "Collision, glass and interior",
+        "services": [
+          "Detailing",
+          "Paint correction",
+          "Hand wash"
+        ],
+        "note": "Offers hand washing and scheduled detail or paint-correction work. Ask the detailer to look at scratches first and separate polishing from repairs that require repainting.",
+        "website": "https://www.completeautodetail.com/contact-us",
+        "source": "https://www.completeautodetail.com/contact-us",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.826666,
+          30.036883
+        ]
+      },
+      "properties": {
+        "name": "Buda Diesel Works",
+        "address": "4568 Dacy Ln Unit 4, Buda, TX",
+        "town": "Buda",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Diesel repair",
+          "4x4 service",
+          "Differentials",
+          "Drivetrain"
+        ],
+        "note": "The Buda shop lists diesel repair, drivetrain and differential service, 4x4 work and computer diagnostics. Give the axle, transmission and engine configuration when describing a vibration.",
+        "website": "https://www.budadieselworks.com/",
+        "source": "https://www.budadieselworks.com/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 16.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "modern",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.624649,
+          30.242012
+        ]
+      },
+      "properties": {
+        "name": "Modern Diesel",
+        "address": "2900 N FM 973, Austin, TX",
+        "town": "Austin",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Diesel injectors",
+          "Turbochargers",
+          "DPF and SCR",
+          "Fleet service",
+          "Truck and trailer"
+        ],
+        "note": "Lists injector and turbocharger repair and diesel aftertreatment work, plus mobile fleet maintenance. Ask about the fault history, diagnostic testing and on-site versus bay service.",
+        "website": "https://moderndieseltx.com/services/",
+        "source": "https://moderndieseltx.com/services/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 7.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.612765,
+          30.332321
+        ]
+      },
+      "properties": {
+        "name": "Fleet Maintenance of Texas",
+        "address": "9741 E US Highway 290, Austin, TX",
+        "town": "Austin",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Medium and heavy trucks",
+          "Trailers",
+          "RVs",
+          "Roadside assistance"
+        ],
+        "note": "Works on medium- and heavy-duty trucks, trailers and RVs and offers fleet programs and roadside support. Report gross vehicle weight, trailer type and mobility when calling.",
+        "website": "https://fmtaustin.com/",
+        "source": "https://fmtaustin.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 9.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "malone",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.137122,
+          30.207079
+        ]
+      },
+      "properties": {
+        "name": "Malone Diesel & Automotive",
+        "address": "3040 W Highway 290, Dripping Springs, TX",
+        "town": "Dripping Springs",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Diesel diagnosis",
+          "Diesel exhaust",
+          "Oil and filters"
+        ],
+        "note": "Combines routine diesel servicing with diagnostics and diesel exhaust work. Identify the engine and any aftertreatment messages before requesting an estimate.",
+        "website": "https://malonediesel.com/services/",
+        "source": "https://malonediesel.com/services/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 23.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rv",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.626365,
+          30.770538
+        ]
+      },
+      "properties": {
+        "name": "Texas RV Service and Repair",
+        "address": "8810 N Interstate 35, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "RV house systems",
+          "Slide-outs",
+          "Rooftop AC",
+          "Mobile RV service"
+        ],
+        "note": "Works on roof leaks, rooftop cooling, slide-outs, furnaces and water heaters as well as selected chassis items. Give the coach model and appliance tag and ask about mobile service.",
+        "website": "https://www.txrvservice.com/",
+        "source": "https://www.txrvservice.com/",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 35.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kp",
+      "geometry": null,
+      "properties": {
+        "name": "KP Welding & Trailer Repair",
+        "address": "Service area or consultation by arrangement",
+        "town": "Taylor area",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Trailer repair",
+          "Mobile welding",
+          "Trailer maintenance"
+        ],
+        "note": "Taylor-based mobile welding and trailer repair. Describe the trailer type, loaded or empty condition, damage and flat working area so the operator can determine what is possible on site.",
+        "website": "https://www.kpweldingandtrailerrepair.com/",
+        "source": "https://www.kpweldingandtrailerrepair.com/",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cycle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717869,
+          30.334031
+        ]
+      },
+      "properties": {
+        "name": "Quick Cycles",
+        "address": "624 Canion St, Austin, TX",
+        "town": "Austin",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Motorcycle repair",
+          "Carburetors",
+          "Fork rebuilds",
+          "Tire mounting"
+        ],
+        "note": "Lists carburetor rebuilding and synchronization, standard and cartridge fork rebuilds, brake service and wheel balancing. Loose wheels and wheels on the motorcycle are separate jobs.",
+        "website": "https://quickcyclesatx.com/",
+        "source": "https://quickcyclesatx.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 4.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mob",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.832221,
+          30.06761
+        ]
+      },
+      "properties": {
+        "name": "MobilityWorks Austin",
+        "address": "239 Commercial Dr, Buda, TX",
+        "town": "Buda",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Wheelchair vans",
+          "Ramp and lift repair",
+          "Adaptive equipment"
+        ],
+        "note": "The Buda branch repairs lifts and ramps, inspects adaptive equipment and performs preventive maintenance on accessible vans. Supply the conversion manufacturer and lift serial number.",
+        "website": "https://www.mobilityworks.com/locations/wheelchair-vans-for-sale-in-buda-austin-texas/",
+        "source": "https://www.mobilityworks.com/locations/wheelchair-vans-for-sale-in-buda-austin-texas/",
+        "county": "Hays",
+        "delivery": "Mapped premises",
+        "miles": 14.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tow",
+      "geometry": null,
+      "properties": {
+        "name": "T.I.P. Tow",
+        "address": "Service area or consultation by arrangement",
+        "town": "Georgetown area",
+        "kind": "Diesel, fleet and specialty vehicles",
+        "services": [
+          "Flatbed towing",
+          "Roadside assistance",
+          "Recovery"
+        ],
+        "note": "Provides flatbed transport, jump-starts and off-road recovery. Give the location, access, vehicle type and whether the wheels can roll before dispatch.",
+        "website": "https://www.tiptow.com/",
+        "source": "https://www.tiptow.com/",
+        "county": "",
+        "delivery": "Contact or mobile service",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "advanced",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.734062,
+          30.351709
+        ]
+      },
+      "properties": {
+        "name": "Advanced Automotive & Tire",
+        "address": "7528 Burnet Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Driveshaft balancing",
+          "CV joints",
+          "Axles"
+        ],
+        "note": "Lists driveshaft balancing and axle or CV-joint work. Describe whether vibration tracks road speed, engine speed or load, and confirm whether the shop wants the complete vehicle.",
+        "website": "https://www.advancedautoandtire.com/Auto-Service-Repair/cat/axle-cv-joint-driveshaft-repair/svc/driveshaft-balance",
+        "source": "https://www.advancedautoandtire.com/Auto-Service-Repair/cat/axle-cv-joint-driveshaft-repair/svc/driveshaft-balance",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 5.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eagle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.80441,
+          30.210115
+        ]
+      },
+      "properties": {
+        "name": "Eagle Transmission South Austin",
+        "address": "6218 Menchaca Rd, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Differentials",
+          "Gears and bearings",
+          "Axle seals",
+          "CV axles"
+        ],
+        "note": "The differential service covers gears, bearings, axles and seals. Give the axle configuration and whether the noise changes on turns or under acceleration.",
+        "website": "https://austin-south.eagletransmission.com/differential-gear-service",
+        "source": "https://austin-south.eagletransmission.com/differential-gear-service",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 5.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cvt",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761536,
+          30.256522
+        ]
+      },
+      "properties": {
+        "name": "AAMCO Central Austin",
+        "address": "912 S Lamar Blvd, Austin, TX",
+        "town": "Austin",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "CVT service",
+          "Manual transmission",
+          "Automatic transmission",
+          "Clutch"
+        ],
+        "note": "Lists continuously variable transmission service alongside manual rebuilds and remanufactured automatics. Ask which options apply to the specific transmission code.",
+        "website": "https://www.aamcoaustin-lamarblvd.com/",
+        "source": "https://www.aamcoaustin-lamarblvd.com/",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "machine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.673784,
+          30.625185
+        ]
+      },
+      "properties": {
+        "name": "Extreme Machine & Performance",
+        "address": "2200 S Church St, Georgetown, TX",
+        "town": "Georgetown",
+        "kind": "Engine, exhaust and driveline",
+        "services": [
+          "Cylinder boring",
+          "Crankshaft grinding",
+          "Valve jobs",
+          "Pressure testing"
+        ],
+        "note": "The Georgetown machinist lists head pressure testing, valve and seat work, cylinder honing or sleeving and crankshaft grinding. Confirm what must be stripped before delivery.",
+        "website": "https://about.me/extrememachine",
+        "source": "https://about.me/extrememachine",
+        "county": "Williamson",
+        "delivery": "Mapped premises",
+        "miles": 25.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tire",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.721536,
+          30.390494
+        ]
+      },
+      "properties": {
+        "name": "Discount Tire at Braker and Burnet",
+        "address": "2623 W Braker Ln, Austin, TX",
+        "town": "Austin",
+        "kind": "Tires, steering and brakes",
+        "services": [
+          "Tire mounting",
+          "Tire rotation",
+          "Wheel balancing",
+          "Flat repair",
+          "TPMS"
+        ],
+        "note": "The Braker Lane store handles mounting, rotation, balancing, flat repairs and pressure checks. Ask about the tire-pressure sensor and whether a damaged tire is repairable.",
+        "website": "https://www.discounttire.com/store/TX/Austin/s/1473",
+        "source": "https://www.discounttire.com/store/TX/Austin/s/1473",
+        "county": "Travis",
+        "delivery": "Mapped premises",
+        "miles": 8.6
+      }
+    }
+  ]
+}

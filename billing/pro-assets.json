@@ -1,5 +1,5 @@
 {
-  "release": "01aad2e50012a285181bf31f730d7035bfe4a3809c76813127ed2342fbb79f50",
+  "release": "b854333bd3cb9cb878eec0c578ce15cee200879d7f9e184dc0084c72c939fece",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -412,6 +412,10 @@
     "/apps/austin-neurology-referrals/": {
       "title": "Child & Adult Neurology",
       "entry": "/apps/austin-neurology-referrals/map.html"
+    },
+    "/apps/austin-auto-repair/": {
+      "title": "Auto Repair map",
+      "entry": "/apps/austin-auto-repair/map.html"
     }
   },
   "files": {
@@ -598,6 +602,21 @@
     "/apps/austin-architectural-salvage/map.html": {
       "sha256": "683b47c876558c4d36fa8cceeb4588f97eb8ee7247a5e5dd5d7eca15668ffd15",
       "size": 3747,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-auto-repair/config.js": {
+      "sha256": "c136a037d9931900bd815b118f15f57ee50a1082d58ca6f659f56f5ae2ced24d",
+      "size": 2660,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-auto-repair/data.geojson": {
+      "sha256": "19bccac345631ddea97762690a7be320001a6a0ccf8390f034320cc1a0eb6efa",
+      "size": 51479,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-auto-repair/map.html": {
+      "sha256": "522df9699f7f8474b25eaac29408af2980a7f97bb51335749910e217534ddda4",
+      "size": 3665,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-bag-leather-repair/config.js": {
@@ -1994,6 +2013,11 @@
       "sha256": "06f57d5888accae2ec009886792ae312c6c2ebe6340d02508297db9518dc02cb",
       "size": 3677,
       "mime": "text/html; charset=utf-8"
+    },
+    "/field-guides/austin-auto-repair/austin-auto-repair.pdf": {
+      "sha256": "d10fab35934fc896158fdf643d83ad27b65617d7ce4d14e8a2b112ea541e1b1c",
+      "size": 850457,
+      "mime": "application/pdf"
     },
     "/field-guides/austin-backyard-barbecue/austin-backyard-barbecue.pdf": {
       "sha256": "2cb77236d7fea1e4351ba3ab35d7244c575f58452a14c93441c4e81e96473006",
