@@ -1,5 +1,5 @@
 {
-  "release": "4150aa17e2017ae6aab21278bef5c5434c9d7b43529bc5a3807dca388a3f53d2",
+  "release": "da3603b499ef52ff76c6816a229c772ac338f6085753641e93d02945079b4329",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -392,6 +392,26 @@
     "/apps/austin-peer-harm-reduction/": {
       "title": "Peer Support, Housing & Harm Reduction",
       "entry": "/apps/austin-peer-harm-reduction/map.html"
+    },
+    "/apps/austin-adhd-assessment/": {
+      "title": "ADHD Assessment & Testing",
+      "entry": "/apps/austin-adhd-assessment/map.html"
+    },
+    "/apps/austin-adhd-prescribers/": {
+      "title": "ADHD Medication & Follow-Up",
+      "entry": "/apps/austin-adhd-prescribers/map.html"
+    },
+    "/apps/austin-adhd-therapy/": {
+      "title": "Behavior Therapy & ADHD Skills",
+      "entry": "/apps/austin-adhd-therapy/map.html"
+    },
+    "/apps/austin-adhd-school-access/": {
+      "title": "School, College & Cost Support",
+      "entry": "/apps/austin-adhd-school-access/map.html"
+    },
+    "/apps/austin-neurology-referrals/": {
+      "title": "Child & Adult Neurology",
+      "entry": "/apps/austin-neurology-referrals/map.html"
     }
   },
   "files": {
@@ -473,6 +493,66 @@
     "/apps/austin-addiction-medication/map.html": {
       "sha256": "4d6cc922bd47cb0903ccd116d02c6795e775427584eee2ff2ead218566781f17",
       "size": 3771,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-adhd-assessment/config.js": {
+      "sha256": "44d53cfb36570db2070d285f63f8658fbc53a2bbb2f9f60d3e55e372f52ec459",
+      "size": 2563,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-adhd-assessment/data.geojson": {
+      "sha256": "f1fde84dd0d965174f89c8ae4516884d27b76d3c66f965dd65b06eadfaa19bc6",
+      "size": 12031,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-adhd-assessment/map.html": {
+      "sha256": "463c8c072be7088847e90a43808dd8c7a94474095fbc750b695d8e12d8a1b971",
+      "size": 3741,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-adhd-prescribers/config.js": {
+      "sha256": "5fff21e85ecd4c95412512e6d99df619d4c58d932c64f0f9bbf059fbf64913c4",
+      "size": 2580,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-adhd-prescribers/data.geojson": {
+      "sha256": "bc5e6969364354a22a58ccf9ad6b954e44b31a9627dae57e5febf3f21cdb9754",
+      "size": 9812,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-adhd-prescribers/map.html": {
+      "sha256": "4e2e3e28efc1a13e069be502f56f3b6e865fb2c7d61be8cb0ba40d5f1f8a686f",
+      "size": 3763,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-adhd-school-access/config.js": {
+      "sha256": "d96487f44f7ab22cb8143df964336732682c251be703388b54e670feb6347217",
+      "size": 2541,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-adhd-school-access/data.geojson": {
+      "sha256": "e57b44ca37d57884c4b15f6c146608a0519c7d79d9904e5631aa7c93543c7328",
+      "size": 6140,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-adhd-school-access/map.html": {
+      "sha256": "6a5da39be3db956e6788e9acf6dc13e258b0dd90a1b6283270e8fbedb4bfe7f8",
+      "size": 3775,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-adhd-therapy/config.js": {
+      "sha256": "16182e69470380084a82d81dea2b717970b62e82e5dc78310e128db073c1b7db",
+      "size": 2448,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-adhd-therapy/data.geojson": {
+      "sha256": "0b94ed1b2c61893789275170a5a2ca48391115f861088e0f5b862e045984b90a",
+      "size": 6539,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-adhd-therapy/map.html": {
+      "sha256": "972bde8fbbeaeb10de1c27701aa18165c612a5475f6996a4d64aa916be91b160",
+      "size": 3766,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-appliance-outlets/config.js": {
@@ -1285,6 +1365,21 @@
       "size": 3738,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-neurology-referrals/config.js": {
+      "sha256": "ac8056dc6b327901381b1a9c2d842aa61eab99580ff16165f30f1629855b3c0e",
+      "size": 2537,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-neurology-referrals/data.geojson": {
+      "sha256": "3e1d35becd726c088c4f643d7bef76997ce147c9a5139bf3933a9ecd8fb8822b",
+      "size": 7900,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-neurology-referrals/map.html": {
+      "sha256": "f56cf82beb12954e13926f0a7061c8db60607ab2b4efa5e6a676cffc4d645d1a",
+      "size": 3749,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-off-leash-dog-parks/config.js": {
       "sha256": "89839d8958fc32481e01f76bac9c15e356534e7eca8c73199ace5c00aa62098b",
       "size": 2963,
@@ -1943,6 +2038,11 @@
     "/field-guides/austin-move-out/austin-move-out.pdf": {
       "sha256": "4afdfe48f68906099327ef25416fe9ef2909f96bc340b465934529f6b42a866d",
       "size": 2367638,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-neurology-adhd-treatment/austin-neurology-adhd-treatment.pdf": {
+      "sha256": "31192bb9be9d05f5247a54bd8bfb9ea586b26dabdd56dac3890fe15f53e54025",
+      "size": 1433956,
       "mime": "application/pdf"
     },
     "/field-guides/austin-parties-weddings-events/austin-parties-weddings-events.pdf": {

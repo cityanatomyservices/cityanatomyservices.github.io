@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "txst",
+      "geometry": null,
+      "properties": {
+        "name": "Texas State University Assessment Clinic",
+        "town": "Central Texas",
+        "phone": "",
+        "services": [
+          "Psychoeducational testing",
+          "Sliding-scale assessment"
+        ],
+        "people": [
+          "Children",
+          "Teens",
+          "Adults"
+        ],
+        "entry": "Contact clinic coordinator",
+        "website": "https://www.txst.edu/clas/spsy/current-students/assessment.html",
+        "source": "https://www.txst.edu/clas/spsy/current-students/assessment.html",
+        "note": "Supervised graduate clinicians evaluate learning problems and factors such as ADHD. A sliding fee is available. Use the coordinator link to confirm the current intake cycle and testing location.",
+        "kind": "Psychoeducational testing",
+        "address": "Phone or online contact · Central Texas",
+        "delivery": "Phone or online only",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "isd",
+      "geometry": null,
+      "properties": {
+        "name": "Austin ISD Section 504 Department",
+        "town": "Austin ISD",
+        "phone": "512-414-9669",
+        "services": [
+          "K-12 accommodations"
+        ],
+        "people": [
+          "K-12 students"
+        ],
+        "entry": "Start with campus coordinator",
+        "website": "https://www.austinisd.org/special-education/504-services/team",
+        "source": "https://www.austinisd.org/special-education/504-services",
+        "note": "Use the district directory to find the Section 504 coordinator at your school. Ask how to request an evaluation and share examples of barriers in class. The district line can help identify the right campus contact.",
+        "kind": "K-12 accommodations",
+        "address": "Phone or online contact · Austin ISD",
+        "delivery": "Phone or online only",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.71392,
+          30.325755
+        ]
+      },
+      "properties": {
+        "name": "ACC Highland Student Accessibility Services",
+        "town": "Austin",
+        "phone": "512-223-7342",
+        "services": [
+          "College accommodations"
+        ],
+        "people": [
+          "College students"
+        ],
+        "entry": "Contact campus office",
+        "website": "https://students.austincc.edu/student-accessibility-services/contact-sas/",
+        "source": "https://www.austincc.edu/campuses/highland-campus/",
+        "note": "ACC lists campus-specific accessibility staff. Ask Highland staff about registering, documentation and where to meet. Students at other ACC campuses can use the same directory.",
+        "kind": "College accommodations",
+        "address": "6101 Highland Campus Dr, Austin TX 78752",
+        "delivery": "Listed service site",
+        "miles": 4.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "utda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.738312,
+          30.289969
+        ]
+      },
+      "properties": {
+        "name": "UT Austin Disability and Access",
+        "town": "Austin",
+        "phone": "512-471-6259",
+        "services": [
+          "College accommodations"
+        ],
+        "people": [
+          "College students"
+        ],
+        "entry": "Contact campus office",
+        "website": "https://disability.utexas.edu/contact-us",
+        "source": "https://disability.utexas.edu/",
+        "note": "UT students can ask how to register for accommodations and what information to submit. Contact the office before arranging an assessment solely for documentation.",
+        "kind": "College accommodations",
+        "address": "100 W Dean Keeton St, Ste 3.200G, Austin TX 78712",
+        "delivery": "Listed service site",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.736812,
+          30.282738
+        ]
+      },
+      "properties": {
+        "name": "UT Austin Sanger Learning Center",
+        "town": "Austin",
+        "phone": "512-471-3614",
+        "services": [
+          "Academic coaching"
+        ],
+        "people": [
+          "College students"
+        ],
+        "entry": "Schedule coaching",
+        "website": "https://undergraduates.utexas.edu/tutoring-academic-assistance/sanger-learning-center/academic-support/academic-coaching",
+        "source": "https://undergraduates.utexas.edu/tutoring-academic-assistance/sanger-learning-center/about-sanger-learning-center/contact-sanger-learning-center",
+        "note": "UT students can work with a learning specialist on study routines, time management and exam preparation. Ask about in-person and online appointments. Disability and Access handles formal accommodations.",
+        "kind": "Academic coaching",
+        "address": "201 E 21st St, JES A332A, Austin TX 78705",
+        "delivery": "Listed service site",
+        "miles": 1.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "map",
+      "geometry": null,
+      "properties": {
+        "name": "Central Health MAP eligibility",
+        "town": "Travis County",
+        "phone": "512-978-8130",
+        "services": [
+          "Coverage navigation"
+        ],
+        "people": [
+          "Uninsured Travis County residents"
+        ],
+        "entry": "Call eligibility, option 1",
+        "website": "https://www.centralhealth.net/map/",
+        "source": "https://www.centralhealth.net/map/",
+        "note": "Ask whether you qualify for MAP or MAP Basic and which network clinic can start a referral. Confirm coverage of the specific assessment, visit or prescription before booking.",
+        "kind": "Coverage navigation",
+        "address": "Phone or online contact · Travis County",
+        "delivery": "Phone or online only",
+        "miles": null
+      }
+    }
+  ]
+}

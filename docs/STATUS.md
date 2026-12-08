@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-08 – Neurology and ADHD shopping guide
+
+[Finding Neurology and ADHD Care in Austin](/shopping-guides/austin-neurology-adhd-treatment/) is the sixteenth shopping guide. Its 40-page field book covers assessment, stimulant and nonstimulant medication, behavioral treatment, school supports, adult CBT, migraine, seizures and tics. It includes a local cost example, a 24-entry contact directory, two printable worksheets and linked clinical sources.
+
+Five companion maps cover assessment (11 entries), medication (9), therapy (6), school and cost support (6), and neurology (7). Services may appear on several maps. Nineteen listed sites have address pins, and five entries use contact or referral channels in the table. Each map has a QR link in the PDF and its own room under migration 0050.
+
 ## 2026-12-07 – Historic tour views and home map shortcuts
 
 The 1885 Murder Tour starts at Mollie Smith’s stop. The Moontower tour starts at West 22nd and Nueces. Both open at street level with a 57-degree tilt. Day and night styles use the basemap’s building heights. Map layers → Fit map shows the entire route. Both bottom bars follow the walking tours’ layout and use Walk and Bike labels.
