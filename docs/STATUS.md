@@ -1,5 +1,9 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-08 — Auto Dealerships shopping guide
+
+The shopping menu includes Auto Dealerships, a 65-page illustrated field book with a filterable companion directory (879 entries). The directory combines 42 operator profiles with 837 additional TxDMV register entries across Travis, Williamson, Hays, Bastrop and Caldwell counties. Locations with uncertain coordinates and restricted trade contacts appear in the table. A named make can indicate franchise, used inventory or a demonstration, as described in the listing. Checked December 8, 2026. Operator links, service details and PDF map references are included. The companion map has its own room and protected assets. The book includes 89 indexed makes, 808 pins and a complete alphabetical directory. The Pond Springs inset distinguishes three showroom entrances.
+
 ## 2026-12-08 — Auto Repair shopping guide
 
 The shopping menu includes Auto Repair, a 29-page illustrated field book with a filterable companion directory (55 entries). 55 researched shops and service contacts across the five-county Austin area. Mobile and consultation-only services appear in the table.  Checked December 8, 2026. Operator links, service details and PDF map references are included. The companion map has its own room and protected assets.

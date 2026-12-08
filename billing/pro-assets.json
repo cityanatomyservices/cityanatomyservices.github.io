@@ -1,5 +1,5 @@
 {
-  "release": "b854333bd3cb9cb878eec0c578ce15cee200879d7f9e184dc0084c72c939fece",
+  "release": "51ded6ead4e4b03161d0a32a27ae3edef2215d42a5adead174d5b25b1d077e91",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -416,6 +416,10 @@
     "/apps/austin-auto-repair/": {
       "title": "Auto Repair map",
       "entry": "/apps/austin-auto-repair/map.html"
+    },
+    "/apps/austin-auto-dealerships/": {
+      "title": "Auto Dealerships map",
+      "entry": "/apps/austin-auto-dealerships/map.html"
     }
   },
   "files": {
@@ -602,6 +606,21 @@
     "/apps/austin-architectural-salvage/map.html": {
       "sha256": "683b47c876558c4d36fa8cceeb4588f97eb8ee7247a5e5dd5d7eca15668ffd15",
       "size": 3747,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-auto-dealerships/config.js": {
+      "sha256": "8688c2255f912595020285450dc99613bc544703e620a94fa2fee6598fa072b0",
+      "size": 3428,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-auto-dealerships/data.geojson": {
+      "sha256": "29eb2b901c149f3e483c01008aff44201f866a4c71c85e2d8acf9e1921e1c31b",
+      "size": 1004593,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-auto-dealerships/map.html": {
+      "sha256": "944a65523ab619d857e14b39d25d31c63a7b4e145b62ada65139a3b5de0b1b4c",
+      "size": 3705,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-auto-repair/config.js": {
@@ -2013,6 +2032,11 @@
       "sha256": "06f57d5888accae2ec009886792ae312c6c2ebe6340d02508297db9518dc02cb",
       "size": 3677,
       "mime": "text/html; charset=utf-8"
+    },
+    "/field-guides/austin-auto-dealerships/austin-auto-dealerships.pdf": {
+      "sha256": "8889e1f4a48271fb87695490e4394766a8579d381a6deb78970385e3931e9183",
+      "size": 1369055,
+      "mime": "application/pdf"
     },
     "/field-guides/austin-auto-repair/austin-auto-repair.pdf": {
       "sha256": "d10fab35934fc896158fdf643d83ad27b65617d7ce4d14e8a2b112ea541e1b1c",
