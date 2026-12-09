@@ -1,14 +1,14 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-09T02:50:39.892392+00:00",
+ "generated": "2026-12-09T05:50:03.008557+00:00",
  "sources": [
   {
    "name": "Alamo Drafthouse",
    "url": "https://drafthouse.com/austin",
-   "ok": true,
-   "failures": 0,
-   "count": 647,
-   "error": ""
+   "ok": false,
+   "failures": 1,
+   "count": 615,
+   "error": "'NoneType' object is not subscriptable"
   },
   {
    "name": "Bullock Museum IMAX",
@@ -23,1420 +23,11 @@
    "url": "https://austin.violetcrown.com/cinema/",
    "ok": true,
    "failures": 0,
-   "count": 14,
+   "count": 10,
    "error": ""
   }
  ],
  "features": [
-  {
-   "type": "Feature",
-   "id": "movie-e4c164553428881b75c0",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-e4c164553428881b75c0",
-    "title": "FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:00:00-06:00",
-    "end": "2026-12-08T21:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/focker-in-law",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-2d1ef02bc7e605ff18ac",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-2d1ef02bc7e605ff18ac",
-    "title": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:00:00-06:00",
-    "end": "2026-12-08T21:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-bdcd3151e6b4e325ea2a",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-bdcd3151e6b4e325ea2a",
-    "title": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:00:00-06:00",
-    "end": "2026-12-08T21:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-455334c5d8c0b98e58ea",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8709,
-     30.2008
-    ]
-   },
-   "properties": {
-    "id": "movie-455334c5d8c0b98e58ea",
-    "title": "VIOLENT NIGHT 2",
-    "venue": "Alamo Drafthouse Slaughter Lane",
-    "address": "5701 W. Slaughter Lane, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:00:00-06:00",
-    "end": "2026-12-08T21:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/violent-night-2",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 125 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/violent-night-2",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-fd0b29d029fcb423af2a",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-fd0b29d029fcb423af2a",
-    "title": "VIOLENT NIGHT 2",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:00:00-06:00",
-    "end": "2026-12-08T21:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/violent-night-2",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 125 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/violent-night-2",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-ef7f9af907b3afc638a7",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-ef7f9af907b3afc638a7",
-    "title": "ELSINORE",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:15:00-06:00",
-    "end": "2026-12-08T21:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:15:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/elsinore",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 126 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:15:00-06:00",
-      "url": "https://drafthouse.com/austin/show/elsinore",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-bf8d3c0498228d4f0b98",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8709,
-     30.2008
-    ]
-   },
-   "properties": {
-    "id": "movie-bf8d3c0498228d4f0b98",
-    "title": "FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse Slaughter Lane",
-    "address": "5701 W. Slaughter Lane, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:15:00-06:00",
-    "end": "2026-12-08T21:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:15:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:15:00-06:00",
-      "url": "https://drafthouse.com/austin/show/focker-in-law",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-5905abed81b6a147e43e",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7348,
-     30.3604
-    ]
-   },
-   "properties": {
-    "id": "movie-5905abed81b6a147e43e",
-    "title": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse Village",
-    "address": "2700 W. Anderson LN, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:20:00-06:00",
-    "end": "2026-12-08T21:20:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:20:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:20:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-cba2e0a50a170f252ed2",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-cba2e0a50a170f252ed2",
-    "title": "You Can See Everything",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:20:00-06:00",
-    "end": "2026-12-08T21:20:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:20:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://austin.violetcrown.com/movie/you-can-see-everything/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:20:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/you-can-see-everything/4436073/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-fe1a1ac0de611e801deb",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8709,
-     30.2008
-    ]
-   },
-   "properties": {
-    "id": "movie-fe1a1ac0de611e801deb",
-    "title": "HEXED",
-    "venue": "Alamo Drafthouse Slaughter Lane",
-    "address": "5701 W. Slaughter Lane, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:30:00-06:00",
-    "end": "2026-12-08T21:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:30:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/hexed",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:30:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hexed",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-0bf672b942a5d346d7af",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-0bf672b942a5d346d7af",
-    "title": "PAPER TIGER (2026)",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:30:00-06:00",
-    "end": "2026-12-08T21:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:30:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/paper-tiger",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 130 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:30:00-06:00",
-      "url": "https://drafthouse.com/austin/show/paper-tiger",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-f0e9624579c70ff5fb85",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-f0e9624579c70ff5fb85",
-    "title": "Terror Tuesday: HALLUCINATIONS (1986)",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:30:00-06:00",
-    "end": "2026-12-08T21:30:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:30:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/terror-tuesday-hallucinations",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "NR · 75 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:30:00-06:00",
-      "url": "https://drafthouse.com/austin/show/terror-tuesday-hallucinations",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-65ef17f2866fb5f0d7b2",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-65ef17f2866fb5f0d7b2",
-    "title": "HDR By Barco: VIOLENT NIGHT 2",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:40:00-06:00",
-    "end": "2026-12-08T21:40:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:40:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/hdr-violent-night-2",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 125 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:40:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hdr-violent-night-2",
-      "format": "HDR"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-91767b6f18c6be3270a6",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-91767b6f18c6be3270a6",
-    "title": "HEXED",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:40:00-06:00",
-    "end": "2026-12-08T21:40:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:40:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/hexed",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:40:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hexed",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-8c6b663d54410df6e05c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-8c6b663d54410df6e05c",
-    "title": "The Hunger Games: Sunrise On The Reaping",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:45:00-06:00",
-    "end": "2026-12-08T21:45:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:45:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:45:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4436074/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-4a225a52d972fd8927e2",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7348,
-     30.3604
-    ]
-   },
-   "properties": {
-    "id": "movie-4a225a52d972fd8927e2",
-    "title": "FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse Village",
-    "address": "2700 W. Anderson LN, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T21:50:00-06:00",
-    "end": "2026-12-08T21:50:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T21:50:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T21:50:00-06:00",
-      "url": "https://drafthouse.com/austin/show/focker-in-law",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-1c2dc2696278f94fe435",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-1c2dc2696278f94fe435",
-    "title": "HEXED",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:00:00-06:00",
-    "end": "2026-12-08T22:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/hexed",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hexed",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-6017c77397c6548b7e45",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-6017c77397c6548b7e45",
-    "title": "I Play Rocky",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:00:00-06:00",
-    "end": "2026-12-08T22:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:00:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4436075/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-0803b6a952c3506fc7b8",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-0803b6a952c3506fc7b8",
-    "title": "THE DEPARTED 20th Anniversary",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:00:00-06:00",
-    "end": "2026-12-08T22:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/special-event-the-departed-20th-anniversary",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 167 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/special-event-the-departed-20th-anniversary",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-e7e1d87adcf1518e9627",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-e7e1d87adcf1518e9627",
-    "title": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:00:00-06:00",
-    "end": "2026-12-08T22:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-6387b8a37b47b6145312",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-6387b8a37b47b6145312",
-    "title": "BEHEMOTH!",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:05:00-06:00",
-    "end": "2026-12-08T22:05:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:05:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/behemoth",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 142 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:05:00-06:00",
-      "url": "https://drafthouse.com/austin/show/behemoth",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-ff84f255e1fcf9a9594a",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-ff84f255e1fcf9a9594a",
-    "title": "I PLAY ROCKY",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:10:00-06:00",
-    "end": "2026-12-08T22:10:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:10:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/i-play-rocky",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 143 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:10:00-06:00",
-      "url": "https://drafthouse.com/austin/show/i-play-rocky",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-b9c2def49da33ea810d4",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-b9c2def49da33ea810d4",
-    "title": "I PLAY ROCKY",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:10:00-06:00",
-    "end": "2026-12-08T22:10:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:10:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/i-play-rocky",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 143 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:10:00-06:00",
-      "url": "https://drafthouse.com/austin/show/i-play-rocky",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-cd2325bade690ff2a206",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-cd2325bade690ff2a206",
-    "title": "Behemoth!",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:15:00-06:00",
-    "end": "2026-12-08T22:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:15:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://austin.violetcrown.com/movie/behemoth/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/behemoth/4436076/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-013176037a75f695eefa",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-013176037a75f695eefa",
-    "title": "MINOTAUR",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:15:00-06:00",
-    "end": "2026-12-08T22:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:15:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/minotaur",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "NR · 156 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:15:00-06:00",
-      "url": "https://drafthouse.com/austin/show/minotaur",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-17c16d5402b01075a9ac",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8709,
-     30.2008
-    ]
-   },
-   "properties": {
-    "id": "movie-17c16d5402b01075a9ac",
-    "title": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse Slaughter Lane",
-    "address": "5701 W. Slaughter Lane, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:15:00-06:00",
-    "end": "2026-12-08T22:15:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:15:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:15:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-hunger-games-sunrise-on-the-reaping",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-23e679e5076b301f52b6",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-23e679e5076b301f52b6",
-    "title": "HDR: THE HUNGER GAMES: SUNRISE ON THE REAPING",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:20:00-06:00",
-    "end": "2026-12-08T22:20:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:20:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/hdr-the-hunger-games-sunrise-on-the-reaping",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 178 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:20:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hdr-the-hunger-games-sunrise-on-the-reaping",
-      "format": "HDR"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-d9773c84920a755b0f1e",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-d9773c84920a755b0f1e",
-    "title": "VIOLENT NIGHT 2",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:20:00-06:00",
-    "end": "2026-12-08T23:05:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T23:05:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/violent-night-2",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 125 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:20:00-06:00",
-      "url": "https://drafthouse.com/austin/show/violent-night-2",
-      "format": "Digital"
-     },
-     {
-      "start": "2026-12-08T23:05:00-06:00",
-      "url": "https://drafthouse.com/austin/show/violent-night-2",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-a34f0c83238f51ab8dc3",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-a34f0c83238f51ab8dc3",
-    "title": "FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:25:00-06:00",
-    "end": "2026-12-08T22:25:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:25:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:25:00-06:00",
-      "url": "https://drafthouse.com/austin/show/focker-in-law",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-65575d374e035d17261c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7348,
-     30.3604
-    ]
-   },
-   "properties": {
-    "id": "movie-65575d374e035d17261c",
-    "title": "VIOLENT NIGHT 2",
-    "venue": "Alamo Drafthouse Village",
-    "address": "2700 W. Anderson LN, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:25:00-06:00",
-    "end": "2026-12-08T22:25:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:25:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/violent-night-2",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 125 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:25:00-06:00",
-      "url": "https://drafthouse.com/austin/show/violent-night-2",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-8b7f56c0af1134d5ae68",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8709,
-     30.2008
-    ]
-   },
-   "properties": {
-    "id": "movie-8b7f56c0af1134d5ae68",
-    "title": "BEHEMOTH!",
-    "venue": "Alamo Drafthouse Slaughter Lane",
-    "address": "5701 W. Slaughter Lane, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:45:00-06:00",
-    "end": "2026-12-08T22:45:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:45:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/behemoth",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 142 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:45:00-06:00",
-      "url": "https://drafthouse.com/austin/show/behemoth",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-0f23642409d7632fa70f",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-0f23642409d7632fa70f",
-    "title": "BEHEMOTH!",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:45:00-06:00",
-    "end": "2026-12-08T22:45:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:45:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/behemoth",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 142 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:45:00-06:00",
-      "url": "https://drafthouse.com/austin/show/behemoth",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-beec0943a1b92da5d683",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-beec0943a1b92da5d683",
-    "title": "FOCKER IN-LAW (2026)",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:45:00-06:00",
-    "end": "2026-12-08T22:45:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:45:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/focker-in-law",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:45:00-06:00",
-      "url": "https://drafthouse.com/austin/show/focker-in-law",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-a9698ee1a51d2c465e72",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-a9698ee1a51d2c465e72",
-    "title": "WILD HORSE NINE",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T22:55:00-06:00",
-    "end": "2026-12-08T22:55:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T22:55:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 131 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T22:55:00-06:00",
-      "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-dc6934b8d14e3b91ee2d",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-dc6934b8d14e3b91ee2d",
-    "title": "WILD HORSE NINE",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T23:00:00-06:00",
-    "end": "2026-12-08T23:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T23:00:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 131 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T23:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/wild-horse-nine",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-75efc2e84e9d094524d0",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-75efc2e84e9d094524d0",
-    "title": "CLUB KID",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-08T23:10:00-06:00",
-    "end": "2026-12-08T23:10:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-08",
-    "expires": "2026-12-08T23:10:00-06:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
-    "url": "https://drafthouse.com/austin/show/club-kid",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 137 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-08T23:10:00-06:00",
-      "url": "https://drafthouse.com/austin/show/club-kid",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
   {
    "type": "Feature",
    "id": "movie-0b64eeba496fcd94590d",
@@ -1459,8 +50,8 @@
     "end": "2026-12-09T21:55:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -1518,8 +109,8 @@
     "end": "2026-12-09T22:05:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/you-can-see-everything/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -1567,8 +158,8 @@
     "end": "2026-12-09T22:25:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/behemoth/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -1626,8 +217,8 @@
     "end": "2026-12-09T22:10:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -1999,8 +590,8 @@
     "end": "2026-12-09T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -2637,8 +1228,8 @@
     "end": "2026-12-09T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -3186,8 +1777,8 @@
     "end": "2026-12-09T12:50:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/club-kid/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -3225,8 +1816,8 @@
     "end": "2026-12-09T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -3514,8 +2105,8 @@
     "end": "2026-12-09T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4207,8 +2798,8 @@
     "end": "2026-12-09T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-09",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/george-michael-faith-tour-20261209/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4607,8 +3198,8 @@
     "end": "2026-12-10T15:25:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/behemoth/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -4656,8 +3247,8 @@
     "end": "2026-12-10T15:40:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/i-play-rocky/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -4705,8 +3296,8 @@
     "end": "2026-12-10T14:40:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/the-hunger-games-sunrise-on-the-reaping/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -4754,8 +3345,8 @@
     "end": "2026-12-10T09:25:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/club-kid/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -4891,8 +3482,8 @@
     "end": "2026-12-10T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -5313,8 +3904,8 @@
     "end": "2026-12-10T15:10:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://austin.violetcrown.com/movie/you-can-see-everything/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -5509,8 +4100,8 @@
     "end": "2026-12-10T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -6156,8 +4747,8 @@
     "end": "2026-12-10T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -6416,8 +5007,8 @@
     "end": "2026-12-10T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-10",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -7709,8 +6300,8 @@
     "end": "2026-12-11T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -8385,8 +6976,8 @@
     "end": "2026-12-11T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -9096,8 +7687,8 @@
     "end": "2026-12-11T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -9448,8 +8039,8 @@
     "end": "2026-12-11T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -10443,8 +9034,8 @@
     "end": "2026-12-11T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-11",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -10872,8 +9463,8 @@
     "end": "2026-12-12T16:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/polar-express-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -12410,8 +11001,8 @@
     "end": "2026-12-12T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -12762,8 +11353,8 @@
     "end": "2026-12-12T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -12933,8 +11524,8 @@
     "end": "2026-12-12T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -13767,8 +12358,8 @@
     "end": "2026-12-12T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-12",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -14396,8 +12987,8 @@
     "end": "2026-12-13T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -14881,8 +13472,8 @@
     "end": "2026-12-13T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15758,8 +14349,8 @@
     "end": "2026-12-13T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -16179,8 +14770,8 @@
     "end": "2026-12-13T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17130,8 +15721,8 @@
     "end": "2026-12-13T19:30:01-06:00",
     "endKnown": false,
     "day": "2026-12-13",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/project-hail-mary-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17598,8 +16189,8 @@
     "end": "2026-12-14T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18273,8 +16864,8 @@
     "end": "2026-12-14T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -19072,8 +17663,8 @@
     "end": "2026-12-14T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -19327,8 +17918,8 @@
     "end": "2026-12-14T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -19883,8 +18474,8 @@
     "end": "2026-12-14T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-14",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -20858,8 +19449,8 @@
     "end": "2026-12-15T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -21411,8 +20002,8 @@
     "end": "2026-12-15T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -22107,8 +20698,8 @@
     "end": "2026-12-15T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -22592,8 +21183,8 @@
     "end": "2026-12-15T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -23046,8 +21637,8 @@
     "end": "2026-12-15T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -23412,8 +22003,8 @@
     "end": "2026-12-15T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-15",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -23880,8 +22471,8 @@
     "end": "2026-12-16T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-16",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24139,8 +22730,8 @@
     "end": "2026-12-16T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-16",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24840,8 +23431,8 @@
     "end": "2026-12-16T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-16",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25320,8 +23911,8 @@
     "end": "2026-12-16T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-16",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26043,8 +24634,8 @@
     "end": "2026-12-16T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-16",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27023,8 +25614,8 @@
     "end": "2026-12-17T11:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-17",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27062,8 +25653,8 @@
     "end": "2026-12-17T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-17",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -27449,8 +26040,8 @@
     "end": "2026-12-17T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-17",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -28689,8 +27280,8 @@
     "end": "2026-12-18T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-18",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -29675,8 +28266,8 @@
     "end": "2026-12-19T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-19",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -30710,8 +29301,8 @@
     "end": "2026-12-20T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-20",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -31402,8 +29993,8 @@
     "end": "2026-12-21T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-21",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -31554,8 +30145,8 @@
     "end": "2026-12-21T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-21",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -31593,8 +30184,8 @@
     "end": "2026-12-21T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-21",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -31632,8 +30223,8 @@
     "end": "2026-12-21T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-21",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -31715,8 +30306,8 @@
     "end": "2026-12-21T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-21",
-    "expires": "2026-12-09T14:50:39.892392+00:00",
-    "checked": "2026-12-09T02:50:39.892392+00:00",
+    "expires": "2026-12-09T17:50:03.008557+00:00",
+    "checked": "2026-12-09T05:50:03.008557+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
