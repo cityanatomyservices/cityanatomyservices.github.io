@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-10T19:00:54.985291+00:00",
+ "generated": "2026-12-10T22:06:28.773163+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
@@ -33,8 +33,9 @@
   {
    "name": "Saxon Pub",
    "url": "https://thesaxonpub.com/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "https://thesaxonpub.com/wp-json/tribe/events/v1/events?start_date=2026-12-09&end_date=2026-12-24&per_page=100: calendar host requires a CAPTCHA for this runner; an approved feed or host access change is needed",
    "count": 43
   },
   {
@@ -92,8 +93,9 @@
   {
    "name": "The ABGB",
    "url": "https://theabgb.com/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "HTTP Error 403: Forbidden",
    "count": 8
   },
   {
@@ -157,7 +159,7 @@
     "end": "2026-12-10T21:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
     "expires": "2026-12-10T21:30:00-06:00",
     "price": null,
     "priceLabel": "Check admission",
@@ -188,7 +190,7 @@
     "end": "2026-12-10T20:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
     "expires": "2026-12-10T20:00:00-06:00",
     "price": null,
     "priceLabel": "Check admission",
@@ -219,12 +221,105 @@
     "end": "2026-12-10T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
     "expires": "2026-12-10T20:00:00-06:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/venna/",
     "source": "Antone’s Nightclub",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "48bebf01540c49bd0def",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.736153257606,
+     30.269476210973
+    ]
+   },
+   "properties": {
+    "id": "48bebf01540c49bd0def",
+    "title": "Amigo The Devil",
+    "venue": "Mohawk",
+    "address": "912 Red River St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T20:00:00-06:00",
+    "end": "2026-12-10T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T20:00:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.etix.com/ticket/p/69183420/amigo-the-devil-austin-resound-presents",
+    "source": "Mohawk",
+    "description": "Mohawk Outdoor",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "0cff01e1d8a0431d7ff6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "0cff01e1d8a0431d7ff6",
+    "title": "Leo Rondeau",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T20:00:00-06:00",
+    "end": "2026-12-10T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T21:45:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a642bb784cde7744d92c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "a642bb784cde7744d92c",
+    "title": "Drat!",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T20:00:00-06:00",
+    "end": "2026-12-10T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T20:00:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-10",
+    "source": "Sahara Lounge",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
    }
@@ -262,99 +357,6 @@
   },
   {
    "type": "Feature",
-   "id": "48bebf01540c49bd0def",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.736153257606,
-     30.269476210973
-    ]
-   },
-   "properties": {
-    "id": "48bebf01540c49bd0def",
-    "title": "Amigo The Devil",
-    "venue": "Mohawk",
-    "address": "912 Red River St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T20:00:00-06:00",
-    "end": "2026-12-10T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T20:00:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.etix.com/ticket/p/69183420/amigo-the-devil-austin-resound-presents",
-    "source": "Mohawk",
-    "description": "Mohawk Outdoor",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "0cff01e1d8a0431d7ff6",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "0cff01e1d8a0431d7ff6",
-    "title": "Leo Rondeau",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T20:00:00-06:00",
-    "end": "2026-12-10T21:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T21:45:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "a642bb784cde7744d92c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "a642bb784cde7744d92c",
-    "title": "Drat!",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T20:00:00-06:00",
-    "end": "2026-12-10T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T20:00:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-10",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "f50895a1390d430c4633",
    "geometry": {
     "type": "Point",
@@ -374,12 +376,105 @@
     "end": "2026-12-10T20:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
     "expires": "2026-12-10T20:30:00-06:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6709334?feature_id=562219&occurrence_id=791634142",
     "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "15d4d88687ad41e3c7f8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "15d4d88687ad41e3c7f8",
+    "title": "Jimmie Dreams & Friends",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T22:00:00-06:00",
+    "end": "2026-12-10T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T22:00:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/5495149?feature_id=562219&occurrence_id=791634195",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "335ee6f8d88a4ff4ad60",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "335ee6f8d88a4ff4ad60",
+    "title": "Sentimental Family Band",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T22:00:00-06:00",
+    "end": "2026-12-10T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T23:45:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "9fba11c89ad98849d740",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "9fba11c89ad98849d740",
+    "title": "Thanks Tracy",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-10T22:00:00-06:00",
+    "end": "2026-12-10T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-10T22:00:00-06:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-10",
+    "source": "Sahara Lounge",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
    }
@@ -417,99 +512,6 @@
   },
   {
    "type": "Feature",
-   "id": "15d4d88687ad41e3c7f8",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "15d4d88687ad41e3c7f8",
-    "title": "Jimmie Dreams & Friends",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T22:00:00-06:00",
-    "end": "2026-12-10T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T22:00:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/5495149?feature_id=562219&occurrence_id=791634195",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "335ee6f8d88a4ff4ad60",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "335ee6f8d88a4ff4ad60",
-    "title": "Sentimental Family Band",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T22:00:00-06:00",
-    "end": "2026-12-10T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T23:45:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "9fba11c89ad98849d740",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "9fba11c89ad98849d740",
-    "title": "Thanks Tracy",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-10T22:00:00-06:00",
-    "end": "2026-12-10T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-10T22:00:00-06:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-10",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "37df6a32fedd3ac5bd4e",
    "geometry": {
     "type": "Point",
@@ -529,7 +531,7 @@
     "end": "2026-12-11T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
     "expires": "2026-12-11T01:45:00-06:00",
     "price": null,
     "priceLabel": "Check admission",
@@ -560,8 +562,8 @@
     "end": "2026-12-11T17:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -591,8 +593,8 @@
     "end": "2026-12-11T18:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -653,8 +655,8 @@
     "end": "2026-12-11T18:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.meanwhilebeer.com/events/free-concert-kev-bevs-holiday-party",
@@ -684,8 +686,8 @@
     "end": "2026-12-11T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -715,8 +717,8 @@
     "end": "2026-12-11T19:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-11",
@@ -746,45 +748,14 @@
     "end": "2026-12-11T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/joshua-ray-walker/",
     "source": "Antone’s Nightclub",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "fb2550004ae39d6c5fd7",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.763048909335,
-     30.253652571184
-    ]
-   },
-   "properties": {
-    "id": "fb2550004ae39d6c5fd7",
-    "title": "Jason Eady",
-    "venue": "Saxon Pub",
-    "address": "1320 S Lamar Blvd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-11T20:00:00-06:00",
-    "end": "2026-12-11T21:30:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://thesaxonpub.com/event/jason-eady/",
-    "source": "Saxon Pub",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -808,8 +779,8 @@
     "end": "2026-12-11T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6832265?feature_id=562219&occurrence_id=790594477",
@@ -839,8 +810,8 @@
     "end": "2026-12-11T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.etix.com/ticket/p/78981828/ben-kweller-austin-resound-presents",
@@ -870,12 +841,43 @@
     "end": "2026-12-11T21:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
     "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fb2550004ae39d6c5fd7",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.763048909335,
+     30.253652571184
+    ]
+   },
+   "properties": {
+    "id": "fb2550004ae39d6c5fd7",
+    "title": "Jason Eady",
+    "venue": "Saxon Pub",
+    "address": "1320 S Lamar Blvd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-11T20:00:00-06:00",
+    "end": "2026-12-11T21:30:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T19:00:54.985291+00:00",
+    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://thesaxonpub.com/event/jason-eady/",
+    "source": "Saxon Pub",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
@@ -932,14 +934,76 @@
     "end": "2026-12-11T21:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-11",
     "source": "Sahara Lounge",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cf4a58f0176db3daae29",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "cf4a58f0176db3daae29",
+    "title": "SENTIMENTAL FAMILY BAND",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-11T22:00:00-06:00",
+    "end": "2026-12-11T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/6822323?feature_id=562219&occurrence_id=789302759",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "805fdba66b3cbd8361b3",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "805fdba66b3cbd8361b3",
+    "title": "Garrett T Capps",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-11T22:00:00-06:00",
+    "end": "2026-12-11T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -975,68 +1039,6 @@
   },
   {
    "type": "Feature",
-   "id": "cf4a58f0176db3daae29",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "cf4a58f0176db3daae29",
-    "title": "SENTIMENTAL FAMILY BAND",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-11T22:00:00-06:00",
-    "end": "2026-12-11T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6822323?feature_id=562219&occurrence_id=789302759",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "805fdba66b3cbd8361b3",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "805fdba66b3cbd8361b3",
-    "title": "Garrett T Capps",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-11T22:00:00-06:00",
-    "end": "2026-12-11T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "4437a415fceff63c0f0a",
    "geometry": {
     "type": "Point",
@@ -1056,8 +1058,8 @@
     "end": "2026-12-11T23:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-11",
@@ -1087,8 +1089,8 @@
     "end": "2026-12-12T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -1118,8 +1120,8 @@
     "end": "2026-12-12T00:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-11",
@@ -1149,8 +1151,8 @@
     "end": "2026-12-12T15:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -1211,8 +1213,8 @@
     "end": "2026-12-12T18:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -1273,12 +1275,74 @@
     "end": "2026-12-12T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
     "source": "Banger’s",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "59f78089c1a4445ce384",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.736153257606,
+     30.269476210973
+    ]
+   },
+   "properties": {
+    "id": "59f78089c1a4445ce384",
+    "title": "White Denim",
+    "venue": "Mohawk",
+    "address": "912 Red River St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-12T20:00:00-06:00",
+    "end": "2026-12-12T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.etix.com/ticket/p/54759812/white-denim-austin-resound-presents",
+    "source": "Mohawk",
+    "description": "Mohawk Outdoor",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "4b95ea7c32abb5073b1a",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "4b95ea7c32abb5073b1a",
+    "title": "Cotton Clifton",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-12T20:00:00-06:00",
+    "end": "2026-12-12T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
@@ -1316,68 +1380,6 @@
   },
   {
    "type": "Feature",
-   "id": "59f78089c1a4445ce384",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.736153257606,
-     30.269476210973
-    ]
-   },
-   "properties": {
-    "id": "59f78089c1a4445ce384",
-    "title": "White Denim",
-    "venue": "Mohawk",
-    "address": "912 Red River St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-12T20:00:00-06:00",
-    "end": "2026-12-12T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.etix.com/ticket/p/54759812/white-denim-austin-resound-presents",
-    "source": "Mohawk",
-    "description": "Mohawk Outdoor",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "4b95ea7c32abb5073b1a",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "4b95ea7c32abb5073b1a",
-    "title": "Cotton Clifton",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-12T20:00:00-06:00",
-    "end": "2026-12-12T21:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "7e7666d6a30d32ab78de",
    "geometry": {
     "type": "Point",
@@ -1397,8 +1399,8 @@
     "end": "2026-12-12T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6794677?feature_id=562219&occurrence_id=786448214",
@@ -1428,14 +1430,45 @@
     "end": "2026-12-12T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-12",
     "source": "Sahara Lounge",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "c85797d0a24153d2c3ed",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "c85797d0a24153d2c3ed",
+    "title": "Mayeux & Broussard",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-12T22:00:00-06:00",
+    "end": "2026-12-12T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -1471,37 +1504,6 @@
   },
   {
    "type": "Feature",
-   "id": "c85797d0a24153d2c3ed",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "c85797d0a24153d2c3ed",
-    "title": "Mayeux & Broussard",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-12T22:00:00-06:00",
-    "end": "2026-12-12T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "dffc783a52711327494c",
    "geometry": {
     "type": "Point",
@@ -1521,8 +1523,8 @@
     "end": "2026-12-12T23:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6759422?feature_id=562219&occurrence_id=782557011",
@@ -1552,8 +1554,8 @@
     "end": "2026-12-12T23:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-12",
@@ -1583,8 +1585,8 @@
     "end": "2026-12-13T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -1614,8 +1616,8 @@
     "end": "2026-12-13T10:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.meanwhilebeer.com/events/free-concert-holiday-harp-w-sarah-hall-2",
@@ -1645,8 +1647,8 @@
     "end": "2026-12-13T14:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -1707,8 +1709,8 @@
     "end": "2026-12-13T14:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -1738,8 +1740,39 @@
     "end": "2026-12-13T15:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
+    "source": "Sahara Lounge",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a53d3b55ed6158f1d8b3",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "a53d3b55ed6158f1d8b3",
+    "title": "The Certifiables",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-13T16:00:00-06:00",
+    "end": "2026-12-13T16:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -1812,37 +1845,6 @@
   },
   {
    "type": "Feature",
-   "id": "a53d3b55ed6158f1d8b3",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "a53d3b55ed6158f1d8b3",
-    "title": "The Certifiables",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-13T16:00:00-06:00",
-    "end": "2026-12-13T16:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "6fcf421b0e507e0855d1",
    "geometry": {
     "type": "Point",
@@ -1862,8 +1864,8 @@
     "end": "2026-12-13T17:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -1893,8 +1895,8 @@
     "end": "2026-12-13T20:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -1924,8 +1926,8 @@
     "end": "2026-12-13T17:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -1955,8 +1957,8 @@
     "end": "2026-12-13T19:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -1986,8 +1988,8 @@
     "end": "2026-12-13T18:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -2048,8 +2050,8 @@
     "end": "2026-12-13T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6782816?feature_id=562219&occurrence_id=785150880",
@@ -2079,8 +2081,8 @@
     "end": "2026-12-13T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -2110,8 +2112,8 @@
     "end": "2026-12-13T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.etix.com/ticket/p/70691367/heartless-bastards-mohawk-20th-anniversary-austin-resound-presents",
@@ -2141,8 +2143,8 @@
     "end": "2026-12-13T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2172,8 +2174,8 @@
     "end": "2026-12-13T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -2203,8 +2205,8 @@
     "end": "2026-12-13T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6740958?feature_id=562219&occurrence_id=791374037",
@@ -2234,8 +2236,8 @@
     "end": "2026-12-13T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-13",
@@ -2265,8 +2267,8 @@
     "end": "2026-12-13T23:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2296,8 +2298,8 @@
     "end": "2026-12-14T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2358,8 +2360,8 @@
     "end": "2026-12-14T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/clifford-antone-foundation-members-event-c-j-chenier-the-red-hot-louisiana-band/",
@@ -2389,8 +2391,8 @@
     "end": "2026-12-14T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6364473?feature_id=562219&occurrence_id=745751933",
@@ -2420,8 +2422,8 @@
     "end": "2026-12-14T21:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2482,8 +2484,8 @@
     "end": "2026-12-14T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/5913366?feature_id=562219&occurrence_id=760121560",
@@ -2513,8 +2515,8 @@
     "end": "2026-12-15T00:15:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2575,14 +2577,45 @@
     "end": "2026-12-15T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6839783?feature_id=562219&occurrence_id=791373980",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "c19fa1cb235cdc45004e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "c19fa1cb235cdc45004e",
+    "title": "Missy Beth & The Morning Afters",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-15T20:00:00-06:00",
+    "end": "2026-12-15T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -2612,37 +2645,6 @@
     "priceLabel": "Check admission",
     "url": "https://thesaxonpub.com/event/dave-scher-5/",
     "source": "Saxon Pub",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "c19fa1cb235cdc45004e",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "c19fa1cb235cdc45004e",
-    "title": "Missy Beth & The Morning Afters",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-15T20:00:00-06:00",
-    "end": "2026-12-15T21:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
@@ -2699,14 +2701,45 @@
     "end": "2026-12-15T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6805322?feature_id=562219&occurrence_id=791766221",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "363a5b5cafa1e31b1102",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "363a5b5cafa1e31b1102",
+    "title": "Blake Whitmire Band",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-15T22:00:00-06:00",
+    "end": "2026-12-15T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -2742,37 +2775,6 @@
   },
   {
    "type": "Feature",
-   "id": "363a5b5cafa1e31b1102",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "363a5b5cafa1e31b1102",
-    "title": "Blake Whitmire Band",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-15T22:00:00-06:00",
-    "end": "2026-12-15T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "804e33ae437f4d5bb921",
    "geometry": {
     "type": "Point",
@@ -2792,8 +2794,8 @@
     "end": "2026-12-16T01:55:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2854,8 +2856,8 @@
     "end": "2026-12-16T18:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.meanwhilebeer.com/events/free-concert-sofia-villarreal-friends",
@@ -2897,6 +2899,99 @@
   },
   {
    "type": "Feature",
+   "id": "e3b79337cd4f6afef81e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "e3b79337cd4f6afef81e",
+    "title": "Libby & the Loveless",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-16T20:00:00-06:00",
+    "end": "2026-12-16T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/5578210?feature_id=562219&occurrence_id=761655068",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "e76c56e27c18e4459999",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "e76c56e27c18e4459999",
+    "title": "David Miner",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-16T20:00:00-06:00",
+    "end": "2026-12-16T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "43f4096779a26dee3a4d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "43f4096779a26dee3a4d",
+    "title": "Thanks Tracy",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-16T20:00:00-06:00",
+    "end": "2026-12-16T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-16",
+    "source": "Sahara Lounge",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
    "id": "fd4b0ed6bc7225b2633c",
    "geometry": {
     "type": "Point",
@@ -2928,7 +3023,7 @@
   },
   {
    "type": "Feature",
-   "id": "e3b79337cd4f6afef81e",
+   "id": "ce1fbe3130569f94de46",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -2937,21 +3032,21 @@
     ]
    },
    "properties": {
-    "id": "e3b79337cd4f6afef81e",
-    "title": "Libby & the Loveless",
+    "id": "ce1fbe3130569f94de46",
+    "title": "Guthrie Girls",
     "venue": "Sam’s Town Point",
     "address": "2115 Allred Dr Austin TX",
     "kind": "listing",
     "theme": "live-music",
-    "start": "2026-12-16T20:00:00-06:00",
-    "end": "2026-12-16T20:00:01-06:00",
+    "start": "2026-12-16T22:00:00-06:00",
+    "end": "2026-12-16T22:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/5578210?feature_id=562219&occurrence_id=761655068",
+    "url": "https://www.samstownpointatx.com/go/events/6744299?feature_id=562219&occurrence_id=786964573",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
@@ -2959,7 +3054,7 @@
   },
   {
    "type": "Feature",
-   "id": "e76c56e27c18e4459999",
+   "id": "036f33c8aced6e3285b7",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -2968,18 +3063,18 @@
     ]
    },
    "properties": {
-    "id": "e76c56e27c18e4459999",
-    "title": "David Miner",
+    "id": "036f33c8aced6e3285b7",
+    "title": "The Shinglers",
     "venue": "The White Horse",
     "address": "500 Comal St Austin TX",
     "kind": "listing",
     "theme": "live-music",
-    "start": "2026-12-16T20:00:00-06:00",
-    "end": "2026-12-16T21:45:00-06:00",
+    "start": "2026-12-16T22:00:00-06:00",
+    "end": "2026-12-16T23:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -2990,7 +3085,7 @@
   },
   {
    "type": "Feature",
-   "id": "43f4096779a26dee3a4d",
+   "id": "67262c8bb10ec4b246a1",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -2999,18 +3094,18 @@
     ]
    },
    "properties": {
-    "id": "43f4096779a26dee3a4d",
-    "title": "Thanks Tracy",
+    "id": "67262c8bb10ec4b246a1",
+    "title": "HOLD London Swinging",
     "venue": "Sahara Lounge",
     "address": "1413 Webberville Rd Austin TX",
     "kind": "listing",
     "theme": "live-music",
-    "start": "2026-12-16T20:00:00-06:00",
-    "end": "2026-12-16T20:00:01-06:00",
+    "start": "2026-12-16T22:00:00-06:00",
+    "end": "2026-12-16T22:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-16",
@@ -3052,99 +3147,6 @@
   },
   {
    "type": "Feature",
-   "id": "ce1fbe3130569f94de46",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "ce1fbe3130569f94de46",
-    "title": "Guthrie Girls",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-16T22:00:00-06:00",
-    "end": "2026-12-16T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6744299?feature_id=562219&occurrence_id=786964573",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "036f33c8aced6e3285b7",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "036f33c8aced6e3285b7",
-    "title": "The Shinglers",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-16T22:00:00-06:00",
-    "end": "2026-12-16T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "67262c8bb10ec4b246a1",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "67262c8bb10ec4b246a1",
-    "title": "HOLD London Swinging",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-16T22:00:00-06:00",
-    "end": "2026-12-16T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-16",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "4009a19336c7afc3ba7d",
    "geometry": {
     "type": "Point",
@@ -3164,8 +3166,8 @@
     "end": "2026-12-17T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -3226,8 +3228,8 @@
     "end": "2026-12-17T21:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -3257,8 +3259,8 @@
     "end": "2026-12-17T20:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -3288,12 +3290,105 @@
     "end": "2026-12-17T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/tanner-usrey-w-cam-allen/",
     "source": "Antone’s Nightclub",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "3d72d235dcbce26bd1ab",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.736153257606,
+     30.269476210973
+    ]
+   },
+   "properties": {
+    "id": "3d72d235dcbce26bd1ab",
+    "title": "The Lemon Twigs",
+    "venue": "Mohawk",
+    "address": "912 Red River St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T20:00:00-06:00",
+    "end": "2026-12-17T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.etix.com/ticket/p/86247413/the-lemon-twigs-austin-resound-presents",
+    "source": "Mohawk",
+    "description": "Mohawk Outdoor",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "185f18eca490fd9638d0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "185f18eca490fd9638d0",
+    "title": "Leo Rondeau",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T20:00:00-06:00",
+    "end": "2026-12-17T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ee5fca717c43674a4331",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "ee5fca717c43674a4331",
+    "title": "Let Flo Go",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T20:00:00-06:00",
+    "end": "2026-12-17T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-17",
+    "source": "Sahara Lounge",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
    }
@@ -3331,99 +3426,6 @@
   },
   {
    "type": "Feature",
-   "id": "3d72d235dcbce26bd1ab",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.736153257606,
-     30.269476210973
-    ]
-   },
-   "properties": {
-    "id": "3d72d235dcbce26bd1ab",
-    "title": "The Lemon Twigs",
-    "venue": "Mohawk",
-    "address": "912 Red River St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T20:00:00-06:00",
-    "end": "2026-12-17T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.etix.com/ticket/p/86247413/the-lemon-twigs-austin-resound-presents",
-    "source": "Mohawk",
-    "description": "Mohawk Outdoor",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "185f18eca490fd9638d0",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "185f18eca490fd9638d0",
-    "title": "Leo Rondeau",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T20:00:00-06:00",
-    "end": "2026-12-17T21:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "ee5fca717c43674a4331",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "ee5fca717c43674a4331",
-    "title": "Let Flo Go",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T20:00:00-06:00",
-    "end": "2026-12-17T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-17",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "29ff97f1e5aa9299a08a",
    "geometry": {
     "type": "Point",
@@ -3443,8 +3445,8 @@
     "end": "2026-12-17T20:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6709334?feature_id=562219&occurrence_id=791634143",
@@ -3474,8 +3476,101 @@
     "end": "2026-12-17T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-17",
+    "source": "Sahara Lounge",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a7fcdfdbe887bea5bd02",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "a7fcdfdbe887bea5bd02",
+    "title": "Jimmie Dreams & Friends",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T22:00:00-06:00",
+    "end": "2026-12-17T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/5495149?feature_id=562219&occurrence_id=791634196",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "a6be36d6a973639420f0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "a6be36d6a973639420f0",
+    "title": "Sentimental Family Band",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T22:00:00-06:00",
+    "end": "2026-12-17T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "2139da5cce89bd1a3f28",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.681146886337,
+     30.279741949961
+    ]
+   },
+   "properties": {
+    "id": "2139da5cce89bd1a3f28",
+    "title": "Little Joe and the Dead Boys",
+    "venue": "Sahara Lounge",
+    "address": "1413 Webberville Rd Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-17T22:00:00-06:00",
+    "end": "2026-12-17T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-17",
@@ -3517,99 +3612,6 @@
   },
   {
    "type": "Feature",
-   "id": "a7fcdfdbe887bea5bd02",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "a7fcdfdbe887bea5bd02",
-    "title": "Jimmie Dreams & Friends",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T22:00:00-06:00",
-    "end": "2026-12-17T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/5495149?feature_id=562219&occurrence_id=791634196",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "a6be36d6a973639420f0",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "a6be36d6a973639420f0",
-    "title": "Sentimental Family Band",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T22:00:00-06:00",
-    "end": "2026-12-17T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2139da5cce89bd1a3f28",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.681146886337,
-     30.279741949961
-    ]
-   },
-   "properties": {
-    "id": "2139da5cce89bd1a3f28",
-    "title": "Little Joe and the Dead Boys",
-    "venue": "Sahara Lounge",
-    "address": "1413 Webberville Rd Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-17T22:00:00-06:00",
-    "end": "2026-12-17T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-17",
-    "source": "Sahara Lounge",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "3293aaafefc2a13375ee",
    "geometry": {
     "type": "Point",
@@ -3629,8 +3631,8 @@
     "end": "2026-12-18T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -3660,8 +3662,8 @@
     "end": "2026-12-18T17:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -3691,8 +3693,8 @@
     "end": "2026-12-18T18:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -3753,8 +3755,8 @@
     "end": "2026-12-18T18:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.meanwhilebeer.com/events/free-concert-holiday-cumbia-night-with-llamativa",
@@ -3784,8 +3786,8 @@
     "end": "2026-12-18T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -3815,14 +3817,107 @@
     "end": "2026-12-18T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/antones-rb-christmas-lala-brooks-the-crystals-willie-buck-more/",
     "source": "Antone’s Nightclub",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "6c040550d7e0b3d9b566",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "6c040550d7e0b3d9b566",
+    "title": "Lucas Hudgins",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-18T20:00:00-06:00",
+    "end": "2026-12-18T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/6842707?feature_id=562219&occurrence_id=791634489",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "9d4a518ee1c79fa63dcc",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.736153257606,
+     30.269476210973
+    ]
+   },
+   "properties": {
+    "id": "9d4a518ee1c79fa63dcc",
+    "title": "The Sword",
+    "venue": "Mohawk",
+    "address": "912 Red River St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-18T20:00:00-06:00",
+    "end": "2026-12-18T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.etix.com/ticket/p/75958580/the-sword-mohawk-20th-anniversary-austin-resound-presents",
+    "source": "Mohawk",
+    "description": "Mohawk Outdoor",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "df70cf80fb4192e55a4a",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "df70cf80fb4192e55a4a",
+    "title": "Cotton Clifton",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-18T20:00:00-06:00",
+    "end": "2026-12-18T20:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -3858,99 +3953,6 @@
   },
   {
    "type": "Feature",
-   "id": "6c040550d7e0b3d9b566",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "6c040550d7e0b3d9b566",
-    "title": "Lucas Hudgins",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-18T20:00:00-06:00",
-    "end": "2026-12-18T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6842707?feature_id=562219&occurrence_id=791634489",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "9d4a518ee1c79fa63dcc",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.736153257606,
-     30.269476210973
-    ]
-   },
-   "properties": {
-    "id": "9d4a518ee1c79fa63dcc",
-    "title": "The Sword",
-    "venue": "Mohawk",
-    "address": "912 Red River St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-18T20:00:00-06:00",
-    "end": "2026-12-18T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.etix.com/ticket/p/75958580/the-sword-mohawk-20th-anniversary-austin-resound-presents",
-    "source": "Mohawk",
-    "description": "Mohawk Outdoor",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "df70cf80fb4192e55a4a",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "df70cf80fb4192e55a4a",
-    "title": "Cotton Clifton",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-18T20:00:00-06:00",
-    "end": "2026-12-18T20:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "79a986ae7b63e9a18a80",
    "geometry": {
     "type": "Point",
@@ -3970,8 +3972,8 @@
     "end": "2026-12-18T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4001,12 +4003,43 @@
     "end": "2026-12-18T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-18",
     "source": "Sahara Lounge",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "00095c746c6b00638cc5",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "00095c746c6b00638cc5",
+    "title": "Kathryn Legendre",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-18T22:00:00-06:00",
+    "end": "2026-12-18T22:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/6842431?feature_id=562219&occurrence_id=791634041",
+    "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
    }
@@ -4044,37 +4077,6 @@
   },
   {
    "type": "Feature",
-   "id": "00095c746c6b00638cc5",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "00095c746c6b00638cc5",
-    "title": "Kathryn Legendre",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-18T22:00:00-06:00",
-    "end": "2026-12-18T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6842431?feature_id=562219&occurrence_id=791634041",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "6bbcad0e2da1c9540b52",
    "geometry": {
     "type": "Point",
@@ -4094,8 +4096,8 @@
     "end": "2026-12-18T23:15:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4125,8 +4127,8 @@
     "end": "2026-12-19T00:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4156,8 +4158,8 @@
     "end": "2026-12-19T15:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -4249,8 +4251,8 @@
     "end": "2026-12-19T18:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4311,8 +4313,8 @@
     "end": "2026-12-19T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -4342,8 +4344,8 @@
     "end": "2026-12-19T19:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-19",
@@ -4373,14 +4375,107 @@
     "end": "2026-12-19T20:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/soulhat/",
     "source": "Antone’s Nightclub",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "50b51534f9593fe36311",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "50b51534f9593fe36311",
+    "title": "Hilary York",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/6808171?feature_id=562219&occurrence_id=791634617",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "1a18ac018b790b79b6b5",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.736153257606,
+     30.269476210973
+    ]
+   },
+   "properties": {
+    "id": "1a18ac018b790b79b6b5",
+    "title": "Lucy Bedroque",
+    "venue": "Mohawk",
+    "address": "912 Red River St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.etix.com/ticket/p/74981247/lucy-bedroque-austin-resound-presents",
+    "source": "Mohawk",
+    "description": "Mohawk Outdoor",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "6f06adb4ba7d67b45641",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "6f06adb4ba7d67b45641",
+    "title": "Schafer Llana",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-19T20:00:00-06:00",
+    "end": "2026-12-19T20:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -4416,99 +4511,6 @@
   },
   {
    "type": "Feature",
-   "id": "50b51534f9593fe36311",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "50b51534f9593fe36311",
-    "title": "Hilary York",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-19T20:00:00-06:00",
-    "end": "2026-12-19T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6808171?feature_id=562219&occurrence_id=791634617",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "1a18ac018b790b79b6b5",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.736153257606,
-     30.269476210973
-    ]
-   },
-   "properties": {
-    "id": "1a18ac018b790b79b6b5",
-    "title": "Lucy Bedroque",
-    "venue": "Mohawk",
-    "address": "912 Red River St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-19T20:00:00-06:00",
-    "end": "2026-12-19T20:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.etix.com/ticket/p/74981247/lucy-bedroque-austin-resound-presents",
-    "source": "Mohawk",
-    "description": "Mohawk Outdoor",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "6f06adb4ba7d67b45641",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "6f06adb4ba7d67b45641",
-    "title": "Schafer Llana",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-19T20:00:00-06:00",
-    "end": "2026-12-19T20:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "1e080a88cae142340d9e",
    "geometry": {
     "type": "Point",
@@ -4528,8 +4530,8 @@
     "end": "2026-12-19T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6842806?feature_id=562219&occurrence_id=791634618",
@@ -4559,8 +4561,8 @@
     "end": "2026-12-19T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4590,8 +4592,8 @@
     "end": "2026-12-19T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-19",
@@ -4652,8 +4654,8 @@
     "end": "2026-12-19T23:15:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4683,8 +4685,8 @@
     "end": "2026-12-19T23:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6759422?feature_id=562219&occurrence_id=782557012",
@@ -4714,8 +4716,8 @@
     "end": "2026-12-19T23:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.brownbearsw.com/cal/sahara?Op=ShowDay&Date=2026-12-19",
@@ -4745,8 +4747,8 @@
     "end": "2026-12-20T00:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -4776,8 +4778,8 @@
     "end": "2026-12-20T10:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.meanwhilebeer.com/events/free-concert-holiday-harp-w-sarah-hall-3",
@@ -4807,8 +4809,8 @@
     "end": "2026-12-20T14:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -4869,8 +4871,8 @@
     "end": "2026-12-20T15:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://calendar.utexas.edu/event/glenn-miller-orchestra-in-the-christmas-mood",
@@ -4900,8 +4902,8 @@
     "end": "2026-12-20T16:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/the-jazz-room-holiday-special/",
@@ -4993,8 +4995,8 @@
     "end": "2026-12-20T20:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.bangersaustin.com/pages/event-calendar",
@@ -5024,8 +5026,8 @@
     "end": "2026-12-20T19:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5086,8 +5088,8 @@
     "end": "2026-12-20T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6782818?feature_id=562219&occurrence_id=785150882",
@@ -5148,8 +5150,8 @@
     "end": "2026-12-20T22:00:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5179,8 +5181,8 @@
     "end": "2026-12-20T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6740958?feature_id=562219&occurrence_id=791374038",
@@ -5210,8 +5212,8 @@
     "end": "2026-12-20T23:30:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5303,8 +5305,8 @@
     "end": "2026-12-21T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://antonesnightclub.com/tm-event/blue-monday-w-soul-man-sam-9/",
@@ -5334,8 +5336,8 @@
     "end": "2026-12-21T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6667211?feature_id=562219&occurrence_id=780738606",
@@ -5365,8 +5367,8 @@
     "end": "2026-12-21T21:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5427,8 +5429,8 @@
     "end": "2026-12-21T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/5913366?feature_id=562219&occurrence_id=760121561",
@@ -5458,8 +5460,8 @@
     "end": "2026-12-22T00:15:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5520,8 +5522,8 @@
     "end": "2026-12-22T19:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://calendar.utexas.edu/event/disneys-the-muppet-christmas-carol-in-concert-live-to-film",
@@ -5551,14 +5553,45 @@
     "end": "2026-12-22T19:30:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6581395?feature_id=562219&occurrence_id=763444754",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "6ccd3eb6f27ada9ad2cd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "6ccd3eb6f27ada9ad2cd",
+    "title": "Missy Beth & The Morning Afters",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-22T20:00:00-06:00",
+    "end": "2026-12-22T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -5594,37 +5627,6 @@
   },
   {
    "type": "Feature",
-   "id": "6ccd3eb6f27ada9ad2cd",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "6ccd3eb6f27ada9ad2cd",
-    "title": "Missy Beth & The Morning Afters",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-22T20:00:00-06:00",
-    "end": "2026-12-22T21:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "e6c48c2708a77263eb06",
    "geometry": {
     "type": "Point",
@@ -5644,14 +5646,45 @@
     "end": "2026-12-22T21:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.samstownpointatx.com/go/events/6354914?feature_id=562219&occurrence_id=745627466",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "c9f31e7eb7e9618c8b15",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "c9f31e7eb7e9618c8b15",
+    "title": "Libby & The Loveless",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-22T22:00:00-06:00",
+    "end": "2026-12-22T23:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
    }
   },
   {
@@ -5687,37 +5720,6 @@
   },
   {
    "type": "Feature",
-   "id": "c9f31e7eb7e9618c8b15",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "c9f31e7eb7e9618c8b15",
-    "title": "Libby & The Loveless",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-22T22:00:00-06:00",
-    "end": "2026-12-22T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "585eda5c0e52e38c499f",
    "geometry": {
     "type": "Point",
@@ -5737,8 +5739,8 @@
     "end": "2026-12-23T01:55:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5811,6 +5813,68 @@
   },
   {
    "type": "Feature",
+   "id": "aafe850091987444acd2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.827379315765,
+     30.172652999157
+    ]
+   },
+   "properties": {
+    "id": "aafe850091987444acd2",
+    "title": "Libby & the Loveless",
+    "venue": "Sam’s Town Point",
+    "address": "2115 Allred Dr Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-23T20:00:00-06:00",
+    "end": "2026-12-23T20:00:01-06:00",
+    "endKnown": false,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.samstownpointatx.com/go/events/5578210?feature_id=562219&occurrence_id=761655069",
+    "source": "Sam’s Town Point",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "531ade0b01625e4516c7",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.727001556059,
+     30.262224616791
+    ]
+   },
+   "properties": {
+    "id": "531ade0b01625e4516c7",
+    "title": "David Miner",
+    "venue": "The White Horse",
+    "address": "500 Comal St Austin TX",
+    "kind": "listing",
+    "theme": "live-music",
+    "start": "2026-12-23T20:00:00-06:00",
+    "end": "2026-12-23T21:45:00-06:00",
+    "endKnown": true,
+    "allDay": false,
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
+    "price": null,
+    "priceLabel": "Check admission",
+    "url": "https://www.thewhitehorseaustin.com/",
+    "source": "The White Horse",
+    "description": "",
+    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
+   }
+  },
+  {
+   "type": "Feature",
    "id": "ad1ca7a498e80c2e9336",
    "geometry": {
     "type": "Point",
@@ -5842,7 +5906,7 @@
   },
   {
    "type": "Feature",
-   "id": "aafe850091987444acd2",
+   "id": "749c5f7a2aa021ecea69",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -5851,21 +5915,21 @@
     ]
    },
    "properties": {
-    "id": "aafe850091987444acd2",
-    "title": "Libby & the Loveless",
+    "id": "749c5f7a2aa021ecea69",
+    "title": "Guthrie Girls",
     "venue": "Sam’s Town Point",
     "address": "2115 Allred Dr Austin TX",
     "kind": "listing",
     "theme": "live-music",
-    "start": "2026-12-23T20:00:00-06:00",
-    "end": "2026-12-23T20:00:01-06:00",
+    "start": "2026-12-23T22:00:00-06:00",
+    "end": "2026-12-23T22:00:01-06:00",
     "endKnown": false,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/5578210?feature_id=562219&occurrence_id=761655069",
+    "url": "https://www.samstownpointatx.com/go/events/6744299?feature_id=562219&occurrence_id=786964574",
     "source": "Sam’s Town Point",
     "description": "",
     "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
@@ -5873,7 +5937,7 @@
   },
   {
    "type": "Feature",
-   "id": "531ade0b01625e4516c7",
+   "id": "60ae68907b0bdbc97f86",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -5882,18 +5946,18 @@
     ]
    },
    "properties": {
-    "id": "531ade0b01625e4516c7",
-    "title": "David Miner",
+    "id": "60ae68907b0bdbc97f86",
+    "title": "JJ Swinn",
     "venue": "The White Horse",
     "address": "500 Comal St Austin TX",
     "kind": "listing",
     "theme": "live-music",
-    "start": "2026-12-23T20:00:00-06:00",
-    "end": "2026-12-23T21:45:00-06:00",
+    "start": "2026-12-23T22:00:00-06:00",
+    "end": "2026-12-23T23:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
@@ -5935,68 +5999,6 @@
   },
   {
    "type": "Feature",
-   "id": "749c5f7a2aa021ecea69",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.827379315765,
-     30.172652999157
-    ]
-   },
-   "properties": {
-    "id": "749c5f7a2aa021ecea69",
-    "title": "Guthrie Girls",
-    "venue": "Sam’s Town Point",
-    "address": "2115 Allred Dr Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-23T22:00:00-06:00",
-    "end": "2026-12-23T22:00:01-06:00",
-    "endKnown": false,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.samstownpointatx.com/go/events/6744299?feature_id=562219&occurrence_id=786964574",
-    "source": "Sam’s Town Point",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes. End time not published; listing disappears at its start."
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "60ae68907b0bdbc97f86",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.727001556059,
-     30.262224616791
-    ]
-   },
-   "properties": {
-    "id": "60ae68907b0bdbc97f86",
-    "title": "JJ Swinn",
-    "venue": "The White Horse",
-    "address": "500 Comal St Austin TX",
-    "kind": "listing",
-    "theme": "live-music",
-    "start": "2026-12-23T22:00:00-06:00",
-    "end": "2026-12-23T23:45:00-06:00",
-    "endKnown": true,
-    "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
-    "price": null,
-    "priceLabel": "Check admission",
-    "url": "https://www.thewhitehorseaustin.com/",
-    "source": "The White Horse",
-    "description": "",
-    "conditions": "Check the organizer for tickets, age limits, admission conditions and schedule changes."
-   }
-  },
-  {
-   "type": "Feature",
    "id": "fa42ffdfa10300b1c578",
    "geometry": {
     "type": "Point",
@@ -6016,8 +6018,8 @@
     "end": "2026-12-24T01:45:00-06:00",
     "endKnown": true,
     "allDay": false,
-    "checked": "2026-12-10T19:00:54.985291+00:00",
-    "expires": "2026-12-11T19:00:54.985291+00:00",
+    "checked": "2026-12-10T22:06:28.773163+00:00",
+    "expires": "2026-12-11T22:06:28.773163+00:00",
     "price": null,
     "priceLabel": "Check admission",
     "url": "https://www.thewhitehorseaustin.com/",
