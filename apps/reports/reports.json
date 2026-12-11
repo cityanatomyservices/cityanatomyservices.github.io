@@ -1487,5 +1487,47 @@
     "mapChat": true,
     "guideArt": "koch-congress",
     "mapTitle": "Texas History & Old Austin"
+  },
+  {
+    "id": "austin-wine-shops",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Wine & Cheese",
+    "title": "Wine Shops & Bottle Shops",
+    "eyebrow": "Greater Austin",
+    "blurb": "Find a Texas bottle, arrange pickup or ask when a merchant next opens wine to taste.",
+    "href": "/apps/austin-wine-shops/",
+    "accent": "#783a4c",
+    "mapChat": true,
+    "guideArt": "wine-board",
+    "mapTitle": "Wine Shops & Bottle Shops"
+  },
+  {
+    "id": "austin-cheese-counters",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Wine & Cheese",
+    "title": "Cheese Counters & Specialty Markets",
+    "eyebrow": "Greater Austin",
+    "blurb": "Choose a cut-to-order wedge, local farm cheese or a prepared board to pick up.",
+    "href": "/apps/austin-cheese-counters/",
+    "accent": "#79542b",
+    "mapChat": true,
+    "guideArt": "cheese-counter-wedges",
+    "mapTitle": "Cheese Counters & Specialty Markets"
+  },
+  {
+    "id": "austin-wine-bars-tasting-rooms",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Wine & Cheese",
+    "title": "Wine Bars & Tasting Rooms",
+    "eyebrow": "Greater Austin",
+    "blurb": "Find a cheese board with your glass, compare flights or book a guided tasting.",
+    "href": "/apps/austin-wine-bars-tasting-rooms/",
+    "accent": "#3c5751",
+    "mapChat": true,
+    "guideArt": "wine-cheese-pairings",
+    "mapTitle": "Wine Bars & Tasting Rooms"
   }
 ]

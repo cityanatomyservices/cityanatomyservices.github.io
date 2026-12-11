@@ -1,5 +1,19 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-11 — Austin Wine & Cheese
+
+[Austin Wine & Cheese](/shopping-guides/austin-wine-and-cheese/) is in the Shopping & service guides catalog under its existing $3 and visitor-testing settings. The [18-page illustrated field book](/field-guides/austin-wine-and-cheese/) covers 20 distinct branch and public-market locations across three maps. A venue can appear on more than one map.
+
+- [Wine Shops & Bottle Shops](/apps/austin-wine-shops/) has 10 listings. It opens in Hyde Park and includes Texas wine, bottle pickup and documented tasting options.
+- [Cheese Counters & Specialty Markets](/apps/austin-cheese-counters/) has 9 listings. It opens over Duval and North Lamar and distinguishes cut-to-order wedges, producer cheeses and prepared-board pickup.
+- [Wine Bars & Tasting Rooms](/apps/austin-wine-bars-tasting-rooms/) has 11 listings. It opens in East Austin and filters for cheese boards, glass pours, flights, classes, reservations and walk-ins.
+
+The Hyde Park walk connects Tiny Grocer to Antonelli’s Duval retail shop in about 520 m or 7 minutes. Regular hours overlap Wed–Sun, 11 am–7 pm. The West Sixth walk connects the downtown Austin Wine Merchant to Whole Foods Market’s Lamar flagship in about 680 m or 9 minutes. Regular hours overlap Mon–Sat, 10 am–6:30 pm. OpenStreetMap pedestrian routes include the public shop approaches. The $35 retail basket for four and the separate $32 Cherrywood grazing board were checked December 11, 2026. The print directory links each profile to the same branch on its companion maps.
+
+The two Antonelli’s tasting rooms take reservations. House Wine’s current address is 1711 South First. Use the museum’s 3809 West 35th entrance for Spread & Co. at Laguna Gloria. Pure Luck’s market pins locate the Mueller and Cedar Park venues. Its winter supply and individual market attendance require checking the vendor roster or preorder. Bottle vintages, weighed cuts, holiday hours and events can change.
+
+All 18 PDF pages were rendered. The proof checked bookmarks, alphabetical entries, route measurements, pricing and three independently decoded map QR codes. Migration 0054 registers one Pro room per map. Visitor-access and isolation fixtures passed for all three pairs in rolled-back transactions.
+
 ## 2026-12-11 — Austin by the Book
 
 [Austin by the Book](/shopping-guides/austin-by-the-book/) is in the Shopping & service guides catalog. The [21-page illustrated field book](/field-guides/austin-by-the-book/) covers 23 distinct shops, collections, historic sites and contacts. Nineteen have map pins. Four appear in the directory tables without pins. Luke Bilberry Rare Books takes appointments, Host Publications takes orders online, and ATX Book Swap and Lone Star Zine Fest announce their gatherings separately. Check the organizers for upcoming dates and venues. South Congress Books operates inside Uncommon Objects at 1602 Fortview Road. The Austin History Center reading room is on the second floor of the Faulk Building at 800 Guadalupe Street. Operator and archive information checked December 11, 2026.

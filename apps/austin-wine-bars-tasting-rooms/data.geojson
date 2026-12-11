@@ -1,0 +1,424 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "anton-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.72634,
+          30.303979
+        ]
+      },
+      "properties": {
+        "name": "Antonelli’s Cheese House",
+        "address": "500 Park Blvd, Austin",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Booked tasting room",
+        "website": "https://www.antonellischeese.com/pages/cheese-house-hyde-park",
+        "source": "https://www.antonellischeese.com/products/antonellis-signature-cheese-tasting-hyde-park-1",
+        "checked": "2026-12-11",
+        "note": "Reserve a seat for a cheese class in the Craftsman house. The signature tasting offers wine by the glass or bottle. Use your ticket for the time and the Park Boulevard entrance.",
+        "wine": [],
+        "cheese": [],
+        "bar": [
+          "Scheduled classes",
+          "Reservations",
+          "By the glass"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Book ahead",
+        "board": "Check current food offering",
+        "conditionUrl": "https://www.antonellischeese.com/pages/store-locations",
+        "osm": "way/381777058",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anton-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.762351,
+          30.255499
+        ]
+      },
+      "properties": {
+        "name": "Antonelli’s South Lamar Tasting Room",
+        "address": "1100 S Lamar Blvd, Ste 1130, Austin",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Tasting room & tray pickup",
+        "website": "https://www.antonellischeese.com/pages/south-lamar-tasting-room",
+        "source": "https://www.antonellischeese.com/pages/date-night-austin",
+        "checked": "2026-12-11",
+        "note": "Choose a scheduled pairing class with wine, or arrange a tray pickup at Lamar Union. Book the class or confirm the pickup time before going. Shop for individual wedges on Duval.",
+        "wine": [],
+        "cheese": [
+          "Prepared boards for pickup",
+          "Advance order"
+        ],
+        "bar": [
+          "Scheduled classes",
+          "Reservations"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Book ahead",
+        "board": "Check current food offering",
+        "conditionUrl": "https://www.antonellischeese.com/pages/store-locations",
+        "miles": 1.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spread-cherry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717001,
+          30.284928
+        ]
+      },
+      "properties": {
+        "name": "Spread & Co. — Cherrywood",
+        "address": "2406 Manor Rd, Ste B, Austin",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "kind": "Cheese café & bottle shop",
+        "website": "https://www.spreadandco.com/cherrywood",
+        "source": "https://www.spreadandco.com/",
+        "checked": "2026-12-11",
+        "note": "Choose a bottle from retail and order a grazing board to go, or sit down for a glass. The regular $32 board serves two to four. For a vegetarian board, ask to swap the charcuterie for cheese.",
+        "wine": [
+          "Bottles to go"
+        ],
+        "cheese": [
+          "Prepared boards for pickup",
+          "Cheese shop"
+        ],
+        "bar": [
+          "Serves a cheese board",
+          "By the glass",
+          "Walk-ins"
+        ],
+        "both": [
+          "Buy both to take home",
+          "Enjoy both onsite"
+        ],
+        "visit": "Walk-in shopping",
+        "board": "Serves a cheese board",
+        "conditionUrl": "https://www.spreadandco.com/catering",
+        "osm": "node/4629753607",
+        "miles": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spread-laguna",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.773372,
+          30.312441
+        ]
+      },
+      "properties": {
+        "name": "Spread & Co. — Laguna Gloria",
+        "address": "3809 W 35th St, Austin",
+        "town": "Austin",
+        "area": "Laguna Gloria",
+        "kind": "Museum café window",
+        "website": "https://www.spreadandco.com/laguna-gloria",
+        "source": "https://thecontemporaryaustin.org/visit/",
+        "checked": "2026-12-11",
+        "note": "Order a personal or date-size grazing box at the window, or have wine with your picnic. Café purchases do not require a grounds ticket. Check museum admission if you plan to explore the sculpture park.",
+        "wine": [],
+        "cheese": [
+          "Prepared boards for pickup"
+        ],
+        "bar": [
+          "Serves a cheese board",
+          "By the glass",
+          "Walk-ins"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Walk-in shopping",
+        "board": "Serves a cheese board",
+        "osm": "node/12588284787",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "house-wine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.755433,
+          30.247713
+        ]
+      },
+      "properties": {
+        "name": "House Wine",
+        "address": "1711 S 1st St, Austin",
+        "town": "Austin",
+        "area": "Bouldin Creek",
+        "kind": "Wine bar",
+        "website": "https://www.housewineaustin.com/",
+        "source": "https://www.housewineaustin.com/eat",
+        "checked": "2026-12-11",
+        "note": "Choose two cheeses for the $21 fruity or savory board; wine is separate. Tuesday’s $49 special pairs a selected bottle with a board or Mediterranean plate. Use the current South First address.",
+        "wine": [],
+        "cheese": [],
+        "bar": [
+          "Serves a cheese board",
+          "By the glass",
+          "Reservations"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Reserve or check seating",
+        "board": "Serves a cheese board",
+        "conditionUrl": "https://www.housewineaustin.com/contact",
+        "osm": "way/383378718",
+        "miles": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-winery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.762569,
+          30.215422
+        ]
+      },
+      "properties": {
+        "name": "The Austin Winery",
+        "address": "440 E St Elmo Rd, Bldg A1, Austin",
+        "town": "Austin",
+        "area": "The Yard / St. Elmo",
+        "kind": "Urban winery",
+        "website": "https://www.theaustinwinery.com/pages/contact-us",
+        "source": "https://www.theaustinwinery.com/pages/tasting-room-menu",
+        "checked": "2026-12-11",
+        "note": "Ask about a Texas-grown white to take away or try three pours in the tasting room. The food menu offers small and large seasonal cheese boards. For the Texas pairing, ask about the Reddy Vineyard Sauvignon Blanc.",
+        "wine": [
+          "Bottles to go",
+          "Texas wine",
+          "Winery retail",
+          "In-store tasting"
+        ],
+        "cheese": [],
+        "bar": [
+          "Serves a cheese board",
+          "By the glass",
+          "Flights"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Visit during tasting-room hours",
+        "board": "Serves a cheese board",
+        "conditionUrl": "https://www.theaustinwinery.com/products/sauv-blanc",
+        "miles": 3.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.733041,
+          30.264449
+        ]
+      },
+      "properties": {
+        "name": "Cape Bottle Room — Austin",
+        "address": "500 San Marcos St, Ste 102, Austin",
+        "town": "Austin",
+        "area": "East Austin",
+        "kind": "Bottle shop & wine bar",
+        "website": "https://www.capebottleroom.com/austin",
+        "source": "https://www.capebottleroom.com/austin",
+        "checked": "2026-12-11",
+        "note": "Ask to taste a South African wine by the glass and to buy the same bottle for home. Flights rotate. Walk in for regular service; text ahead for a larger group. Check with the Austin room about its current food.",
+        "wine": [
+          "Bottles to go",
+          "In-store tasting"
+        ],
+        "cheese": [],
+        "bar": [
+          "By the glass",
+          "Flights",
+          "Walk-ins"
+        ],
+        "both": [],
+        "visit": "Walk-in shopping",
+        "board": "Check current food offering",
+        "osm": "node/3533712652",
+        "miles": 0.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vintner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.807559,
+          30.278525
+        ]
+      },
+      "properties": {
+        "name": "Neighborhood Vintner",
+        "address": "3663 Bee Caves Rd, West Lake Hills",
+        "town": "West Lake Hills",
+        "area": "Bee Caves Road",
+        "kind": "Bottle shop & wine bar",
+        "website": "https://www.neighborhoodvintner.com/",
+        "source": "https://www.neighborhoodvintner.com/wine-club",
+        "checked": "2026-12-11",
+        "note": "Compare a weekly flight, then choose a bottle for a gift. Regular bar seating is walk-in. The shop separately sells tickets to its Sunday School tastings and arranges wine-club pickups.",
+        "wine": [
+          "Bottles to go",
+          "Bottle pickup",
+          "In-store tasting"
+        ],
+        "cheese": [],
+        "bar": [
+          "By the glass",
+          "Flights",
+          "Walk-ins",
+          "Scheduled classes"
+        ],
+        "both": [],
+        "visit": "Walk-in shopping",
+        "board": "Check current food offering",
+        "osm": "node/11422169768",
+        "miles": 3.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "violet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.725791,
+          30.342804
+        ]
+      },
+      "properties": {
+        "name": "The Violet Crown",
+        "address": "7100 Woodrow Ave, Austin",
+        "town": "Austin",
+        "area": "Brentwood",
+        "kind": "Neighborhood wine bar",
+        "website": "https://thevioletcrownatx.com/pages/contact",
+        "source": "https://thevioletcrownatx.com/pages/events",
+        "checked": "2026-12-11",
+        "note": "Check the calendar for Wine Flight Wednesday or a winemaker visit. The daytime coffee counter becomes a place to explore natural wine. Check the listed event time before planning around a flight.",
+        "wine": [],
+        "cheese": [],
+        "bar": [
+          "Flights"
+        ],
+        "both": [],
+        "visit": "Check the dated event",
+        "board": "Check current food offering",
+        "osm": "node/12624528001",
+        "miles": 5.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "duchman",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.01223,
+          30.1025
+        ]
+      },
+      "properties": {
+        "name": "Duchman Family Winery",
+        "address": "13308 FM 150 W, Driftwood",
+        "town": "Driftwood",
+        "area": "Hill Country",
+        "kind": "Estate winery",
+        "website": "https://www.duchmanwinery.com/",
+        "source": "https://www.duchmanwinery.com/visit/",
+        "checked": "2026-12-11",
+        "note": "Taste current releases made with Texas grapes and buy a bottle at the winery. Reserve a staffed tasting station, or walk in for a glass. Check the kitchen menu for cheese and charcuterie before the drive.",
+        "wine": [
+          "Bottles to go",
+          "Texas wine",
+          "Winery retail",
+          "In-store tasting"
+        ],
+        "cheese": [],
+        "bar": [
+          "Serves a cheese board",
+          "By the glass",
+          "Flights",
+          "Walk-ins",
+          "Reservations"
+        ],
+        "both": [
+          "Enjoy both onsite"
+        ],
+        "visit": "Book a tasting or walk in for a glass",
+        "board": "Serves a cheese board",
+        "conditionUrl": "https://www.duchmanwinery.com/contact/",
+        "osm": "way/466768111",
+        "miles": 19.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lolo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.726917,
+          30.263511
+        ]
+      },
+      "properties": {
+        "name": "LoLo",
+        "address": "1504 E 6th St, Austin",
+        "town": "Austin",
+        "area": "East Sixth",
+        "kind": "Natural wine bar",
+        "website": "https://www.lolo.wine/faq",
+        "source": "https://www.lolo.wine/reserve",
+        "checked": "2026-12-11",
+        "note": "Ask what the bartender is pouring by the glass. Small groups usually walk in. The patio takes advance requests for parties larger than ten. Check before counting on a particular food pop-up.",
+        "wine": [],
+        "cheese": [],
+        "bar": [
+          "By the glass",
+          "Walk-ins"
+        ],
+        "both": [],
+        "visit": "Walk in • large patio groups by request",
+        "board": "Check current food offering",
+        "osm": "node/3825322922",
+        "miles": 1.0
+      }
+    }
+  ]
+}

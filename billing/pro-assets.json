@@ -1,5 +1,5 @@
 {
-  "release": "f6b32b906ee3ecc13e3eacdf5bdd5e23957f89b26ba3469dec452b9cb4a21def",
+  "release": "f164d11bdf6e37c712134d28aa8971cd9b560197fcedceb659514de110988c77",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -432,6 +432,18 @@
     "/apps/texas-history-old-austin/": {
       "title": "Texas History & Old Austin",
       "entry": "/apps/texas-history-old-austin/map.html"
+    },
+    "/apps/austin-wine-shops/": {
+      "title": "Wine Shops & Bottle Shops",
+      "entry": "/apps/austin-wine-shops/map.html"
+    },
+    "/apps/austin-cheese-counters/": {
+      "title": "Cheese Counters & Specialty Markets",
+      "entry": "/apps/austin-cheese-counters/map.html"
+    },
+    "/apps/austin-wine-bars-tasting-rooms/": {
+      "title": "Wine Bars & Tasting Rooms",
+      "entry": "/apps/austin-wine-bars-tasting-rooms/map.html"
     }
   },
   "files": {
@@ -828,6 +840,21 @@
     "/apps/austin-cabinets-vanities/map.html": {
       "sha256": "69e8cc39d22b3f673862d4db59e87fd5aafe2e08efa6645b60d75423db5e1d07",
       "size": 3723,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-cheese-counters/config.js": {
+      "sha256": "d98dd096f185728a5bec8c5985ad71bb1ef9bcacca17f03fc7d39ff75fa4097c",
+      "size": 2197,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-cheese-counters/data.geojson": {
+      "sha256": "6907a4bb061d4553b2175e927a094d05beee19b95c81a73cca8cb6c03cb9b772",
+      "size": 10903,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-cheese-counters/map.html": {
+      "sha256": "828df718644eaece037d14c887d6c318d4627ba342632646a7f537570dd70390",
+      "size": 3807,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-comedy-classes-jams/config.js": {
@@ -1910,6 +1937,36 @@
       "size": 3718,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-wine-bars-tasting-rooms/config.js": {
+      "sha256": "ec9c2b3c0e99cb7f75a3f63cd735a27e96ea22c2da6b1e1f76c34a1e7991c98c",
+      "size": 2161,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-wine-bars-tasting-rooms/data.geojson": {
+      "sha256": "2902dc22a6cd42526bab14212327c1a57cc96e281e6115944fc040264bb15141",
+      "size": 13447,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-wine-bars-tasting-rooms/map.html": {
+      "sha256": "22ecf712f102274596b0fbe199b648da56b3b5d8a486632c55c58cb6e431e30e",
+      "size": 3763,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-wine-shops/config.js": {
+      "sha256": "61bbdc2f9b9f41385837e3a5b0016e739edaa10038e6c92801f245598e7573df",
+      "size": 2168,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-wine-shops/data.geojson": {
+      "sha256": "de8968af9df3e244721256890187f4a2b3b2d2efae6666e2a1cfb6815d44b4e7",
+      "size": 12138,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-wine-shops/map.html": {
+      "sha256": "bceecdb30b295c0585e657b5fa76b99413d2dbae8d62b00cecff1bc698f9303d",
+      "size": 3730,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-woodworking/config.js": {
       "sha256": "884a7abe0084c914616f0297facc4a59bb44177ddc1d4440e57afe9d6fbfac02",
       "size": 2308,
@@ -2253,6 +2310,11 @@
     "/field-guides/austin-vintage-guitar/austin-vintage-guitar.pdf": {
       "sha256": "a52f2549b4feca5a33ade8b0fe7e67b256da7bf255293e346cab4401203c146e",
       "size": 650799,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-wine-and-cheese/austin-wine-and-cheese.pdf": {
+      "sha256": "8158e6f5f61715aa246baf616b07fcd1ff5a51888050e9e54ec05c60ee4f9ef9",
+      "size": 1312148,
       "mime": "application/pdf"
     },
     "/field-guides/highland-lakes-river-life/highland-lakes-river-life.pdf": {
