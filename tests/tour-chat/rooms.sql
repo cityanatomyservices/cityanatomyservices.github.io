@@ -116,7 +116,10 @@ declare
     'austin-adhd-school-access',
     'austin-neurology-referrals',
     'austin-auto-repair',
-    'austin-auto-dealerships'];
+    'austin-auto-dealerships',
+    'austin-bookshops-used-books',
+    'austin-zines-art-books',
+    'texas-history-old-austin'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

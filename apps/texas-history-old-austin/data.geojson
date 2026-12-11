@@ -1,0 +1,314 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "apl-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751721,
+          30.265968
+        ]
+      },
+      "properties": {
+        "name": "APL Shop",
+        "address": "710 W César Chávez St, main floor, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Library shop",
+        "specialty": [
+          "Used bargains",
+          "Zines",
+          "Local authors",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Central Library",
+        "note": "Look for the used-book sale and the local-author display. Ask which Austin histories or locally made zines have come in. The old Recycled Reads storefront on Burnet closed in January 2026.",
+        "website": "https://library.austintexas.gov/apl-shop",
+        "source": "https://www.tshaonline.org/publications/austin",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://library.austintexas.gov/news/austin-public-library-announces-transition",
+        "purpose": "Buy",
+        "osm": "way/516271467",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "history-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.746029,
+          30.271314
+        ]
+      },
+      "properties": {
+        "name": "Austin History Center",
+        "address": "800 Guadalupe St, Faulk Building, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Reading room",
+        "specialty": [
+          "City directories",
+          "Oral history",
+          "Local archives"
+        ],
+        "actions": [
+          "Consult"
+        ],
+        "visit": "Public reading room • Wed–Sat noon–5",
+        "note": "Go upstairs to ask for a city directory or an oral-history finding aid. General research is walk-in. Give two weeks’ notice for cold-storage photographs or unappraised City records. Pair with the Sampson Building.",
+        "website": "https://library.austintexas.gov/austin-history-center",
+        "source": "https://texashistory.unt.edu/ark:/67531/metapth46837/m1/267/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://library.austintexas.gov/ahc/plan-your-visit",
+        "purpose": "Browse or research",
+        "osm": "way/328649873",
+        "miles": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739286,
+          30.272647
+        ]
+      },
+      "properties": {
+        "name": "Capitol Visitors Center Gift Shop",
+        "address": "112 E 11th St, first floor, Austin",
+        "town": "Austin",
+        "area": "Capitol grounds",
+        "kind": "Museum shop",
+        "specialty": [
+          "Texas & local history",
+          "Children’s books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Visitors Center",
+        "note": "Look for a book about the Capitol itself. The state shop catalogs Mike Cox’s Legends & Lore of the Texas Capitol. Call the Visitors Center shop about copies on this floor. The State Archives is nearby.",
+        "website": "https://www.tspb.texas.gov/plan/shop/shop.html",
+        "source": "https://www.texascapitolgiftshop.com/107649/legends-and-lore-of-the-texas-capitol.html",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.tspb.texas.gov/plan/hours/hours.html",
+        "purpose": "Buy",
+        "osm": "way/42806381",
+        "miles": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bilberry",
+      "geometry": null,
+      "properties": {
+        "name": "Luke Bilberry Rare Books",
+        "address": "Contact the dealer for a visit",
+        "town": "Austin",
+        "area": "Austin • by arrangement",
+        "kind": "Appointment dealer",
+        "specialty": [
+          "Rare & collectible",
+          "Fine bindings",
+          "Texas writers"
+        ],
+        "actions": [
+          "Buy",
+          "Sell to shop",
+          "Appointment"
+        ],
+        "visit": "By appointment • contact first",
+        "note": "Ask about fine-press editions, bindings or books by Texas writers. Describe the author and edition when arranging a visit or appraisal. The dealer moved from the former 12th Street storefront.",
+        "website": "https://www.abaa.org/bookstores/12th-street-books",
+        "source": "https://texasbooksellers.org/Sys/PublicProfile/24563333/3606915",
+        "checked": "2026-12-11",
+        "purpose": "Buy",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mexic-arte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742815,
+          30.266838
+        ]
+      },
+      "properties": {
+        "name": "Mexic-Arte Museum",
+        "address": "419 Congress Ave, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Museum and store",
+        "specialty": [
+          "Exhibition catalogs",
+          "Artist books",
+          "Mexican American Austin"
+        ],
+        "actions": [
+          "Browse exhibits",
+          "Buy"
+        ],
+        "visit": "Public gallery and museum store",
+        "note": "Ask the store desk about exhibition catalogs. The online Chicano/a Art exhibition preserves Austin artists’ photographs, prints and newspapers. Check the visit page for current exhibits and admission. TOMO is one street east.",
+        "website": "https://mexic-artemuseum.org/visit/",
+        "source": "https://mexic-artemuseum.org/event/chicano-a-art-movimiento/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://mexic-artemuseum.org/miembros-newsletter-april-2026/",
+        "purpose": "Browse or research",
+        "osm": "way/929863362",
+        "miles": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rosewood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.714904,
+          30.271063
+        ]
+      },
+      "properties": {
+        "name": "Rosewood Neighborhood Park",
+        "address": "2300 Rosewood Ave, Austin",
+        "town": "Austin",
+        "area": "Rosewood",
+        "kind": "Historic site",
+        "specialty": [
+          "Black Austin",
+          "Neighborhood history"
+        ],
+        "actions": [
+          "See exterior"
+        ],
+        "visit": "Public park • auditorium exterior",
+        "note": "Take the Riveras’ photo history of Rosewood to the park and look for Doris Miller Auditorium. The city designated the auditorium a landmark in October 2026. The pin marks the auditorium exterior.",
+        "website": "https://www.austintexas.gov/parks/parks/doris-miller-auditorium-designated-historic-landmark-austin-city-council",
+        "source": "https://austin.bibliocommons.com/v2/record/S67C903061",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.austintexas.gov/parks/locations/park-directory",
+        "purpose": "See the historic site",
+        "osm": "way/210286951",
+        "miles": 1.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sampson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74294,
+          30.268948
+        ]
+      },
+      "properties": {
+        "name": "Sampson–Henricks Building",
+        "address": "620 Congress Ave at W Seventh St, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Historic site",
+        "specialty": [
+          "City directories",
+          "Historic buildings"
+        ],
+        "actions": [
+          "See exterior"
+        ],
+        "visit": "Public sidewalk • exterior only",
+        "note": "Stand at West Seventh and Congress and compare the surviving Sampson Building with Koch’s labeled wall. The 1885–86 business directory places the Kreisle furniture firm at 620–622 Congress. Read the street and trade pages together. ",
+        "website": "https://atlas.thc.texas.gov/Details/5507014087",
+        "source": "https://texashistory.unt.edu/ark:/67531/metapth46837/m1/267/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://services.austintexas.gov/edims/document.cfm?id=269308#page=37",
+        "purpose": "See the historic site",
+        "osm": "way/379166271",
+        "miles": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scb-outpost",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783045,
+          30.229078
+        ]
+      },
+      "properties": {
+        "name": "South Congress Books",
+        "address": "1602 Fortview Rd, inside Uncommon Objects, Austin",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "Bookseller outpost",
+        "specialty": [
+          "Rare & collectible",
+          "Fine bindings",
+          "Photo books",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Outpost inside Uncommon Objects",
+        "note": "Find the bookseller’s selection inside the antiques shop. Compare cloth bindings, illustrated books and photography volumes. Ask which Texana is at the booth today. The host lists daily hours of 10–6.",
+        "website": "https://southcongressbooks.com/",
+        "source": "https://www.texasbooksellers.org/Sys/PublicProfile/26631469/3606915",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.uncommonobjects.com/contact-us/",
+        "purpose": "Buy",
+        "osm": "way/384050419",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "state-archives",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.738458,
+          30.273903
+        ]
+      },
+      "properties": {
+        "name": "Texas State Library and Archives Commission",
+        "address": "1201 Brazos St, Lorenzo de Zavala Building, Austin",
+        "town": "Austin",
+        "area": "Capitol grounds",
+        "kind": "Reading room",
+        "specialty": [
+          "Historic maps",
+          "Local archives"
+        ],
+        "actions": [
+          "Consult",
+          "Appointment"
+        ],
+        "visit": "Archive appointment encouraged",
+        "note": "Ask for map 00929, the State Archives photostat of Koch’s view. Consult the digital record first. Bring current photo ID to register for the reading rooms and request archival materials in advance.",
+        "website": "https://www.tsl.texas.gov/arc/visit",
+        "source": "https://www.tsl.texas.gov/apps/arc/maps/index.php/maplookup/00929",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.tsl.texas.gov/visit",
+        "purpose": "Browse or research",
+        "osm": "way/42806372",
+        "miles": 0.5
+      }
+    }
+  ]
+}

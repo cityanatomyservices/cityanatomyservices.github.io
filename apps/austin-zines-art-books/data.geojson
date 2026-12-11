@@ -1,0 +1,368 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "alienated-majesty",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74363,
+          30.295409
+        ]
+      },
+      "properties": {
+        "name": "Alienated Majesty Books",
+        "address": "613 W 29th St, Austin",
+        "town": "Austin",
+        "area": "West Campus",
+        "kind": "Independent shop",
+        "specialty": [
+          "Small presses",
+          "Translated literature",
+          "Indie comics",
+          "Poetry"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop",
+        "note": "Ask for two translations from the same small press. Read the translator’s note in each, then look through the indie comics for a story told almost entirely in pictures.",
+        "website": "https://alienatedmajestybooks.com/",
+        "source": "https://www.alienatedmajestybooks.com/browse",
+        "checked": "2026-12-11",
+        "osm": "node/3853306415",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apl-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751721,
+          30.265968
+        ]
+      },
+      "properties": {
+        "name": "APL Shop",
+        "address": "710 W César Chávez St, main floor, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Library shop",
+        "specialty": [
+          "Used bargains",
+          "Zines",
+          "Local authors",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Central Library",
+        "note": "Look for the used-book sale and the local-author display. Ask which Austin histories or locally made zines have come in. The old Recycled Reads storefront on Burnet closed in January 2026.",
+        "website": "https://library.austintexas.gov/apl-shop",
+        "source": "https://www.tshaonline.org/publications/austin",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://library.austintexas.gov/news/austin-public-library-announces-transition",
+        "purpose": "Buy",
+        "osm": "way/516271467",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-books-comics",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.731201,
+          30.318631
+        ]
+      },
+      "properties": {
+        "name": "Austin Books & Comics",
+        "address": "5002 N Lamar Blvd, Austin",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Comics shop",
+        "specialty": [
+          "Indie comics",
+          "Back issues",
+          "Collectibles"
+        ],
+        "actions": [
+          "Buy",
+          "Sell to shop"
+        ],
+        "visit": "Walk-in shop • contact before selling",
+        "note": "Use the back-issue drawers to complete a run, then check the independent titles on the current pull list. To sell a collection, describe it to the buyer first. Half Price Books is farther north on Lamar.",
+        "website": "https://austinbooks.com/",
+        "source": "https://austinbooks.com/pages/reservations",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://austinbooks.com/pages/thank-you",
+        "osm": "node/12955038455",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "first-light",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.729858,
+          30.307073
+        ]
+      },
+      "properties": {
+        "name": "First Light Books",
+        "address": "4300 Speedway, Austin",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Independent shop",
+        "specialty": [
+          "New independent books",
+          "Small presses"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop and café",
+        "note": "In the former post office, ask which title the Small & Indie club is reading and browse work from the same publisher. Pair it with Livra’s used shelves a few blocks west.",
+        "website": "https://www.firstlightaustin.com/",
+        "source": "https://www.firstlightaustin.com/book-club",
+        "checked": "2026-12-11",
+        "osm": "way/1234099095",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "host",
+      "geometry": null,
+      "properties": {
+        "name": "Host Publications",
+        "address": "Online catalog and mail orders",
+        "town": "Austin",
+        "area": "Austin publisher",
+        "kind": "Online publisher",
+        "specialty": [
+          "Small presses",
+          "Poetry",
+          "Chapbooks"
+        ],
+        "actions": [
+          "Order online"
+        ],
+        "visit": "Order online • table only",
+        "note": "Open the chapbooks catalog for short collections by emerging writers. Choose a slim volume by its author and sample pages. The publisher gives a postal box for correspondence.",
+        "website": "https://hostpublications.com/",
+        "source": "https://hostpublications.com/pages/contact-us",
+        "checked": "2026-12-11",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "livra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73545,
+          30.306419
+        ]
+      },
+      "properties": {
+        "name": "Livra Books",
+        "address": "4101 Guadalupe St, Ste 200, Austin",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Used bookstore",
+        "specialty": [
+          "Used bargains",
+          "Rare & collectible",
+          "Spanish-language books",
+          "Photo books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop",
+        "note": "Start with the used paperbacks, then ask about a Spanish-language edition or a photography monograph. Compare the publisher and printing on its copyright page. Continue to First Light on Speedway.",
+        "website": "https://www.livrabooks.com/about",
+        "source": "https://www.livrabooks.com/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.livrabooks.com/contact",
+        "osm": "node/3849707453",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zine-fest",
+      "geometry": null,
+      "properties": {
+        "name": "Lone Star Zine Fest",
+        "address": "Annual fair • check next edition",
+        "town": "Austin",
+        "area": "Austin area",
+        "kind": "Scheduled fair",
+        "specialty": [
+          "Zines",
+          "Indie comics",
+          "Artist books"
+        ],
+        "actions": [
+          "Browse exhibitors"
+        ],
+        "visit": "Scheduled event • table only",
+        "note": "Use the October 10–11, 2026 exhibitor list to find an Austin maker after the fair. Open the next announcement before planning a visit. Blue Genie hosted the 2026 edition.",
+        "website": "https://www.lonestarzinefest.org/",
+        "source": "https://www.lonestarzinefest.org/about-lszf-2026/",
+        "checked": "2026-12-11",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mexic-arte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742815,
+          30.266838
+        ]
+      },
+      "properties": {
+        "name": "Mexic-Arte Museum",
+        "address": "419 Congress Ave, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Museum and store",
+        "specialty": [
+          "Exhibition catalogs",
+          "Artist books",
+          "Mexican American Austin"
+        ],
+        "actions": [
+          "Browse exhibits",
+          "Buy"
+        ],
+        "visit": "Public gallery and museum store",
+        "note": "Ask the store desk about exhibition catalogs. The online Chicano/a Art exhibition preserves Austin artists’ photographs, prints and newspapers. Check the visit page for current exhibits and admission. TOMO is one street east.",
+        "website": "https://mexic-artemuseum.org/visit/",
+        "source": "https://mexic-artemuseum.org/event/chicano-a-art-movimiento/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://mexic-artemuseum.org/miembros-newsletter-april-2026/",
+        "purpose": "Browse or research",
+        "osm": "way/929863362",
+        "miles": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scb-outpost",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783045,
+          30.229078
+        ]
+      },
+      "properties": {
+        "name": "South Congress Books",
+        "address": "1602 Fortview Rd, inside Uncommon Objects, Austin",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "Bookseller outpost",
+        "specialty": [
+          "Rare & collectible",
+          "Fine bindings",
+          "Photo books",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Outpost inside Uncommon Objects",
+        "note": "Find the bookseller’s selection inside the antiques shop. Compare cloth bindings, illustrated books and photography volumes. Ask which Texana is at the booth today. The host lists daily hours of 10–6.",
+        "website": "https://southcongressbooks.com/",
+        "source": "https://www.texasbooksellers.org/Sys/PublicProfile/26631469/3606915",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.uncommonobjects.com/contact-us/",
+        "purpose": "Buy",
+        "osm": "way/384050419",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "time-being",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.702695,
+          30.257309
+        ]
+      },
+      "properties": {
+        "name": "Time Being Books",
+        "address": "705 Gunter St, in the Mass Gallery yard, Austin",
+        "town": "Austin",
+        "area": "Govalle",
+        "kind": "Studio bookshop",
+        "specialty": [
+          "Used bargains",
+          "Rare & collectible",
+          "Artist books",
+          "Art monographs"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Studio shop • Fri–Sun 10–2",
+        "note": "Enter the Mass Gallery yard during the studio’s short public hours. Look for an out-of-print artist monograph or an illustrated reference book, then compare how the images are sequenced.",
+        "website": "https://timebeingbooks.com/about",
+        "source": "https://timebeingbooks.com/about",
+        "checked": "2026-12-11",
+        "osm": "node/3825371062",
+        "miles": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tomo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741836,
+          30.266294
+        ]
+      },
+      "properties": {
+        "name": "TOMO Mags",
+        "address": "411 Brazos St, Ste 101, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Magazine shop",
+        "specialty": [
+          "Independent magazines",
+          "Artist books",
+          "Zines"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop",
+        "note": "Browse an international magazine beside a small-run art publication. Turn to the masthead for the publisher and issue number. This is the permanent Brazos Street shop. Pair with Mexic-Arte on Congress.",
+        "website": "https://tomomags.com/contact",
+        "source": "https://www.austintexasbooktrail.com/blog/tomo-mags",
+        "checked": "2026-12-11",
+        "osm": "node/3849777737",
+        "miles": 0.1
+      }
+    }
+  ]
+}

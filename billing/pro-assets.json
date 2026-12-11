@@ -1,5 +1,5 @@
 {
-  "release": "51ded6ead4e4b03161d0a32a27ae3edef2215d42a5adead174d5b25b1d077e91",
+  "release": "f6b32b906ee3ecc13e3eacdf5bdd5e23957f89b26ba3469dec452b9cb4a21def",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -420,6 +420,18 @@
     "/apps/austin-auto-dealerships/": {
       "title": "Auto Dealerships map",
       "entry": "/apps/austin-auto-dealerships/map.html"
+    },
+    "/apps/austin-bookshops-used-books/": {
+      "title": "Austin Bookshops & Used Books",
+      "entry": "/apps/austin-bookshops-used-books/map.html"
+    },
+    "/apps/austin-zines-art-books/": {
+      "title": "Austin Zines, Art Books & Small Presses",
+      "entry": "/apps/austin-zines-art-books/map.html"
+    },
+    "/apps/texas-history-old-austin/": {
+      "title": "Texas History & Old Austin",
+      "entry": "/apps/texas-history-old-austin/map.html"
     }
   },
   "files": {
@@ -726,6 +738,21 @@
     "/apps/austin-book-a-game-table/map.html": {
       "sha256": "af9d20611f077e4ecc19b40c6af7d410c322311c0612e75661e1dc1d1487ce3d",
       "size": 3747,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-bookshops-used-books/config.js": {
+      "sha256": "5ed538881a77615d0c86c67357d9f9d39ff01eb9c64b6f19b976a9c1eec73db4",
+      "size": 2097,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-bookshops-used-books/data.geojson": {
+      "sha256": "d59cf2679c41653786c91e226ca5131001ab5315098ef6741efa2c80317c9ae8",
+      "size": 16602,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-bookshops-used-books/map.html": {
+      "sha256": "0e687a8de28431db5e9c6b580559c0b42ab737185d7c8e8342f198a1c4c2b103",
+      "size": 3764,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-boot-shoe-repair/config.js": {
@@ -1928,6 +1955,21 @@
       "size": 3716,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-zines-art-books/config.js": {
+      "sha256": "a5be12f083dfcbfed012e18b43fe5ccdb2d174c8b5d8345c93e4e9bd98c7b68e",
+      "size": 2076,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-zines-art-books/data.geojson": {
+      "sha256": "18f78b2f34234ec5e03a6705f1e2a312c0f3198a122eefdbb7fbbb53073adb58",
+      "size": 11862,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-zines-art-books/map.html": {
+      "sha256": "8a573bf40f656101535bb619a767bee273f325e50fe42e7e0da545c51c2e2d3f",
+      "size": 3807,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/highland-lakes-boat-ramps/config.js": {
       "sha256": "f36ba8466bce0fef2d005751bed3a6c41c01b9c99fa3839bdfcc1d48633baf61",
       "size": 2623,
@@ -2033,6 +2075,21 @@
       "size": 3677,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/texas-history-old-austin/config.js": {
+      "sha256": "294d50b8b0c8f7b4ce7bad5a8bcfda09072601d45be5df76c51c3747946f9b49",
+      "size": 2612,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/texas-history-old-austin/data.geojson": {
+      "sha256": "8fe685a78b9aa640f15ea7632bacde79b3957cceafdf9910af66ecb244eba8e0",
+      "size": 10978,
+      "mime": "application/geo+json"
+    },
+    "/apps/texas-history-old-austin/map.html": {
+      "sha256": "095f7a7e4efcf53e5c1e1e592ee3d4d7c0ffeba412b8feb0d525620f4fd9fe3f",
+      "size": 3748,
+      "mime": "text/html; charset=utf-8"
+    },
     "/field-guides/austin-auto-dealerships/austin-auto-dealerships.pdf": {
       "sha256": "8889e1f4a48271fb87695490e4394766a8579d381a6deb78970385e3931e9183",
       "size": 1369055,
@@ -2056,6 +2113,11 @@
     "/field-guides/austin-boot-trail/austin-boot-trail.pdf": {
       "sha256": "0e5a397d1bfa0e522e29add28a78bc17fadc46cc9cf164f2d8baec434d67f614",
       "size": 659489,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-by-the-book/austin-by-the-book.pdf": {
+      "sha256": "76f7e616fe9413b15d08e9c9d2556cd72b1885bfa7bbd5a73098eb279f217a33",
+      "size": 2119240,
       "mime": "application/pdf"
     },
     "/field-guides/austin-comedy-nights/austin-comedy-nights.pdf": {

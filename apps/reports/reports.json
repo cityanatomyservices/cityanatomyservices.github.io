@@ -1445,5 +1445,47 @@
     "mapChat": true,
     "guideArt": "austin-auto-dealerships",
     "mapTitle": "Auto Dealerships"
+  },
+  {
+    "id": "austin-bookshops-used-books",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin by the Book",
+    "title": "Austin Bookshops & Used Books",
+    "eyebrow": "Greater Austin",
+    "blurb": "Find a used reader’s copy, a collectible edition or a children’s book. Compare buy counters, swaps and visits by appointment.",
+    "href": "/apps/austin-bookshops-used-books/",
+    "accent": "#284c42",
+    "mapChat": true,
+    "guideArt": "book-counter",
+    "mapTitle": "Austin Bookshops & Used Books"
+  },
+  {
+    "id": "austin-zines-art-books",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin by the Book",
+    "title": "Austin Zines, Art Books & Small Presses",
+    "eyebrow": "Greater Austin",
+    "blurb": "Browse independent magazines, art books and translated fiction. Find a shop, follow a fair or order from a small press.",
+    "href": "/apps/austin-zines-art-books/",
+    "accent": "#853e36",
+    "mapChat": true,
+    "guideArt": "folded-zine",
+    "mapTitle": "Austin Zines, Art Books & Small Presses"
+  },
+  {
+    "id": "texas-history-old-austin",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin by the Book",
+    "title": "Texas History & Old Austin",
+    "eyebrow": "Greater Austin",
+    "blurb": "Shop for Texana, consult a collection or stand at the Congress Avenue corner pictured in 1873.",
+    "href": "/apps/texas-history-old-austin/",
+    "accent": "#645039",
+    "mapChat": true,
+    "guideArt": "koch-congress",
+    "mapTitle": "Texas History & Old Austin"
   }
 ]

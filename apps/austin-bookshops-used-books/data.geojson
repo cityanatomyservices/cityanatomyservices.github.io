@@ -1,0 +1,500 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "alienated-majesty",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.74363,
+          30.295409
+        ]
+      },
+      "properties": {
+        "name": "Alienated Majesty Books",
+        "address": "613 W 29th St, Austin",
+        "town": "Austin",
+        "area": "West Campus",
+        "kind": "Independent shop",
+        "specialty": [
+          "Small presses",
+          "Translated literature",
+          "Indie comics",
+          "Poetry"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop",
+        "note": "Ask for two translations from the same small press. Read the translator’s note in each, then look through the indie comics for a story told almost entirely in pictures.",
+        "website": "https://alienatedmajestybooks.com/",
+        "source": "https://www.alienatedmajestybooks.com/browse",
+        "checked": "2026-12-11",
+        "osm": "node/3853306415",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apl-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.751721,
+          30.265968
+        ]
+      },
+      "properties": {
+        "name": "APL Shop",
+        "address": "710 W César Chávez St, main floor, Austin",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Library shop",
+        "specialty": [
+          "Used bargains",
+          "Zines",
+          "Local authors",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Central Library",
+        "note": "Look for the used-book sale and the local-author display. Ask which Austin histories or locally made zines have come in. The old Recycled Reads storefront on Burnet closed in January 2026.",
+        "website": "https://library.austintexas.gov/apl-shop",
+        "source": "https://www.tshaonline.org/publications/austin",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://library.austintexas.gov/news/austin-public-library-announces-transition",
+        "purpose": "Buy",
+        "osm": "way/516271467",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atx-book-swap",
+      "geometry": null,
+      "properties": {
+        "name": "The ATX Book Swap",
+        "address": "Event series • confirm the next venue",
+        "town": "Austin",
+        "area": "Austin area",
+        "kind": "Scheduled exchange",
+        "specialty": [
+          "Used bargains"
+        ],
+        "actions": [
+          "Trade"
+        ],
+        "visit": "Scheduled event • check organizer",
+        "note": "Bring books you are ready to give up and choose from what other readers brought. The organizer’s December 10 exchange has passed. Follow the organizer for the next ticket and venue.",
+        "website": "https://www.eventbrite.com/e/the-atx-book-swap-free-community-event-tickets-2005573754087",
+        "source": "https://www.eventbrite.com/e/the-atx-book-swap-free-community-event-tickets-2005573754087",
+        "checked": "2026-12-11",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-books-comics",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.731201,
+          30.318631
+        ]
+      },
+      "properties": {
+        "name": "Austin Books & Comics",
+        "address": "5002 N Lamar Blvd, Austin",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Comics shop",
+        "specialty": [
+          "Indie comics",
+          "Back issues",
+          "Collectibles"
+        ],
+        "actions": [
+          "Buy",
+          "Sell to shop"
+        ],
+        "visit": "Walk-in shop • contact before selling",
+        "note": "Use the back-issue drawers to complete a run, then check the independent titles on the current pull list. To sell a collection, describe it to the buyer first. Half Price Books is farther north on Lamar.",
+        "website": "https://austinbooks.com/",
+        "source": "https://austinbooks.com/pages/reservations",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://austinbooks.com/pages/thank-you",
+        "osm": "node/12955038455",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "book-nook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.321895,
+          30.111919
+        ]
+      },
+      "properties": {
+        "name": "Book Nook",
+        "address": "1100 Church St, Bastrop Public Library, Bastrop",
+        "town": "Bastrop",
+        "area": "Downtown Bastrop",
+        "kind": "Library shop",
+        "specialty": [
+          "Used bargains",
+          "Children’s books",
+          "Cookbooks"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside library during opening hours",
+        "note": "A regional stop for a family book bag. The Friends list most books at one or two dollars and children’s books from a quarter to a dollar. Take your finds to the library circulation desk.",
+        "website": "https://www.friendsofbastroplibrary.org/book-nook",
+        "source": "https://www.friendsofbastroplibrary.org/book-nook",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.cityofbastrop.org/page/lib.contact",
+        "osm": "way/1022115924",
+        "miles": 27.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bookpeople",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.752912,
+          30.271791
+        ]
+      },
+      "properties": {
+        "name": "BookPeople",
+        "address": "603 N Lamar Blvd, Austin",
+        "town": "Austin",
+        "area": "West Sixth & Lamar",
+        "kind": "Independent shop",
+        "specialty": [
+          "New independent books",
+          "Children’s books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop • dated events",
+        "note": "Pick a picture book to read aloud and check the storytime calendar for a chance to hear it with other families. For a second stop, head south toward the APL Shop at Central Library.",
+        "website": "https://bookpeople.com/about-us",
+        "source": "https://bookpeople.com/events/list/upcoming-storytimes",
+        "checked": "2026-12-11",
+        "osm": "way/217443814",
+        "miles": 0.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739286,
+          30.272647
+        ]
+      },
+      "properties": {
+        "name": "Capitol Visitors Center Gift Shop",
+        "address": "112 E 11th St, first floor, Austin",
+        "town": "Austin",
+        "area": "Capitol grounds",
+        "kind": "Museum shop",
+        "specialty": [
+          "Texas & local history",
+          "Children’s books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Visitors Center",
+        "note": "Look for a book about the Capitol itself. The state shop catalogs Mike Cox’s Legends & Lore of the Texas Capitol. Call the Visitors Center shop about copies on this floor. The State Archives is nearby.",
+        "website": "https://www.tspb.texas.gov/plan/shop/shop.html",
+        "source": "https://www.texascapitolgiftshop.com/107649/legends-and-lore-of-the-texas-capitol.html",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.tspb.texas.gov/plan/hours/hours.html",
+        "purpose": "Buy",
+        "osm": "way/42806381",
+        "miles": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "first-light",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.729858,
+          30.307073
+        ]
+      },
+      "properties": {
+        "name": "First Light Books",
+        "address": "4300 Speedway, Austin",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Independent shop",
+        "specialty": [
+          "New independent books",
+          "Small presses"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop and café",
+        "note": "In the former post office, ask which title the Small & Indie club is reading and browse work from the same publisher. Pair it with Livra’s used shelves a few blocks west.",
+        "website": "https://www.firstlightaustin.com/",
+        "source": "https://www.firstlightaustin.com/book-club",
+        "checked": "2026-12-11",
+        "osm": "way/1234099095",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hpb-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.72654,
+          30.323771
+        ]
+      },
+      "properties": {
+        "name": "Half Price Books – North Lamar",
+        "address": "5555 N Lamar Blvd, Ste B-105, Austin",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Used bookstore",
+        "specialty": [
+          "Used bargains",
+          "Collectibles"
+        ],
+        "actions": [
+          "Buy",
+          "Sell to shop"
+        ],
+        "visit": "Walk-in shop and buy counter",
+        "note": "Take a shortlist of titles and compare differently priced copies. The buy counter takes used books from the public. The store locator still lists 5555 North Lamar. Recheck it before bringing boxes.",
+        "website": "https://www.hpb.com/store?storeid=HPB-005",
+        "source": "https://www.hpb.com/store?storeid=HPB-005",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.hpb.com/hpb-announces-purchase-of-austin-buildings.html",
+        "osm": "node/531680817",
+        "miles": 4.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "livra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.73545,
+          30.306419
+        ]
+      },
+      "properties": {
+        "name": "Livra Books",
+        "address": "4101 Guadalupe St, Ste 200, Austin",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Used bookstore",
+        "specialty": [
+          "Used bargains",
+          "Rare & collectible",
+          "Spanish-language books",
+          "Photo books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop",
+        "note": "Start with the used paperbacks, then ask about a Spanish-language edition or a photography monograph. Compare the publisher and printing on its copyright page. Continue to First Light on Speedway.",
+        "website": "https://www.livrabooks.com/about",
+        "source": "https://www.livrabooks.com/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.livrabooks.com/contact",
+        "osm": "node/3849707453",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bilberry",
+      "geometry": null,
+      "properties": {
+        "name": "Luke Bilberry Rare Books",
+        "address": "Contact the dealer for a visit",
+        "town": "Austin",
+        "area": "Austin • by arrangement",
+        "kind": "Appointment dealer",
+        "specialty": [
+          "Rare & collectible",
+          "Fine bindings",
+          "Texas writers"
+        ],
+        "actions": [
+          "Buy",
+          "Sell to shop",
+          "Appointment"
+        ],
+        "visit": "By appointment • contact first",
+        "note": "Ask about fine-press editions, bindings or books by Texas writers. Describe the author and edition when arranging a visit or appraisal. The dealer moved from the former 12th Street storefront.",
+        "website": "https://www.abaa.org/bookstores/12th-street-books",
+        "source": "https://texasbooksellers.org/Sys/PublicProfile/24563333/3606915",
+        "checked": "2026-12-11",
+        "purpose": "Buy",
+        "miles": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "reverie",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.79658,
+          30.217712
+        ]
+      },
+      "properties": {
+        "name": "Reverie Books",
+        "address": "5330 Menchaca Rd, Ste D, Austin",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "Independent shop",
+        "specialty": [
+          "Used bargains",
+          "New independent books",
+          "Children’s books"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Walk-in shop • Tue–Sun",
+        "note": "Browse new and used books together and ask the staff for a children’s title to pair with a vintage find. Its online ordering partner has separate stock. Combine with the Fortview outpost by car.",
+        "website": "https://reveriebooks.com/about-reverie-books/",
+        "source": "https://reveriebooks.com/about-reverie-books/",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://reveriebooks.com/connect/",
+        "osm": "node/14069359801",
+        "miles": 4.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "second-hand-prose",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.679963,
+          30.636218
+        ]
+      },
+      "properties": {
+        "name": "Second-Hand Prose",
+        "address": "402 W 8th St, Georgetown Public Library, Georgetown",
+        "town": "Georgetown",
+        "area": "Downtown Georgetown",
+        "kind": "Library shop",
+        "specialty": [
+          "Used bargains",
+          "Rare & collectible"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Inside Georgetown Public Library",
+        "note": "Most donated books are pay-what-you-choose. Look separately at the individually priced Collector’s Corner for signed books, presentation copies and unusual subjects. The library has sale shelves on two floors.",
+        "website": "https://folgeorgetown.org/book-sales/second-hand-prose/",
+        "source": "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/549",
+        "checked": "2026-12-11",
+        "osm": "way/361647839",
+        "miles": 25.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scb-outpost",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.783045,
+          30.229078
+        ]
+      },
+      "properties": {
+        "name": "South Congress Books",
+        "address": "1602 Fortview Rd, inside Uncommon Objects, Austin",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "Bookseller outpost",
+        "specialty": [
+          "Rare & collectible",
+          "Fine bindings",
+          "Photo books",
+          "Texas & local history"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Outpost inside Uncommon Objects",
+        "note": "Find the bookseller’s selection inside the antiques shop. Compare cloth bindings, illustrated books and photography volumes. Ask which Texana is at the booth today. The host lists daily hours of 10–6.",
+        "website": "https://southcongressbooks.com/",
+        "source": "https://www.texasbooksellers.org/Sys/PublicProfile/26631469/3606915",
+        "checked": "2026-12-11",
+        "conditionUrl": "https://www.uncommonobjects.com/contact-us/",
+        "purpose": "Buy",
+        "osm": "way/384050419",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "time-being",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.702695,
+          30.257309
+        ]
+      },
+      "properties": {
+        "name": "Time Being Books",
+        "address": "705 Gunter St, in the Mass Gallery yard, Austin",
+        "town": "Austin",
+        "area": "Govalle",
+        "kind": "Studio bookshop",
+        "specialty": [
+          "Used bargains",
+          "Rare & collectible",
+          "Artist books",
+          "Art monographs"
+        ],
+        "actions": [
+          "Buy"
+        ],
+        "visit": "Studio shop • Fri–Sun 10–2",
+        "note": "Enter the Mass Gallery yard during the studio’s short public hours. Look for an out-of-print artist monograph or an illustrated reference book, then compare how the images are sequenced.",
+        "website": "https://timebeingbooks.com/about",
+        "source": "https://timebeingbooks.com/about",
+        "checked": "2026-12-11",
+        "osm": "node/3825371062",
+        "miles": 2.5
+      }
+    }
+  ]
+}
