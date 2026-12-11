@@ -2,7 +2,7 @@
 
 ## 2026-12-11 — Austin by the Book
 
-[Austin by the Book](/shopping-guides/austin-by-the-book/) is in the Shopping & service guides catalog. The [21-page illustrated field book](/field-guides/austin-by-the-book/) covers 23 distinct shops, collections, historic sites and contacts. Nineteen have map pins. Four appear only in the directory: Luke Bilberry takes appointments, Host Publications takes orders online, and ATX Book Swap and Lone Star Zine Fest announce their gatherings separately. Check the organizers for upcoming dates and venues. South Congress Books operates inside Uncommon Objects at 1602 Fortview Road. The Austin History Center reading room is on the second floor of the Faulk Building at 800 Guadalupe Street. Operator and archive information checked December 11, 2026.
+[Austin by the Book](/shopping-guides/austin-by-the-book/) is in the Shopping & service guides catalog. The [21-page illustrated field book](/field-guides/austin-by-the-book/) covers 23 distinct shops, collections, historic sites and contacts. Nineteen have map pins. Four appear in the directory tables without pins. Luke Bilberry Rare Books takes appointments, Host Publications takes orders online, and ATX Book Swap and Lone Star Zine Fest announce their gatherings separately. Check the organizers for upcoming dates and venues. South Congress Books operates inside Uncommon Objects at 1602 Fortview Road. The Austin History Center reading room is on the second floor of the Faulk Building at 800 Guadalupe Street. Operator and archive information checked December 11, 2026.
 
 - [Austin Bookshops & Used Books](/apps/austin-bookshops-used-books/) opens in Hyde Park with 15 listings.
 - [Austin Zines, Art Books & Small Presses](/apps/austin-zines-art-books/) opens near Brazos and East Fifth with 11 listings.
@@ -11,6 +11,8 @@
 The book pairs TOMO Mags with Mexic-Arte Museum on foot and South Congress Books with Reverie Books by car. The history walk connects the Sampson–Henricks Building, Austin History Center and Capitol Visitors Center Gift Shop. Its Congress Avenue spread compares Koch’s 1873 view, the furniture-dealer list on page 235 of the 1885–86 directory and a modern street inset. The walking distances follow OpenStreetMap pedestrian routes.
 
 The three printed QR codes decoded to their respective maps. Proofing covered all 21 rendered pages, bookmarks, alphabetical index and directory-to-map records. Migration 0053 registers three Pro rooms under the existing visitor testing setting. The database fixture checked visitor access and room isolation across all three room pairs inside rolled-back transactions.
+
+Live browser checks at 393 px and 1280 px followed the catalog card to the reader, downloaded the published PDF and returned to the catalog. Both downloads matched the authored file byte for byte. On both screen sizes, each map opened from its topic card and printed link, rendered streets and venue pins, filtered the full table, opened directions to a verified coordinate, fit every mapped stop and admitted a visitor to its own chat. The link on page 9 opened the Sampson–Henricks Building card. The public Pages build excluded all ten new protected resources.
 
 ## 2026-12-08 — Auto Dealerships shopping guide
 
