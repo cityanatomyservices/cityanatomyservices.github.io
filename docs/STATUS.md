@@ -14,6 +14,8 @@ The two Antonelli’s tasting rooms take reservations. House Wine’s current ad
 
 All 18 PDF pages were rendered. The proof checked bookmarks, alphabetical entries, route measurements, pricing and three independently decoded map QR codes. Migration 0054 registers one Pro room per map. Visitor-access and isolation fixtures passed for all three pairs in rolled-back transactions.
 
+Live checks at 393 px and 1280 px followed the catalog card to the PDF reader and back. Both downloads matched the authored file. On each screen, all three printed map destinations and topic cards opened, streets and pins rendered, directions opened at the selected coordinates, Fit map included every matching stop, and guest chat opened in its own room. The task filters found two Texas-wine retailers, the Duval cut-to-order counter and five venues serving cheese boards. The public site excluded the ten new protected assets.
+
 ## 2026-12-11 — Austin by the Book
 
 [Austin by the Book](/shopping-guides/austin-by-the-book/) is in the Shopping & service guides catalog. The [21-page illustrated field book](/field-guides/austin-by-the-book/) covers 23 distinct shops, collections, historic sites and contacts. Nineteen have map pins. Four appear in the directory tables without pins. Luke Bilberry Rare Books takes appointments, Host Publications takes orders online, and ATX Book Swap and Lone Star Zine Fest announce their gatherings separately. Check the organizers for upcoming dates and venues. South Congress Books operates inside Uncommon Objects at 1602 Fortview Road. The Austin History Center reading room is on the second floor of the Faulk Building at 800 Guadalupe Street. Operator and archive information checked December 11, 2026.
