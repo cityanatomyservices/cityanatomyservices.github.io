@@ -1,5 +1,13 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-12 — Coil on Congress
+
+[Coil on Congress](/coil/) is a standalone mobile arcade game. Drag to turn at fixed eye height, move with the lower-left stick, hold FIRE on the right and tap 180° to turn around. Keyboard controls are WASD, arrows, Space, Q and Esc. First entry into the Capitol triggers the scripted finale. Scores stay on the device. The share button sends the public game URL.
+
+The avenue is a stylized, compressed six-block 3D reconstruction with a straight centerline, player limits at Third and Ninth and curb boundaries. Water, buildings, creatures and effects are local procedural assets. No street-view screenshots, geolocation, account or data service are used. The game is isolated from the site menus and The Cutout. Three.js is vendored with its license.
+
+Local browser checks covered simultaneous drag and fire, movement bounds, turns, a simulated run to wave four, the breach sequence, retry, pause, and control fit at 320, 375, 390, 430, 844 and 1280 px. Physical iOS and Android play testing remains open.
+
 ## 2026-12-12 — The Cutout
 
 [Play The Cutout](/cutout/) opens a public, self-contained practice game. Choose Solo or Pass & play on one device. The three interiors are illustrations. Geofence entry, rival couples, messages and pedicab dispatch are simulated. The demo uses no GPS, accounts or bookings. Share on the start or results screen sends the game URL without scores or session data.
