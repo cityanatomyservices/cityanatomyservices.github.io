@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Coil on Congress · Austin.chat</title>
+<meta name="theme-color" content="#051723">
+<meta name="description" content="Giant snakes with feet are coming out of Town Lake. Defend six blocks of Congress Avenue in this 3D Austin arcade game.">
+<link rel="canonical" href="https://austin.chat/coil/">
+<meta property="og:title" content="Coil on Congress · Austin.chat">
+<meta property="og:image" content="https://austin.chat/coil/cover.jpg">
+<meta property="og:url" content="https://austin.chat/coil/">
+<meta property="og:description" content="They came from Town Lake. Can you save the Texas Capitol? Play the 3D arcade game on your phone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307212d'/%3E%3Cpath d='M9 5H24V12H19V10H12V22H19V19H24V27H7V5Z' fill='%23ff7d42'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css?v=20261212a">
+</head>
+<body data-screen="title">
+<canvas id="field"></canvas><canvas id="overlay"></canvas>
+<div id="poster"></div>
+<header><a href="/" id="brand"><b>★</b> AUSTIN<span>.CHAT</span></a>
+<div id="nav"><button class="icon" id="share" aria-label="Share game"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg></button>
+<button id="audio" class="icon" aria-label="Mute sound"><svg viewBox="0 0 24 24"><path d="M2 9h5l6-5v16l-6-5H2zM16 8q4 4 0 8M19 5q7 7 0 14"/><path id="muteBar" d="M2 2L22 22"/></svg></button>
+<button class="icon" id="pause" aria-label="Pause game"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16M16 4v16"/></svg></button></div>
+</header>
+<main id="home">
+<h1 aria-label="Coil on Congress"><svg viewBox="0 0 365 166" aria-hidden="true">
+<defs><linearGradient id="titleColor" x2="0" y2="1"><stop stop-color="#fffada"/><stop offset="1" stop-color="#ffbf63"/></linearGradient>
+<g id="word" fill-rule="evenodd"><path d="M14 0H86L98 12V42H63V26H35V96H63V76H98V109L85 122H14L0 108V14Z M122 0H196L208 13V108L194 122H122L109 109V13ZM145 26V96H172V26Z M220 0H256V122H220Z M268 0H303V95H343V122H268Z"/></g></defs>
+<g transform="translate(21 4) skewX(-9)"><use href="#word" y="7" fill="#893017"/><use href="#word" fill="url(#titleColor)"/><path fill="#041924" d="M124 0l16 0-7 21zM179 0h16l-10 21z"/><text x="3" y="158" fill="#ff703a" font-size="30" font-family="Arial,sans-serif" font-weight="1000" textLength="341" lengthAdjust="spacing">ON CONGRESS</text></g></svg></h1>
+<div id="intro"><p>They broke out of Town Lake.<br><strong>Don’t let one reach the Capitol.</strong></p>
+<div class="row"><button id="start" class="primary" disabled>Loading…</button><button class="sub" id="help">How to play</button></div>
+<div class="record" id="record"></div></div>
+</main>
+<section id="hud">
+<div id="stats"><div id="wave">WAVE 01</div><strong id="points">000000</strong></div>
+<div id="heading"></div><div id="hint" role="status"></div>
+<div id="stick"><span></span><small>MOVE</small></div>
+<button id="fire" aria-label="Fire"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="10"/><path d="M16 1v10m0 10v10M1 16h10m10 0h10"/></svg>FIRE</button>
+<button id="turn" aria-label="Turn around 180 degrees"><svg viewBox="0 0 32 25"><path d="M26 24V13C26 1 8 1 8 13v7m-6-6 6 7 7-7" stroke-width="3"/></svg>180°</button>
+</section>
+<section id="sheet" hidden><article role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div id="sheetBody"></div></article></section>
+<div id="toast" role="status"></div>
+<script src="three.js?v=20261212a"></script>
+<script src="world.js?v=20261212a"></script>
+<script src="creatures.js?v=20261212a"></script>
+<script src="game.js?v=20261212a"></script>
+</body></html>
