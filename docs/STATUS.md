@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-12 — The Cutout
+
+[Play The Cutout](/cutout/) opens a public, self-contained practice game. Choose Solo or Pass & play on one device. The three interiors are illustrations. Geofence entry, rival couples, messages and pedicab dispatch are simulated. The demo uses no GPS, accounts or bookings. Share on the start or results screen sends the game URL without scores or session data.
+
+The site publishes the files in `cutout/` directly. The game has its own full-screen controls. It does not change the catalog or site menus. Local touch tests covered 320, 375, 390 and 430 px widths, a complete race at 390 px, and the share link fallback.
+
 ## 2026-12-11 — Austin Wine & Cheese
 
 [Austin Wine & Cheese](/shopping-guides/austin-wine-and-cheese/) is in the Shopping & service guides catalog under its existing $3 and visitor-testing settings. The [18-page illustrated field book](/field-guides/austin-wine-and-cheese/) covers 20 distinct branch and public-market locations across three maps. A venue can appear on more than one map.
