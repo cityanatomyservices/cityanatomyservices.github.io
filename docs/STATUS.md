@@ -1,5 +1,11 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-13 — Shared notes
+
+The notes page is unlisted and requests no indexing. Anyone with the URL can read and post without signing in. Names are optional, unverified and remembered in that browser. The page displays server timestamps in Austin time before each note. Use the search field for words, names or exact hashtags, select multiple tags to narrow results, or change chronological order.
+
+Migration 0055 adds an isolated append-only feed with no profile dependencies. The page polls for new entries every 15 seconds while visible. Posts are limited to 4,000 characters and the channel accepts up to 30 posts per minute. The database preflight and installed permission checks passed with rolled-back fixtures. Run `node tools/notes/check-browser.cjs` for two-browser fixtures, or add `--live` to check the published page without posting.
+
 ## 2026-12-12 — Coil on Congress
 
 [Coil on Congress](/coil/) is a standalone mobile arcade game. Drag to turn at fixed eye height, move with the lower-left stick, hold FIRE on the right and tap 180° to turn around. Keyboard controls are WASD, arrows, Space, Q and Esc. First entry into the Capitol triggers the scripted finale. Scores stay on the device. The share button sends the public game URL.
