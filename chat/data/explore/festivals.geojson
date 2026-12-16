@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-15T23:53:18.173775+00:00",
+ "generated": "2026-12-16T02:50:15.210345+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
@@ -19,8 +19,9 @@
   {
    "name": "Austin Flea",
    "url": "https://www.austinflea.net/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "No unambiguous address match in the allowed cities: 12600 Avery Ranch Blvd - Cedar Park Austin TX",
    "count": 0
   },
   {
