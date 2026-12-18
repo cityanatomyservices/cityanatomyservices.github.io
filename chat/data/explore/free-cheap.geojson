@@ -1,14 +1,14 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-18T16:34:17.520216+00:00",
+ "generated": "2026-12-18T19:34:30.803286+00:00",
  "sources": [
   {
    "name": "Austin Public Library",
    "url": "https://library.austintexas.gov/events-feed.xml",
-   "ok": false,
-   "failures": 3,
-   "count": 90,
-   "error": "3 event detail requests failed"
+   "ok": true,
+   "failures": 0,
+   "count": 87,
+   "error": ""
   },
   {
    "name": "UT Austin",
@@ -49,100 +49,13 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
     "expires": "2026-12-19T00:00:00-06:00",
     "endKnown": true
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "1f0d528ab4177d93e6a7",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.762382002,
-     30.248673996
-    ]
-   },
-   "properties": {
-    "id": "1f0d528ab4177d93e6a7",
-    "title": "Canceled - Guitar Group Meet-Up",
-    "url": "https://library.austintexas.gov/event/programs-workshops/canceled-guitar-group-meet-7775676",
-    "venue": "Twin Oaks Branch",
-    "address": "1800 S Fifth St",
-    "start": "2026-12-18T11:00:00-06:00",
-    "end": "2026-12-18T12:00:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "The Guitar Meet-Up Group is not a class but a chance for people learning guitar to practice together and help each other. Participants will need to know a little Guitar to participate.",
-    "conditions": "Adults (ages 18+) Programs & Workshops",
-    "expires": "2026-12-18T12:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "01f68296fb3b0ebfb9ae",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.690238039,
-     30.31166601
-    ]
-   },
-   "properties": {
-    "id": "01f68296fb3b0ebfb9ae",
-    "title": "Books and Babies",
-    "url": "https://library.austintexas.gov/event/books-and-babies/books-and-babies-7784196",
-    "venue": "Windsor Park Branch",
-    "address": "5833 Westminster Dr",
-    "start": "2026-12-18T12:30:00-06:00",
-    "end": "2026-12-18T13:30:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers. Very short stories are interspersed with songs, rhymes, and fingerplays for babies and parents. A brief playtime follows. Pro",
-    "conditions": "Babies (ages 0-1) Books and Babies",
-    "expires": "2026-12-18T13:30:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "218ba097ebdea4640ddb",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.742100981,
-     30.186620001
-    ]
-   },
-   "properties": {
-    "id": "218ba097ebdea4640ddb",
-    "title": "Baby playtime",
-    "url": "https://library.austintexas.gov/event/youth-programs-workshops/baby-playtime-7790113",
-    "venue": "Southeast Branch",
-    "address": "5803 Nuckols Crossing Rd",
-    "start": "2026-12-18T12:30:00-06:00",
-    "end": "2026-12-18T13:30:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Explore books and toys together. This event is for babies 0-12 months old and their caregivers.",
-    "conditions": "Babies (ages 0-1) Youth Programs & Workshops",
-    "expires": "2026-12-18T13:30:00-06:00"
    }
   },
   {
@@ -166,7 +79,7 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to hand sew felt plushies. This time, our plushies are helping us celebrate Austin Public Library's 100th Birthday with some of our favorite characters from the last century- Frog and Toad!",
@@ -195,7 +108,7 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Tin embossing ornaments have a long cross-cultural history that blends ancient metalworking traditions with later folk and holiday customs. Join us for this fun winter pastime as we make gold tin embossed ornaments to em",
@@ -224,7 +137,7 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Hand-sew your own pan dulce ornament to take home or give as a gift! We will provide all supplies and instructions needed for this program.",
@@ -253,12 +166,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -283,7 +196,7 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Combine stories with science in a special storytime at the North Austin Community Garden! We'll explore the natural world with books, songs, felts, and fingerplays. Afterward, create your own seasonal nature craft and en",
@@ -312,12 +225,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Enjoy stories, songs, and family time – in Turkish! Offered in partnership with our friends from the Austin Turkish American Association. The entire program will be in Turkish, led by a Turkish preschool teacher. Instruc",
     "conditions": "Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Storytimes",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T11:00:00-06:00"
    }
   },
   {
@@ -341,12 +254,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Do you love Pokémon? Meet up with other Pokémon enthusiasts and play a round or two of the trading card game and make a craft.Recommended for ages 5-12",
     "conditions": "Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Youth Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T12:00:00-06:00"
    }
   },
   {
@@ -370,12 +283,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Space is limited, please arrive early to get a ticket.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) All Ages Storytime · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T11:00:00-06:00"
    }
   },
   {
@@ -399,12 +312,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Jenny Robertson is a registered yoga teacher (RYT-200) trained through Practice Yoga Austin. Drawn to yoga as a way to cultivate calm and curiosity, she enjoys creating classes that are welcoming to both new and experien",
     "conditions": "Adults (ages 18+) Programs & Workshops Yoga Meditation Classes",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T11:30:00-06:00"
    }
   },
   {
@@ -428,12 +341,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Приєднуйтеся до читання українською мовою. Запрошуємо батьків та дітей віком 2-12 років. На вас чекає захопливе читання цікавих історій, а також навеликі майстерки.Come join us for Ukrainian storytime! Children ages 2-12",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Storytimes",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T11:30:00-06:00"
    }
   },
   {
@@ -457,12 +370,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Yoga Bilingüe con AneikaYoga bilingüe en español e inglés para todos los niveles de experiencia es una práctica que se enfoca en traer la atención al cuerpo y a la respiración. Esta clase ofrece movimientos suaves y tiem",
     "conditions": "Adults (ages 18+) Health & Wellness Yoga Meditation Classes Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T11:30:00-06:00"
    }
   },
   {
@@ -486,12 +399,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "We're celebrating winter with an all-ages community bash at the St. John Branch. Come enjoy festive crafts, hot cocoa, cider, and winter fun for everyone!",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Celebrations Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -515,12 +428,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Are you working on a novel, short story, or other ongoing writing project? Come to 'Writing with Miguel' and receive feedback from other writers as you share progress. This is for writers consistently working on the craf",
     "conditions": "Adults (ages 18+) Lectures, Panels & Conversations Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T13:00:00-06:00"
    }
   },
   {
@@ -544,12 +457,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for playing a variety of board games.",
     "conditions": "Adults (ages 18+) Board Games",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -573,41 +486,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Certified volunteer teams with trained therapy dogs will be waiting for kids to read stories to them. This program improves children’s reading and communication skills by employing a powerful method: reading to a dog. Op",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Barking Book Buddies",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "d9ad269ce883c482e3a2",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.772902128,
-     30.433571236
-    ]
-   },
-   "properties": {
-    "id": "d9ad269ce883c482e3a2",
-    "title": "Holiday Tech Time for Older Adults",
-    "url": "https://library.austintexas.gov/event/tech-time/holiday-tech-time-older-adults-7790557",
-    "venue": "Spicewood Springs Branch",
-    "address": "8637 Spicewood Springs Rd",
-    "start": "2026-12-19T13:00:00-06:00",
-    "end": "2026-12-19T14:30:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Want to stay connected and informed in this fast-paced technological world? Come to learn some tech tips that help you connected over the holidays. If you bring your laptop, Apple, or Android device, you will also receiv",
-    "conditions": "Adults (ages 55+) Tech Time Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -631,12 +515,41 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "We will have mini-resource kits available for folks who might need them. These are intended to help out with taking good care of yourself in a world that might not always be hospitable. Come see us if you need some thing",
     "conditions": "Teens (ages 13-18) Adults (ages 18+) Adults (ages 55+) Programs & Workshops Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "d9ad269ce883c482e3a2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.772902128,
+     30.433571236
+    ]
+   },
+   "properties": {
+    "id": "d9ad269ce883c482e3a2",
+    "title": "Holiday Tech Time for Older Adults",
+    "url": "https://library.austintexas.gov/event/tech-time/holiday-tech-time-older-adults-7790557",
+    "venue": "Spicewood Springs Branch",
+    "address": "8637 Spicewood Springs Rd",
+    "start": "2026-12-19T13:00:00-06:00",
+    "end": "2026-12-19T14:30:00-06:00",
+    "price": 0.0,
+    "priceLabel": "Free",
+    "source": "Austin Public Library",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
+    "kind": "event",
+    "allDay": false,
+    "description": "Want to stay connected and informed in this fast-paced technological world? Come to learn some tech tips that help you connected over the holidays. If you bring your laptop, Apple, or Android device, you will also receiv",
+    "conditions": "Adults (ages 55+) Tech Time Winter at the Library",
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -660,12 +573,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join our growing teens-only DnD group! Whether you’re an experienced player or just learning the basics, our Dungeon Masters will guide you through each adventure as we slay dragons and gain allies along the way. No regi",
     "conditions": "Teens (ages 13-18) Gaming · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -689,12 +602,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Teen Fellowship program gathering - come work on your magazine and podcast projects, and make content for the social media account.",
     "conditions": "Teens (ages 13-18) Youth Programs & Workshops Teen Voices",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -718,12 +631,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for a special holiday music performance from the Austin Chamber Music Center featuring duo Katie Worsham playing the flute and Mallory McHenry playing the harp.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Adults (ages 55+) Music Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -747,12 +660,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T13:25:45.429787+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Are you a crafter? Do you wish you were a crafter? We’ll focus on a different craft every month; we’ll learn the basics, we’ll learn the ins and outs, and then we’ll let loose. Come learn with us!",
     "conditions": "Adults (ages 18+) The Crafty Adult",
-    "expires": "2026-12-19T13:25:45.429787+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -776,12 +689,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -806,12 +719,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Bring your bike! Free bicycle maintenance and repair clinic. Learn mechanic skills with guidance from our volunteers.Yellow Bike & Austin Central Library are hosting monthly Bicycle Repair Clinics in the Library’s Bike C",
     "conditions": "Adults (ages 18+) Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -835,12 +748,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join Art Smart for seasonal stories and crafts.",
     "conditions": "Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Youth Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -864,12 +777,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T13:25:45.429787+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Bring your little one to stretch, sing, dance, and explore music with rhythmic instruments in both English and Spanish!¡Traiga a su pequeño favorito para estirarse, cantar, bailar y explorar la música con instrumentos rí",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Music & Movement Cuentos en español Español",
-    "expires": "2026-12-19T13:25:45.429787+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -893,12 +806,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -923,12 +836,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T13:25:45.429787+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Improve your English conversation.Talk Time is a program for English conversation practice with other English language learners and English speaking volunteers. No registration is necessary. The program is open to any ad",
     "conditions": "Adults (ages 18+) Talk Time · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T13:25:45.429787+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -952,12 +865,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Get one on one help with any computer related task. No sign-up required, first come first served. If others are waiting, please observe 30 minute time limit. Help for this session is available in English and Mandarin.",
     "conditions": "Adults (ages 18+) Computers & Technology",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -981,12 +894,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Teens 13-18 are invited to help build parts of the 3745-piece Dungeons & Dragons: Red Dragon’s Tale set! Drop in any time today, or throughout the winter break to help put the pieces together for our next community LEGO ",
     "conditions": "Teens (ages 13-18) Youth Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1010,12 +923,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Looking for a supportive community to help bring your ideas to life? Join this writing group to create something together. Whether you’re just starting a project or have writing experience, this group will be an ideal op",
     "conditions": "Adults (ages 18+) Adults (ages 55+) Writing",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1039,12 +952,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Celebrate the winter solstice with some snowy winter crafts. We have mosaics and friendship bracelets.",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Celebrations Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1068,12 +981,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Austin Public Library and Paddington Bear's author, Michael Bond, are both turning 100 this year! Celebrate with a Paddington movie and craft together.",
     "conditions": "Preschoolers (ages 3-5) Kids (ages 6-10) Celebrations Centennial Celebrations",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1097,12 +1010,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Come for an hour of STEAM stations or science design challenges. Create, build, solve, and learn more about the natural world around us. This hands-on science workshop is designed for children ages 6-10.",
     "conditions": "Kids (ages 6-10) Science and STEAM",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1126,12 +1039,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn the basics of hand sewing and make a felt plush or ornament.Aprende los conceptos básicos de la costura a mano y haz un peluche de fieltro.",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Making & Crafting Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1155,12 +1068,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Improve your English conversation.Talk Time is a program for English conversation practice with other English language learners and English speaking volunteers. No registration is necessary. The program is open to any ad",
     "conditions": "Adults (ages 18+) Talk Time · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1184,12 +1097,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1214,12 +1127,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Come learn English as a second language. No registration required.",
     "conditions": "Adults (ages 18+) Language Practice English Classes · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1243,12 +1156,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to download books and use digital Library resources. Bring in your tablet, smartphone or eReader for help navigating the Virtual Library, downloading eBooks, audiobooks, digital magazines and more! Tech Time sessio",
     "conditions": "Adults (ages 55+) Tech Time",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1272,12 +1185,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Playing is learning! Play is a great way to help develop and reinforce early literacy skills. This program is designed to give caregivers and their children time to explore together.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Early Literacy Playgroup",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1301,12 +1214,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Get one on one help with any computer related task. No sign-up required, first come first served. If others are waiting, please observe 30 minute time limit. Help for this session is available in English and limited Span",
     "conditions": "Adults (ages 18+) Computers & Technology",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1330,12 +1243,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Visit the Spicewood Springs Branch Library for a monthly Memory Café on the 4th Tuesday of the month, 11 AM – 12PM. Memory Cafés are welcoming social gatherings for people living with dementia and their caregivers. If yo",
     "conditions": "Adults (ages 55+) Conversation Café · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1359,12 +1272,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers. Very short stories are interspersed with songs, rhymes, and fingerplays for babies and parents. A brief playtime follows. Pro",
     "conditions": "Babies (ages 0-1) Books and Babies",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1388,12 +1301,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Practiquemos Español is not a Spanish class, but rather a place to fine-tune your Spanish in a relaxed environment under the guidance of a Spanish-speaking facilitator. Participants will need to know a little Spanish to ",
     "conditions": "Adults (ages 18+) Practiquemos Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1417,12 +1330,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Drop in for informal talk and tea to share your thoughts about what you're reading. Don't know what to read? Here's a perfect opportunity to pick up a few recommendations.",
     "conditions": "Adults (ages 18+) Steeped in Books",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1446,12 +1359,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Practiquemos Español is not a Spanish class, but rather a place to fine-tune your Spanish in a relaxed environment under the guidance of a Spanish-speaking facilitator. Participants will need to know a little Spanish to ",
     "conditions": "Adults (ages 18+) Practiquemos Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1475,12 +1388,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1505,12 +1418,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Storytime programs introduce young children to books, rhymes, music and other fun activities. Austin Public Library offers programs matched to the typical attention spans and developmental levels of different ages of chi",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Storytimes Cuentos en español Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1534,12 +1447,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for a holistic and accessible yoga class for adults of all ages, focusing on improving flexibility, strength, and balance through adaptive yoga. Each session incorporates mindfulness breath work, movement, mudras",
     "conditions": "Adults (ages 18+) Health & Wellness Yoga Meditation Classes",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1563,12 +1476,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Storytime programs introduce young children to books, rhymes, music and other fun activities. Austin Public Library offers programs matched to the typical attention spans and developmental levels of different ages of chi",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Storytimes Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1592,12 +1505,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for a casual bi-monthly gathering for seniors at Windsor Park Library during our Senior Social Hours! Where you can enjoy light refreshments, activities, games and engaging conversations.Acompáñenos a una reunión",
     "conditions": "Adults (ages 55+) Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1621,12 +1534,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us at the Terrazas Branch Library, the 4th Wednesday of the month and learn about our Seed Collection. Bring your own seeds to share or help us process donations for the Seed Collection to keep it growing.",
     "conditions": "Adults (ages 18+) Nature and the Environment",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1650,12 +1563,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1680,12 +1593,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1710,12 +1623,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1740,12 +1653,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "A place where kids can learn, practice, and excel in the game of chess. We have 2 experienced instructors who make it their mission to teach the next generation of chess players. Un lugar donde los niños pueden aprender,",
     "conditions": "Tweens (ages 9-12) Teens (ages 13-18) Chess Club Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1769,12 +1682,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to play chess, have fun, and improve your skills. Free program run by teen volunteers. For ages 5 and up!",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Chess Club",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1798,12 +1711,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for playing a variety of board games.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Board Games",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1827,12 +1740,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Come join host Sari Fujimaru of Mindful Living as she guides attendees through Value Clarification, Visualization Practice, and the creation of a personal Vision Board for 2027. Supplies will be provided for the first 30",
     "conditions": "Adults (ages 18+) Making & Crafting",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1856,12 +1769,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Come play the spotlight game of the month or enjoy any of our wide range of modern and traditional board games. We play large print games too!",
     "conditions": "Adults (ages 18+) Gaming",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1885,12 +1798,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1915,12 +1828,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -1945,12 +1858,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Improve your English conversation.Talk Time is a program for English conversation practice with other English language learners and English speaking volunteers. No registration is necessary. The program is open to any ad",
     "conditions": "Adults (ages 18+) Talk Time · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -1974,12 +1887,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Storytime for children aged 5 and under and their parents, featuring stories, songs, fingerplays, and rhymes. Program length can vary.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) All Ages Storytime",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2003,12 +1916,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Get one on one help with any computer related task. No sign-up required, first come first served. If others are waiting, please observe 30 minute time limit. Help for this session is available in English and Mandarin.",
     "conditions": "Adults (ages 18+) Computers & Technology",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2032,12 +1945,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for a monthly book club at the Twin Oaks Branch. Books are provided at the book club for the next session. Inquire at the desk. Recommended for ages 50 and up.",
     "conditions": "Adults (ages 55+) Book Clubs",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2061,12 +1974,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "With Legos, you can build anything you can imagine and tell any story you can dream up. Come to the Lego Lab to hear, see, make, and create different stories, all while building with Legos provided by the Library! Progra",
     "conditions": "Preschoolers (ages 3-5) Kids (ages 6-10) Lego Lab",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2090,12 +2003,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Stop wondering why we're here & go dust off your rocket launchers so you can time that perfect jump - it's time for an old-school LAN Party!Every fourth Monday of the month, join us at Howson for a night of epic multipla",
     "conditions": "Adults (ages 18+) Gaming",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2119,70 +2032,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Explore your creative voice in this five-part series designed for artists at any stage. Over three hands-on painting classes, participants will build foundational skills in acrylics, explore the elements of design, and b",
     "conditions": "Kids (ages 6-10) Teens (ages 13-18) Adults (ages 18+) Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "b9785c8d9a3cdfba0e13",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.733440966,
-     30.259904992
-    ]
-   },
-   "properties": {
-    "id": "b9785c8d9a3cdfba0e13",
-    "title": "Canceled - English Practice / Hablemos Inglés",
-    "url": "https://library.austintexas.gov/event/talk-time/canceled-english-practice-hablemos-ingles-7775406",
-    "venue": "Terrazas Branch",
-    "address": "1105 E Cesar Chavez St",
-    "start": "2026-12-28T18:00:00-06:00",
-    "end": "2026-12-28T19:00:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Improve your English conversation.Talk Time is a program for English conversation practice with other English language learners and English speaking volunteers. No registration is necessary. The program is open to any ad",
-    "conditions": "Adults (ages 18+) Talk Time · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "ba7eaba95bc7c8ba636c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.740733976,
-     30.323460982
-    ]
-   },
-   "properties": {
-    "id": "ba7eaba95bc7c8ba636c",
-    "title": "Mending Circle at Yarborough",
-    "url": "https://library.austintexas.gov/event/making-crafting/mending-circle-yarborough-7778088",
-    "venue": "Yarborough Branch",
-    "address": "2200 Hancock Dr",
-    "start": "2026-12-28T18:00:00-06:00",
-    "end": "2026-12-28T19:30:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Our Mending Circle is the perfect opportunity to mend, repair, and breathe new life into your well-loved clothes and textiles. Whether you're a beginner or an experienced mender, this in-person event is open to all. Brin",
-    "conditions": "Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Making & Crafting",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2206,12 +2061,70 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us at Spicewood Springs for our board game meetups! Browse our variety of board games or feel free to bring a personal favorite. Recommended for ages 10 and up.",
     "conditions": "Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Board Games",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ba7eaba95bc7c8ba636c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.740733976,
+     30.323460982
+    ]
+   },
+   "properties": {
+    "id": "ba7eaba95bc7c8ba636c",
+    "title": "Mending Circle at Yarborough",
+    "url": "https://library.austintexas.gov/event/making-crafting/mending-circle-yarborough-7778088",
+    "venue": "Yarborough Branch",
+    "address": "2200 Hancock Dr",
+    "start": "2026-12-28T18:00:00-06:00",
+    "end": "2026-12-28T19:30:00-06:00",
+    "price": 0.0,
+    "priceLabel": "Free",
+    "source": "Austin Public Library",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
+    "kind": "event",
+    "allDay": false,
+    "description": "Our Mending Circle is the perfect opportunity to mend, repair, and breathe new life into your well-loved clothes and textiles. Whether you're a beginner or an experienced mender, this in-person event is open to all. Brin",
+    "conditions": "Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Making & Crafting",
+    "expires": "2026-12-19T19:34:30.803286+00:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "b9785c8d9a3cdfba0e13",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.733440966,
+     30.259904992
+    ]
+   },
+   "properties": {
+    "id": "b9785c8d9a3cdfba0e13",
+    "title": "Canceled - English Practice / Hablemos Inglés",
+    "url": "https://library.austintexas.gov/event/talk-time/canceled-english-practice-hablemos-ingles-7775406",
+    "venue": "Terrazas Branch",
+    "address": "1105 E Cesar Chavez St",
+    "start": "2026-12-28T18:00:00-06:00",
+    "end": "2026-12-28T19:00:00-06:00",
+    "price": 0.0,
+    "priceLabel": "Free",
+    "source": "Austin Public Library",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
+    "kind": "event",
+    "allDay": false,
+    "description": "Improve your English conversation.Talk Time is a program for English conversation practice with other English language learners and English speaking volunteers. No registration is necessary. The program is open to any ad",
+    "conditions": "Adults (ages 18+) Talk Time · Check the organizer for registration or capacity limits.",
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2235,12 +2148,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -2265,12 +2178,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Enjoy books and toys, and meet other families. This event is for toddlers and their caregivers.",
     "conditions": "Toddlers (ages 1-3) Youth Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2294,12 +2207,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to download books and use digital Library resources. Bring in your tablet, smartphone or eReader for help navigating the Virtual Library, downloading eBooks, audiobooks, digital magazines and more! Tech Time sessio",
     "conditions": "Adults (ages 55+) Tech Time",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2323,12 +2236,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Get one on one help with any computer related task. No sign-up required, first come first served. If others are waiting, please observe 30 minute time limit. Help for this session is available in English and limited Span",
     "conditions": "Adults (ages 18+) Computers & Technology",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2352,12 +2265,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Playing is learning! Play is a great way to help develop and reinforce early literacy skills. This program is designed to give caregivers and their children time to explore together.",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Early Literacy Playgroup",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2381,12 +2294,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Playing is learning! Play is a great way to help develop and reinforce early literacy skills. This program is designed to give caregivers and their children time to explore together.",
     "conditions": "Toddlers (ages 1-3) Early Literacy Playgroup",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2410,12 +2323,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers. Very short stories are interspersed with songs, rhymes, and fingerplays for babies and parents. A brief playtime follows. Pro",
     "conditions": "Babies (ages 0-1) Books and Babies",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2439,12 +2352,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to hand sew felt plushies. Make a felt star and add in your wish for the new year.",
     "conditions": "Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Youth Programs & Workshops Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2468,12 +2381,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Drop in for informal talk and tea to share your thoughts about what you're reading. Don't know what to read? Here's a perfect opportunity to pick up a few recommendations.",
     "conditions": "Adults (ages 18+) Steeped in Books",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2497,12 +2410,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Gather with other families in the community on Tuesday nights to play in the children's area, make some art, build with Legos, and check out books!",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Youth Programs & Workshops",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2526,12 +2439,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Practiquemos Español is not a Spanish class, but rather a place to fine-tune your Spanish in a relaxed environment under the guidance of a Spanish-speaking facilitator. Participants will need to know a little Spanish to ",
     "conditions": "Adults (ages 18+) Practiquemos Español",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2555,12 +2468,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join the Innovate Digital Makerspace for an Intro to 3D Printing workshop where you'll learn how to 3D model an eyewear holder.Files created during the workshop will be 3D printed and available for pickup a few days late",
     "conditions": "Adults (ages 18+) Computers & Technology APL Innovate · Check the organizer for registration or capacity limits.",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2584,12 +2497,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "This program is for adults 18+ only please.",
     "conditions": "Adults (ages 18+) Book Clubs True Crime Book Club",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2613,12 +2526,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Let's ease back into our Spicy Reads with a cute & steamy holiday romance. December's spicy selection is \"Can I Tell You Something?\" by Holly June Smith. I've been told the real heat comes from listening to the audiobook",
     "conditions": "Adults (ages 18+) Book Clubs",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2642,12 +2555,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -2672,12 +2585,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Bring your favorite little one to stretch, sing, dance & explore music with rhythm instruments! Program length can vary. Focuses on the Sing and Play recommendations for early literacy which helps develops gross motor sk",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Music & Movement",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2701,12 +2614,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for some mindful movement on Wednesday's each week. This class will focus on strengthening and stretching the body, cultivating a calm and centered mind and breathing. We will make use of blocks, straps, the wall",
     "conditions": "Adults (ages 18+) Adults (ages 55+) Health & Wellness Yoga Meditation Classes",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2730,12 +2643,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers. Very short stories are interspersed with songs, rhymes, and fingerplays for babies and parents. A brief playtime follows. Pro",
     "conditions": "Babies (ages 0-1) Books and Babies",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2759,12 +2672,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Learn to keep the beat at the Carver Branch Library. This free beginner’s drumming class is open to anyone ages 10 and up and uses drum mats to teach basic rhythm skills in a fun, supportive setting. The class is limited",
     "conditions": "Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Adults (ages 55+) Music",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2788,12 +2701,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "The first feature-length comedy by Charlie Chaplin which charts the hapless prospector's search for fortune in the Klondike and his discovery of romance, forever cemented the iconic status of Chaplin and his Little Tramp",
     "conditions": "Adults (ages 18+) Movies",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2817,12 +2730,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-19T16:34:17.520216+00:00",
+    "expires": "2026-12-19T19:34:30.803286+00:00",
     "endKnown": true
    }
   },
@@ -2847,12 +2760,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Join us for storytime and a messy art activity with your young child!",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) All Ages Storytime",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2876,12 +2789,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Celebrate the New Year at Little Walnut Creek Branch with a special storytime, crafts, dance party, count-down to the NOON-year, balloon drop, and sparkling juice toast!¡Celebra el Año Nuevo en la sucursal Little Walnut ",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Celebrations Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2905,12 +2818,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "We are celebrating our way into 2027 with a family dance party and a variety of festive crafts! We’ll ring in the New Year at noon with a countdown, a juice toast, and a big balloon drop. Come celebrate with us! Recommen",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Celebrations Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2934,12 +2847,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "Celebrate with the Library!",
     "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Celebrations Winter at the Library",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   },
   {
@@ -2963,12 +2876,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "Austin Public Library",
-    "checked": "2026-12-18T16:34:17.520216+00:00",
+    "checked": "2026-12-18T19:34:30.803286+00:00",
     "kind": "event",
     "allDay": false,
     "description": "With Legos, you can build anything you can imagine and tell any story you can dream up. Come to the Lego Lab to hear, see, make, and create different stories, all while building with Legos provided by the Library! Progra",
     "conditions": "Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Lego Lab",
-    "expires": "2026-12-19T16:34:17.520216+00:00"
+    "expires": "2026-12-19T19:34:30.803286+00:00"
    }
   }
  ]
