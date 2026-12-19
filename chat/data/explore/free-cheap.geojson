@@ -1,14 +1,14 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-19T19:19:40.358485+00:00",
+ "generated": "2026-12-19T22:19:21.753420+00:00",
  "sources": [
   {
    "name": "Austin Public Library",
    "url": "https://library.austintexas.gov/events-feed.xml",
-   "ok": true,
-   "failures": 0,
-   "count": 75,
-   "error": ""
+   "ok": false,
+   "failures": 1,
+   "count": 69,
+   "error": "https://data.austintexas.gov/resource/tc36-hn4j.json: unavailable after 3 attempts: HTTP Error 503: Service Temporarily Unavailable"
   },
   {
    "name": "UT Austin",
@@ -49,42 +49,13 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
     "expires": "2026-12-20T00:00:00-06:00",
     "endKnown": true
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "91e3647d89d3ab18485e",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.751692979,
-     30.266101984
-    ]
-   },
-   "properties": {
-    "id": "91e3647d89d3ab18485e",
-    "title": "Teen Library Fellowship Convening",
-    "url": "https://library.austintexas.gov/event/youth-programs-workshops/teen-library-fellowship-convening-7784211",
-    "venue": "Central Library",
-    "address": "710 W Cesar Chavez St",
-    "start": "2026-12-19T13:30:00-06:00",
-    "end": "2026-12-19T15:30:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Teen Fellowship program gathering - come work on your magazine and podcast projects, and make content for the social media account.",
-    "conditions": "Teens (ages 13-18) Youth Programs & Workshops Teen Voices",
-    "expires": "2026-12-19T15:30:00-06:00"
    }
   },
   {
@@ -118,64 +89,6 @@
   },
   {
    "type": "Feature",
-   "id": "d6ae27249aef95a4ac1d",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.740733976,
-     30.323460982
-    ]
-   },
-   "properties": {
-    "id": "d6ae27249aef95a4ac1d",
-    "title": "The Crafty Adult - Glass Beaded Earrings & Necklaces",
-    "url": "https://library.austintexas.gov/event/crafty-adult/crafty-adult-7778102",
-    "venue": "Yarborough Branch",
-    "address": "2200 Hancock Dr",
-    "start": "2026-12-19T14:00:00-06:00",
-    "end": "2026-12-19T16:00:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Are you a crafter? Do you wish you were a crafter? We’ll focus on a different craft every month; we’ll learn the basics, we’ll learn the ins and outs, and then we’ll let loose. Come learn with us!",
-    "conditions": "Adults (ages 18+) The Crafty Adult",
-    "expires": "2026-12-19T16:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "f7ec6476b04e67b8fd35",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.762382002,
-     30.248673996
-    ]
-   },
-   "properties": {
-    "id": "f7ec6476b04e67b8fd35",
-    "title": "Austin Chamber Music Center Holiday Concert",
-    "url": "https://library.austintexas.gov/event/music/austin-chamber-music-center-holiday-concert-7789529",
-    "venue": "Twin Oaks Branch",
-    "address": "1800 S Fifth St",
-    "start": "2026-12-19T14:00:00-06:00",
-    "end": "2026-12-19T15:00:00-06:00",
-    "price": 0.0,
-    "priceLabel": "Free",
-    "source": "Austin Public Library",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
-    "kind": "event",
-    "allDay": false,
-    "description": "Join us for a special holiday music performance from the Austin Chamber Music Center featuring duo Katie Worsham playing the flute and Mallory McHenry playing the harp.",
-    "conditions": "Babies (ages 0-1) Toddlers (ages 1-3) Preschoolers (ages 3-5) Kids (ages 6-10) Tweens (ages 9-12) Teens (ages 13-18) Adults (ages 18+) Adults (ages 55+) Music Winter at the Library",
-    "expires": "2026-12-19T15:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
    "id": "c845c8f13043f84c704e",
    "geometry": {
     "type": "Point",
@@ -195,12 +108,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -312,12 +225,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -603,12 +516,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -894,12 +807,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1069,12 +982,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1099,12 +1012,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1129,12 +1042,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1304,12 +1217,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1334,12 +1247,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -1654,12 +1567,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -2061,12 +1974,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -2236,12 +2149,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
@@ -2411,12 +2324,12 @@
     "price": 0.0,
     "priceLabel": "Free",
     "source": "UT Austin",
-    "checked": "2026-12-19T19:19:40.358485+00:00",
+    "checked": "2026-12-19T22:19:21.753420+00:00",
     "kind": "event",
     "allDay": true,
     "description": "",
     "conditions": "Check organizer for admission, registration and schedule details.",
-    "expires": "2026-12-20T19:19:40.358485+00:00",
+    "expires": "2026-12-20T22:19:21.753420+00:00",
     "endKnown": true
    }
   },
