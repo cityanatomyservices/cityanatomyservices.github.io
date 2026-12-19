@@ -1,13 +1,12 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-19T00:54:27.075751+00:00",
+ "generated": "2026-12-19T03:49:45.699761+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
    "url": "https://antonesnightclub.com/",
-   "ok": false,
-   "failures": 1,
-   "error": "The read operation timed out",
+   "ok": true,
+   "failures": 0,
    "count": 0
   },
   {
@@ -105,8 +104,9 @@
   {
    "name": "Waterloo Greenway programs",
    "url": "https://waterloogreenway.org/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "HTTP Error 403: Forbidden",
    "count": 0
   }
  ],
