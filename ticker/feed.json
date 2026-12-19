@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:13:51.267883+00:00",
+  "generated": "2026-12-19T17:04:12.512882+00:00",
   "sources": [
     {
       "name": "KUT",
@@ -13,7 +13,7 @@
       "publisher": "kxan",
       "url": "https://www.kxan.com/news/local/austin/feed/",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "name": "Austin Chronicle news",
@@ -48,7 +48,7 @@
       "publisher": "kvue",
       "url": "https://www.kvue.com/feeds/syndication/rss/news/local",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Austin Monthly",
@@ -93,5 +93,33 @@
       "count": 0
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Austin Police search for aggravated robbery suspect",
+      "url": "https://www.kxan.com/news/crime/austin-police-search-for-aggravated-robbery-suspect/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-19T14:56:57+00:00",
+      "expires": "2026-12-20T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "Nice weekend ahead, but a strong front incoming",
+      "url": "https://www.kxan.com/weather/forecast/nice-weekend-ahead-but-a-strong-front-incoming/",
+      "source": "KXAN",
+      "category": "headlines",
+      "published": "2026-12-19T13:16:23+00:00",
+      "expires": "2026-12-20T00:00:00-06:00",
+      "publisher": "kxan"
+    },
+    {
+      "title": "Forecast: Warmup ahead before severe storm risk and a major Christmas cooldown",
+      "url": "https://www.kvue.com/article/weather/forecast/austin-weather-central-texas-forecast/269-43840919",
+      "source": "KVUE",
+      "category": "headlines",
+      "published": "2026-12-19T15:12:35+00:00",
+      "expires": "2026-12-20T00:00:00-06:00",
+      "publisher": "kvue"
+    }
+  ]
 }
