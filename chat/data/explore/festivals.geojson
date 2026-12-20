@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-20T15:49:40.897572+00:00",
+ "generated": "2026-12-20T18:49:56.929206+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
@@ -104,8 +104,9 @@
   {
    "name": "Waterloo Greenway programs",
    "url": "https://waterloogreenway.org/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "HTTP Error 403: Forbidden",
    "count": 0
   }
  ],
