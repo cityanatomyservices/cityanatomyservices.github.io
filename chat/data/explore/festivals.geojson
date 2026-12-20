@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-20T05:40:41.982040+00:00",
+ "generated": "2026-12-20T08:49:48.455362+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
@@ -69,8 +69,9 @@
   {
    "name": "Blanton Museum of Art",
    "url": "https://blantonmuseum.org/programs/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "<urlopen error timed out>",
    "count": 0
   },
   {
@@ -104,8 +105,9 @@
   {
    "name": "Waterloo Greenway programs",
    "url": "https://waterloogreenway.org/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "HTTP Error 403: Forbidden",
    "count": 0
   }
  ],
