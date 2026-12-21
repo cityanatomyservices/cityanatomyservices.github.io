@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-21T17:19:59.698486+00:00",
+ "generated": "2026-12-21T20:20:00.979764+00:00",
  "sources": [
   {
    "name": "Antone’s Nightclub",
@@ -21,7 +21,7 @@
    "url": "https://www.austinflea.net/",
    "ok": false,
    "failures": 1,
-   "error": "No unambiguous address match in the allowed cities: 12600 Avery Ranch Blvd - Cedar Park Austin TX",
+   "error": "<urlopen error [Errno 101] Network is unreachable>",
    "count": 0
   },
   {
@@ -104,8 +104,9 @@
   {
    "name": "Waterloo Greenway programs",
    "url": "https://waterloogreenway.org/events/",
-   "ok": true,
-   "failures": 0,
+   "ok": false,
+   "failures": 1,
+   "error": "HTTP Error 403: Forbidden",
    "count": 0
   }
  ],
