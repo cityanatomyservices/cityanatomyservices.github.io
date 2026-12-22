@@ -1,21 +1,21 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-22T16:49:47.509500+00:00",
+ "generated": "2026-12-22T19:39:41.743048+00:00",
  "sources": [
   {
    "name": "Alamo Drafthouse",
    "url": "https://drafthouse.com/austin",
-   "ok": true,
-   "failures": 0,
-   "count": 499,
-   "error": ""
+   "ok": false,
+   "failures": 1,
+   "count": 496,
+   "error": "'NoneType' object is not subscriptable"
   },
   {
    "name": "Bullock Museum IMAX",
    "url": "https://www.thestoryoftexas.com/calendar/",
    "ok": true,
    "failures": 0,
-   "count": 29,
+   "count": 27,
    "error": ""
   },
   {
@@ -345,50 +345,6 @@
       "start": "2026-12-22T22:15:00-06:00",
       "url": "https://drafthouse.com/austin/show/dune-part-three",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-585b62929a3c15107e28",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-585b62929a3c15107e28",
-    "title": "Horse Power",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T11:00:00-06:00",
-    "end": "2026-12-22T15:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T15:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T11:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
-      "format": "IMAX 3D"
-     },
-     {
-      "start": "2026-12-22T15:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
-      "format": "IMAX 3D"
      }
     ]
    }
@@ -739,114 +695,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-19c3bef0b85ec2407e26",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-19c3bef0b85ec2407e26",
-    "title": "Dune: Part Three",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T11:45:00-06:00",
-    "end": "2026-12-22T23:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://austin.violetcrown.com/movie/dune-part-three/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T11:45:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4135034/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T12:35:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535887/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T15:50:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535889/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T18:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4135036/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T19:05:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535891/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T22:20:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535893/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T23:00:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4135037/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-d165dcf77f19c9183b60",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7047,
-     30.2983
-    ]
-   },
-   "properties": {
-    "id": "movie-d165dcf77f19c9183b60",
-    "title": "HEXED",
-    "venue": "Alamo Drafthouse Mueller",
-    "address": "1911 Aldrich St, Mueller",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T11:45:00-06:00",
-    "end": "2026-12-22T11:45:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T11:45:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://drafthouse.com/austin/show/hexed",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG · 120 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T11:45:00-06:00",
-      "url": "https://drafthouse.com/austin/show/hexed",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-5bc53a7441bc8b87d0c5",
    "geometry": {
     "type": "Point",
@@ -905,119 +753,6 @@
       "start": "2026-12-22T23:15:00-06:00",
       "url": "https://drafthouse.com/austin/show/avengers-doomsday",
       "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-151e0560207cca6fcc37",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7481387,
-     30.2657646
-    ]
-   },
-   "properties": {
-    "id": "movie-151e0560207cca6fcc37",
-    "title": "Avengers: Doomsday",
-    "venue": "Violet Crown Austin",
-    "address": "434 West 2nd St., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T12:00:00-06:00",
-    "end": "2026-12-22T22:20:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T22:20:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://austin.violetcrown.com/movie/avengers-doomsday/",
-    "source": "Violet Crown Austin",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T12:00:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729259/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T13:15:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535888/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T15:35:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729260/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T16:30:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535890/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T19:05:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729261/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T19:45:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535892/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T21:30:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729262/",
-      "format": ""
-     },
-     {
-      "start": "2026-12-22T22:20:00-06:00",
-      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535894/",
-      "format": ""
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-439c2acc687b14451ce2",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-439c2acc687b14451ce2",
-    "title": "Superhuman Body",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T12:00:00-06:00",
-    "end": "2026-12-22T12:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T12:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T12:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
-      "format": "IMAX 3D"
      }
     ]
    }
@@ -1135,45 +870,6 @@
      {
       "start": "2026-12-22T22:45:00-06:00",
       "url": "https://drafthouse.com/austin/show/dune-part-three",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-7ddb0641155a0cad55af",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.8048,
-     30.4801
-    ]
-   },
-   "properties": {
-    "id": "movie-7ddb0641155a0cad55af",
-    "title": "THE HOLIDAY 20TH ANNIVERSARY",
-    "venue": "Alamo Drafthouse Lakeline",
-    "address": "14028 N US Highway 183, Austin, TX 78717",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T12:20:00-06:00",
-    "end": "2026-12-22T12:20:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T12:20:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://drafthouse.com/austin/show/the-holiday-20th-anniversary",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "PG13 · 150 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T12:20:00-06:00",
-      "url": "https://drafthouse.com/austin/show/the-holiday-20th-anniversary",
       "format": "Digital"
      }
     ]
@@ -1403,84 +1099,6 @@
   },
   {
    "type": "Feature",
-   "id": "movie-1a6686e5da41dbda4c13",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7634,
-     30.2559
-    ]
-   },
-   "properties": {
-    "id": "movie-1a6686e5da41dbda4c13",
-    "title": "BEHEMOTH!",
-    "venue": "Alamo Drafthouse South Lamar",
-    "address": "1120 South Lamar Blvd, Austin, TX",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T13:00:00-06:00",
-    "end": "2026-12-22T13:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T13:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://drafthouse.com/austin/show/behemoth",
-    "source": "Alamo Drafthouse",
-    "tags": [
-     "dine-in"
-    ],
-    "conditions": "R · 142 min · Dine-in food and drinks cost extra. Check age policies and ticket availability.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T13:00:00-06:00",
-      "url": "https://drafthouse.com/austin/show/behemoth",
-      "format": "Digital"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "movie-116bbf2ac826ddfc149c",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.7390687,
-     30.280337
-    ]
-   },
-   "properties": {
-    "id": "movie-116bbf2ac826ddfc149c",
-    "title": "Deep in the Heart: A Texas Wildlife Story",
-    "venue": "Bullock Museum IMAX",
-    "address": "1800 Congress Ave., Austin, TX 78701",
-    "kind": "movie",
-    "price": null,
-    "priceLabel": "Check ticket price",
-    "start": "2026-12-22T13:00:00-06:00",
-    "end": "2026-12-22T13:00:01-06:00",
-    "endKnown": false,
-    "day": "2026-12-22",
-    "expires": "2026-12-22T13:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
-    "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
-    "source": "Bullock Museum IMAX",
-    "tags": [
-     "imax"
-    ],
-    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
-    "showtimes": [
-     {
-      "start": "2026-12-22T13:00:00-06:00",
-      "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
-      "format": "IMAX"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
    "id": "movie-8213898e40b9936c088b",
    "geometry": {
     "type": "Point",
@@ -1551,7 +1169,7 @@
     "endKnown": false,
     "day": "2026-12-22",
     "expires": "2026-12-22T14:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -1755,6 +1373,168 @@
   },
   {
    "type": "Feature",
+   "id": "movie-585b62929a3c15107e28",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7390687,
+     30.280337
+    ]
+   },
+   "properties": {
+    "id": "movie-585b62929a3c15107e28",
+    "title": "Horse Power",
+    "venue": "Bullock Museum IMAX",
+    "address": "1800 Congress Ave., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-22T15:00:00-06:00",
+    "end": "2026-12-22T15:00:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-22",
+    "expires": "2026-12-22T15:00:00-06:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
+    "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
+    "source": "Bullock Museum IMAX",
+    "tags": [
+     "imax"
+    ],
+    "conditions": "Tickets sold separately from museum admission. Check the museum for availability and age guidance.",
+    "showtimes": [
+     {
+      "start": "2026-12-22T15:00:00-06:00",
+      "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
+      "format": "IMAX 3D"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "movie-151e0560207cca6fcc37",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7481387,
+     30.2657646
+    ]
+   },
+   "properties": {
+    "id": "movie-151e0560207cca6fcc37",
+    "title": "Avengers: Doomsday",
+    "venue": "Violet Crown Austin",
+    "address": "434 West 2nd St., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-22T15:35:00-06:00",
+    "end": "2026-12-22T22:20:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-22",
+    "expires": "2026-12-22T22:20:00-06:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
+    "url": "https://austin.violetcrown.com/movie/avengers-doomsday/",
+    "source": "Violet Crown Austin",
+    "tags": [
+     "dine-in"
+    ],
+    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
+    "showtimes": [
+     {
+      "start": "2026-12-22T15:35:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729260/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T16:30:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535890/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T19:05:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729261/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T19:45:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535892/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T21:30:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729262/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T22:20:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4535894/",
+      "format": ""
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "movie-19c3bef0b85ec2407e26",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7481387,
+     30.2657646
+    ]
+   },
+   "properties": {
+    "id": "movie-19c3bef0b85ec2407e26",
+    "title": "Dune: Part Three",
+    "venue": "Violet Crown Austin",
+    "address": "434 West 2nd St., Austin, TX 78701",
+    "kind": "movie",
+    "price": null,
+    "priceLabel": "Check ticket price",
+    "start": "2026-12-22T15:50:00-06:00",
+    "end": "2026-12-22T23:00:01-06:00",
+    "endKnown": false,
+    "day": "2026-12-22",
+    "expires": "2026-12-22T23:00:00-06:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
+    "url": "https://austin.violetcrown.com/movie/dune-part-three/",
+    "source": "Violet Crown Austin",
+    "tags": [
+     "dine-in"
+    ],
+    "conditions": "PG-13 · Dining and drinks available; charged separately. Check ticket availability.",
+    "showtimes": [
+     {
+      "start": "2026-12-22T15:50:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535889/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T18:15:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4135036/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T19:05:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535891/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T22:20:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4535893/",
+      "format": ""
+     },
+     {
+      "start": "2026-12-22T23:00:00-06:00",
+      "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4135037/",
+      "format": ""
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "movie-7cdfe10d8c89a16ecb03",
    "geometry": {
     "type": "Point",
@@ -1776,7 +1556,7 @@
     "endKnown": false,
     "day": "2026-12-22",
     "expires": "2026-12-22T16:00:00-06:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -2501,8 +2281,8 @@
     "end": "2026-12-23T22:25:01-06:00",
     "endKnown": false,
     "day": "2026-12-23",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://austin.violetcrown.com/movie/avengers-doomsday/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -2585,8 +2365,8 @@
     "end": "2026-12-23T23:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-23",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://austin.violetcrown.com/movie/dune-part-three/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -3407,8 +3187,8 @@
     "end": "2026-12-23T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-23",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -4612,8 +4392,8 @@
     "end": "2026-12-24T08:20:01-06:00",
     "endKnown": false,
     "day": "2026-12-24",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://austin.violetcrown.com/movie/dune-part-three/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -5464,8 +5244,8 @@
     "end": "2026-12-24T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-24",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -6047,8 +5827,8 @@
     "end": "2026-12-24T18:40:01-06:00",
     "endKnown": false,
     "day": "2026-12-24",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://austin.violetcrown.com/movie/the-debut/",
     "source": "Violet Crown Austin",
     "tags": [
@@ -10790,8 +10570,8 @@
     "end": "2026-12-26T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-26",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -13181,8 +12961,8 @@
     "end": "2026-12-27T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-27",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -14614,8 +14394,8 @@
     "end": "2026-12-28T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-28",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15247,8 +15027,8 @@
     "end": "2026-12-28T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-28",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15448,8 +15228,8 @@
     "end": "2026-12-28T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-28",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15580,8 +15360,8 @@
     "end": "2026-12-28T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-28",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -15756,8 +15536,8 @@
     "end": "2026-12-28T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-28",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17252,8 +17032,8 @@
     "end": "2026-12-29T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-29",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -17777,8 +17557,8 @@
     "end": "2026-12-29T12:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-29",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/superhuman-body/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18002,8 +17782,8 @@
     "end": "2026-12-29T13:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-29",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18159,8 +17939,8 @@
     "end": "2026-12-29T14:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-29",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -18330,8 +18110,8 @@
     "end": "2026-12-29T16:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-29",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -19772,8 +19552,8 @@
     "end": "2026-12-30T19:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-30",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -21804,8 +21584,8 @@
     "end": "2026-12-31T15:00:01-06:00",
     "endKnown": false,
     "day": "2026-12-31",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -22801,8 +22581,8 @@
     "end": "2027-01-01T19:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-01",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -24044,8 +23824,8 @@
     "end": "2027-01-02T19:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-02",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -25394,8 +25174,8 @@
     "end": "2027-01-03T19:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-03",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/dune-part-three-202612/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26562,8 +26342,8 @@
     "end": "2027-01-04T16:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-04",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/train-time-202609/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26606,8 +26386,8 @@
     "end": "2027-01-04T12:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-04",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/horse-power-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26645,8 +26425,8 @@
     "end": "2027-01-04T13:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-04",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/deep-in-the-heart-2026/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26684,8 +26464,8 @@
     "end": "2027-01-04T14:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-04",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/lost-wolves-of-yellowstone/",
     "source": "Bullock Museum IMAX",
     "tags": [
@@ -26723,8 +26503,8 @@
     "end": "2027-01-04T15:00:01-06:00",
     "endKnown": false,
     "day": "2027-01-04",
-    "expires": "2026-12-23T04:49:47.509500+00:00",
-    "checked": "2026-12-22T16:49:47.509500+00:00",
+    "expires": "2026-12-23T07:39:41.743048+00:00",
+    "checked": "2026-12-22T19:39:41.743048+00:00",
     "url": "https://www.thestoryoftexas.com/films/el-poder-del-caballo-3d-202606/",
     "source": "Bullock Museum IMAX",
     "tags": [
