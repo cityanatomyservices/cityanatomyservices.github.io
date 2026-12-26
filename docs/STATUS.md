@@ -10,6 +10,8 @@ Local checks covered all 160 pages, 160 index links, 160 profile links, ten QR c
 
 Migration 0057 registered only these ten Pro maps. The access and isolation tests ran inside transactions that rolled back. The new package adds ten PDFs and 30 map resources. Its 401 earlier file entries are unchanged. All 441 private files matched the staged manifest before activation. The Pages build excludes them all.
 
+[Publish Austin.chat](https://github.com/cityanatomyservices/cityanatomyservices.github.io/actions/runs/51903461989) deployed `8498bf89` and [membership checks](https://github.com/cityanatomyservices/cityanatomyservices.github.io/actions/runs/51903462010) passed. Chromium tests on the live catalog at 393 px with touch emulation and at 1280 px opened all ten guides and maps. All 20 PDF downloads matched the originals byte for byte. At both sizes the checks covered all 160 directory cards, ten QR destinations, 42 sample links to individual listings, search, filters, directions and Fit map. The live manifest and 58 public files matched the checkout. All 40 new private paths returned 404 on public Pages. The Coffee, Cakes and Wine & Cheese downloads, five earlier maps and both Gather links also passed.
+
 ## 2026-12-25 — Independent Coffee Shops and Birthday & Celebration Cakes
 
 [Shopping & service guides](/shopping-guides/#shopping) lists 21 reports. The new reports use the same cards, reader, downloads and companion map templates as Austin Wine & Cheese and Austin by the Book. The $3 listing and free visitor testing remain in place. Payment and membership settings are unchanged.
