@@ -1,0 +1,326 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "desnudo-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7138253,
+          30.2630655
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — East Austin",
+        "address": "2505 Webberville Rd",
+        "town": "Austin",
+        "area": "East Austin",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://desnudocoffee.com/pages/about-desnudo-1",
+        "kind": "Coffee trailer",
+        "hours": "Mon–Fri 7 am–2 pm, Sat–Sun 7:30 am–2:30 pm",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Local beans"
+        ],
+        "note": "Walk into the Webberville food truck lot for the original trailer. Ask which Colombian farm grew the espresso, then try it straight before adding milk.",
+        "checked": "2026-12-25",
+        "osm": "node/9799864985",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 9799864985,
+        "osmRole": "Coffee point or building",
+        "miles": 1.8,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desnudo-fareground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7440762,
+          30.2641977
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — Fareground",
+        "address": "111 Congress Ave, at Ellis",
+        "town": "Austin",
+        "area": "Downtown",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://www.faregroundaustin.com/desnudo",
+        "kind": "Coffee trailer",
+        "hours": "Tue–Fri 7:30 am–2:30 pm, Sat–Sun 8 am–2:30 pm. Check Mondays.",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Local beans"
+        ],
+        "note": "Find the trailer in front of Ellis at Second and Congress. Ask about the brown sugar miso latte. Confirm Monday service with the café before heading over.",
+        "checked": "2026-12-25",
+        "osm": "way/656434571",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "way",
+        "osmId": 656434571,
+        "osmRole": "Ellis frontage sidewalk",
+        "miles": 0.2,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desnudo-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7672945,
+          30.2497739
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — South Lamar",
+        "address": "1904 S Lamar Blvd",
+        "town": "Austin",
+        "area": "South Lamar",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://austin.culturemap.com/news/restaurants-bars/desnudo-coffee-frond-plant-opening/",
+        "kind": "Coffee trailer",
+        "hours": "Daily 7:30 am–2:30 pm",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Look outside Frond Plant Shop for the coffee trailer. Ask about the Colombian beans and check whether the indoor tables are available during your visit.",
+        "checked": "2026-12-25",
+        "osm": "way/382450335",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "way",
+        "osmId": 382450335,
+        "osmRole": "Frond Plant Shop host building",
+        "miles": 1.9,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet-congress",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742287,
+          30.270247
+        ]
+      },
+      "properties": {
+        "operatorId": "fleet",
+        "operator": "Fleet Coffee",
+        "name": "Fleet Coffee — Congress",
+        "address": "804 Congress Ave",
+        "town": "Austin",
+        "area": "Downtown",
+        "website": "https://fleetcoffee.com/pages/congress-ave-downtown",
+        "source": "https://fleetcoffee.com/pages/about-fleet-coffee",
+        "kind": "Walk-up window",
+        "hours": "Mon–Thu 7 am–4 pm, Fri 8 am–3 pm. Closed weekends.",
+        "roast": "Fleet roasts in Austin and also serves guest coffees.",
+        "services": [
+          "Walk-up",
+          "Patio",
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Order at the Congress window and take your drink to the patio. Try a seasonal signature drink or choose house espresso for a straightforward comparison.",
+        "checked": "2026-12-25",
+        "osm": "node/3849779903",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://fleetcoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 3849779903,
+        "osmRole": "Coffee point or building",
+        "miles": 0.2,
+        "roastType": "Own local roast",
+        "format": "Walk-up window"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet-manor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7115838,
+          30.285729
+        ]
+      },
+      "properties": {
+        "operatorId": "fleet",
+        "operator": "Fleet Coffee",
+        "name": "Fleet Coffee — Manor Road",
+        "address": "2806 Manor Rd",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "website": "https://fleetcoffee.com/pages/locations",
+        "source": "https://fleetcoffee.com/pages/manor-road-the-long-goodbye",
+        "kind": "Coffee trailer",
+        "hours": "Mon–Thu 7 am–1:30 pm, Fri–Sun 7 am–3 pm. Confirm later weekday service.",
+        "roast": "Fleet roasts in Austin and also serves guest coffees.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Find the trailer beside The Long Goodbye and La Santa Barbacha. Start with a morning coffee in the shade. Check the closing time before ordering after lunch.",
+        "checked": "2026-12-25",
+        "osm": "node/14062206501",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://fleetcoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 14062206501,
+        "osmRole": "Coffee point or building",
+        "miles": 2.3,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flitch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7057639,
+          30.2578321
+        ]
+      },
+      "properties": {
+        "operatorId": "flitch",
+        "operator": "Flitch Coffee",
+        "name": "Flitch Coffee",
+        "address": "641 Tillery St",
+        "town": "Austin",
+        "area": "Govalle",
+        "website": "https://www.flitchcoffee.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/flitch-coffee",
+        "kind": "Coffee trailer",
+        "hours": "Daily 7 am–3 pm",
+        "roast": "Serves Austin’s Creature Coffee among several roasters.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Find the silver Spartan trailer at Holton and Tillery in the Harvest Lumber lot. Ask which pour-over beans are from an Austin roaster, then settle outside.",
+        "checked": "2026-12-25",
+        "osm": "way/1453954421",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.flitchcoffee.com/",
+        "osmType": "way",
+        "osmId": 1453954421,
+        "osmRole": "Coffee point or building",
+        "miles": 2.3,
+        "roastType": "Serves another Austin roaster",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "godsent",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7972092,
+          30.4463594
+        ]
+      },
+      "properties": {
+        "operatorId": "godsent",
+        "operator": "Godsent Coffee",
+        "name": "Godsent Coffee",
+        "address": "9817 Anderson Mill Rd",
+        "town": "Austin",
+        "area": "Anderson Mill",
+        "website": "https://www.godsentcoffee.com/about-me",
+        "source": "https://atxcoffeeworld.com/spotlights/godsent-coffee",
+        "kind": "Coffee trailer",
+        "hours": "Mon–Fri 7 am–3 pm, Sat 8 am–3 pm. Closed Sundays.",
+        "roast": "",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Patio"
+        ],
+        "note": "Look in the Anderson Mill Food Truck Court for Joshua’s coffee trailer. Ask about the house syrups and try a butterscotch latte at an outdoor table.",
+        "checked": "2026-12-25",
+        "osm": "node/13309303423",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.godsentcoffee.com/about-me",
+        "osmType": "node",
+        "osmId": 13309303423,
+        "osmRole": "Coffee point or building",
+        "miles": 12.8,
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrible-love",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7357815,
+          30.3045337
+        ]
+      },
+      "properties": {
+        "operatorId": "terrible-love",
+        "operator": "Terrible Love Coffee",
+        "name": "Terrible Love Coffee",
+        "address": "3908 Ave B, Baker Center",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "website": "https://www.terriblelovecoffee.com/",
+        "source": "https://www.austinmonthly.com/terrible-love-wine-bar-opens-in-hyde-park/",
+        "kind": "Walk-up window",
+        "hours": "Mon–Fri 7:30 am–2 pm, Sat–Sun 8:30 am–3 pm",
+        "roast": "",
+        "services": [
+          "Walk-up",
+          "Patio"
+        ],
+        "note": "Walk into the Baker Center grounds to find a coffee window in the old school boiler room. Order a latte and look for the garden seating.",
+        "checked": "2026-12-25",
+        "osm": "way/381805695",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.terriblelovecoffee.com/",
+        "osmType": "way",
+        "osmId": 381805695,
+        "osmRole": "Coffee point or building",
+        "miles": 2.6,
+        "format": "Walk-up window"
+      }
+    }
+  ]
+}

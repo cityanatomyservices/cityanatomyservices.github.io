@@ -1,5 +1,5 @@
 {
-  "release": "f164d11bdf6e37c712134d28aa8971cd9b560197fcedceb659514de110988c77",
+  "release": "60d73a510ae5f1d80230fc3161d3220e0c50fd4bc3c70e4c1e472a1277f21078",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -444,6 +444,22 @@
     "/apps/austin-wine-bars-tasting-rooms/": {
       "title": "Wine Bars & Tasting Rooms",
       "entry": "/apps/austin-wine-bars-tasting-rooms/map.html"
+    },
+    "/apps/austin-independent-coffee-shops/": {
+      "title": "Independent Coffee Shops",
+      "entry": "/apps/austin-independent-coffee-shops/map.html"
+    },
+    "/apps/austin-local-coffee-roasters/": {
+      "title": "Local Roasters & Coffee Beans",
+      "entry": "/apps/austin-local-coffee-roasters/map.html"
+    },
+    "/apps/austin-coffee-trailers/": {
+      "title": "Coffee Trailers & Walk-Up Windows",
+      "entry": "/apps/austin-coffee-trailers/map.html"
+    },
+    "/apps/austin-celebration-cakes/": {
+      "title": "Birthday & Celebration Cakes",
+      "entry": "/apps/austin-celebration-cakes/map.html"
     }
   },
   "files": {
@@ -842,6 +858,21 @@
       "size": 3723,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-celebration-cakes/config.js": {
+      "sha256": "fef8d21bba4948e90bae1671c1b9728ed005cdacb3151b4b4203dd3d8923d914",
+      "size": 2232,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-celebration-cakes/data.geojson": {
+      "sha256": "cb441d882a31e8a502349c23c15a69f82b6d5101a46cd993ea8777406996ac2d",
+      "size": 26708,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-celebration-cakes/map.html": {
+      "sha256": "2b9b42105116cd1ca5667af9adc17a4a7f0dda0cac3ee95487b56f9709f2e5b0",
+      "size": 3758,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-cheese-counters/config.js": {
       "sha256": "d98dd096f185728a5bec8c5985ad71bb1ef9bcacca17f03fc7d39ff75fa4097c",
       "size": 2197,
@@ -855,6 +886,21 @@
     "/apps/austin-cheese-counters/map.html": {
       "sha256": "828df718644eaece037d14c887d6c318d4627ba342632646a7f537570dd70390",
       "size": 3807,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-coffee-trailers/config.js": {
+      "sha256": "7e42a2907feb010b3a093e621db672111a48290909b93a0de5dc546f0292c08a",
+      "size": 2241,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-coffee-trailers/data.geojson": {
+      "sha256": "0b8b8d3d56a9300a20b3ef675f053c46f6009a39827b284e26c79e448ca2125d",
+      "size": 11174,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-coffee-trailers/map.html": {
+      "sha256": "758144b39b939bd200e650700b396cc534a7691788c5782b0cebe8cdc12988b3",
+      "size": 3783,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-comedy-classes-jams/config.js": {
@@ -1247,6 +1293,21 @@
       "size": 3730,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-independent-coffee-shops/config.js": {
+      "sha256": "227239cc15e27b24b8ed30e83362ffff4a60842aca19ca22b484458fd5812511",
+      "size": 2264,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-independent-coffee-shops/data.geojson": {
+      "sha256": "c21359ab035b1480c368e1f4e119b1cd1c0a6953506ce9985091dfdd00a5e702",
+      "size": 55877,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-independent-coffee-shops/map.html": {
+      "sha256": "8bf3ed19a02c4b87c53de766c1bf5ec5a2fcd1cb64e1e8dc14893b349a331369",
+      "size": 3727,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-instrument-hire/config.js": {
       "sha256": "4aec1d2ad4c947d3515e11bccc67625ddd77ffce603d2347deb4252a84c80860",
       "size": 3024,
@@ -1365,6 +1426,21 @@
     "/apps/austin-landscape-supply/map.html": {
       "sha256": "d5089967dd1bf7b616bee12201726d123dda292a9aa2786cb536f21dee19fb7f",
       "size": 3743,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-local-coffee-roasters/config.js": {
+      "sha256": "92abe17f195864e17fa80e5c0422212d0bce52df3e83d61421ecda2e85a86007",
+      "size": 2229,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-local-coffee-roasters/data.geojson": {
+      "sha256": "f74e797bb60735bcb2074773ad96aac46cb7612980b4dcc5487edc4b78cd09b3",
+      "size": 39793,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-local-coffee-roasters/map.html": {
+      "sha256": "518d6cc8b3163003f36165f7e006a422050934ca8e727ae1960217ea640dd856",
+      "size": 3771,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-low-cost-pet-clinics/config.js": {
@@ -2167,6 +2243,11 @@
       "size": 667122,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-birthday-celebration-cakes/austin-birthday-celebration-cakes.pdf": {
+      "sha256": "8d1bec6e82536d6cace041d51058a69a2761527b295b3e46893e05b0073b7ae0",
+      "size": 1402124,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-boot-trail/austin-boot-trail.pdf": {
       "sha256": "0e5a397d1bfa0e522e29add28a78bc17fadc46cc9cf164f2d8baec434d67f614",
       "size": 659489,
@@ -2225,6 +2306,11 @@
     "/field-guides/austin-horseback-riding/austin-horseback-riding.pdf": {
       "sha256": "b48114fde3350212f2e526715dc6f28f15fe7dd221dcb37eaf7b29eb02bc8c6f",
       "size": 697222,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-independent-coffee/austin-independent-coffee.pdf": {
+      "sha256": "bb5079056a769ac26ec518bd9cbc2168c802cf785960e265e951824818600b91",
+      "size": 2348789,
       "mime": "application/pdf"
     },
     "/field-guides/austin-kids-for-less/austin-kids-for-less.pdf": {

@@ -1,0 +1,1149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "desnudo-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7138253,
+          30.2630655
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — East Austin",
+        "address": "2505 Webberville Rd",
+        "town": "Austin",
+        "area": "East Austin",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://desnudocoffee.com/pages/about-desnudo-1",
+        "kind": "Coffee trailer",
+        "hours": "Mon–Fri 7 am–2 pm, Sat–Sun 7:30 am–2:30 pm",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Local beans"
+        ],
+        "note": "Walk into the Webberville food truck lot for the original trailer. Ask which Colombian farm grew the espresso, then try it straight before adding milk.",
+        "checked": "2026-12-25",
+        "osm": "node/9799864985",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 9799864985,
+        "osmRole": "Coffee point or building",
+        "miles": 1.8,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desnudo-fareground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7440762,
+          30.2641977
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — Fareground",
+        "address": "111 Congress Ave, at Ellis",
+        "town": "Austin",
+        "area": "Downtown",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://www.faregroundaustin.com/desnudo",
+        "kind": "Coffee trailer",
+        "hours": "Tue–Fri 7:30 am–2:30 pm, Sat–Sun 8 am–2:30 pm. Check Mondays.",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Local beans"
+        ],
+        "note": "Find the trailer in front of Ellis at Second and Congress. Ask about the brown sugar miso latte. Confirm Monday service with the café before heading over.",
+        "checked": "2026-12-25",
+        "osm": "way/656434571",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "way",
+        "osmId": 656434571,
+        "osmRole": "Ellis frontage sidewalk",
+        "miles": 0.2,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desnudo-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7672945,
+          30.2497739
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — South Lamar",
+        "address": "1904 S Lamar Blvd",
+        "town": "Austin",
+        "area": "South Lamar",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://austin.culturemap.com/news/restaurants-bars/desnudo-coffee-frond-plant-opening/",
+        "kind": "Coffee trailer",
+        "hours": "Daily 7:30 am–2:30 pm",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Look outside Frond Plant Shop for the coffee trailer. Ask about the Colombian beans and check whether the indoor tables are available during your visit.",
+        "checked": "2026-12-25",
+        "osm": "way/382450335",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "way",
+        "osmId": 382450335,
+        "osmRole": "Frond Plant Shop host building",
+        "miles": 1.9,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desnudo-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.758443,
+          30.2735153
+        ]
+      },
+      "properties": {
+        "operatorId": "desnudo",
+        "operator": "Desnudo Coffee",
+        "name": "Desnudo Coffee — Westside Market",
+        "address": "1214 W 6th St",
+        "town": "Austin",
+        "area": "West Austin",
+        "website": "https://desnudocoffee.com/pages/locations",
+        "source": "https://westsidemarket-austin.com/pages/visit",
+        "kind": "Market café",
+        "hours": "Daily 8 am–2:30 pm confirmed by both. Check for later service.",
+        "roast": "Desnudo roasts Colombian coffee in Austin.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Head inside Westside Market for a coffee between the book and flower stalls. Go before midafternoon because the market and the café publish different closing times.",
+        "checked": "2026-12-25",
+        "osm": "node/13895985201",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://desnudocoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 13895985201,
+        "osmRole": "Coffee point or building",
+        "miles": 1.0,
+        "roastType": "Own local roast",
+        "format": "Market café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet-webberville",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7142906,
+          30.2628481
+        ]
+      },
+      "properties": {
+        "operatorId": "fleet",
+        "operator": "Fleet Coffee",
+        "name": "Fleet Coffee — Webberville",
+        "address": "2427 Webberville Rd",
+        "town": "Austin",
+        "area": "East Austin",
+        "website": "https://fleetcoffee.com/pages/webberville-the-original",
+        "source": "https://fleetcoffee.com/pages/about-fleet-coffee",
+        "kind": "Café",
+        "hours": "Daily 7 am–1:30 pm",
+        "roast": "Fleet roasts in Austin and also serves guest coffees.",
+        "services": [
+          "Local beans"
+        ],
+        "note": "Start at the original shop with House Rules espresso. Ask how the flavor compares with the rotating single origin, then look for the bagel trailer out front.",
+        "checked": "2026-12-25",
+        "osm": "node/7093977197",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://fleetcoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 7093977197,
+        "osmRole": "Coffee point or building",
+        "miles": 1.7,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet-congress",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742287,
+          30.270247
+        ]
+      },
+      "properties": {
+        "operatorId": "fleet",
+        "operator": "Fleet Coffee",
+        "name": "Fleet Coffee — Congress",
+        "address": "804 Congress Ave",
+        "town": "Austin",
+        "area": "Downtown",
+        "website": "https://fleetcoffee.com/pages/congress-ave-downtown",
+        "source": "https://fleetcoffee.com/pages/about-fleet-coffee",
+        "kind": "Walk-up window",
+        "hours": "Mon–Thu 7 am–4 pm, Fri 8 am–3 pm. Closed weekends.",
+        "roast": "Fleet roasts in Austin and also serves guest coffees.",
+        "services": [
+          "Walk-up",
+          "Patio",
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Order at the Congress window and take your drink to the patio. Try a seasonal signature drink or choose house espresso for a straightforward comparison.",
+        "checked": "2026-12-25",
+        "osm": "node/3849779903",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://fleetcoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 3849779903,
+        "osmRole": "Coffee point or building",
+        "miles": 0.2,
+        "roastType": "Own local roast",
+        "format": "Walk-up window"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fleet-manor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7115838,
+          30.285729
+        ]
+      },
+      "properties": {
+        "operatorId": "fleet",
+        "operator": "Fleet Coffee",
+        "name": "Fleet Coffee — Manor Road",
+        "address": "2806 Manor Rd",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "website": "https://fleetcoffee.com/pages/locations",
+        "source": "https://fleetcoffee.com/pages/manor-road-the-long-goodbye",
+        "kind": "Coffee trailer",
+        "hours": "Mon–Thu 7 am–1:30 pm, Fri–Sun 7 am–3 pm. Confirm later weekday service.",
+        "roast": "Fleet roasts in Austin and also serves guest coffees.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Find the trailer beside The Long Goodbye and La Santa Barbacha. Start with a morning coffee in the shade. Check the closing time before ordering after lunch.",
+        "checked": "2026-12-25",
+        "osm": "node/14062206501",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://fleetcoffee.com/pages/locations",
+        "osmType": "node",
+        "osmId": 14062206501,
+        "osmRole": "Coffee point or building",
+        "miles": 2.3,
+        "roastType": "Own local roast",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "figure8-chicon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.719949,
+          30.266883
+        ]
+      },
+      "properties": {
+        "operatorId": "figure8",
+        "operator": "Figure 8 Coffee Purveyors",
+        "name": "Figure 8 — Chicon",
+        "address": "1111 Chicon St",
+        "town": "Austin",
+        "area": "East Austin",
+        "website": "https://www.figure8coffeepurveyors.com/pages/locations",
+        "source": "https://lamarzoccousa.com/news/blog/figure-8-coffee-la-marzocc/",
+        "kind": "Café and roastery",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Figure 8 roasts here on Chicon.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Buy a bag where Figure 8 roasts. Tell the barista whether you make espresso or filter coffee at home and ask for a starting grind setting.",
+        "checked": "2026-12-25",
+        "osm": "node/5771559041",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://www.figure8coffeepurveyors.com/pages/locations",
+        "osmType": "node",
+        "osmId": 5771559041,
+        "osmRole": "Coffee point or building",
+        "miles": 1.4,
+        "roastType": "Roasts here",
+        "format": "Café and roastery"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "figure8-airport",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7153323,
+          30.3066616
+        ]
+      },
+      "properties": {
+        "operatorId": "figure8",
+        "operator": "Figure 8 Coffee Purveyors",
+        "name": "Figure 8 — Airport",
+        "address": "4631 Airport Blvd, Unit 125",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "website": "https://www.figure8coffeepurveyors.com/pages/locations",
+        "source": "https://lamarzoccousa.com/news/blog/figure-8-coffee-la-marzocc/",
+        "kind": "Café",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Figure 8 roasts at its Chicon shop.",
+        "services": [
+          "Local beans"
+        ],
+        "note": "This café carries the same selection of roasted coffee as Chicon. Ask which bags work well in a drip machine and compare the roast dates.",
+        "checked": "2026-12-25",
+        "osm": "node/13995551101",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://www.figure8coffeepurveyors.com/pages/locations",
+        "osmType": "node",
+        "osmId": 13995551101,
+        "osmRole": "Coffee point or building",
+        "miles": 3.2,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medici-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7594171,
+          30.2795139
+        ]
+      },
+      "properties": {
+        "operatorId": "medici",
+        "operator": "Medici Roasting",
+        "name": "Medici Roasting — West Lynn",
+        "address": "1101 W Lynn St",
+        "town": "Austin",
+        "area": "Clarksville",
+        "website": "https://mediciroasting.com/pages/west-lynn",
+        "source": "https://mediciroasting.com/pages/faq",
+        "kind": "Café",
+        "hours": "Mon–Fri 6 am–7 pm, Sat–Sun 6:30 am–7 pm",
+        "roast": "Medici roasts at Springdale General.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Try the first Medici café, in a converted house. After coffee, walk over to read the historic marker outside Sweet Home Baptist Church in Clarksville.",
+        "checked": "2026-12-25",
+        "osm": "way/382559089",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://mediciroasting.com/pages/faq",
+        "osmType": "way",
+        "osmId": 382559089,
+        "osmRole": "Coffee point or building",
+        "miles": 1.3,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medici-domain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7253028,
+          30.3933042
+        ]
+      },
+      "properties": {
+        "operatorId": "medici",
+        "operator": "Medici Roasting",
+        "name": "Medici Roasting — Domain",
+        "address": "10727 Domain Dr",
+        "town": "Austin",
+        "area": "Domain",
+        "website": "https://mediciroasting.com/pages/domain-cafe",
+        "source": "https://mediciroasting.com/pages/faq",
+        "kind": "Café",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Medici roasts at Springdale General.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Use the spacious Domain Drive café for a sit-down break. Bring a photo of a favorite coffee bag and ask which current roast comes closest.",
+        "checked": "2026-12-25",
+        "osm": "node/13296554172",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://mediciroasting.com/pages/faq",
+        "osmType": "node",
+        "osmId": 13296554172,
+        "osmRole": "Coffee point or building",
+        "miles": 8.8,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medici-guadalupe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7421434,
+          30.2854522
+        ]
+      },
+      "properties": {
+        "operatorId": "medici",
+        "operator": "Medici Roasting",
+        "name": "Medici Roasting — Guadalupe",
+        "address": "2222B Guadalupe St",
+        "town": "Austin",
+        "area": "West Campus",
+        "website": "https://mediciroasting.com/pages/guadalupe",
+        "source": "https://mediciroasting.com/pages/faq",
+        "kind": "Café",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Medici roasts at Springdale General.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Order on the Drag across from campus. If you want to settle in, check the university calendar and the café’s break hours before you go.",
+        "checked": "2026-12-25",
+        "osm": "way/366244315",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://mediciroasting.com/pages/faq",
+        "osmType": "way",
+        "osmId": 366244315,
+        "osmRole": "Coffee point or building",
+        "miles": 1.3,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medici-lamar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7623743,
+          30.25576
+        ]
+      },
+      "properties": {
+        "operatorId": "medici",
+        "operator": "Medici Roasting",
+        "name": "Medici Roasting — South Lamar",
+        "address": "1100 S Lamar Blvd, Ste 2125",
+        "town": "Austin",
+        "area": "South Lamar",
+        "website": "https://mediciroasting.com/pages/south-lamar",
+        "source": "https://mediciroasting.com/pages/faq",
+        "kind": "Café",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Medici roasts at Springdale General.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Take an espresso to the patio on a cool morning. Ask for a bean suggestion for the pot of coffee you plan to make at home.",
+        "checked": "2026-12-25",
+        "osm": "node/10563618404",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://mediciroasting.com/pages/faq",
+        "osmType": "node",
+        "osmId": 10563618404,
+        "osmRole": "Coffee point or building",
+        "miles": 1.4,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medici-springdale",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6938995,
+          30.2677245
+        ]
+      },
+      "properties": {
+        "operatorId": "medici",
+        "operator": "Medici Roasting",
+        "name": "Medici Roasting — Springdale",
+        "address": "1023 Springdale Rd, Ste 1A",
+        "town": "Austin",
+        "area": "East Austin",
+        "website": "https://mediciroasting.com/pages/springdale-general",
+        "source": "https://mediciroasting.com/pages/faq",
+        "kind": "Café and roastery",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Medici roasts here at Springdale General.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Look for Building 1 at Springdale General. The café shares the site with Medici’s roasting operation. Ask for a coffee you can taste before buying a bag.",
+        "checked": "2026-12-25",
+        "osm": "node/7112908724",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://mediciroasting.com/pages/faq",
+        "osmType": "node",
+        "osmId": 7112908724,
+        "osmRole": "Coffee point or building",
+        "miles": 2.9,
+        "roastType": "Roasts here",
+        "format": "Café and roastery"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epoch-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7245043,
+          30.3185317
+        ]
+      },
+      "properties": {
+        "operatorId": "epoch",
+        "operator": "Epoch Coffee",
+        "name": "Epoch Coffee — North Loop",
+        "address": "221 W North Loop Blvd",
+        "town": "Austin",
+        "area": "North Loop",
+        "website": "https://epochcoffee.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/epoch-coffee",
+        "kind": "Café",
+        "hours": "Open around the clock except Tue midnight–6 am",
+        "roast": "Epoch roasts in Austin and stocks rotating local roasters.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Ask about Epoch’s electric roaster and compare a house bag with a guest roast. Late-night shoppers should plan around the early Tuesday closure.",
+        "checked": "2026-12-25",
+        "osm": "node/573843025",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://epochcoffee.com/",
+        "osmType": "node",
+        "osmId": 573843025,
+        "osmRole": "Coffee point or building",
+        "miles": 3.7,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epoch-anderson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7346731,
+          30.3593671
+        ]
+      },
+      "properties": {
+        "operatorId": "epoch",
+        "operator": "Epoch Coffee",
+        "name": "Epoch Coffee — The Village",
+        "address": "2700 W Anderson Ln, Ste 409",
+        "town": "Austin",
+        "area": "North Shoal Creek",
+        "website": "https://epochcoffee.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/epoch-coffee",
+        "kind": "Café",
+        "hours": "Mon–Fri 6:30 am–6 pm, Sat–Sun 7 am–8 pm",
+        "roast": "Epoch roasts in Austin and stocks rotating local roasters.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Look for Suite 409 at The Village. Stop before a weekend movie to shop the coffee bags and ask which seasonal offering suits cold brew.",
+        "checked": "2026-12-25",
+        "osm": "node/4011464284",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://epochcoffee.com/",
+        "osmType": "node",
+        "osmId": 4011464284,
+        "osmRole": "Coffee point or building",
+        "miles": 6.4,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epoch-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.760577,
+          30.3572945
+        ]
+      },
+      "properties": {
+        "operatorId": "epoch",
+        "operator": "Epoch Coffee",
+        "name": "Epoch Coffee — Far West",
+        "address": "3900 Far West Blvd",
+        "town": "Austin",
+        "area": "Northwest Hills",
+        "website": "https://epochcoffee.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/epoch-coffee",
+        "kind": "Café",
+        "hours": "Mon–Fri 6:30 am–6 pm, Sat–Sun 7 am–6 pm",
+        "roast": "Epoch roasts in Austin and stocks rotating local roasters.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Use the Far West café for an early weekday stop in Northwest Hills. Ask what the staff brewed this morning and whether that coffee is available by the bag.",
+        "checked": "2026-12-25",
+        "osm": "node/5809504354",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://epochcoffee.com/",
+        "osmType": "node",
+        "osmId": 5809504354,
+        "osmRole": "Coffee point or building",
+        "miles": 6.3,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "radio-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7877719,
+          30.2315416
+        ]
+      },
+      "properties": {
+        "operatorId": "radio",
+        "operator": "Radio Coffee & Beer",
+        "name": "Radio Coffee & Beer — South",
+        "address": "4204 Menchaca Rd",
+        "town": "Austin",
+        "area": "South Austin",
+        "website": "https://radiocoffeeandbeer.com/radio-south",
+        "source": "https://radiocoffeeandbeer.com/story",
+        "kind": "Café and bar",
+        "hours": "Mon–Sat 7 am–midnight, Sun 7 am–11 pm",
+        "roast": "Radio serves its own Austin coffee from RCB Roasters.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "The original Radio occupies a converted house on Menchaca. Ask for the house roast and check which food trucks are open before turning coffee into breakfast.",
+        "checked": "2026-12-25",
+        "osm": "node/4284112989",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://radiocoffeeandbeer.com/contact-us",
+        "osmType": "node",
+        "osmId": 4284112989,
+        "osmRole": "Coffee point or building",
+        "miles": 3.6,
+        "roastType": "Own local roast",
+        "format": "Café and bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "radio-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7155193,
+          30.2079425
+        ]
+      },
+      "properties": {
+        "operatorId": "radio",
+        "operator": "Radio Coffee & Beer",
+        "name": "Radio Coffee & Beer — East",
+        "address": "3504 Montopolis Dr",
+        "town": "Austin",
+        "area": "Southeast Austin",
+        "website": "https://radiocoffeeandbeer.com/radio-east",
+        "source": "https://radiocoffeeandbeer.com/story",
+        "kind": "Café and bar",
+        "hours": "Sun–Thu 7 am–10 pm, Fri–Sat 7 am–midnight",
+        "roast": "Radio serves its own Austin coffee from RCB Roasters.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Get a cold brew and find a spot outdoors by the stage. Check the event calendar before heading over if you want a quiet conversation.",
+        "checked": "2026-12-25",
+        "osm": "way/383888087",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://radiocoffeeandbeer.com/contact-us",
+        "osmType": "way",
+        "osmId": 383888087,
+        "osmRole": "Coffee point or building",
+        "miles": 4.4,
+        "roastType": "Own local roast",
+        "format": "Café and bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "radio-rosewood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7287285,
+          30.2688564
+        ]
+      },
+      "properties": {
+        "operatorId": "radio",
+        "operator": "Radio Coffee & Beer",
+        "name": "Radio Coffee & Beer — Rosewood",
+        "address": "1115 E 11th St",
+        "town": "Austin",
+        "area": "Central East Austin",
+        "website": "https://radiocoffeeandbeer.com/rosewood",
+        "source": "https://radiocoffeeandbeer.com/story",
+        "kind": "Café and bar",
+        "hours": "Daily from 7 am. Confirm closing time.",
+        "roast": "Radio serves its own Austin coffee from RCB Roasters.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Find the café at East 11th and Waller. Start with Radio’s own coffee and check Shortwave Diner’s kitchen hours separately if you plan to eat.",
+        "checked": "2026-12-25",
+        "osm": "node/14397883901",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://radiocoffeeandbeer.com/contact-us",
+        "osmType": "node",
+        "osmId": 14397883901,
+        "osmRole": "Coffee point or building",
+        "miles": 0.9,
+        "roastType": "Own local roast",
+        "format": "Café and bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "civil-goat-guadalupe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7390514,
+          30.3009981
+        ]
+      },
+      "properties": {
+        "operatorId": "civil-goat",
+        "operator": "Civil Goat",
+        "name": "Civil Goat — Guadalupe",
+        "address": "3423 Guadalupe St",
+        "town": "Austin",
+        "area": "North University",
+        "website": "https://www.civilgoat.com/pages/get-in-touch",
+        "source": "https://www.civilgoat.com/pages/about-us",
+        "kind": "Café",
+        "hours": "Daily 8 am–3 pm",
+        "roast": "Civil Goat roasts in Austin.",
+        "services": [
+          "Local beans"
+        ],
+        "note": "Plan for coffee before midafternoon on Guadalupe. Ask for a balanced house roast and write down the name so you can order more from the roaster.",
+        "checked": "2026-12-25",
+        "osm": "node/8558279977",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://www.civilgoat.com/pages/get-in-touch",
+        "osmType": "node",
+        "osmId": 8558279977,
+        "osmRole": "Coffee point or building",
+        "miles": 2.3,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "civil-goat-manor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7146337,
+          30.2852665
+        ]
+      },
+      "properties": {
+        "operatorId": "civil-goat",
+        "operator": "Civil Goat",
+        "name": "Civil Goat — Manor Road",
+        "address": "2610 Manor Rd, Unit B",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "website": "https://www.civilgoat.com/pages/get-in-touch",
+        "source": "https://www.civilgoat.com/pages/about-us",
+        "kind": "Café",
+        "hours": "Daily 8 am–3 pm",
+        "roast": "Civil Goat roasts in Austin.",
+        "services": [
+          "Local beans"
+        ],
+        "note": "Ask which house coffee pairs well with milk, then try it as a latte. For a second stop, head up Manor Road toward Fleet’s trailer.",
+        "checked": "2026-12-25",
+        "osm": "way/381793572",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://www.civilgoat.com/pages/get-in-touch",
+        "osmType": "way",
+        "osmId": 381793572,
+        "osmRole": "Coffee point or building",
+        "miles": 2.1,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sightseer",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7564944,
+          30.2461334
+        ]
+      },
+      "properties": {
+        "operatorId": "sightseer",
+        "operator": "Sightseer Coffee Bar",
+        "name": "Sightseer Coffee Bar",
+        "address": "1905 S 1st St",
+        "town": "Austin",
+        "area": "Bouldin Creek",
+        "website": "https://sightseercoffee.co/pages/sightseer-coffee-bar",
+        "source": "https://sightseercoffee.co/collections",
+        "kind": "Café",
+        "hours": "Tue–Fri 8 am–3 pm, Sat–Sun 8 am–4 pm. Closed Mondays.",
+        "roast": "Sightseer roasts in Austin using coffee from women producers.",
+        "services": [
+          "Local beans"
+        ],
+        "note": "Visit next door to Sugar Mama’s Bakeshop for a seasonal latte. Ask which women-led farm, cooperative or mill supplied the beans in your drink.",
+        "checked": "2026-12-25",
+        "osm": "node/13904740501",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://sightseercoffee.co/pages/sightseer-coffee-bar",
+        "osmType": "node",
+        "osmId": 13904740501,
+        "osmRole": "Coffee point or building",
+        "miles": 1.7,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "once-over",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7569898,
+          30.2448093
+        ]
+      },
+      "properties": {
+        "operatorId": "once-over",
+        "operator": "Once Over Coffee Bar",
+        "name": "Once Over Coffee Bar",
+        "address": "2009 S 1st St",
+        "town": "Austin",
+        "area": "Bouldin Creek",
+        "website": "https://www.onceovercoffeebar.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/once-over-coffee-bar",
+        "kind": "Café",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Serves locally roasted Wild Gift coffee.",
+        "services": [
+          "Patio",
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Ask for an espresso made with Wild Gift beans. Look for the back deck above Bouldin Creek, an easy spot to linger along South First.",
+        "checked": "2026-12-25",
+        "osm": "node/919343141",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.onceovercoffeebar.com/",
+        "osmType": "node",
+        "osmId": 919343141,
+        "osmRole": "Coffee point or building",
+        "miles": 1.8,
+        "roastType": "Serves another Austin roaster",
+        "format": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flitch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7057639,
+          30.2578321
+        ]
+      },
+      "properties": {
+        "operatorId": "flitch",
+        "operator": "Flitch Coffee",
+        "name": "Flitch Coffee",
+        "address": "641 Tillery St",
+        "town": "Austin",
+        "area": "Govalle",
+        "website": "https://www.flitchcoffee.com/",
+        "source": "https://atxcoffeeworld.com/spotlights/flitch-coffee",
+        "kind": "Coffee trailer",
+        "hours": "Daily 7 am–3 pm",
+        "roast": "Serves Austin’s Creature Coffee among several roasters.",
+        "services": [
+          "Trailer",
+          "Walk-up",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Find the silver Spartan trailer at Holton and Tillery in the Harvest Lumber lot. Ask which pour-over beans are from an Austin roaster, then settle outside.",
+        "checked": "2026-12-25",
+        "osm": "way/1453954421",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.flitchcoffee.com/",
+        "osmType": "way",
+        "osmId": 1453954421,
+        "osmRole": "Coffee point or building",
+        "miles": 2.3,
+        "roastType": "Serves another Austin roaster",
+        "format": "Trailer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mozarts",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.784238,
+          30.2954311
+        ]
+      },
+      "properties": {
+        "operatorId": "mozarts",
+        "operator": "Mozart’s Coffee Roasters",
+        "name": "Mozart’s Coffee Roasters",
+        "address": "3825 Lake Austin Blvd",
+        "town": "Austin",
+        "area": "Lake Austin",
+        "website": "https://mozartscoffee.com/",
+        "source": "https://mozartscoffee.com/pages/our-coffee-story",
+        "kind": "Café and roastery",
+        "hours": "Daily 7 am–midnight",
+        "roast": "Mozart’s roasts here beside Lake Austin.",
+        "services": [
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Watch for the roaster inside the lakeside café. Ask for a bag of the coffee you sampled, then take your cup out to the decks.",
+        "checked": "2026-12-25",
+        "osm": "way/31054328",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://mozartscoffee.com/",
+        "osmType": "way",
+        "osmId": 31054328,
+        "osmRole": "Coffee point or building",
+        "miles": 3.1,
+        "roastType": "Roasts here",
+        "format": "Café and roastery"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barretts-st-johns",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.717491,
+          30.338992
+        ]
+      },
+      "properties": {
+        "operatorId": "barretts",
+        "operator": "Barrett’s Coffee",
+        "name": "Barrett’s Coffee — St. Johns",
+        "address": "713 W St. Johns Ave",
+        "town": "Austin",
+        "area": "Highland",
+        "website": "https://www.barrettscoffee.com/pages/contact-us",
+        "source": "https://atxcoffeeworld.com/spotlights/barrett-coffee",
+        "kind": "Café and roastery",
+        "hours": "Daily 7 am–7 pm",
+        "roast": "Barrett’s roasts here on West St. Johns.",
+        "services": [
+          "Indoor seating",
+          "Patio",
+          "Local beans"
+        ],
+        "note": "Try a single-origin coffee beside the working roastery. Tell the barista how you brew and ask which of the current coffees they suggest for that method.",
+        "checked": "2026-12-25",
+        "osm": "node/3824998515",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://v13.net/2026/04/barretts-coffee-announces-free-home-delivery-fresh-brews-more/",
+        "osmType": "node",
+        "osmId": 3824998515,
+        "osmRole": "Coffee point or building",
+        "miles": 5.2,
+        "roastType": "Roasts here",
+        "format": "Café and roastery"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dear-diary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7201523,
+          30.2743862
+        ]
+      },
+      "properties": {
+        "operatorId": "dear-diary",
+        "operator": "Dear Diary Coffee",
+        "name": "Dear Diary Coffee",
+        "address": "1212 Chicon St, Ste 103",
+        "town": "Austin",
+        "area": "Central East Austin",
+        "website": "https://www.deardiary.coffee/",
+        "source": "https://www.deardiary.coffee/fourth-wave",
+        "kind": "Vegan café",
+        "hours": "Mon–Thu 7 am–2 pm, Fri–Sun 7 am–7 pm",
+        "roast": "Serves Sightseer coffee roasted in Austin.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Try an oat milk latte made with Sightseer espresso. While you wait, browse locally made gifts at this vegan café near East 12th and Chicon.",
+        "checked": "2026-12-25",
+        "osm": "node/14369006301",
+        "operatorStatus": "Single location",
+        "operatorSource": "https://www.deardiary.coffee/",
+        "osmType": "node",
+        "osmId": 14369006301,
+        "osmRole": "Coffee point or building",
+        "miles": 1.5,
+        "roastType": "Serves another Austin roaster",
+        "format": "Vegan café"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "doxa-monterey",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8321172,
+          30.2296296
+        ]
+      },
+      "properties": {
+        "operatorId": "doxa",
+        "operator": "Doxa Coffee Roasters",
+        "name": "Doxa Coffee Roasters — Monterey Oaks",
+        "address": "4220 Monterey Oaks Blvd",
+        "town": "Austin",
+        "area": "Monterey Oaks",
+        "website": "https://doxacoffeeroasters.com/pages/find-a-location",
+        "source": "https://doxacoffeeroasters.com/pages/about",
+        "kind": "Café",
+        "hours": "Mon–Fri 7 am–2 pm, Sun 8 am–3 pm. Saturday unlisted.",
+        "roast": "Doxa roasts its own coffee in Austin.",
+        "services": [
+          "Indoor seating",
+          "Local beans"
+        ],
+        "note": "Find the Monterey Oaks café in the church complex. Ask which single origin is on bar and compare it with a bag for brewing at home.",
+        "checked": "2026-12-25",
+        "osm": "node/13740510001",
+        "operatorStatus": "Local multi-location",
+        "operatorSource": "https://doxacoffeeroasters.com/pages/find-a-location",
+        "osmType": "node",
+        "osmId": 13740510001,
+        "osmRole": "Coffee point or building",
+        "miles": 5.9,
+        "roastType": "Own local roast",
+        "format": "Café"
+      }
+    }
+  ]
+}

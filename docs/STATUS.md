@@ -1,5 +1,16 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-25 — Independent Coffee Shops and Birthday & Celebration Cakes
+
+[Shopping & service guides](/shopping-guides/#shopping) lists 21 reports. The new reports use the same cards, reader, downloads and companion map templates as Austin Wine & Cheese and Austin by the Book. The $3 listing and free visitor testing remain in place. Payment and membership settings are unchanged.
+
+- [Independent Coffee Shops](/shopping-guides/austin-independent-coffee/) has a [24-page field book](/field-guides/austin-independent-coffee/) covering 42 stops from 22 operators. Its [directory map](/apps/austin-independent-coffee-shops/) lists all 42, [Local Roasters & Coffee Beans](/apps/austin-local-coffee-roasters/) lists 29 and [Coffee Trailers & Walk-Up Windows](/apps/austin-coffee-trailers/) lists six trailers and two windows. The maps share branch IDs.
+- [Birthday & Celebration Cakes](/shopping-guides/austin-birthday-celebration-cakes/) has a [16-page field book](/field-guides/austin-birthday-celebration-cakes/) and [one map](/apps/austin-celebration-cakes/). Fourteen public locations have pins. Crazy Cakes and Bat City Bakes appear only in the directory. The filters return six same-day leads, ten party options and twelve custom inquiries, with overlap. The topic links both ways with [Gather in Austin](/shopping-guides/austin-parties-weddings-events/). See [sources and refresh notes](austin-coffee-and-cakes.md).
+
+Local proofing passed 2,950 checks and eight private delivery tests. All 40 pages rendered. The checks covered four printed QR codes, 58 index entries and 95 distinct record links. All 49 distinct shop and bakery ordering links across the 58 profiles returned HTTP 200. The two new reports matched both reference layouts at widths of 320, 393, 720, 768 and 1280 px.
+
+Migration 0056 registered the four Pro maps. Rolled-back checks covered visitor access and isolation across all six pairs. The private package preserves 387 previous resources and adds two PDFs and twelve map files. All 401 files matched the manifest before activation. The Pages build excluded them and retained the catalog, cover images, readers and map frames.
+
 ## 2026-12-13 — Shared notes
 
 The notes page is unlisted and requests no indexing. Anyone with the URL can read and post without signing in. Names are optional, unverified and remembered in that browser. The page displays server timestamps in Austin time before each note. Use the search field for words, names or exact hashtags, select multiple tags to narrow results, or change chronological order.

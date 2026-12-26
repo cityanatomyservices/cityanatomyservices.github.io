@@ -1529,5 +1529,61 @@
     "mapChat": true,
     "guideArt": "wine-cheese-pairings",
     "mapTitle": "Wine Bars & Tasting Rooms"
+  },
+  {
+    "id": "austin-independent-coffee-shops",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Independent Coffee Shops",
+    "title": "Independent Coffee Shops",
+    "eyebrow": "Austin",
+    "blurb": "Find a neighborhood café, a counter with a patio or a coffee trailer. Search all 42 locations by name or area.",
+    "href": "/apps/austin-independent-coffee-shops/",
+    "accent": "#184D50",
+    "mapChat": true,
+    "guideArt": "coffee-counter",
+    "mapTitle": "Independent Coffee Shops"
+  },
+  {
+    "id": "austin-local-coffee-roasters",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Independent Coffee Shops",
+    "title": "Local Roasters & Coffee Beans",
+    "eyebrow": "Austin",
+    "blurb": "Look for an on-site roaster or ask which Austin-roasted beans the barista can send home with you.",
+    "href": "/apps/austin-local-coffee-roasters/",
+    "accent": "#84432A",
+    "mapChat": true,
+    "guideArt": "coffee-roasting",
+    "mapTitle": "Local Roasters & Coffee Beans"
+  },
+  {
+    "id": "austin-coffee-trailers",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Independent Coffee Shops",
+    "title": "Coffee Trailers & Walk-Up Windows",
+    "eyebrow": "Austin",
+    "blurb": "Visit six trailers and two walk-up windows. Check the service hours and look for the host or street entrance.",
+    "href": "/apps/austin-coffee-trailers/",
+    "accent": "#316250",
+    "mapChat": true,
+    "guideArt": "coffee-trailer",
+    "mapTitle": "Coffee Trailers & Walk-Up Windows"
+  },
+  {
+    "id": "austin-celebration-cakes",
+    "requiredPlan": "pro",
+    "category": "Shopping",
+    "menuGroup": "Austin Birthday & Celebration Cakes",
+    "title": "Birthday & Celebration Cakes",
+    "eyebrow": "Greater Austin",
+    "blurb": "Call about a same-day inscription, compare party cakes or commission a custom design. Confirm availability with the bakery.",
+    "href": "/apps/austin-celebration-cakes/",
+    "accent": "#80364A",
+    "mapChat": true,
+    "guideArt": "birthday-cake",
+    "mapTitle": "Birthday & Celebration Cakes"
   }
 ]
