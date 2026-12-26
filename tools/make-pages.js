@@ -30,7 +30,9 @@ for (const report of reports.filter(report => report.guideArt)) {
     '<script defer src="/webtour/map-chat.js?v=20261207show2" data-map-room="' + report.id + '"></script>'
   ].join('\n  ') : '';
   const skin = report.guideSkin ? '\n  <link rel="stylesheet" href="/shopmap/' + report.guideArt + '.css?v=20261206fashion1">' : '';
-  const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat, skin};
+  // Size columns for whole words before wrapping long filter values.
+  const tableStyle = report.keepTableWords ? '\n  <style>#compare :is(th,td) { overflow-wrap:break-word; }</style>' : '';
+  const fields = {title: escapeText(report.title), heading: escapeText(report.mapTitle), art: report.guideArt, chat, skin, tableStyle};
   const file = path.join(root, 'apps', report.id, 'map.html');
   const html = guideTemplate.replace(/{{(\w+)}}/g, (_, key) => fields[key]);
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== html) fs.writeFileSync(file, html);

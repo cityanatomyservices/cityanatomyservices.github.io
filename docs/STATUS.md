@@ -11,6 +11,10 @@ Local proofing passed 2,950 checks and eight private delivery tests. All 40 page
 
 Migration 0056 registered the four Pro maps. Rolled-back checks covered visitor access and isolation across all six pairs. The private package preserves 387 previous resources and adds two PDFs and twelve map files. All 401 files matched the manifest before activation. The Pages build excluded them and retained the catalog, cover images, readers and map frames.
 
+[Publish Austin.chat](https://github.com/cityanatomyservices/cityanatomyservices.github.io/actions/runs/51889488011) deployed the reports. In Chromium at 393 px with touch emulation and at 1280 px, both catalog cards opened the intended guides. Both downloaded PDFs matched the originals byte for byte. All four QR destinations opened their maps. The checks covered branch links, street-level pins, search, filters, directions, Fit map, visitor access, the Gather links and an existing Wine & Cheese download and map. All 14 new direct file paths returned 404 from public Pages.
+
+The four new map tables use `keepTableWords` to keep short headings and town names together when longer service descriptions wrap. Local checks covered 168 filter choices at seven widths between 320 and 1280 px, plus all 95 name searches and CSV rows. The two PDF files and the other map documents are unchanged.
+
 ## 2026-12-13 — Shared notes
 
 The notes page is unlisted and requests no indexing. Anyone with the URL can read and post without signing in. Names are optional, unverified and remembered in that browser. The page displays server timestamps in Austin time before each note. Use the search field for words, names or exact hashtags, select multiple tags to narrow results, or change chronological order.
