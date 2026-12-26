@@ -1,5 +1,15 @@
 # STATUS — cityanatomyservices.github.io (austin.chat)
 
+## 2026-12-25 — Ten more Austin shopping guides
+
+The [shopping and service catalog](/shopping-guides/#shopping) has 31 entries, with 47 books across both sections. The ten additions cover breakfast tacos, ice cream and paletas, doughnuts and kolaches, Austin-made gifts, tea and boba, chocolates and candy, furniture, running shoes and gear, art and framing, and watches and clocks. [Guide links, sources and refresh notes](austin-ten-shopping-guides.md) list each book and map. The $3 catalog label, checkout, membership rules and free visitor testing remain unchanged.
+
+Each 16-page book includes a regional locator, a street map, a price comparison, linked directory and index, worksheet and one companion map. The 160 directory entries include 152 public pins. The other eight are available through the table without mapping a private or unconfirmed location. The research check covered 346 distinct operator and visitor-information links.
+
+Local checks covered all 160 pages, 160 index links, 160 profile links, ten QR codes, 135 phone links, 30 printed filter counts and 20 illustrations. All eight private delivery tests passed. Cards and guide layouts matched Coffee and Cakes at five widths. All 365 filter choices, 160 name searches and 160 CSV rows passed. The map tables fit at seven widths from 320 to 1280 px. The new maps use optional label positions for the opening pins. Chromium checks at 320, 393 and 1280 px confirmed both featured names, the full table and Fit map.
+
+Migration 0057 registered only these ten Pro maps. The access and isolation tests ran inside transactions that rolled back. The new package adds ten PDFs and 30 map resources. Its 401 earlier file entries are unchanged. All 441 private files matched the staged manifest before activation. The Pages build excludes them all.
+
 ## 2026-12-25 — Independent Coffee Shops and Birthday & Celebration Cakes
 
 [Shopping & service guides](/shopping-guides/#shopping) lists 21 reports. The new reports use the same cards, reader, downloads and companion map templates as Austin Wine & Cheese and Austin by the Book. The $3 listing and free visitor testing remain in place. Payment and membership settings are unchanged.

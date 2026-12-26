@@ -1,0 +1,494 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "batch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7031142,
+          30.2871856
+        ]
+      },
+      "properties": {
+        "name": "Batch Craft Beer & Kolaches",
+        "address": "3220 Manor Rd",
+        "town": "Austin",
+        "area": "Manor Road",
+        "kind": "Kolache bakery",
+        "options": [
+          "Kolaches",
+          "Large orders"
+        ],
+        "note": "Come early for the bakery case, even if the taproom stays open late. The shop sells until the pastries run out. Online kolache orders carry a $50 minimum and require at least 36 hours.",
+        "phone": "512-401-3025",
+        "website": "https://www.batchatx.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.batchatx.com/menus",
+        "osm": "node/8573193941",
+        "miles": 2.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kerlaches-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7136925,
+          30.262934
+        ]
+      },
+      "properties": {
+        "name": "Kerlaches · East Austin",
+        "address": "2505 Webberville Rd",
+        "town": "Austin",
+        "area": "Webberville",
+        "kind": "Trailer",
+        "options": [
+          "Kolaches",
+          "Savory",
+          "Brisket"
+        ],
+        "note": "For a smoky pair, try brisket with cheddar and pork with Jack cheese. The posted East Austin schedule includes weekday mornings when the South First location is closed.",
+        "phone": "",
+        "website": "https://kerlaches.com/",
+        "checked": "2026-12-25",
+        "source": "https://kerlaches.com/menu/",
+        "osm": "node/9799864983",
+        "miles": 1.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "master",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7055372,
+          30.2262621
+        ]
+      },
+      "properties": {
+        "name": "Master Donuts",
+        "address": "6100 E Riverside Dr",
+        "town": "Austin",
+        "area": "East Riverside",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Savory",
+          "Dozen pricing"
+        ],
+        "note": "Start with the $12 glazed or chocolate dozen. Compare it with the $13 mixed dozen if somebody wants cake doughnuts. Check whether a specialty choice moves the order into a different tier.",
+        "phone": "512-215-2696",
+        "website": "https://www.masterdonutsatx.com/locations",
+        "checked": "2026-12-25",
+        "source": "https://www.masterdonutsatx.com/menu",
+        "osm": "node/5892667391",
+        "miles": 3.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "voodoo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7408405,
+          30.2678142
+        ]
+      },
+      "properties": {
+        "name": "Voodoo Doughnut · Sixth",
+        "address": "212 E 6th St",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Vegan choices",
+          "Large orders"
+        ],
+        "note": "Check the Sixth Street hours for a late order. The company lists a vegan dozen alongside its classic assortment. For a single, look for the V by the raised glazed ring.",
+        "phone": "512-215-8586",
+        "website": "https://voodoodoughnut.com/locations",
+        "checked": "2026-12-25",
+        "source": "https://voodoodoughnut.com/menu/",
+        "osm": "node/6187463985",
+        "miles": 0.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salty",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7521286,
+          30.2441728
+        ]
+      },
+      "properties": {
+        "name": "The Salty · South Congress",
+        "address": "2000 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Savory",
+          "Brisket"
+        ],
+        "note": "Look for a local barbecue pairing in the Austin selection. The Terry Black’s brisket and cheddar kolache shares the menu with a horchata doughnut. Check the branch’s live order list.",
+        "phone": "",
+        "website": "https://www.saltydonut.com/locations/south-congress",
+        "checked": "2026-12-25",
+        "source": "https://www.saltydonut.com/menu/austin",
+        "osm": "way/383378766",
+        "miles": 1.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "teal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7531586,
+          30.23991
+        ]
+      },
+      "properties": {
+        "name": "Teal House Coffee and Bakery",
+        "address": "2304 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Bakery",
+        "options": [
+          "Kolaches",
+          "Savory",
+          "Sweet kolaches",
+          "Brisket"
+        ],
+        "note": "The South Congress menu offers brisket and cheese singly or by the half dozen. For a sweet counterpoint, ask what is left from the blueberry lemon and cream or raspberry-apricot batches.",
+        "phone": "",
+        "website": "https://tealhouse.co/",
+        "checked": "2026-12-25",
+        "source": "https://tealhouse.co/austin-south-congress-teal-house-coffee-and-bakery-food-menu",
+        "osm": "way/383379028",
+        "miles": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gourdoughs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7547504,
+          30.2496827
+        ]
+      },
+      "properties": {
+        "name": "Gourdough’s · South First",
+        "address": "1503 S 1st St",
+        "town": "Austin",
+        "area": "South First",
+        "kind": "Trailer",
+        "options": [
+          "Doughnuts"
+        ],
+        "note": "Look for the original trailer and outside seating. The business says the trailer has no phone. For pickup, use its web links or order in person. Check opening time before making this a morning stop.",
+        "phone": "",
+        "website": "https://gourdoughs.com/gourdoughs-original-food-trailer",
+        "checked": "2026-12-25",
+        "source": "https://gourdoughs.com/gourdoughs-original-food-trailer",
+        "miles": 1.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bougies",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8205584,
+          30.232489
+        ]
+      },
+      "properties": {
+        "name": "Bougie’s Donuts & Coffee",
+        "address": "5400 Brodie Ln, Ste 930",
+        "town": "Sunset Valley",
+        "area": "Sunset Valley",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Large orders"
+        ],
+        "note": "Use suite 930 to find the shop inside the center. Pair a doughnut with espresso, or ask about custom orders and coffee for a group. The shop can sell out before the posted closing time.",
+        "phone": "512-382-1617",
+        "website": "https://bougiesdonuts.com/",
+        "checked": "2026-12-25",
+        "source": "https://bougiesdonuts.com/contact/",
+        "conditionUrl": "https://bougiesdonuts.com/custom-inquiry/",
+        "miles": 5.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kerlaches-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7921266,
+          30.1852397
+        ]
+      },
+      "properties": {
+        "name": "Kerlaches · South Austin",
+        "address": "7800 S 1st St",
+        "town": "Austin",
+        "area": "South First",
+        "kind": "Trailer",
+        "options": [
+          "Kolaches",
+          "Savory",
+          "Brisket"
+        ],
+        "note": "Check the Thursday through Sunday service window for this location. Ask about spinach with feta or jalapeño sausage with cheddar before committing to a drive to the food park.",
+        "phone": "",
+        "website": "https://kerlaches.com/",
+        "checked": "2026-12-25",
+        "source": "https://kerlaches.com/menu/",
+        "miles": 6.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lone-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8333961,
+          30.2153695
+        ]
+      },
+      "properties": {
+        "name": "Lone Star Kolaches · South",
+        "address": "3601 W William Cannon Dr, Ste 400",
+        "town": "Austin",
+        "area": "West William Cannon",
+        "kind": "Kolache bakery",
+        "options": [
+          "Kolaches",
+          "Sweet kolaches",
+          "Savory",
+          "Dozen pricing",
+          "Large orders"
+        ],
+        "note": "The menu breaks out fruit, cream cheese and combinations. The mixed catering platter includes six fruit pieces alongside several savory fillings. Call the William Cannon branch to reserve it.",
+        "phone": "512-899-2867",
+        "website": "https://lonestarkolaches.com/",
+        "checked": "2026-12-25",
+        "source": "https://lonestarkolaches.com/menu/",
+        "conditionUrl": "https://lonestarkolaches.com/catering/",
+        "osm": "node/10563449918",
+        "miles": 6.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shipley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8383393,
+          30.2008731
+        ]
+      },
+      "properties": {
+        "name": "Shipley Donuts · Brodie",
+        "address": "8213 Brodie Ln, Ste 116",
+        "town": "Austin",
+        "area": "Brodie Lane",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Savory",
+          "Large orders"
+        ],
+        "note": "Choose Brodie before building your box. Compare the premixed doughnut boxes with a half dozen or dozen sausage, egg and cheese kolaches on the branch order page.",
+        "phone": "512-233-6887",
+        "website": "https://shipleydonuts.com/locations/8213-brodie-ln-116-austin",
+        "checked": "2026-12-25",
+        "source": "https://shipleydonuts.com/locations/8213-brodie-ln-116-austin",
+        "osm": "way/383825499",
+        "miles": 7.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "palace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8242442,
+          30.1711726
+        ]
+      },
+      "properties": {
+        "name": "Donut Taco Palace II",
+        "address": "1807 W Slaughter Ln, Ste 200",
+        "town": "Austin",
+        "area": "Slaughter Lane",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Savory",
+          "Dozen pricing"
+        ],
+        "note": "This is the Slaughter Lane shop. The menu separates plain sausage from sausage with cheese and quotes both single and dozen prices. Add a half dozen glazed rings for a sweet side.",
+        "phone": "512-280-8789",
+        "website": "https://www.donuttacopalaceinaustin.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.donuttacopalaceinaustin.com/menu/",
+        "miles": 8.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lone-anderson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7296642,
+          30.3558618
+        ]
+      },
+      "properties": {
+        "name": "Lone Star Kolaches · Anderson",
+        "address": "2210 W Anderson Ln",
+        "town": "Austin",
+        "area": "Anderson Lane",
+        "kind": "Kolache bakery",
+        "options": [
+          "Kolaches",
+          "Sweet kolaches",
+          "Savory",
+          "Dozen pricing",
+          "Large orders"
+        ],
+        "note": "An apricot or poppy seed kolache is listed at $1.60 apiece. Add cream cheese to fruit and the price becomes $1.70. Ask which flavors can share a dozen at the listed rate.",
+        "phone": "512-800-9343",
+        "website": "https://lonestarkolaches.com/",
+        "checked": "2026-12-25",
+        "source": "https://lonestarkolaches.com/menu/",
+        "conditionUrl": "https://lonestarkolaches.com/catering/",
+        "osm": "way/381817886",
+        "miles": 6.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "factory",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7167166,
+          30.4252916
+        ]
+      },
+      "properties": {
+        "name": "Kolache Factory · Silver Creek",
+        "address": "4101 W Parmer Ln, Ste A",
+        "town": "Austin",
+        "area": "Parmer Lane",
+        "kind": "Kolache bakery",
+        "options": [
+          "Kolaches",
+          "Savory",
+          "Large orders"
+        ],
+        "note": "This Parmer Lane branch lists a drive-through, curbside service and catering. Compare the egg and savory sections, then choose the intended pickup method before you check out.",
+        "phone": "512-834-2253",
+        "website": "https://locations.kolachefactory.com/tx/austin/4101-west-parmer",
+        "checked": "2026-12-25",
+        "source": "https://kolachefactory.com/menu",
+        "osm": "node/6589921472",
+        "miles": 11.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "angel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.845334,
+          30.4236393
+        ]
+      },
+      "properties": {
+        "name": "Angel Donuts & Treats",
+        "address": "8300 N FM 620, Bldg A, Ste 200",
+        "town": "Austin",
+        "area": "Four Points",
+        "kind": "Doughnut shop",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Savory",
+          "Vegan choices",
+          "Dozen pricing"
+        ],
+        "note": "Ask for the vegan raised glazed doughnut and the vegan sausage kolache seasoned with brown sugar and sriracha. The counter lists a separate sausage kolache without egg or dairy. Give the exact name.",
+        "phone": "512-330-4825",
+        "website": "https://www.angeldonuts.com/bakery/",
+        "checked": "2026-12-25",
+        "source": "https://www.angeldonuts.com/menu",
+        "osm": "node/14202199081",
+        "miles": 12.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "round-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6796867,
+          30.509295
+        ]
+      },
+      "properties": {
+        "name": "Round Rock Donuts",
+        "address": "106 W Liberty Ave",
+        "town": "Round Rock",
+        "area": "Round Rock",
+        "kind": "Bakery",
+        "options": [
+          "Doughnuts",
+          "Kolaches",
+          "Sweet kolaches",
+          "Dozen pricing",
+          "Large orders"
+        ],
+        "note": "The Round Rock menu gives the giant glazed doughnut and a dozen original glazed the same $11.98 price. Choose between a centerpiece to slice and twelve individual portions.",
+        "phone": "512-255-3629",
+        "website": "https://roundrockdonuts.com/locations",
+        "checked": "2026-12-25",
+        "source": "https://roundrockdonuts.com/round-rock-menu",
+        "conditionUrl": "https://roundrockdonuts.com/general-faq",
+        "osm": "node/9790646742",
+        "miles": 17.2
+      }
+    }
+  ]
+}

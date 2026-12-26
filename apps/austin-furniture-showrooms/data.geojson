@@ -1,0 +1,481 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "depot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7337518,
+          30.350848
+        ]
+      },
+      "properties": {
+        "name": "Austin’s Furniture Depot",
+        "address": "7511 Burnet Rd",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Furniture store",
+        "options": [
+          "Sofas",
+          "Dining",
+          "Delivery"
+        ],
+        "note": "Check the floor model for marks before buying. The store sells display pieces as is and can discuss ordering a new one. Assembly carries no charge. Request a delivery quote separately.",
+        "phone": "512-323-5222",
+        "website": "https://austinfurnituredepot.com/pages/location-austin-tx",
+        "checked": "2026-12-25",
+        "source": "https://austinfurnituredepot.com/pages/faq",
+        "miles": 5.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.730909,
+          30.3539532
+        ]
+      },
+      "properties": {
+        "name": "It’s New To Me",
+        "address": "7719 Burnet Rd",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Consignment",
+        "options": [
+          "Sofas",
+          "Dining",
+          "Secondhand"
+        ],
+        "note": "For a used dining set, check how many chairs come with it and whether all leaves are present. Photograph the item tag with permission. Inventory can change between visits.",
+        "phone": "",
+        "website": "https://itsnewtomeaustin.com/contact/",
+        "checked": "2026-12-25",
+        "source": "https://itsnewtomeaustin.com/buy/",
+        "miles": 6.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bassett",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7304376,
+          30.3545036
+        ]
+      },
+      "properties": {
+        "name": "Bassett Furniture · Burnet",
+        "address": "7801 Burnet Rd",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Showroom",
+        "options": [
+          "Design help",
+          "Custom orders",
+          "Sofas"
+        ],
+        "note": "Ask a consultant to look at a photo of your existing sofa before suggesting an ottoman. For a reclining piece, note how much space it takes when extended and where the cord would run.",
+        "phone": "512-419-0101",
+        "website": "https://stores.bassettfurniture.com/tx/austin/1104639/",
+        "checked": "2026-12-25",
+        "source": "https://stores.bassettfurniture.com/tx/austin/1104639/",
+        "osm": "node/9967982307",
+        "miles": 6.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copenhagen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.742957,
+          30.3996943
+        ]
+      },
+      "properties": {
+        "name": "Copenhagen · Austin",
+        "address": "4501 W Braker Ln, Ste A",
+        "town": "Austin",
+        "area": "Braker Lane",
+        "kind": "Showroom",
+        "options": [
+          "Dining",
+          "Sofas",
+          "Delivery"
+        ],
+        "note": "Use the Braker Lane showroom for contemporary furniture. If you need several pieces, ask which dates they can travel together. The local fee is charged per delivery.",
+        "phone": "512-451-1233",
+        "website": "https://www.copenhagenliving.com/location/austin-tx/",
+        "checked": "2026-12-25",
+        "source": "https://www.copenhagenliving.com/shipping/",
+        "osm": "node/1241513617",
+        "miles": 9.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "central",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7151126,
+          30.3428659
+        ]
+      },
+      "properties": {
+        "name": "Couch Potatoes · Central",
+        "address": "7521 N Lamar Blvd",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Factory showroom",
+        "options": [
+          "Sofas",
+          "Custom orders",
+          "Swatches",
+          "Delivery"
+        ],
+        "note": "The maker’s factory is at the North Lamar showroom. Check the depth of the actual seat, bring home a fabric sample and get a lead time for the configuration you select.",
+        "phone": "512-501-6716",
+        "website": "https://www.couchpotatoes.com/pages/austin-locations",
+        "checked": "2026-12-25",
+        "source": "https://www.couchpotatoes.com/pages/furniture-stores-in-austin",
+        "feeSource": "https://www.couchpotatoes.com/products/menchaca-laf-sofa",
+        "conditionUrl": "https://www.couchpotatoes.com/pages/delivery-pick-up",
+        "osm": "node/10879665572",
+        "miles": 5.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6700298,
+          30.4150571
+        ]
+      },
+      "properties": {
+        "name": "Couch Potatoes · North",
+        "address": "12901 N I-35, Bldg 3, Ste 301",
+        "town": "Austin",
+        "area": "Tech Ridge",
+        "kind": "Showroom",
+        "options": [
+          "Sofas",
+          "Warehouse pickup",
+          "Delivery"
+        ],
+        "note": "The showroom and pickup dock keep different schedules. Verify your time about an hour ahead and bring the receipt and photo ID. Find the dock behind the store in Building 3.",
+        "phone": "512-501-6716",
+        "website": "https://www.couchpotatoes.com/pages/austin-locations",
+        "checked": "2026-12-25",
+        "source": "https://www.couchpotatoes.com/pages/delivery-pick-up",
+        "miles": 11.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "five",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7588669,
+          30.2582154
+        ]
+      },
+      "properties": {
+        "name": "Five Elements Furniture",
+        "address": "701 S Lamar Blvd",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Showroom",
+        "options": [
+          "Sofas",
+          "Custom orders",
+          "Dining",
+          "Delivery"
+        ],
+        "note": "For a sleeper, request both closed and open measurements. Ask how the delivery team will inspect, assemble and place the piece, and whether the quote includes removal of packaging.",
+        "phone": "512-326-2099",
+        "website": "https://www.fiveelementsfurniture.com/pages/about",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://www.fiveelementsfurniture.com/pages/shipping-policy",
+        "source": "https://www.fiveelementsfurniture.com/pages/white-glove-delivery",
+        "miles": 1.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "amish",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7871912,
+          30.4475862
+        ]
+      },
+      "properties": {
+        "name": "Amish Furniture of Austin",
+        "address": "13359 N US 183, Ste 411",
+        "town": "Austin",
+        "area": "Northwest Austin",
+        "kind": "Furniture store",
+        "options": [
+          "Dining",
+          "Custom orders"
+        ],
+        "note": "The Shaker Trestle table has several starting sizes. Ask to see a stain on the wood species you selected. Count the extension leaves in the order and ask where they are stored.",
+        "phone": "512-249-6350",
+        "website": "https://amishfurnitureofaustin.com/",
+        "checked": "2026-12-25",
+        "source": "https://amishfurnitureofaustin.com/product/shaker-trestle-table/",
+        "osm": "node/13910916201",
+        "miles": 12.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dwr",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7218775,
+          30.4051138
+        ]
+      },
+      "properties": {
+        "name": "Design Within Reach",
+        "address": "11800 Domain Blvd, Ste 170",
+        "town": "Austin",
+        "area": "Domain Northside",
+        "kind": "Showroom",
+        "options": [
+          "Design help",
+          "Sofas",
+          "Dining",
+          "Delivery"
+        ],
+        "note": "Bring a measured floor plan to the studio. Ask about a layout and rendering. Separately, note the width of the elevator door and the dimensions inside the car for delivery.",
+        "phone": "512-582-1336",
+        "website": "https://www.dwr.com/store?StoreId=30&lang=en_US",
+        "checked": "2026-12-25",
+        "source": "https://www.dwr.com/furniture-delivery-guide.html?lang=en_US",
+        "conditionUrl": "https://www.dwr.com/customerservice-delivery-guidelines.html?lang=en_US",
+        "osm": "node/4484663079",
+        "miles": 9.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7550986,
+          30.2702996
+        ]
+      },
+      "properties": {
+        "name": "West Elm · 5th and Lamar",
+        "address": "1011 W 5th St, Ste 100",
+        "town": "Austin",
+        "area": "West End",
+        "kind": "Furniture store",
+        "options": [
+          "Design help",
+          "Delivery"
+        ],
+        "note": "Before visiting Fifth Street, note the doorway widths and the space across from each opening. A turn into a narrow hall can determine which pieces make the shortlist.",
+        "phone": "512-320-5415",
+        "website": "https://www.westelm.com/stores/us-tx-austin-5th-and-lamar/",
+        "checked": "2026-12-25",
+        "source": "https://www.westelm.com/weimgs/rk/images/i/201928/0021/images/pdf/design-details/guides/how_to_measure.pdf#page=2",
+        "osm": "node/4966513034",
+        "miles": 0.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7486721,
+          30.26475
+        ]
+      },
+      "properties": {
+        "name": "Blu Dot · Austin",
+        "address": "416 W Cesar Chavez St",
+        "town": "Austin",
+        "area": "Second Street",
+        "kind": "Showroom",
+        "options": [
+          "Design help",
+          "Dining",
+          "Delivery"
+        ],
+        "note": "Use the shop’s design service to compare two dining layouts. Ask which delivery level is available for the actual items in your cart and where the carrier will leave them.",
+        "phone": "512-243-5330",
+        "website": "https://www.bludot.com/pages/austin",
+        "checked": "2026-12-25",
+        "source": "https://www.bludot.com/pages/shipping",
+        "miles": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urban",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7511675,
+          30.2678017
+        ]
+      },
+      "properties": {
+        "name": "Urbanspace Interiors",
+        "address": "301 West Ave, Ste 100",
+        "town": "Austin",
+        "area": "Seaholm",
+        "kind": "Showroom",
+        "options": [
+          "Sofas",
+          "Dining",
+          "Design help"
+        ],
+        "note": "Check which sofa beds and daybeds are on the floor at the West Avenue studio. Bring the distance between the wall and the nearest door that swings into the space.",
+        "phone": "512-476-0014",
+        "website": "https://urbanspaceinteriors.com/pages/contact",
+        "checked": "2026-12-25",
+        "source": "https://urbanspaceinteriors.com/collections/sofas-seating?page=1",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skand",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7982378,
+          30.2311337
+        ]
+      },
+      "properties": {
+        "name": "Skandinavia Contemporary Interiors",
+        "address": "4477 S Lamar Blvd, Ste 300",
+        "town": "Austin",
+        "area": "Westgate",
+        "kind": "Showroom",
+        "options": [
+          "Sofas",
+          "Dining"
+        ],
+        "note": "At Westgate, ask to see a sleeper and a sectional in person. Check the footprint in each position, including the space for a side table when the bed is open.",
+        "phone": "512-451-1868",
+        "website": "https://www.skandinaviatexas.com/pages/directions",
+        "checked": "2026-12-25",
+        "source": "https://www.skandinaviatexas.com/",
+        "osm": "node/10270471841",
+        "miles": 4.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restore-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.767983,
+          30.226668
+        ]
+      },
+      "properties": {
+        "name": "Austin Habitat ReStore · South",
+        "address": "500 W Ben White Blvd",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "ReStore",
+        "options": [
+          "Secondhand",
+          "Sofas",
+          "Dining"
+        ],
+        "note": "Use West Ben White for the south store. Look for end tables, chairs and bed frames. Check hardware and condition on the actual piece. Ask when a purchased item must leave the floor.",
+        "phone": "512-478-2165",
+        "website": "https://austinhabitat.org/restore/locations/discount-furniture/",
+        "checked": "2026-12-25",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "miles": 3.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restore-north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7960052,
+          30.4631474
+        ]
+      },
+      "properties": {
+        "name": "Austin Habitat ReStore · Northwest",
+        "address": "13804 N US 183",
+        "town": "Austin",
+        "area": "Northwest Austin",
+        "kind": "ReStore",
+        "options": [
+          "Secondhand",
+          "Sofas",
+          "Dining"
+        ],
+        "note": "For the northwest branch, use the US 183 address. The mix includes new and used furniture. Check that drawers slide freely and that a set includes all the pieces on the price tag.",
+        "phone": "512-367-5795",
+        "website": "https://austinhabitat.org/restore/locations/discount-furniture/",
+        "checked": "2026-12-25",
+        "source": "https://austinhabitat.org/restore/locations/",
+        "miles": 13.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "outlet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8299457,
+          30.5198833
+        ]
+      },
+      "properties": {
+        "name": "Austin’s Furniture Outlet",
+        "address": "909 N Bell Blvd",
+        "town": "Cedar Park",
+        "area": "Cedar Park",
+        "kind": "Furniture store",
+        "options": [
+          "Sofas",
+          "Dining",
+          "Delivery"
+        ],
+        "note": "For a delivery quote, describe the floor, stairs and any tight turn as well as mileage. List the number and size of the pieces. Check whether the price includes setup.",
+        "phone": "512-250-5077",
+        "website": "https://austinsfurnitureoutlet.com/pages/contact-us",
+        "checked": "2026-12-25",
+        "source": "https://austinsfurnitureoutlet.com/pages/delivery",
+        "osm": "node/13095045371",
+        "miles": 18.2
+      }
+    }
+  ]
+}

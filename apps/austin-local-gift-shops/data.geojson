@@ -1,0 +1,486 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "wildflowers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7429264,
+          30.3058766
+        ]
+      },
+      "properties": {
+        "name": "Wildflowers Boutique",
+        "address": "3800 N Lamar Blvd, Ste 145",
+        "town": "Austin",
+        "area": "Central Austin",
+        "kind": "Gift shop",
+        "options": [
+          "Under $10",
+          "Paper goods",
+          "Austin souvenirs"
+        ],
+        "note": "Look for WatercolorATX’s 4 × 6 Congress Avenue postcard. The listing identifies Austin as its place of manufacture and shows $2.50. Write a memory on the back or add a small frame.",
+        "phone": "512-592-1356",
+        "website": "https://wildflowersatx.com/",
+        "checked": "2026-12-25",
+        "source": "https://wildflowersatx.com/products/hello-from-austin-congress-ave-postcard",
+        "miles": 2.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slow",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7246596,
+          30.3228462
+        ]
+      },
+      "properties": {
+        "name": "Slow North",
+        "address": "5555 N Lamar Blvd, Ste E109",
+        "town": "Austin",
+        "area": "North Loop",
+        "kind": "Maker shop",
+        "options": [
+          "$10 to $25",
+          "Host gifts",
+          "Candles"
+        ],
+        "note": "Use the Lamar Business Park address. For a host, try the two-ounce mini candle in a travel tin. Its regular price was $14. Compare the current scents with the seasonal selection.",
+        "phone": "512-766-8611",
+        "website": "https://www.slownorth.com/pages/our-shop",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.slownorth.com/products/seasonal-mini-candle-2-oz",
+        "source": "https://www.slownorth.com/pages/about-us",
+        "miles": 4.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "soap",
+      "geometry": null,
+      "properties": {
+        "name": "Austin Natural Soap",
+        "address": "Contact for shipping or retailers",
+        "town": "Austin",
+        "area": "Austin maker",
+        "kind": "Maker shop",
+        "options": [
+          "Under $10",
+          "Over $25",
+          "Host gifts"
+        ],
+        "note": "The former storefront has closed. Order from the maker or check its retail partners, including Central Market. The site lists $8 seasonal bars and a $29.99 Austin Power sampler. Check stock first.",
+        "phone": "512-440-7627",
+        "website": "https://www.austinsoap.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.austinsoap.com/SOAPSHOP.html",
+        "conditionUrl": "https://www.austinsoap.com/Other-Ret.html",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunset",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.739622,
+          30.333789
+        ]
+      },
+      "properties": {
+        "name": "Sunset Canyon Pottery",
+        "address": "5809 Burnet Rd",
+        "town": "Austin",
+        "area": "Brentwood",
+        "kind": "Maker shop",
+        "options": [
+          "Over $25",
+          "Mugs",
+          "Host gifts"
+        ],
+        "note": "The studio lists January 4, 2027 for reopening after winter break. Compare straight, round and flared mugs at $49.50. Confirm the glaze and the weekday lunch break before visiting.",
+        "phone": "",
+        "website": "https://sunsetcanyonpottery.com/",
+        "checked": "2026-12-25",
+        "source": "https://sunsetcanyonpottery.com/product-category/drinkware/mugs/",
+        "conditionUrl": "https://sunsetcanyonpottery.com/news/important-end-of-year-schedule-holiday-hours/",
+        "miles": 4.6,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pantry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6934351,
+          30.2674905
+        ]
+      },
+      "properties": {
+        "name": "The Paper + Craft Pantry",
+        "address": "1023 Springdale Rd, Bldg 6A",
+        "town": "Austin",
+        "area": "Springdale General",
+        "kind": "Gift shop",
+        "options": [
+          "Paper goods",
+          "Local artists"
+        ],
+        "note": "This stationery shop sells in person. Look for its own line among the independent makers. Pick the card first, then check which envelope goes with it before adding a gift message.",
+        "phone": "",
+        "website": "https://thepapercraftpantry.com/",
+        "checked": "2026-12-25",
+        "source": "https://thepapercraftpantry.com/pages/about-us",
+        "miles": 3.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "clover",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6935554,
+          30.2672866
+        ]
+      },
+      "properties": {
+        "name": "Clover + Maven",
+        "address": "1023 Springdale Rd, Bldg 6D",
+        "town": "Austin",
+        "area": "Springdale General",
+        "kind": "Gift shop",
+        "options": [
+          "Local artists",
+          "Host gifts"
+        ],
+        "note": "Browse the maker list for pottery, candles and small gifts. Ask who made the piece and where. The shop includes artists from elsewhere in Texas as well as the Austin area.",
+        "phone": "",
+        "website": "https://cloverandmaven.com/",
+        "checked": "2026-12-25",
+        "source": "https://cloverandmaven.com/",
+        "osm": "node/13751778070",
+        "miles": 3.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paperwork",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750934,
+          30.2468779
+        ]
+      },
+      "properties": {
+        "name": "Paper Work",
+        "address": "1704 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Artist market",
+        "options": [
+          "Paper goods",
+          "Local artists",
+          "Austin souvenirs"
+        ],
+        "note": "Look beside Big Top Candy Shop for stickers, prints and greeting cards. More artists have pieces in the store than on the website. Bring the name of the artist if you want a particular design.",
+        "phone": "512-326-1648",
+        "website": "https://paperworkatx.com/",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://paperworkatx.com/pages/contact",
+        "source": "https://paperworkatx.com/collections/stickers-and-smalls",
+        "osm": "node/4093997761",
+        "miles": 1.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7726712,
+          30.2485256
+        ]
+      },
+      "properties": {
+        "name": "Austin Art Garage",
+        "address": "2200 S Lamar Blvd, Ste J",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Gallery",
+        "options": [
+          "$10 to $25",
+          "Paper goods",
+          "Local artists"
+        ],
+        "note": "Rory Skagen’s Going to HEB starts at $20 on the gallery page. Its paper prints come unframed. Check the image size and the paper size before choosing a frame or a mailer.",
+        "phone": "512-351-5934",
+        "website": "https://austinartgarage.com/pages/contact-us",
+        "checked": "2026-12-25",
+        "feeSource": "https://austinartgarage.com/products/going-to-heb-rory-skagen",
+        "source": "https://austinartgarage.com/collections/under-100",
+        "osm": "way/382450847",
+        "miles": 2.2,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "visitor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7424104,
+          30.2666717
+        ]
+      },
+      "properties": {
+        "name": "Austin Visitor Center",
+        "address": "103 E 5th St",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Visitor shop",
+        "options": [
+          "Austin souvenirs",
+          "Local artists"
+        ],
+        "note": "Use the Phillips Building on East Fifth. The gift shop mixes work by local artisans with Austin souvenirs, books and toys. For a child, ask for a book tied to a place you visited together.",
+        "phone": "512-478-0098",
+        "website": "https://www.austintexas.org/plan-a-trip/visitor-center/",
+        "checked": "2026-12-25",
+        "source": "https://www.austintexas.org/plan-a-trip/visitor-center/",
+        "osm": "way/1507538790",
+        "miles": 0.1,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7392875,
+          30.2726471
+        ]
+      },
+      "properties": {
+        "name": "Capitol Visitors Center Gift Shop",
+        "address": "112 E 11th St, 1st floor",
+        "town": "Austin",
+        "area": "Capitol grounds",
+        "kind": "Visitor shop",
+        "options": [
+          "Austin souvenirs",
+          "Paper goods"
+        ],
+        "note": "Ask for the first-floor store in the Visitors Center. The separate Extension store has a different entrance. Check which shop has your preferred ornament, magnet or Texas stationery.",
+        "phone": "512-305-8408",
+        "website": "https://tspb.texas.gov/plan/hours/hours.html",
+        "checked": "2026-12-25",
+        "source": "https://tspb.texas.gov/plan/shop/shop.html",
+        "miles": 0.4,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blanton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7380802,
+          30.2812589
+        ]
+      },
+      "properties": {
+        "name": "Blanton Museum Store",
+        "address": "200 E Martin Luther King Jr Blvd",
+        "town": "Austin",
+        "area": "University of Texas",
+        "kind": "Visitor shop",
+        "options": [
+          "Paper goods",
+          "Austin souvenirs"
+        ],
+        "note": "You can shop during museum hours without buying admission. Look at exhibition souvenirs and art books, or ask which stationery draws on works in the collection.",
+        "phone": "512-475-6406",
+        "website": "https://blantonmuseum.org/visit/store/",
+        "checked": "2026-12-25",
+        "source": "https://blantonmuseum.org/visit/",
+        "osm": "node/14443793231",
+        "miles": 1.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterloo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7513586,
+          30.2760788
+        ]
+      },
+      "properties": {
+        "name": "Waterloo Records",
+        "address": "1105 N Lamar Blvd, Ste 110",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Record store",
+        "options": [
+          "$10 to $25",
+          "Austin souvenirs"
+        ],
+        "note": "Look at the store’s own merchandise for a music fan. A Waterloo short-sleeve tee was listed at $19.99. Check the size and whether the color you want is in the shop on North Lamar.",
+        "phone": "512-474-2500",
+        "website": "https://waterloorecords.com/pages/contact",
+        "checked": "2026-12-25",
+        "source": "https://waterloorecords.com/collections/waterloo-merch",
+        "osm": "way/135088182",
+        "miles": 0.8,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atown",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740133,
+          30.330194
+        ]
+      },
+      "properties": {
+        "name": "Atown",
+        "address": "5502 Burnet Rd",
+        "town": "Austin",
+        "area": "Brentwood",
+        "kind": "Gift shop",
+        "options": [
+          "Mugs",
+          "Local artists",
+          "Host gifts"
+        ],
+        "note": "The shop highlights locally designed mugs. Check the maker on the base if you also want a locally produced piece. Ask whether the two designs you like count toward the advertised pair price.",
+        "phone": "512-323-2533",
+        "website": "https://keepatownweird.com/pages/customer-care",
+        "checked": "2026-12-25",
+        "source": "https://keepatownweird.com/",
+        "miles": 4.4,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prima",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7518434,
+          30.2447771
+        ]
+      },
+      "properties": {
+        "name": "Prima Dora",
+        "address": "1912 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Gift shop",
+        "options": [
+          "Mugs",
+          "$10 to $25",
+          "Austin souvenirs",
+          "Local artists"
+        ],
+        "note": "Start with the Made in Austin collection. Its $13 Austin ceramic mug is one option for a coffee drinker. Ask how and where it was made, then look at the artist names in the shop.",
+        "phone": "512-447-4736",
+        "website": "https://www.primadora.com/pages/about-us/",
+        "checked": "2026-12-25",
+        "source": "https://www.primadora.com/collections/made-in-austin/",
+        "osm": "node/12591570404",
+        "miles": 1.6,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "andersons",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750244,
+          30.308646
+        ]
+      },
+      "properties": {
+        "name": "Anderson’s Coffee",
+        "address": "1601 W 38th St, Ste 2",
+        "town": "Austin",
+        "area": "Bryker Woods",
+        "kind": "Coffee roaster",
+        "options": [
+          "$10 to $25",
+          "Host gifts"
+        ],
+        "note": "Pair a mug with a locally roasted bag. Red Sea Blend was listed at $19. Check the package weight and ask how to order it for a friend who uses a drip brewer or a press.",
+        "phone": "512-453-1533",
+        "website": "https://andersonscoffee.com/",
+        "checked": "2026-12-25",
+        "feeSource": "https://andersonscoffee.com/product/fair-trade-red-sea/",
+        "source": "https://andersonscoffee.com/about-us/",
+        "miles": 2.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gift-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7926619,
+          30.2341027
+        ]
+      },
+      "properties": {
+        "name": "Austin Gift Company",
+        "address": "4211 S Lamar Blvd, Ste A19",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Artist market",
+        "options": [
+          "Host gifts",
+          "Local artists",
+          "Austin souvenirs"
+        ],
+        "note": "The company describes more than 150 vendor booths. Look for handmade jewelry, stained glass and soap alongside the souvenirs. Note the booth and maker if you want another piece later.",
+        "phone": "512-326-9460",
+        "website": "https://www.austingiftcompany.com/pages/contact-us",
+        "checked": "2026-12-25",
+        "source": "https://www.austingiftcompany.com/pages/about",
+        "osm": "node/6125375332",
+        "miles": 3.7,
+        "access": "Public location"
+      }
+    }
+  ]
+}

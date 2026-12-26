@@ -122,7 +122,21 @@ declare
     'texas-history-old-austin',
     'austin-wine-shops',
     'austin-cheese-counters',
-    'austin-wine-bars-tasting-rooms'];
+    'austin-wine-bars-tasting-rooms',
+    'austin-independent-coffee-shops',
+    'austin-local-coffee-roasters',
+    'austin-coffee-trailers',
+    'austin-celebration-cakes',
+    'austin-breakfast-taco-stops',
+    'austin-ice-cream-shops',
+    'austin-doughnut-kolache-shops',
+    'austin-local-gift-shops',
+    'austin-tea-matcha-boba-stops',
+    'austin-chocolate-candy-stops',
+    'austin-furniture-showrooms',
+    'austin-running-and-trail-shops',
+    'austin-art-prints-and-framing',
+    'austin-watch-and-clock-shops'];
   rooms text[]:=array['1885','moontower','tejano-trail','red-river-after-dark','south-congress-neon','austin-black-history','austin-german-history','austin-scottish-history','austin-golf','austin-vintage','austin-records'] || paid_guides;
 begin
   assert not has_schema_privilege(current_user,'tour_chat_private','usage');

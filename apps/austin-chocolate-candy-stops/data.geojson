@@ -1,0 +1,470 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "edis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.749189,
+          30.36493
+        ]
+      },
+      "properties": {
+        "name": "Edis Chocolates & Bakery",
+        "address": "3808 Spicewood Springs Rd, Ste 102",
+        "town": "Austin",
+        "area": "Northwest Hills",
+        "kind": "Chocolatier",
+        "options": [
+          "Truffles",
+          "Gift boxes",
+          "Caramels"
+        ],
+        "note": "Compare a box of handcrafted truffles with the printed line before asking for a count. If you want salted caramel, specify milk or dark chocolate. Vegan truffles are available by order.",
+        "phone": "512-795-9285",
+        "website": "https://edischocolates.com/pages/contact",
+        "checked": "2026-12-25",
+        "source": "https://edischocolates.com/pages/menus",
+        "miles": 6.8,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delysia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8331045,
+          30.4611275
+        ]
+      },
+      "properties": {
+        "name": "Delysia Chocolatier",
+        "address": "2000 Windy Ter, Ste 2C",
+        "town": "Austin",
+        "area": "Northwest Austin",
+        "kind": "Chocolatier",
+        "options": [
+          "Truffles",
+          "Gift boxes",
+          "Order ahead"
+        ],
+        "note": "For a Texas gift to share, look at the nine-piece Hill Country collection. Shop during the boutique’s limited hours or arrange curbside collection for an online order. Use Building 2.",
+        "phone": "512-413-4701",
+        "website": "https://delysia.com/contact/",
+        "checked": "2026-12-25",
+        "feeSource": "https://delysia.com/shop/texas-hill-country-chocolate-truffle-collection-9pc/",
+        "source": "https://delysia.com/shop/",
+        "osm": "node/12978268571",
+        "miles": 14.4,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coyote",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7288318,
+          30.3547802
+        ]
+      },
+      "properties": {
+        "name": "Cocoa Coyote · Parker & Scott",
+        "address": "2113 W Anderson Ln, Ste B",
+        "town": "Austin",
+        "area": "Crestview",
+        "kind": "Order pickup",
+        "options": [
+          "Bonbons",
+          "Gift boxes",
+          "Order ahead"
+        ],
+        "note": "Choose bonbons online. The maker drops off completed orders at Parker & Scott in Crestview. Wait for the ready email, then check the host shop’s hours before collecting the box.",
+        "phone": "",
+        "website": "https://cocoacoyote.com/pickup",
+        "checked": "2026-12-25",
+        "source": "https://cocoacoyote.com/flavors",
+        "conditionUrl": "https://cocoacoyote.com/faq",
+        "miles": 6.1,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "intero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7144557,
+          30.2536573
+        ]
+      },
+      "properties": {
+        "name": "Intero",
+        "address": "2612 E Cesar Chavez St",
+        "town": "Austin",
+        "area": "East Cesar Chavez",
+        "kind": "Restaurant",
+        "options": [
+          "Handmade chocolates",
+          "Order ahead"
+        ],
+        "note": "Ask the restaurant which small-batch chocolates you can take home tonight. The selection changes and can sell out. For a large order, email the team with your count and date.",
+        "phone": "512-599-4052",
+        "website": "https://www.interorestaurant.com/chocolate",
+        "checked": "2026-12-25",
+        "source": "https://www.interorestaurant.com/",
+        "miles": 1.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-top",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750976,
+          30.246861
+        ]
+      },
+      "properties": {
+        "name": "Big Top Candy Shop",
+        "address": "1706 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Candy shop",
+        "options": [
+          "Bulk candy",
+          "Fudge",
+          "Wrapped sweets"
+        ],
+        "note": "Pick a handful from the bulk selection or search the wrapped candy for a favorite from childhood. Ask for the unit price before you mix. Leave a little room for the soda fountain.",
+        "phone": "512-462-2220",
+        "website": "https://www.bigtopcandyshop.com/location-hours",
+        "checked": "2026-12-25",
+        "source": "https://www.bigtopcandyshop.com/about",
+        "miles": 1.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kessho-live",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7581486,
+          30.2443508
+        ]
+      },
+      "properties": {
+        "name": "Kesshō · South First Food Court",
+        "address": "603 W Live Oak St",
+        "town": "Austin",
+        "area": "South First",
+        "kind": "Trailer",
+        "options": [
+          "Chocolate bars",
+          "Frozen treats"
+        ],
+        "note": "Choose the trailer on West Live Oak for a South First stop. Ask for a chocolate bar to share, then see whether a chocolate gelato is in the case for a taste of the same maker’s work.",
+        "phone": "",
+        "website": "https://kessho.com/pages/visit-us-trailer",
+        "checked": "2026-12-25",
+        "source": "https://kessho.com/",
+        "miles": 1.8,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kessho-burnet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.738812,
+          30.343766
+        ]
+      },
+      "properties": {
+        "name": "Kesshō · Burnet",
+        "address": "6726 Burnet Rd",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Trailer",
+        "options": [
+          "Chocolate bars",
+          "Frozen treats"
+        ],
+        "note": "Check Trailer 1 on the schedule. It lists a shorter Sunday than South First. Ask what is available to take home in a wrapper and which chocolate flavors are in the gelato case today.",
+        "phone": "",
+        "website": "https://kessho.com/pages/visit-us-trailer",
+        "checked": "2026-12-25",
+        "source": "https://kessho.com/",
+        "miles": 5.3,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yummi-second",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7482013,
+          30.2652973
+        ]
+      },
+      "properties": {
+        "name": "Yummi Joy · Downtown",
+        "address": "409 W 2nd St",
+        "town": "Austin",
+        "area": "Second Street",
+        "kind": "Candy shop",
+        "options": [
+          "Fudge",
+          "Frozen treats"
+        ],
+        "note": "Use 409 for sweets, next to Toy Joy. Look for international candy and ask which fudge the staff has made lately. If a particular ingredient matters, check that batch with the counter.",
+        "phone": "",
+        "website": "https://www.toyjoy.com/service/yummi-joy/",
+        "checked": "2026-12-25",
+        "source": "https://www.toyjoy.com/service/yummi-joy/",
+        "osm": "node/8090124769",
+        "miles": 0.3,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yummi-burnet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7397152,
+          30.3307547
+        ]
+      },
+      "properties": {
+        "name": "Yummi Joy · Burnet",
+        "address": "5501 Burnet Rd",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Candy shop",
+        "options": [
+          "Fudge",
+          "Frozen treats"
+        ],
+        "note": "Combine a toy run and a candy stop at the same Burnet Road address. Ask about the rotating house fudge before picking a piece. Confirm food counter hours separately from toy shopping.",
+        "phone": "",
+        "website": "https://www.toyjoy.com/service/yummi-joy/",
+        "checked": "2026-12-25",
+        "source": "https://www.toyjoy.com/service/locations-and-hours/",
+        "miles": 4.4,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilwins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6295217,
+          30.376128
+        ]
+      },
+      "properties": {
+        "name": "Kilwins · EastVillage",
+        "address": "3500 E Parmer Ln, Ste 3120",
+        "town": "Austin",
+        "area": "EastVillage",
+        "kind": "Candy shop",
+        "options": [
+          "Fudge",
+          "Frozen treats"
+        ],
+        "note": "Head to East Parmer for hand-paddled fudge or chocolate. Ask which slabs are ready and whether two flavors can share a box. Use Suite 3120 to find the shop in the development.",
+        "phone": "512-808-0140",
+        "website": "https://www.kilwins.com/pages/location/austin-kilwins-ice-cream-chocolate-fudge",
+        "checked": "2026-12-25",
+        "source": "https://www.kilwins.com/pages/location/austin-kilwins-ice-cream-chocolate-fudge",
+        "miles": 10.1,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sees",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7478426,
+          30.3987477
+        ]
+      },
+      "properties": {
+        "name": "See’s Candies · North Hills",
+        "address": "10710 Research Blvd, Ste 144",
+        "town": "Austin",
+        "area": "North Hills",
+        "kind": "Candy shop",
+        "options": [
+          "Gift boxes",
+          "Custom mix"
+        ],
+        "note": "Use the North Hills candy counter for a custom mix. Give the staff a first choice and a backup for each filling. Ask whether the final price depends on the weight or the box size.",
+        "phone": "512-372-1048",
+        "website": "https://chocolateshops.sees.com/tx/austin/chocolate_shops_austin_tx_la-tx-007.html",
+        "checked": "2026-12-25",
+        "source": "https://chocolateshops.sees.com/tx/austin/",
+        "miles": 9.1,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rocky",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.68953,
+          30.56652
+        ]
+      },
+      "properties": {
+        "name": "Rocky Mountain Chocolate Factory",
+        "address": "4401 N I-35, Ste 743",
+        "town": "Round Rock",
+        "area": "Round Rock",
+        "kind": "Candy shop",
+        "options": [
+          "Gift boxes",
+          "Handmade chocolates"
+        ],
+        "note": "The pin marks Round Rock Premium Outlets. Look for Suite 743. Choose between boxed chocolates and fresh caramel apples. For several apples, ask in advance about dipping and packing.",
+        "phone": "512-868-9730",
+        "website": "https://www.rmcf.com/pages/rocky-mountain-chocolate-factory-of-round-rock-tx",
+        "checked": "2026-12-25",
+        "source": "https://www.rmcf.com/pages/rocky-mountain-chocolate-factory-of-round-rock-tx",
+        "miles": 20.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berdoll",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5109918,
+          30.1667986
+        ]
+      },
+      "properties": {
+        "name": "Berdoll Pecan Candy & Gift Co.",
+        "address": "2626 State Hwy 71 W",
+        "town": "Cedar Creek",
+        "area": "Cedar Creek",
+        "kind": "Candy shop",
+        "options": [
+          "Pralines",
+          "Wrapped sweets",
+          "Fudge",
+          "Gift boxes"
+        ],
+        "note": "Try a pair of two-ounce pralines, one creamy and one chewy. The store is east of the airport in Cedar Creek. Check its seasonal schedule if you plan to stop toward the end of the day.",
+        "phone": "800-518-3870",
+        "website": "https://www.berdollpecanfarm.com/location.asp",
+        "checked": "2026-12-25",
+        "source": "https://www.berdollpecanfarm.com/PRALINE-INDIVIDUAL-CREAMY-PECAN-PRALINE/productinfo/CREAMY/",
+        "osm": "way/382121719",
+        "miles": 15.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lammes",
+      "geometry": null,
+      "properties": {
+        "name": "Lammes Candies",
+        "address": "Contact for online orders",
+        "town": "Austin",
+        "area": "Austin online",
+        "kind": "Online maker",
+        "options": [
+          "Pralines",
+          "Gift boxes",
+          "Caramels"
+        ],
+        "note": "Order through the current catalog. Check the weight of the Texas Chewie box and the chocolate choice for Longhorns. Use the order contact before planning a local pickup.",
+        "phone": "512-489-6727",
+        "website": "https://lammes.com/",
+        "checked": "2026-12-25",
+        "feeSource": "https://lammes.com/products/texas-chewie%C2%AE-pecan-pralines",
+        "source": "https://lammes.com/products/longhorns",
+        "conditionUrl": "https://lammes.com/pages/contact",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "antonellis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.72657,
+          30.3042833
+        ]
+      },
+      "properties": {
+        "name": "Antonelli’s Cheese Shop",
+        "address": "4220 Duval St",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Specialty shop",
+        "options": [
+          "Chocolate bars"
+        ],
+        "note": "For a chocolate and cheese pairing, start at the Duval retail shop. The SRSLY Dirty White bar is listed for in-store sale, subject to supply. Call before a special trip.",
+        "phone": "512-531-9610",
+        "website": "https://www.antonellischeese.com/pages/store-locations",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.antonellischeese.com/collections/pairings/products/dirty-white-srsly-chocolate-austin-tx",
+        "source": "https://www.antonellischeese.com/pages/artisanal-chocolate",
+        "osm": "node/2389049534",
+        "miles": 2.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "srsly",
+      "geometry": null,
+      "properties": {
+        "name": "SRSLY Chocolate",
+        "address": "Contact for online orders",
+        "town": "Austin",
+        "area": "Austin online",
+        "kind": "Online maker",
+        "options": [
+          "Chocolate bars",
+          "Order ahead"
+        ],
+        "note": "Browse the Austin maker’s bar list for milk chocolate or caramel hazelnut. Look for the stock message before you plan a gift and allow time for processing as well as shipping.",
+        "phone": "",
+        "website": "https://srslychocolate.com/",
+        "checked": "2026-12-25",
+        "source": "https://srslychocolate.com/pages/about-us",
+        "access": "Contact first"
+      }
+    }
+  ]
+}

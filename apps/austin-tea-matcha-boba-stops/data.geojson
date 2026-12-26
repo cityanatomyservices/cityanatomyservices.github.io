@@ -1,0 +1,474 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "zhi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6931123,
+          30.2673527
+        ]
+      },
+      "properties": {
+        "name": "Zhi Tea",
+        "address": "1023 Springdale Rd, Bldg 7A",
+        "town": "Austin",
+        "area": "Springdale",
+        "kind": "Tea shop",
+        "options": [
+          "Loose leaf",
+          "Matcha",
+          "Tea service"
+        ],
+        "note": "Taste two teas in a flight before picking a bag to take home. If you already have a favorite, order a pot and ask about patio space. Look for Building 7A in Springdale General.",
+        "phone": "512-220-3839",
+        "website": "https://zhitea.com/pages/tea-shop-austin",
+        "checked": "2026-12-25",
+        "feeSource": "https://zhitea.com/pages/zhi-tea-menu",
+        "source": "https://zhitea.com/collections/matcha",
+        "osm": "node/7112908728",
+        "miles": 3.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.723058,
+          30.2626641
+        ]
+      },
+      "properties": {
+        "name": "West China Tea House",
+        "address": "1715 E 7th St",
+        "town": "Austin",
+        "area": "East Seventh",
+        "kind": "Tea shop",
+        "options": [
+          "Loose leaf",
+          "Tea service",
+          "Teaware"
+        ],
+        "note": "Make a reservation for a group or try a walk-in. To learn how to use a gaiwan, look for a Gong Fu Cha class. Ask which tea the instructor will use before choosing leaves for home.",
+        "phone": "512-887-8324",
+        "website": "https://westchinatea.com/",
+        "checked": "2026-12-25",
+        "source": "https://westchinatea.com/reservations/",
+        "osm": "way/379194369",
+        "miles": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "steeping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.711988,
+          30.3450107
+        ]
+      },
+      "properties": {
+        "name": "The Steeping Room",
+        "address": "7801 N Lamar Blvd, Ste F7",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Order pickup",
+        "options": [
+          "Loose leaf",
+          "Matcha",
+          "Teaware"
+        ],
+        "note": "Order online first. Use Building F, Suite 7, for collection. Check the pickup window before leaving and search for The Steeping Room Online if your map lists a former café.",
+        "phone": "",
+        "website": "https://www.thesteepingroom.com/pages/contact-us",
+        "checked": "2026-12-25",
+        "source": "https://www.thesteepingroom.com/collections/matcha-tea",
+        "miles": 5.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "andersons",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750244,
+          30.308646
+        ]
+      },
+      "properties": {
+        "name": "Anderson’s Coffee",
+        "address": "1601 W 38th St, Ste 2",
+        "town": "Austin",
+        "area": "Bryker Woods",
+        "kind": "Tea shop",
+        "options": [
+          "Loose leaf",
+          "Matcha",
+          "Teaware"
+        ],
+        "note": "The Fancy Oolong comes in four ounces, eight ounces or a pound. Start with the smallest if you are exploring. The tea list also includes matcha and a whisk sold separately.",
+        "phone": "512-453-1533",
+        "website": "https://andersonscoffee.com/",
+        "checked": "2026-12-25",
+        "source": "https://andersonscoffee.com/product-category/tea/",
+        "feeSource": "https://andersonscoffee.com/product/fancy-oolong/",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lamp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.719,
+          30.3361348
+        ]
+      },
+      "properties": {
+        "name": "Love Lamp Matcha",
+        "address": "6910 Shirley Ave",
+        "town": "Austin",
+        "area": "Highland",
+        "kind": "Matcha bar",
+        "options": [
+          "Matcha",
+          "To go"
+        ],
+        "note": "Look for the ceramics studio on Shirley Avenue. Its matcha counter is at the front and serves drinks to go. Check the day’s hours and choose a place to enjoy your cup before heading over.",
+        "phone": "",
+        "website": "https://lovelampmatcha.com/",
+        "checked": "2026-12-25",
+        "source": "https://lovelampmatcha.com/",
+        "miles": 5.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alfred",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7439232,
+          30.2627273
+        ]
+      },
+      "properties": {
+        "name": "Alfred · The LINE",
+        "address": "111 E Cesar Chavez St",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Café",
+        "options": [
+          "Matcha",
+          "To go",
+          "Hot tea"
+        ],
+        "note": "Meet in the hotel lobby. Compare the matcha Americano with a latte. Ask about the 30 minutes of complimentary parking before you leave the car, especially if you plan to sit down.",
+        "phone": "",
+        "website": "https://www.thelinehotel.com/austin/restaurants-bars/alfred/",
+        "checked": "2026-12-25",
+        "source": "https://www.thelinehotel.com/wp-content/uploads/sites/4/2022/03/14154529/AUSTIN_TEA_menu.pdf",
+        "conditionUrl": "https://www.thelinehotel.com/austin/",
+        "miles": 0.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "merit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7521411,
+          30.2675657
+        ]
+      },
+      "properties": {
+        "name": "Merit Coffee · Seaholm",
+        "address": "222 West Ave, Ste 120",
+        "town": "Austin",
+        "area": "Seaholm",
+        "kind": "Café",
+        "options": [
+          "Matcha",
+          "To go"
+        ],
+        "note": "For a coffee drinker and a tea drinker meeting near Seaholm, this branch lists both matcha and tea. Ask about today’s seasonal drink and whether its flavoring is already sweetened.",
+        "phone": "512-906-0266",
+        "website": "https://meritcoffee.com/pages/seaholm",
+        "checked": "2026-12-25",
+        "source": "https://meritcoffee.com/pages/seaholm",
+        "osm": "node/8931050056",
+        "miles": 0.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7302023,
+          30.3555394
+        ]
+      },
+      "properties": {
+        "name": "Summer Moon · Anderson Lane",
+        "address": "2301 W Anderson Ln, Ste 100",
+        "town": "Austin",
+        "area": "Allandale",
+        "kind": "Café",
+        "options": [
+          "Matcha",
+          "To go"
+        ],
+        "note": "The Iced Matcha Moon Latte pairs Moon Milk with skim milk. Check the standard drink before picking a seasonal version. For advance orders, select Anderson Lane in Austin.",
+        "phone": "512-582-0879",
+        "website": "https://locations.summermooncoffee.com/locations/west-anderson-austin/",
+        "checked": "2026-12-25",
+        "source": "https://summermooncoffee.com/pages/standard-menu-summer-moon-coffee",
+        "osm": "node/12634611097",
+        "miles": 6.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brentwood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7351422,
+          30.3322893
+        ]
+      },
+      "properties": {
+        "name": "Brentwood Social House",
+        "address": "1601 W Koenig Ln",
+        "town": "Austin",
+        "area": "Brentwood",
+        "kind": "Café",
+        "options": [
+          "Hot tea",
+          "Loose leaf"
+        ],
+        "note": "Try the Moroccan Mint if you enjoy peppermint with green tea. For a regular visit, order at the counter and choose an available table. The café does not take phone orders.",
+        "phone": "512-890-9976",
+        "website": "https://www.brentwoodsocial.com/eat-and-drink",
+        "checked": "2026-12-25",
+        "source": "https://www.brentwoodsocial.com/faqs",
+        "osm": "way/381799990",
+        "miles": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mozarts",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7842521,
+          30.2954394
+        ]
+      },
+      "properties": {
+        "name": "Mozart’s Coffee Roasters",
+        "address": "3825 Lake Austin Blvd",
+        "town": "Austin",
+        "area": "Lake Austin",
+        "kind": "Café",
+        "options": [
+          "Hot tea",
+          "Matcha"
+        ],
+        "note": "Look at the hot whole-leaf teas for Earl Grey or Masala Chai. The coconut matcha comes with sweetened coconut milk, cold foam and flakes. Check the event calendar before heading to the lake.",
+        "phone": "512-477-2900",
+        "website": "https://mozartscoffee.com/pages/menu",
+        "checked": "2026-12-25",
+        "source": "https://mozartscoffee.com/pages/contact-us",
+        "osm": "way/31054328",
+        "miles": 3.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "xchange",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.9455568,
+          30.307016
+        ]
+      },
+      "properties": {
+        "name": "Austin Tea Xchange Cafe",
+        "address": "13011 Shops Pkwy, Ste 600",
+        "town": "Bee Cave",
+        "area": "Bee Cave",
+        "kind": "Café",
+        "options": [
+          "Hot tea",
+          "Matcha",
+          "Fruit drinks"
+        ],
+        "note": "Look in the Shops at the Galleria. Ask about the ginger green tea with vanilla and lemon or the apple and hibiscus blend. For a matcha latte, check how the sweet vanilla and cream are added.",
+        "phone": "737-209-0083",
+        "website": "https://www.austinteaxchange.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.austinteaxchange.com/menu/",
+        "osm": "node/13097410836",
+        "miles": 12.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "feng",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7336239,
+          30.3555828
+        ]
+      },
+      "properties": {
+        "name": "Feng Cha · Allandale",
+        "address": "2525 W Anderson Ln, Ste 285",
+        "town": "Austin",
+        "area": "Allandale",
+        "kind": "Boba shop",
+        "options": [
+          "Matcha",
+          "Boba",
+          "Fruit drinks"
+        ],
+        "note": "Compare the original teas with the milk foam section. For matcha with a topping, ask which combinations this branch can make and whether the topping changes the price.",
+        "phone": "512-770-1089",
+        "website": "https://fengchausa.com/store/austin-allandale/",
+        "checked": "2026-12-25",
+        "source": "https://fengchausa.com/menu/",
+        "miles": 6.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cocos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7155755,
+          30.3611102
+        ]
+      },
+      "properties": {
+        "name": "Coco’s Cafe · North",
+        "address": "8557 Research Blvd, Ste 118",
+        "town": "Austin",
+        "area": "North Austin",
+        "kind": "Boba shop",
+        "options": [
+          "Boba",
+          "Fruit drinks",
+          "Hot tea",
+          "Matcha"
+        ],
+        "note": "Use the Research Boulevard branch. The café lists the Guadalupe location as closed. Try jasmine green tea with lychee jelly or ask for the price of adding egg pudding to a milk tea.",
+        "phone": "512-833-6588",
+        "website": "https://cocos-cafe.com/",
+        "checked": "2026-12-25",
+        "source": "https://cocos-cafe.com/drinks-menu/",
+        "osm": "node/12552029340",
+        "miles": 6.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chicha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7152651,
+          30.3294772
+        ]
+      },
+      "properties": {
+        "name": "CHICHA San Chen · Highland",
+        "address": "6501 Airport Blvd, Ste 100",
+        "town": "Austin",
+        "area": "Highland",
+        "kind": "Boba shop",
+        "options": [
+          "Boba"
+        ],
+        "note": "Ask the Highland counter about the Dong Ding oolong latte and the bubble milk tea. The brand menu gives the tea base and ingredients. Get the local choices and dollar prices here.",
+        "phone": "512-647-8866",
+        "website": "https://www.chichasanchen.com/en/store/USA/Texas/",
+        "checked": "2026-12-25",
+        "source": "https://www.chichasanchen.com/en/menu/",
+        "osm": "node/14127264801",
+        "miles": 4.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bites",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.771595,
+          30.432872
+        ]
+      },
+      "properties": {
+        "name": "Boba Bites & Tea",
+        "address": "8650 Spicewood Springs Rd, Ste 108",
+        "town": "Austin",
+        "area": "Spicewood Springs",
+        "kind": "Boba shop",
+        "options": [
+          "Boba",
+          "To go"
+        ],
+        "note": "Check the online order link for available drinks before leaving for Suite 108. Confirm toppings with the shop if you are collecting several cups. The posted schedule skips Mondays.",
+        "phone": "512-551-9406",
+        "website": "https://www.bobabite.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.bobabite.com/menu",
+        "miles": 11.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sharetea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7863095,
+          30.4460629
+        ]
+      },
+      "properties": {
+        "name": "Sharetea · Austin",
+        "address": "13343 N Hwy 183, Ste 275",
+        "town": "Austin",
+        "area": "Northwest Austin",
+        "kind": "Boba shop",
+        "options": [
+          "Boba",
+          "Fruit drinks",
+          "To go"
+        ],
+        "note": "Choose black, green or oolong for the classic milk tea. Select the pearl version if you want boba in that order. For a late visit, check the order cutoff as well as the closing time.",
+        "phone": "512-838-6752",
+        "website": "https://www.shareteaaustin.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.shareteaaustin.com/menu",
+        "miles": 12.6
+      }
+    }
+  ]
+}

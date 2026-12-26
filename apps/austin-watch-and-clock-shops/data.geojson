@@ -1,0 +1,467 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "atx",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.761729,
+          30.35789
+        ]
+      },
+      "properties": {
+        "name": "ATX Watches",
+        "address": "3918 Far West Blvd",
+        "town": "Austin",
+        "area": "Northwest Hills",
+        "kind": "Watch dealer",
+        "options": [
+          "Pre-owned",
+          "Vintage watches",
+          "Watch repair",
+          "Batteries"
+        ],
+        "note": "Use Far West Boulevard for the sales and repair shop. Ask what was checked on a particular watch, which parts have changed and what the limited warranty covers on that piece.",
+        "phone": "512-454-2213",
+        "website": "https://atxwatches.com/contact",
+        "checked": "2026-12-25",
+        "source": "https://atxwatches.com/shop?age=Vintage",
+        "conditionUrl": "https://atxwatches.com/warranty",
+        "miles": 6.4,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "diamonds",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7356382,
+          30.3063815
+        ]
+      },
+      "properties": {
+        "name": "Diamonds Above",
+        "address": "4101 Guadalupe St, Ste 600",
+        "town": "Austin",
+        "area": "Hyde Park",
+        "kind": "Jeweler",
+        "options": [
+          "Pre-owned",
+          "Watch repair"
+        ],
+        "note": "Ask to see the paperwork for a DA Certified watch. Check the movement warranty and the record of any work done. The showroom takes walk-ins. Book ahead to see a particular piece.",
+        "phone": "512-206-4156",
+        "website": "https://www.diamondsabove.com/contact",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://www.diamondsabove.com/certified-pre-owned-watches",
+        "source": "https://www.diamondsabove.com/watch-repair",
+        "miles": 2.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "investment",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.829563,
+          30.2950673
+        ]
+      },
+      "properties": {
+        "name": "Investment Watches",
+        "address": "609 Castle Ridge Rd",
+        "town": "Austin",
+        "area": "Westlake",
+        "kind": "Watch dealer",
+        "options": [
+          "Pre-owned",
+          "Vintage watches",
+          "Watch repair"
+        ],
+        "note": "Walk-ins are welcome at the Castle Ridge showroom. If a watch needs service, tell the shop whether it has a stopwatch function. Its published starting prices distinguish the two cases.",
+        "phone": "512-333-1010",
+        "website": "https://www.investmentwatches.com/pages/contact",
+        "checked": "2026-12-25",
+        "source": "https://www.investmentwatches.com/",
+        "feeSource": "https://www.investmentwatches.com/pages/watch-repair-service",
+        "miles": 5.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hoovers",
+      "geometry": null,
+      "properties": {
+        "name": "Hoover’s Watches",
+        "address": "Contact for online orders",
+        "town": "Austin",
+        "area": "Austin online",
+        "kind": "Online dealer",
+        "options": [
+          "Pre-owned",
+          "Vintage watches"
+        ],
+        "note": "Check the status beside a vintage watch. An item marked In Service is still being worked on. Verify the warranty for that listing and ask for the expected shipping date before ordering.",
+        "phone": "512-766-6968",
+        "website": "https://hooverswatches.com/",
+        "checked": "2026-12-25",
+        "source": "https://hooverswatches.com/vintage-watches",
+        "conditionUrl": "https://hooverswatches.com/contact",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "martinez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7391306,
+          30.3358132
+        ]
+      },
+      "properties": {
+        "name": "Martinez & Hood Watches to Jewelry",
+        "address": "6003 Burnet Rd",
+        "town": "Austin",
+        "area": "Brentwood",
+        "kind": "Watchmaker",
+        "options": [
+          "Pre-owned",
+          "Watch repair",
+          "Vintage watches",
+          "Batteries"
+        ],
+        "note": "Ask about refurbished watches at the showroom. For a family piece, tell the watchmaker if you want the finish left alone. Separate the work needed to run from any change to its appearance.",
+        "phone": "512-369-3895",
+        "website": "https://www.martinezandhood.com/contact/4444956",
+        "checked": "2026-12-25",
+        "source": "https://www.martinezandhood.com/watch-repair/4444953",
+        "osm": "node/10835582145",
+        "miles": 4.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "korman",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7479147,
+          30.2982036
+        ]
+      },
+      "properties": {
+        "name": "Korman",
+        "address": "2901 N Lamar Blvd",
+        "town": "Austin",
+        "area": "North Lamar",
+        "kind": "Jeweler",
+        "options": [
+          "Pre-owned",
+          "Watch repair",
+          "Bracelets"
+        ],
+        "note": "Use North Lamar for the Rolex service center. Ask about bracelet sizing, regulation or gasket replacement by name. Confirm which parts a quoted service would replace before approving it.",
+        "phone": "512-451-9292",
+        "website": "https://kormanjewelhouse.com/pages/watch-service",
+        "checked": "2026-12-25",
+        "source": "https://kormanjewelhouse.com/",
+        "osm": "way/381824449",
+        "miles": 2.2,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "copeland",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7568277,
+          30.3342868
+        ]
+      },
+      "properties": {
+        "name": "Copeland Jewelers",
+        "address": "3305 Northland Dr, Ste 503",
+        "town": "Austin",
+        "area": "Northwest Hills",
+        "kind": "Jeweler",
+        "options": [
+          "Watch repair",
+          "Batteries",
+          "Bracelets"
+        ],
+        "note": "Bring both halves of a broken strap and any loose hardware. The shop lists band and case services alongside batteries. Ask if the existing clasp can stay on the replacement band.",
+        "phone": "512-330-0303",
+        "website": "https://copelandjewelers.com/",
+        "checked": "2026-12-25",
+        "source": "https://copelandjewelers.com/watch-band-and-case-repair/",
+        "miles": 4.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "krugers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7423853,
+          30.269843
+        ]
+      },
+      "properties": {
+        "name": "Kruger’s Diamond Jewelers",
+        "address": "722 Congress Ave",
+        "town": "Austin",
+        "area": "Downtown",
+        "kind": "Jeweler",
+        "options": [
+          "Batteries",
+          "Bracelets"
+        ],
+        "note": "For small work downtown, ask about a battery, pin, leather strap or bracelet adjustment. Take spare links with you. Check the store’s parking notes before heading to Eighth and Congress.",
+        "phone": "512-472-2485",
+        "website": "https://www.krugersjewelers.com/contact/",
+        "checked": "2026-12-25",
+        "source": "https://www.krugersjewelers.com/services/",
+        "osm": "node/3849779888",
+        "miles": 0.2,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fastfix",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8070313,
+          30.25828
+        ]
+      },
+      "properties": {
+        "name": "Fast-Fix · Barton Creek Square",
+        "address": "2901 S Capital of Texas Hwy, J-12",
+        "town": "Austin",
+        "area": "Barton Creek",
+        "kind": "Repair counter",
+        "options": [
+          "Watch repair",
+          "Batteries",
+          "Bracelets"
+        ],
+        "note": "Use the upper level near Macy’s for watch batteries and band adjustments. The pin marks the mall. Check the turnaround for your watch before leaving it while you shop.",
+        "phone": "512-328-0864",
+        "website": "https://fastfix.com/pages/barton-creek-square-shopping-center",
+        "checked": "2026-12-25",
+        "source": "https://fastfixaustin.com/",
+        "miles": 3.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "throck",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8473974,
+          30.2369411
+        ]
+      },
+      "properties": {
+        "name": "Throckmorton’s Watches & Jewelry",
+        "address": "5716 W Hwy 290, Ste 112",
+        "town": "Austin",
+        "area": "Oak Hill",
+        "kind": "Watchmaker",
+        "options": [
+          "Watch repair",
+          "Batteries",
+          "Bracelets"
+        ],
+        "note": "Ask if a watchmaker is available for a quick sizing or battery visit. For an automatic movement, give the brand and model first. Request a free estimate for a larger repair.",
+        "phone": "512-495-9997",
+        "website": "https://www.throckmortons.biz/repairs-services/",
+        "checked": "2026-12-25",
+        "source": "https://www.throckmortons.biz/watches",
+        "osm": "node/11676387312",
+        "miles": 6.6,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jared",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8385654,
+          30.2214044
+        ]
+      },
+      "properties": {
+        "name": "Jared · Shops at Arbor Trails",
+        "address": "4301 W William Cannon Dr, Bldg J",
+        "town": "Austin",
+        "area": "Arbor Trails",
+        "kind": "Jeweler",
+        "options": [
+          "Watch repair"
+        ],
+        "note": "Longines lists this branch on William Cannon. For a new watch or a service visit, check Building J and ask what can be handled on site for your specific reference number.",
+        "phone": "512-358-0277",
+        "website": "https://stores.jared.com/tx/austin/2457",
+        "checked": "2026-12-25",
+        "source": "https://www.longines.com/en-us/store/id/jared-jewelers-austin-647463",
+        "osm": "way/383772808",
+        "miles": 6.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7246526,
+          30.4963454
+        ]
+      },
+      "properties": {
+        "name": "WatchmakerTM",
+        "address": "16420 RR 620 N, Ste 105",
+        "town": "Round Rock",
+        "area": "Round Rock",
+        "kind": "Watchmaker",
+        "options": [
+          "Watch repair",
+          "Batteries"
+        ],
+        "note": "The shop says battery service includes pressure testing for water-resistant models. Ask for the result and confirm whether the battery carries a one-year or three-year warranty.",
+        "phone": "512-366-5330",
+        "website": "https://watchmakertm.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.watchmakertm.com/services",
+        "miles": 15.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mcguire",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7398899,
+          30.323647
+        ]
+      },
+      "properties": {
+        "name": "McGuire’s Clocks & Gifts",
+        "address": "5200 Burnet Rd, Ste 2",
+        "town": "Austin",
+        "area": "Burnet Road",
+        "kind": "Clock shop",
+        "options": [
+          "Clock sales",
+          "Clock repair",
+          "Cuckoo clocks",
+          "Grandfather clocks"
+        ],
+        "note": "Compare a vintage tall clock with the mantel and cuckoo selections. Call before moving a large clock. The store lists free in-shop estimates and a two-year warranty on full-service repairs.",
+        "phone": "512-452-4558",
+        "website": "https://www.mcguiresclocks.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.mcguiresclocks.com/pages/clock-repairs",
+        "feeSource": "https://www.mcguiresclocks.com/collections/vintage-and-used-grandfather-clocks",
+        "osm": "way/1578899465",
+        "miles": 3.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ninos",
+      "geometry": null,
+      "properties": {
+        "name": "Nino’s Clock Service",
+        "address": "Contact before visiting",
+        "town": "Austin",
+        "area": "South Austin",
+        "kind": "Clock service",
+        "options": [
+          "Clock repair",
+          "Cuckoo clocks",
+          "Grandfather clocks"
+        ],
+        "note": "A place to start for a Black Forest cuckoo. Describe the sound or movement that changed, then call for an appointment. Ask what to bring and confirm the handoff before moving the clock.",
+        "phone": "512-694-8764",
+        "website": "https://www.ninosclockservice.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.ninosclockservice.com/",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "austin-clock",
+      "geometry": null,
+      "properties": {
+        "name": "Austin Clock Repair",
+        "address": "Contact for an estimate",
+        "town": "Austin",
+        "area": "Greater Austin",
+        "kind": "Clock service",
+        "options": [
+          "Clock repair",
+          "Cuckoo clocks",
+          "Grandfather clocks",
+          "House calls"
+        ],
+        "note": "For a vintage clock or a grandfather clock that needs setup after a move, send photos with the quote request. Ask about the deposit, the visit charge and what might need workshop time.",
+        "phone": "512-580-9848",
+        "website": "https://www.austinclocks.com/",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.austinclocks.com/faq",
+        "source": "https://www.austinclocks.com/about",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "back",
+      "geometry": null,
+      "properties": {
+        "name": "Back in Time Clock Repair",
+        "address": "Contact for a service call",
+        "town": "Austin",
+        "area": "Greater Austin",
+        "kind": "Clock service",
+        "options": [
+          "Clock repair",
+          "Grandfather clocks",
+          "House calls"
+        ],
+        "note": "Call with the clock’s approximate age and maker. The service focuses on grandfather and grandmother clocks and selected later spring or weight-driven models. Confirm the service area.",
+        "phone": "512-255-9663",
+        "website": "https://www.backintimeclockrepair101.com/index.html",
+        "checked": "2026-12-25",
+        "source": "https://backintimeclockrepair101.com/repair-service.html",
+        "access": "Contact first"
+      }
+    }
+  ]
+}

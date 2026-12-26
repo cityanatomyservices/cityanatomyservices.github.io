@@ -1,0 +1,486 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "modern",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6990882,
+          30.2620492
+        ]
+      },
+      "properties": {
+        "name": "Modern Rocks Gallery",
+        "address": "916 Springdale Rd, Bldg 3, Ste 103",
+        "town": "Austin",
+        "area": "Canopy",
+        "kind": "Gallery",
+        "options": [
+          "Concert posters",
+          "Signed work",
+          "Music photography"
+        ],
+        "note": "At Canopy, look for Building 3, Unit 103. Compare the ACL Poster Archive with the music photography. Check which signature is on the sheet and ask what edition information comes with it.",
+        "phone": "512-524-1488",
+        "website": "https://www.modernrocksgallery.com/contact",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.modernrocksgallery.com/acl-poster-archive",
+        "source": "https://www.modernrocksgallery.com/glen-craig",
+        "conditionUrl": "https://www.canopyaustin.com/community",
+        "miles": 2.6,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6996308,
+          30.262343
+        ]
+      },
+      "properties": {
+        "name": "Yard Dog Gallery",
+        "address": "916 Springdale Rd, Trailer 12",
+        "town": "Austin",
+        "area": "Canopy",
+        "kind": "Gallery",
+        "options": [
+          "Art prints",
+          "Signed work"
+        ],
+        "note": "Use Trailer 12 for Yard Dog. Check the Saturday window or arrange an appointment by email. Ask to see a sample of the paper used for any print the artist will make to order.",
+        "phone": "",
+        "website": "https://www.yarddog.com/pages/about-1",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.yarddog.com/products/we-re-never-really-sure-if-the-life-we-live-here-belongs-to-us",
+        "source": "https://www.canopyaustin.com/blog/yard-dog-art-gallery-moved-canopy-trailer12",
+        "conditionUrl": "https://www.canopyaustin.com/community",
+        "miles": 2.6,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flatbed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.729214,
+          30.210948
+        ]
+      },
+      "properties": {
+        "name": "Flatbed Press",
+        "address": "3701 Drossett Dr, Ste 190",
+        "town": "Austin",
+        "area": "Southeast Austin",
+        "kind": "Print studio",
+        "options": [
+          "Art prints",
+          "Printmaking"
+        ],
+        "note": "Use the gallery entrance at the fenced client lot. Bring the name of a printmaker from Flatbed’s artist list and ask what can be seen in person. Check for appointment dates first.",
+        "phone": "512-477-9328",
+        "website": "https://www.flatbedpress.com/location-contact",
+        "checked": "2026-12-25",
+        "source": "https://www.flatbedpress.com/flatbed-artists-editions",
+        "conditionUrl": "https://www.flatbedpress.com/",
+        "miles": 4.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7726712,
+          30.2485256
+        ]
+      },
+      "properties": {
+        "name": "Austin Art Garage",
+        "address": "2200 S Lamar Blvd, Ste J",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Gallery",
+        "options": [
+          "Art prints",
+          "Signed work",
+          "Framed art"
+        ],
+        "note": "Ask about Jennifer Pate’s signed prints in vintage frames. If a piece is headed for a particular wall, get its outside dimensions and check the condition of the frame as well as the print.",
+        "phone": "512-351-5934",
+        "website": "https://austinartgarage.com/pages/contact-us",
+        "checked": "2026-12-25",
+        "feeSource": "https://austinartgarage.com/collections/jennifer-pate-framed-prints",
+        "source": "https://austinartgarage.com/pages/about-us-2",
+        "osm": "way/382450847",
+        "miles": 2.2,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paper",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.750934,
+          30.2468779
+        ]
+      },
+      "properties": {
+        "name": "Paper Work",
+        "address": "1704 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Art shop",
+        "options": [
+          "Art prints",
+          "Signed work"
+        ],
+        "note": "Look through local artist listings before visiting Congress. For a signed Austin print, check the sheet size and ask how much white space lies between the picture and the mark below it.",
+        "phone": "512-326-1648",
+        "website": "https://paperworkatx.com/pages/about",
+        "checked": "2026-12-25",
+        "source": "https://paperworkatx.com/collections/prints",
+        "feeSource": "https://paperworkatx.com/products/austin-art-print-25a1c",
+        "osm": "node/4093997761",
+        "miles": 1.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "antones",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7425314,
+          30.2961134
+        ]
+      },
+      "properties": {
+        "name": "Antone’s Record Shop",
+        "address": "2928 Guadalupe St",
+        "town": "Austin",
+        "area": "Guadalupe",
+        "kind": "Record shop",
+        "options": [
+          "Concert posters"
+        ],
+        "note": "Use the poster section at the record shop on Guadalupe. Check the venue, year and condition. Ask about pinholes in the corners and whether any tape is visible on the back.",
+        "phone": "512-322-0660",
+        "website": "https://antonesrecordshop.com/pages/contact",
+        "checked": "2026-12-25",
+        "source": "https://antonesrecordshop.com/collections/posters/poster",
+        "miles": 2.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fsg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7043112,
+          30.3163938
+        ]
+      },
+      "properties": {
+        "name": "Feels So Good",
+        "address": "1045 Reinli St",
+        "town": "Austin",
+        "area": "Reinli Street",
+        "kind": "Print studio",
+        "options": [
+          "Art prints",
+          "Posters",
+          "Printmaking"
+        ],
+        "note": "Use the Reinli Street contact to confirm which posters you can see in person. The FAQ rules out store pickup for online orders. Call about floor stock and retail hours before visiting.",
+        "phone": "512-666-9050",
+        "website": "https://fsgprints.com/pages/visit-us",
+        "checked": "2026-12-25",
+        "source": "https://fsgprints.com/collections/posters",
+        "conditionUrl": "https://fsgprints.com/pages/frequently-asked-questions-and-shipping-info",
+        "miles": 4.1,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "museum",
+      "geometry": null,
+      "properties": {
+        "name": "Austin Museum of Popular Culture",
+        "address": "Contact through the online store",
+        "town": "Austin",
+        "area": "Austin online",
+        "kind": "Museum shop",
+        "options": [
+          "Posters",
+          "Art prints"
+        ],
+        "note": "The museum operates online. Its listing for Gilbert Shelton’s France 1998 design identifies an 11-by-16-inch reproduction. Check the description before assuming a poster is a first printing.",
+        "phone": "",
+        "website": "https://www.southpop.org/store",
+        "checked": "2026-12-25",
+        "feeSource": "https://www.southpop.org/store/p/france-1998-by-gilbert-shelton-poster-11x16-repro",
+        "conditionUrl": "https://www.southpop.org/",
+        "source": "https://www.southpop.org/store",
+        "access": "Contact first"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frame-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7594001,
+          30.2582511
+        ]
+      },
+      "properties": {
+        "name": "Framebridge · South Austin",
+        "address": "701 S Lamar Blvd, Ste E",
+        "town": "Austin",
+        "area": "South Lamar",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Digital printing",
+          "Design help"
+        ],
+        "note": "Bring the physical poster or the dimensions of an image you want printed. Check the matching price column before picking mat and frame options. The store welcomes walk-ins.",
+        "phone": "",
+        "website": "https://www.framebridge.com/pages/south-austin",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://www.framebridge.com/pages/retail-appointments",
+        "feeSource": "https://www.framebridge.com/pages/pricing",
+        "source": "https://www.framebridge.com/pages/south-austin",
+        "miles": 1.2,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frame-central",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7504521,
+          30.3086956
+        ]
+      },
+      "properties": {
+        "name": "Framebridge · Central Austin",
+        "address": "1601 W 38th St, Ste 109",
+        "town": "Austin",
+        "area": "Bryker Woods",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Digital printing",
+          "Design help"
+        ],
+        "note": "If you plan to bring several prints, book a design visit and ask how much time to reserve. Take a photo of the wall and note the overall span available for the finished grouping.",
+        "phone": "",
+        "website": "https://www.framebridge.com/pages/central-austin",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://www.framebridge.com/pages/retail-appointments",
+        "feeSource": "https://www.framebridge.com/pages/pricing",
+        "source": "https://www.framebridge.com/pages/central-austin",
+        "miles": 2.9,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fast-south",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8410899,
+          30.2213202
+        ]
+      },
+      "properties": {
+        "name": "FastFrame · South Austin",
+        "address": "4301 W William Cannon Dr, Ste 190",
+        "town": "Austin",
+        "area": "Southwest Austin",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Design help"
+        ],
+        "note": "Take the full sheet to a design consultation. Ask for a mat sample wide enough to show the artist’s name below the image. Confirm the finished frame size before leaving the print.",
+        "phone": "512-288-8825",
+        "website": "https://fastframe.com/austin/",
+        "checked": "2026-12-25",
+        "source": "https://fastframe.com/austin/contact-us/",
+        "miles": 6.7,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fast-north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740119,
+          30.3899978
+        ]
+      },
+      "properties": {
+        "name": "FastFrame · North Austin",
+        "address": "9901 N Capital of Texas Hwy, Ste 130",
+        "town": "Austin",
+        "area": "Gateway",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Design help"
+        ],
+        "note": "Ask the North Austin shop for two quotes using the same poster, frame and mat. Change only the glazing. Compare reflections under a light similar to the one near your wall.",
+        "phone": "512-241-1442",
+        "website": "https://fastframe.com/austintexas/",
+        "checked": "2026-12-25",
+        "source": "https://fastframe.com/austintexas/services/",
+        "miles": 8.5,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "artworks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7587163,
+          30.2735445
+        ]
+      },
+      "properties": {
+        "name": "Artworks · West Sixth",
+        "address": "1214 W 6th St, Ste 105",
+        "town": "Austin",
+        "area": "West End",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Installation"
+        ],
+        "note": "Artworks directs its former Westlake customers to West Sixth. For several works, bring the measurements of the wall and request separate prices for framing and installation.",
+        "phone": "512-472-1550",
+        "website": "https://artworksaustin.com/contact",
+        "checked": "2026-12-25",
+        "source": "https://artworksaustin.com/custom-framing",
+        "miles": 1.0,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "belterra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.97934,
+          30.203541
+        ]
+      },
+      "properties": {
+        "name": "Artworks · Belterra",
+        "address": "166 Hargraves Dr, Ste C300",
+        "town": "Austin",
+        "area": "Belterra",
+        "kind": "Frame shop",
+        "options": [
+          "Custom framing",
+          "Installation"
+        ],
+        "note": "Follow the suite signs to C300 at Belterra Village. Confirm this branch’s hours and holiday closures. Ask whether the framer needs the art on the first visit or can start with photos.",
+        "phone": "512-580-1620",
+        "website": "https://artworksaustin.com/contact",
+        "checked": "2026-12-25",
+        "source": "https://artworksaustin.com/custom-framing",
+        "miles": 14.8,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frame-art",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7901961,
+          30.2702885
+        ]
+      },
+      "properties": {
+        "name": "Austin Art & Frame",
+        "address": "2805 Bee Cave Rd, Ste 430",
+        "town": "Austin",
+        "area": "Westlake",
+        "kind": "Frame shop",
+        "options": [
+          "Art prints",
+          "Custom framing",
+          "Digital printing"
+        ],
+        "note": "Compare printing from your own file with ordering a print from the gallery. Ask the shop to show you the proposed crop and paper finish before you decide on the frame.",
+        "phone": "512-306-1064",
+        "website": "https://www.artframingservices.com/Contact-Directions.php",
+        "checked": "2026-12-25",
+        "source": "https://www.artframingservices.com/",
+        "conditionUrl": "https://www.artframingservices.com/Contact-Appointment.php",
+        "osm": "way/456714870",
+        "miles": 2.8,
+        "access": "Public location"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "direct",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.816311,
+          30.502665
+        ]
+      },
+      "properties": {
+        "name": "Art Direct",
+        "address": "720 S Bell Blvd, Bldg 9A",
+        "town": "Cedar Park",
+        "area": "Cedar Park",
+        "kind": "Print studio",
+        "options": [
+          "Custom framing",
+          "Digital printing"
+        ],
+        "note": "Call the frame shop at this number for the finished piece. For paper and image size questions, the print shop lists 512-358-1712. Compare textured cotton with smooth matte on a sample first.",
+        "phone": "512-243-7211",
+        "website": "https://artdirect.com/pages/contact",
+        "checked": "2026-12-25",
+        "feeSource": "https://artdirect.com/pages/pricing-printing",
+        "source": "https://artdirect.com/pages/custom-framing",
+        "miles": 16.8,
+        "access": "Public location"
+      }
+    }
+  ]
+}

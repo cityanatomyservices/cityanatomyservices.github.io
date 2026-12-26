@@ -1,5 +1,5 @@
 {
-  "release": "94e6b02bce628b5a3850eafcab1b37110373a75b2315a91781363db73e598505",
+  "release": "2d4f4d663d9b823530cf52c9f892480c24c3ef078fa406d61e8baf9699008564",
   "apps": {
     "/apps/moontower/": {
       "title": "Moontower",
@@ -460,6 +460,46 @@
     "/apps/austin-celebration-cakes/": {
       "title": "Birthday & Celebration Cakes",
       "entry": "/apps/austin-celebration-cakes/map.html"
+    },
+    "/apps/austin-breakfast-taco-stops/": {
+      "title": "Breakfast Tacos",
+      "entry": "/apps/austin-breakfast-taco-stops/map.html"
+    },
+    "/apps/austin-ice-cream-shops/": {
+      "title": "Ice Cream, Gelato & Paletas",
+      "entry": "/apps/austin-ice-cream-shops/map.html"
+    },
+    "/apps/austin-doughnut-kolache-shops/": {
+      "title": "Doughnuts & Kolaches",
+      "entry": "/apps/austin-doughnut-kolache-shops/map.html"
+    },
+    "/apps/austin-local-gift-shops/": {
+      "title": "Austin-Made Gifts & Souvenirs",
+      "entry": "/apps/austin-local-gift-shops/map.html"
+    },
+    "/apps/austin-tea-matcha-boba-stops/": {
+      "title": "Tea, Matcha & Boba",
+      "entry": "/apps/austin-tea-matcha-boba-stops/map.html"
+    },
+    "/apps/austin-chocolate-candy-stops/": {
+      "title": "Chocolate & Candy Shops",
+      "entry": "/apps/austin-chocolate-candy-stops/map.html"
+    },
+    "/apps/austin-furniture-showrooms/": {
+      "title": "Furniture & Home Furnishings",
+      "entry": "/apps/austin-furniture-showrooms/map.html"
+    },
+    "/apps/austin-running-and-trail-shops/": {
+      "title": "Running Shoes & Trail Gear",
+      "entry": "/apps/austin-running-and-trail-shops/map.html"
+    },
+    "/apps/austin-art-prints-and-framing/": {
+      "title": "Art Prints, Posters & Custom Framing",
+      "entry": "/apps/austin-art-prints-and-framing/map.html"
+    },
+    "/apps/austin-watch-and-clock-shops/": {
+      "title": "Watches & Clocks",
+      "entry": "/apps/austin-watch-and-clock-shops/map.html"
     }
   },
   "files": {
@@ -648,6 +688,21 @@
       "size": 3747,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-art-prints-and-framing/config.js": {
+      "sha256": "a7996402c40c57346bfc76b0c1c264e5984b3ab6138d5bbf3b9695b7069417d1",
+      "size": 2282,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-art-prints-and-framing/data.geojson": {
+      "sha256": "5f065e10f4b79b58cefb47b1c184b24aad2eb7e4370acd96e22e211450b8d047",
+      "size": 16345,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-art-prints-and-framing/map.html": {
+      "sha256": "e818c5ed7b20aa7715de8486e5d1cd3ac1adfa746a18f8012e1c3e6888b55598",
+      "size": 3933,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-auto-dealerships/config.js": {
       "sha256": "8688c2255f912595020285450dc99613bc544703e620a94fa2fee6598fa072b0",
       "size": 3428,
@@ -813,6 +868,21 @@
       "size": 3739,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-breakfast-taco-stops/config.js": {
+      "sha256": "c17bc252d908b448afc7aeae43bcd83b283f10136087245cf7869d9fd84d28d2",
+      "size": 2018,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-breakfast-taco-stops/data.geojson": {
+      "sha256": "6378b50eaea5f54a380a83e18f3f015a0d1ce679ea7e6ce63014bd620505366c",
+      "size": 15104,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-breakfast-taco-stops/map.html": {
+      "sha256": "27a4f20ca2e2b20b857480f09eb017333456d05767c10483a55f6798bb6a79b0",
+      "size": 3762,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-bulky-items/config.js": {
       "sha256": "8e3daef7aab1542286814e94cf1a53726e59b07dd4f1f9e097b71e7b5c0772d8",
       "size": 3811,
@@ -886,6 +956,21 @@
     "/apps/austin-cheese-counters/map.html": {
       "sha256": "828df718644eaece037d14c887d6c318d4627ba342632646a7f537570dd70390",
       "size": 3807,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-chocolate-candy-stops/config.js": {
+      "sha256": "923e6b54c7b8ea448665c54b20c35fcb9fcb0a00a2546491da1217cbcd7b184f",
+      "size": 2271,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-chocolate-candy-stops/data.geojson": {
+      "sha256": "976c8f97764a683856789b0625e44a9657ebdc62e95c71395af75ab722a65108",
+      "size": 15438,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-chocolate-candy-stops/map.html": {
+      "sha256": "9f107fdede73fd8cf080463cf11e31134eed572a7cf0377d3ffe2930e612609e",
+      "size": 3843,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-coffee-trailers/config.js": {
@@ -1038,6 +1123,21 @@
       "size": 3723,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-doughnut-kolache-shops/config.js": {
+      "sha256": "219bcf3aa37686dbef393e62dc39fa7ccbe73d1678f37841a1609ea463c50336",
+      "size": 2263,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-doughnut-kolache-shops/data.geojson": {
+      "sha256": "f314f97afd7138bab6e4dc6be683566f0c37e6ea58f000adbcb448a48ff3042d",
+      "size": 15485,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-doughnut-kolache-shops/map.html": {
+      "sha256": "393a1cf78e13ba12c51e932bf2158b6e3032657e6a3a10e1597cf75de418f34f",
+      "size": 3815,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-east-asian-groceries/config.js": {
       "sha256": "af47d32770a9c9cf83eefc11e772ac76e60ad88f22208b4da1cbbd6a3d0eb99d",
       "size": 2886,
@@ -1188,6 +1288,21 @@
       "size": 3740,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-furniture-showrooms/config.js": {
+      "sha256": "8859263d26154a43bb974bd6d2f991bf0a85312145c1afc3b5f23e282278a797",
+      "size": 2220,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-furniture-showrooms/data.geojson": {
+      "sha256": "83a5290c50f5e9ffda0d7a274690356f268fe88b883f9a994c8ab99e387ca961",
+      "size": 15419,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-furniture-showrooms/map.html": {
+      "sha256": "af06083e4615d641542df23d6963199d2c348ecf5d8d93089d6857bb5520cec4",
+      "size": 3876,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-golf-courses/config.js": {
       "sha256": "0983e46718941a4cf8a3086b93f331aa9fd3b1a18f863703264c2a6b41828545",
       "size": 2424,
@@ -1276,6 +1391,21 @@
     "/apps/austin-horseback-riding/map.html": {
       "sha256": "b8922e54ad737bf5d2479dea3dbb6cd73e3c9ca25804aede03e38d45fd2fc861",
       "size": 3723,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-ice-cream-shops/config.js": {
+      "sha256": "cf68f01edda3ba2272006297545116bae1e3edc29c5e4e785f806405a58cee50",
+      "size": 2169,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-ice-cream-shops/data.geojson": {
+      "sha256": "ea1984767d62af3263ee43461cd52622010dad5c151b3da01e05e67170e39a10",
+      "size": 14673,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-ice-cream-shops/map.html": {
+      "sha256": "e45243685b621f0843b985b7f22c1cf860d96036eb31d39a4d32f3495c7a0714",
+      "size": 3855,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-improv-sketch/config.js": {
@@ -1441,6 +1571,21 @@
     "/apps/austin-local-coffee-roasters/map.html": {
       "sha256": "290bb31ecd2539847de56680abfa7a3cb88e184dcbff25084e4f09a70849d955",
       "size": 3838,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-local-gift-shops/config.js": {
+      "sha256": "5719952e33b6bb920738755215fd9a6edffecdaf85fe3b9e29dd850c6405a354",
+      "size": 2150,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-local-gift-shops/data.geojson": {
+      "sha256": "17d037053a688dc9e43cdfcc3d7689bd40d408b64e77eb9ecaf6e2edb0061845",
+      "size": 15795,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-local-gift-shops/map.html": {
+      "sha256": "9c983f4aa4cb42255b162aab4d9f6b6670ffc3f697a703adf9c26ac637e32fb6",
+      "size": 3858,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-low-cost-pet-clinics/config.js": {
@@ -1773,6 +1918,21 @@
       "size": 3715,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-running-and-trail-shops/config.js": {
+      "sha256": "66b3f722f0f2d4ab2fe6d6cf250df84ad9a9629cd39c5361240c25f201589aa6",
+      "size": 2222,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-running-and-trail-shops/data.geojson": {
+      "sha256": "54605e480680d5f722f798d8d7a61e8e8ff5fd8d9acefe9885b49976883be223",
+      "size": 15864,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-running-and-trail-shops/map.html": {
+      "sha256": "5da4c3840cc49ff4a37a0990db526bb5ccb4023ab85c4adb9dd4921d8d5e37f5",
+      "size": 3866,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-sell-consign/config.js": {
       "sha256": "9d18fa215b7bfa196a519c58a5467fc35d34e129103014187c519e76be39ef84",
       "size": 2751,
@@ -1893,6 +2053,21 @@
       "size": 3709,
       "mime": "text/html; charset=utf-8"
     },
+    "/apps/austin-tea-matcha-boba-stops/config.js": {
+      "sha256": "5bd9426630c780a02114c2bfde120a4fc54458d3013bc90489c240cc120c4be4",
+      "size": 2148,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-tea-matcha-boba-stops/data.geojson": {
+      "sha256": "e114c1a28674af6e0905d253bda417e5322d27c90b708fd7aaea81db057ce7ac",
+      "size": 14768,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-tea-matcha-boba-stops/map.html": {
+      "sha256": "84f2709df7dd4cab6c59815d6337667eb2482245222e3fc5c52055b4c94ef7fb",
+      "size": 3806,
+      "mime": "text/html; charset=utf-8"
+    },
     "/apps/austin-team-challenges/config.js": {
       "sha256": "9d90c472ab8ea04df8f12328d48c311abbe7c07351cae0449f754b43329302b7",
       "size": 3006,
@@ -1996,6 +2171,21 @@
     "/apps/austin-vintage-guitar/map.html": {
       "sha256": "cd5f227150e803f7f99a134bf919fc6483af34e8b5f23e7c262a5e0e9ab8edd7",
       "size": 3755,
+      "mime": "text/html; charset=utf-8"
+    },
+    "/apps/austin-watch-and-clock-shops/config.js": {
+      "sha256": "3cfdb111eb9673c5982149b1d904819663890759137e2ac3ced6093e8563221a",
+      "size": 2264,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "/apps/austin-watch-and-clock-shops/data.geojson": {
+      "sha256": "7fb28829073bcc47be73e12b9c35b8886f057e4d0588168f780e302611352da0",
+      "size": 15437,
+      "mime": "application/geo+json"
+    },
+    "/apps/austin-watch-and-clock-shops/map.html": {
+      "sha256": "caa181fa6ecb9616115d186de79ba5bf455d16d1652b0c5ec69287ec3557f301",
+      "size": 3794,
       "mime": "text/html; charset=utf-8"
     },
     "/apps/austin-wedding-event-venues/config.js": {
@@ -2223,6 +2413,11 @@
       "size": 3748,
       "mime": "text/html; charset=utf-8"
     },
+    "/field-guides/austin-art-prints-posters-and-custom-framing/austin-art-prints-posters-and-custom-framing.pdf": {
+      "sha256": "0d1f65e78520a3dd05e38149d590835338f6b66dca47f08c65a1824c223ed783",
+      "size": 2239006,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-auto-dealerships/austin-auto-dealerships.pdf": {
       "sha256": "8889e1f4a48271fb87695490e4394766a8579d381a6deb78970385e3931e9183",
       "size": 1369055,
@@ -2253,9 +2448,19 @@
       "size": 659489,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-breakfast-tacos/austin-breakfast-tacos.pdf": {
+      "sha256": "29b54ef5f899591f1327ac7c45321b595ff919bcf16bae56b96e685c56868484",
+      "size": 1877080,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-by-the-book/austin-by-the-book.pdf": {
       "sha256": "76f7e616fe9413b15d08e9c9d2556cd72b1885bfa7bbd5a73098eb279f217a33",
       "size": 2119240,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-chocolate-and-candy-shops/austin-chocolate-and-candy-shops.pdf": {
+      "sha256": "e86bfa338ce65f23d45c7e46296dd5bfda0335a66289686e45fef7605f5c90f1",
+      "size": 1979427,
       "mime": "application/pdf"
     },
     "/field-guides/austin-comedy-nights/austin-comedy-nights.pdf": {
@@ -2263,9 +2468,19 @@
       "size": 2509491,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-doughnuts-kolaches/austin-doughnuts-kolaches.pdf": {
+      "sha256": "8b75cd421bc5ee441c9b0900bb1557ed94717184a41d9ddf806f9134c48b9e03",
+      "size": 1962714,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-exercise/austin-exercise.pdf": {
       "sha256": "298ff546341dd6ea1d0bb6e9dac90f771d316ea371935912115c1e4807d7e28f",
       "size": 1050813,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-furniture-and-home-furnishings/austin-furniture-and-home-furnishings.pdf": {
+      "sha256": "f4a0225c4fcca24e5b57f7f1a5f5256c8ff3ffa3fd5047cee2e3c1a766b51efa",
+      "size": 2415468,
       "mime": "application/pdf"
     },
     "/field-guides/austin-game-nights/austin-game-nights.pdf": {
@@ -2308,6 +2523,11 @@
       "size": 697222,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-ice-cream-gelato-paletas/austin-ice-cream-gelato-paletas.pdf": {
+      "sha256": "165be4ccbadb62496a6c5949d8298696381566b80b36b0368f54563fe2b119b2",
+      "size": 1836810,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-independent-coffee/austin-independent-coffee.pdf": {
       "sha256": "bb5079056a769ac26ec518bd9cbc2168c802cf785960e265e951824818600b91",
       "size": 2348789,
@@ -2321,6 +2541,11 @@
     "/field-guides/austin-life-with-pets/austin-life-with-pets.pdf": {
       "sha256": "ec076998c726be7520cb22acae2112e8b47cfb75b93d3fee70ec64e892af06ef",
       "size": 4498736,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-made-gifts-souvenirs/austin-made-gifts-souvenirs.pdf": {
+      "sha256": "4c23991b5d07266e107666c5b0553abaadfb85e184453e65b187c387c1374b31",
+      "size": 1953904,
       "mime": "application/pdf"
     },
     "/field-guides/austin-maker-workshops/austin-maker-workshops.pdf": {
@@ -2368,6 +2593,11 @@
       "size": 2546725,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-running-shoes-and-trail-gear/austin-running-shoes-and-trail-gear.pdf": {
+      "sha256": "ae86fb06e91b9311580050ff225e69d4202f3f1f9b9b36a53799b64c8632ca2a",
+      "size": 2068028,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-spas-and-hot-tubs/austin-spas-and-hot-tubs.pdf": {
       "sha256": "0ce89e017922932882fdfa747dc3f9c67c6018cb2194922ef01832be918777ee",
       "size": 673407,
@@ -2383,6 +2613,11 @@
       "size": 2291857,
       "mime": "application/pdf"
     },
+    "/field-guides/austin-tea-matcha-and-boba/austin-tea-matcha-and-boba.pdf": {
+      "sha256": "8f50076808af399ad2af7ac06a6a308229e479d3e35a882f8c1389ed4e803a10",
+      "size": 1760699,
+      "mime": "application/pdf"
+    },
     "/field-guides/austin-toy-stores/austin-toy-stores.pdf": {
       "sha256": "bbc522d48e2faff015f66936e28934a8896f74ba58376c94c979e22029d06929",
       "size": 640027,
@@ -2396,6 +2631,11 @@
     "/field-guides/austin-vintage-guitar/austin-vintage-guitar.pdf": {
       "sha256": "a52f2549b4feca5a33ade8b0fe7e67b256da7bf255293e346cab4401203c146e",
       "size": 650799,
+      "mime": "application/pdf"
+    },
+    "/field-guides/austin-watches-and-clocks/austin-watches-and-clocks.pdf": {
+      "sha256": "213067f4a1787f029a4e73c91833fd1aa14b22a680962d8ba44703dc118449c0",
+      "size": 2417183,
       "mime": "application/pdf"
     },
     "/field-guides/austin-wine-and-cheese/austin-wine-and-cheese.pdf": {

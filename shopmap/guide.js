@@ -151,7 +151,18 @@ function openPin(id) {
   popup.show(selected,'<header class="card-head"><h2>At this location</h2><button class="card-close" type="button" aria-label="Close place details">×</button></header><div class="shared-places">'+choices+'</div>');
 }
 function startMap() {
-  map = new maplibregl.Map({container:'map',style:guideStyle(cfg.palette,points()),bounds:cfg.opening.bounds,pitch:50,fitBoundsOptions:{...fitOptions(),pitch:50},maxPitch:65,attributionControl:{compact:true}});
+  const style = guideStyle(cfg.palette,points());
+  // Favor the inside of the opening view on small screens. Keep alternate positions for collisions.
+  const anchors = cfg.opening.labelAnchors;
+  if (anchors) {
+    const offsets = {left:[1.25,0],right:[-1.25,0],top:[0,1.3],bottom:[0,-1.3],
+      'top-right':[-1,1],'bottom-left':[1,-1]};
+    const choices = first => ['literal',[...new Set([first,'left','right','top','bottom'])].flatMap(side=>[side,offsets[side]])];
+    const layout = style.layers.find(layer=>layer.id==='venue-names').layout;
+    layout['text-variable-anchor-offset'] = ['match',['get','id'],
+      ...Object.entries(anchors).flatMap(([id,side])=>[id,choices(side)]),choices('left')];
+  }
+  map = new maplibregl.Map({container:'map',style,bounds:cfg.opening.bounds,pitch:50,fitBoundsOptions:{...fitOptions(),pitch:50},maxPitch:65,attributionControl:{compact:true}});
   window.shopMap = map;
   popup = createStopPopup(card,map);
   map.on('style.load',()=>{

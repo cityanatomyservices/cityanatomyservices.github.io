@@ -1,0 +1,474 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mi-madres",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7189427,
+          30.2841763
+        ]
+      },
+      "properties": {
+        "name": "Mi Madre’s",
+        "address": "2201 Manor Rd",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "kind": "Restaurant",
+        "options": [
+          "Migas",
+          "Bean & cheese"
+        ],
+        "note": "Ask for the number as well as the filling. No. 8 pairs vegetarian migas with cheese. No. 9 switches to house-made machacado, egg and pico. Breakfast runs to 3 p.m. on service days.",
+        "phone": "512-322-9721",
+        "website": "https://www.mimadresrestaurant.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.mimadresrestaurant.com/breakfast-menu",
+        "osm": "node/860407795",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-chilito",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7183747,
+          30.2841449
+        ]
+      },
+      "properties": {
+        "name": "El Chilito · Manor",
+        "address": "2219 Manor Rd",
+        "town": "Austin",
+        "area": "Cherrywood",
+        "kind": "Taqueria",
+        "options": [
+          "Migas",
+          "Build your own",
+          "All-day breakfast",
+          "Group orders"
+        ],
+        "note": "Read the T column for a taco and B for a burrito. The migas taco has strips of tortilla, tomato, serrano and Jack cheese. Pick flour or corn, or ask for the puffy version at an extra charge.",
+        "phone": "512-382-3797",
+        "website": "https://www.elchilito.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.elchilito.com/menu",
+        "conditionUrl": "https://www.elchilito.com/catering",
+        "osm": "node/1937536449",
+        "miles": 1.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grannys",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7280908,
+          30.2641651
+        ]
+      },
+      "properties": {
+        "name": "Granny’s Tacos · East Seventh",
+        "address": "1401 E 7th St",
+        "town": "Austin",
+        "area": "East Seventh",
+        "kind": "Truck",
+        "options": [
+          "Migas",
+          "Build your own",
+          "Handmade tortillas"
+        ],
+        "note": "Head for the original truck. Choose three fillings for a breakfast taco, or try the chilaquil with a choice of sauces. Ask for an egg if you want one. The migas comes with egg.",
+        "phone": "512-701-4000",
+        "website": "https://grannystacos.com/",
+        "checked": "2026-12-25",
+        "source": "https://grannystacos.com/menu/",
+        "osm": "node/10562046329",
+        "miles": 0.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "joes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7166643,
+          30.2611372
+        ]
+      },
+      "properties": {
+        "name": "Joe’s Bakery & Coffee Shop",
+        "address": "2305 E 7th St",
+        "town": "Austin",
+        "area": "East Seventh",
+        "kind": "Restaurant",
+        "options": [
+          "Bean & cheese",
+          "All-day breakfast"
+        ],
+        "note": "Compare two simple pairs, potato and egg or chorizo and egg. Both were $2.75 on the taco list. Order from that section if you also want room for something sweet from the bakery.",
+        "phone": "512-472-0017",
+        "website": "https://joesbakery.com/",
+        "checked": "2026-12-25",
+        "source": "https://joesbakery.com/our-menu-3/",
+        "osm": "node/5536742423",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tamale-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7243663,
+          30.2615635
+        ]
+      },
+      "properties": {
+        "name": "Tamale House East",
+        "address": "1707 E 6th St",
+        "town": "Austin",
+        "area": "East Sixth",
+        "kind": "Restaurant",
+        "options": [
+          "Migas",
+          "Bean & cheese"
+        ],
+        "note": "The $5 migas and queso taco puts egg, pan-fried tortilla and queso in a warm flour tortilla. The grilled bean and cheese has cheese on the outside too. Look for the mushroom taco for a vegan choice.",
+        "phone": "512-495-9504",
+        "website": "https://www.tamalehouseeast.com/",
+        "checked": "2026-12-25",
+        "source": "https://www.tamalehouseeast.com/menu/main-menu/",
+        "osm": "way/379194348",
+        "miles": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "veracruz",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7137079,
+          30.2630691
+        ]
+      },
+      "properties": {
+        "name": "Veracruz All Natural · East Austin",
+        "address": "2505 Webberville Rd",
+        "town": "Austin",
+        "area": "Webberville",
+        "kind": "Truck",
+        "options": [
+          "Migas",
+          "Group orders"
+        ],
+        "note": "Look for the converted school bus. Ask how the Migas and Migas Poblanas differ before choosing. Check East Austin’s schedule separately from the LINE hotel and the Rainey Street trailer.",
+        "phone": "",
+        "website": "https://www.veracruzallnatural.com/locations",
+        "checked": "2026-12-25",
+        "source": "https://www.veracruzallnatural.com/menu",
+        "conditionUrl": "https://www.veracruzallnatural.com/catering",
+        "osm": "way/802335915",
+        "miles": 1.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "juan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7189611,
+          30.2553215
+        ]
+      },
+      "properties": {
+        "name": "Juan in a Million",
+        "address": "2300 E Cesar Chavez St",
+        "town": "Austin",
+        "area": "East Cesar Chavez",
+        "kind": "Restaurant",
+        "options": [
+          "Migas"
+        ],
+        "note": "The Don Juan bundles potato, egg, bacon and shredded cheese in flour. For a change, compare the two migas tacos. One adds cheese to the version with tomato and onion.",
+        "phone": "512-472-3872",
+        "website": "https://juaninamillion.com/",
+        "checked": "2026-12-25",
+        "source": "https://juaninamillion.com/austin-juan-in-a-million-food-menu",
+        "osm": "way/379194809",
+        "miles": 1.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pueblo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7058025,
+          30.2578681
+        ]
+      },
+      "properties": {
+        "name": "Pueblo Viejo · Tillery",
+        "address": "641 Tillery St",
+        "town": "Austin",
+        "area": "Govalle",
+        "kind": "Truck",
+        "options": [
+          "Migas"
+        ],
+        "note": "Choose Tillery at Flitch when ordering. Try the Tico for black beans, potato and avocado, or the Margarita for mushrooms, egg, onion and spinach. The Tillery window lists a 2 p.m. close.",
+        "phone": "512-284-3002",
+        "website": "https://puebloviejoaustin.com/locations",
+        "checked": "2026-12-25",
+        "source": "https://puebloviejoaustin.com/food-menu",
+        "osm": "way/1453954422",
+        "miles": 2.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "taco-joint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7455193,
+          30.2563658
+        ]
+      },
+      "properties": {
+        "name": "Taco Joint · Riverside",
+        "address": "134 E Riverside Dr",
+        "town": "Austin",
+        "area": "Riverside",
+        "kind": "Taqueria",
+        "options": [
+          "Migas",
+          "Handmade tortillas",
+          "All-day breakfast"
+        ],
+        "note": "Start with the hand-rolled flour tortilla. Corn and wheat are also on the menu. Order the migas open-faced or folded. The Riverside page flags a Monday closing, so pick the right branch.",
+        "phone": "512-599-5144",
+        "website": "https://austintacojoint.com/",
+        "checked": "2026-12-25",
+        "source": "https://austintacojoint.com/menu",
+        "osm": "way/382550113",
+        "miles": 0.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "torchys",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7515093,
+          30.2454539
+        ]
+      },
+      "properties": {
+        "name": "Torchy’s Tacos · Congress",
+        "address": "1822 S Congress Ave",
+        "town": "Austin",
+        "area": "South Congress",
+        "kind": "Taqueria",
+        "options": [
+          "Brisket"
+        ],
+        "note": "The Wrangler puts smoked brisket with egg, crispy potato, cheese and tomatillo salsa on flour. It is a useful one-taco test before you order a round of brisket for a group.",
+        "phone": "512-916-9025",
+        "website": "https://torchystacos.com/congress/order",
+        "checked": "2026-12-25",
+        "source": "https://torchystacos.com/congress/order",
+        "osm": "way/383378741",
+        "miles": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tacorrido",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7595827,
+          30.2424727
+        ]
+      },
+      "properties": {
+        "name": "El Tacorrido · Sur",
+        "address": "2316 S 1st St",
+        "town": "Austin",
+        "area": "South First",
+        "kind": "Taqueria",
+        "options": [
+          "Build your own",
+          "All-day breakfast"
+        ],
+        "note": "Use the breakfast list for up to three ingredients. Try nopales with egg and potato, then price avocado separately. El Equinox adds an espresso shot to iced horchata.",
+        "phone": "512-912-1939",
+        "website": "https://www.eltacorrido.com/location/el-tacorrido-sur/",
+        "checked": "2026-12-25",
+        "source": "https://www.eltacorrido.com/location/el-tacorrido-sur/",
+        "osm": "way/364451349",
+        "miles": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tacodeli",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.787687,
+          30.2584172
+        ]
+      },
+      "properties": {
+        "name": "Tacodeli · Spyglass",
+        "address": "1500 Spyglass Dr, Ste B",
+        "town": "Austin",
+        "area": "Barton Hills",
+        "kind": "Taqueria",
+        "options": [
+          "Migas",
+          "Build your own",
+          "Group orders"
+        ],
+        "note": "The Otto pairs double bacon with black beans, avocado and Jack. For a breakfast taco with egg, compare the migas. Check the breakfast cutoff before driving over for a late order.",
+        "phone": "512-732-0303",
+        "website": "https://locations.tacodeli.com/locations/austin/1500-spyglass-dr-suite-b",
+        "checked": "2026-12-25",
+        "source": "https://www.tacodeli.com/menu/",
+        "osm": "node/3190748964",
+        "miles": 2.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kerbey",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7504833,
+          30.3080182
+        ]
+      },
+      "properties": {
+        "name": "Kerbey Lane Cafe · Central",
+        "address": "3704 Kerbey Ln",
+        "town": "Austin",
+        "area": "Central Austin",
+        "kind": "Restaurant",
+        "options": [
+          "Build your own"
+        ],
+        "note": "At the original café, pick three ingredients for a Hill Country breakfast taco. Tofu scramble and seasoned home fries are among the choices. Compare one taco with the two-taco price.",
+        "phone": "512-451-1436",
+        "website": "https://www.kerbeylanecafe.com/locations/",
+        "checked": "2026-12-25",
+        "source": "https://www.kerbeylanecafe.com/menu/",
+        "osm": "node/530930090",
+        "miles": 2.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shack",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.741649,
+          30.3082286
+        ]
+      },
+      "properties": {
+        "name": "Taco Shack · North Lamar",
+        "address": "4002 N Lamar Blvd",
+        "town": "Austin",
+        "area": "Central Austin",
+        "kind": "Taqueria",
+        "options": [
+          "Group orders"
+        ],
+        "note": "The North Lamar listing flags Monday as drive-through only. For an office pickup, use the separate large-order number on the linked page and confirm the handoff time with the branch.",
+        "phone": "512-467-8533",
+        "website": "https://tacoshack.com/locations/",
+        "checked": "2026-12-25",
+        "source": "https://tacoshack.com/large-orders/",
+        "osm": "way/381824519",
+        "miles": 2.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cabana",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7298552,
+          30.3210383
+        ]
+      },
+      "properties": {
+        "name": "Taco Cabana · North Loop",
+        "address": "5242 N Lamar Blvd",
+        "town": "Austin",
+        "area": "North Loop",
+        "kind": "Taqueria",
+        "options": [
+          "Bean & cheese",
+          "Group orders"
+        ],
+        "note": "Both breakfast boxes hold twelve tacos. The fixed mix splits evenly across four fillings. The customizable box changes the counts within that list. Give the counter twelve choices in total.",
+        "phone": "512-323-0191",
+        "website": "https://www.tacocabana.com/locations/taco-cabana-n-lamar-blvdaustin-tx/",
+        "checked": "2026-12-25",
+        "source": "https://www.tacocabana.com/locations/taco-cabana-n-lamar-blvdaustin-tx/",
+        "osm": "way/381807659",
+        "miles": 3.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eldorado",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7423083,
+          30.3621876
+        ]
+      },
+      "properties": {
+        "name": "Eldorado Cafe",
+        "address": "3300 W Anderson Ln, Ste 303",
+        "town": "Austin",
+        "area": "Northwest Hills",
+        "kind": "Restaurant",
+        "options": [
+          "Migas",
+          "Build your own",
+          "Group orders"
+        ],
+        "note": "Ask the catering team for a mixed batch or price each taco by its ingredient count. The FAQ requests 48 hours. Specify pickup or delivery up front because the minimum changes.",
+        "phone": "512-420-2222",
+        "website": "https://www.eldoradocafeatx.com/",
+        "checked": "2026-12-25",
+        "conditionUrl": "https://www.eldoradocafeatx.com/caterings/",
+        "feeSource": "https://www.eldoradocafeatx.com/wp-content/uploads/2026/04/EldoradoCafe_CateringMenu_4.6.26.pdf",
+        "source": "https://www.eldoradocafeatx.com/",
+        "osm": "node/11445454148",
+        "miles": 6.6
+      }
+    }
+  ]
+}
